@@ -9,7 +9,9 @@
   "packageManager": "pnpm@12.10.1",
   "exports": {
     ".": "./src/catalog.ts",
-    "./data": "./data/catalog.json"
+    "./data": "./data/catalog.json",
+    "./data/gta-v": "./data/catalog.json",
+    "./data/gta-iv": "./data/gta-iv.json"
   },
   "scripts": {
     "import:workbook": "node scripts/import-gta-v.ts",
