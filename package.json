@@ -1,0 +1,30 @@
+{
+  "name": "gta-radio-archive",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@12.10.1",
+  "exports": {
+    ".": "./src/catalog.ts",
+    "./data": "./data/catalog.json"
+  },
+  "scripts": {
+    "import:workbook": "node scripts/import-gta-v.ts",
+    "verify:import": "node scripts/import-gta-v.ts --check",
+    "validate": "node scripts/validate-catalog.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test src/catalog.test.ts",
+    "check": "pnpm typecheck && pnpm validate && pnpm verify:import && pnpm test"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  }
+}
