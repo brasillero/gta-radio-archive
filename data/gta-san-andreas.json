@@ -1,0 +1,2434 @@
+{
+  "schemaVersion": 1,
+  "games": [
+    {
+      "id": "gta-san-andreas",
+      "name": "Grand Theft Auto: San Andreas",
+      "modes": [
+        {
+          "id": "story-mode",
+          "name": "San Andreas Story Mode"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "gta-san-andreas/playback-fm",
+      "gameId": "gta-san-andreas",
+      "name": "Playback FM",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Classic East Coast hip-hop",
+      "hostOrDj": "Forth Right MC",
+      "logoUrl": "https://gta.wiki/images/PlaybackFM-GTASA-Logo.svg",
+      "sourceUrls": [
+        "https://gta.wiki/w/Playback_FM",
+        "https://open.spotify.com/playlist/7HGDO4q4ZuPzB0bTrOcnRj",
+        "https://www.gtabase.com/gta-san-andreas/radio-stations/",
+        "https://www.videogameschronicle.com/news/gta-trilogy-definitive-edition-music-list/",
+        "https://www.pushsquare.com/guides/gta-san-andreas-definitive-edition-all-songs-soundtracks-and-music"
+      ],
+      "notes": null
+    },
+    {
+      "id": "gta-san-andreas/k-rose",
+      "gameId": "gta-san-andreas",
+      "name": "K-Rose",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Classic country",
+      "hostOrDj": "Mary-Beth Maybell",
+      "logoUrl": "https://gta.wiki/images/K-Rose-GTASA-Logo.svg",
+      "sourceUrls": [
+        "https://gta.wiki/w/K-Rose",
+        "https://open.spotify.com/playlist/5pvCbBBh8keLIyDIWgeb69",
+        "https://www.gtabase.com/gta-san-andreas/radio-stations/",
+        "https://www.videogameschronicle.com/news/gta-trilogy-definitive-edition-music-list/",
+        "https://www.pushsquare.com/guides/gta-san-andreas-definitive-edition-all-songs-soundtracks-and-music"
+      ],
+      "notes": null
+    },
+    {
+      "id": "gta-san-andreas/k-dst",
+      "gameId": "gta-san-andreas",
+      "name": "K-DST",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Classic rock",
+      "hostOrDj": "Tommy “The Nightmare” Smith",
+      "logoUrl": "https://gta.wiki/images/K-DST_Icon.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/K-DST",
+        "https://open.spotify.com/playlist/1p2iCmISwWEdgK54iAPe9F"
+      ],
+      "notes": null
+    },
+    {
+      "id": "gta-san-andreas/bounce-fm",
+      "gameId": "gta-san-andreas",
+      "name": "Bounce FM",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Funk, disco, soul, and R&B",
+      "hostOrDj": "The Funktipus",
+      "logoUrl": "https://gta.wiki/images/BounceFM-GTASA-Logo.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/Bounce_FM",
+        "https://open.spotify.com/playlist/3vDHMfydqNYsg7L3KWRlDe",
+        "https://www.gtabase.com/gta-san-andreas/radio-stations/",
+        "https://www.videogameschronicle.com/news/gta-trilogy-definitive-edition-music-list/",
+        "https://www.pushsquare.com/guides/gta-san-andreas-definitive-edition-all-songs-soundtracks-and-music"
+      ],
+      "notes": null
+    },
+    {
+      "id": "gta-san-andreas/sf-ur",
+      "gameId": "gta-san-andreas",
+      "name": "SF-UR",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "House and acid house",
+      "hostOrDj": "Hans Oberlander",
+      "logoUrl": "https://gta.wiki/images/SFUR-GTASA-Logo.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/SF-UR",
+        "https://open.spotify.com/playlist/2vIaZ3cPa3xZnn161NWdKa",
+        "https://www.gtabase.com/gta-san-andreas/radio-stations/",
+        "https://www.videogameschronicle.com/news/gta-trilogy-definitive-edition-music-list/",
+        "https://www.pushsquare.com/guides/gta-san-andreas-definitive-edition-all-songs-soundtracks-and-music"
+      ],
+      "notes": null
+    },
+    {
+      "id": "gta-san-andreas/radio-los-santos",
+      "gameId": "gta-san-andreas",
+      "name": "Radio Los Santos",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "West Coast hip-hop and gangsta rap",
+      "hostOrDj": "Julio G",
+      "logoUrl": "https://gta.wiki/images/RadioLosSantos-GTASA-Logo.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)",
+        "https://open.spotify.com/playlist/0TNLQ99PGPOlyHrDSGLXew"
+      ],
+      "notes": null
+    },
+    {
+      "id": "gta-san-andreas/radio-x",
+      "gameId": "gta-san-andreas",
+      "name": "Radio X",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Alternative rock, grunge, and heavy metal",
+      "hostOrDj": "Sage",
+      "logoUrl": "https://gta.wiki/images/RadioX-GTASA-Logo.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/Radio_X",
+        "https://open.spotify.com/playlist/1wTa28Avu5rW8LEWO9jYUm"
+      ],
+      "notes": null
+    },
+    {
+      "id": "gta-san-andreas/csr-103-9",
+      "gameId": "gta-san-andreas",
+      "name": "CSR 103.9",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "New jack swing, contemporary soul, and pop",
+      "hostOrDj": "Phillip “PM” Michaels",
+      "logoUrl": "https://gta.wiki/images/CSR1039-GTASA-Logo.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/CSR_103.9",
+        "https://open.spotify.com/playlist/2YPi09kl5boXZOc5MF45J5"
+      ],
+      "notes": null
+    },
+    {
+      "id": "gta-san-andreas/k-jah-west",
+      "gameId": "gta-san-andreas",
+      "name": "K-JAH West",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Reggae, dub, and dancehall",
+      "hostOrDj": "Marshall Peters and Johnny Lawton",
+      "logoUrl": "https://gta.wiki/images/KJAHWest-GTASA-Logo.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/K-JAH_West",
+        "https://open.spotify.com/playlist/6ou2OCyMWM0r0OILzsVkdb"
+      ],
+      "notes": null
+    },
+    {
+      "id": "gta-san-andreas/master-sounds-98-3",
+      "gameId": "gta-san-andreas",
+      "name": "Master Sounds 98.3",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Rare groove, classic funk, and soul",
+      "hostOrDj": "Johnny “The Love Giant” Parkinson",
+      "logoUrl": "https://gta.wiki/images/MasterSounds983-GTASA-Logo.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/Master_Sounds_98.3",
+        "https://open.spotify.com/playlist/6TNIC0VVpyu0vW5dPfVoo2"
+      ],
+      "notes": null
+    },
+    {
+      "id": "gta-san-andreas/wctr",
+      "gameId": "gta-san-andreas",
+      "name": "West Coast Talk Radio (WCTR)",
+      "kind": "talk",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Talk radio, news, sports, and entertainment",
+      "hostOrDj": "Lianne Forget and Richard Burns (WCTR News), Derrick Thackery (The Tight End Zone), James Pedeaston (The Wild Traveler), Billy Dexter and Lazlow Jones (Entertaining America), Maurice (Gardening with Maurice), Peyton and Mary Phillips (I Say/You Say), Christy MacIntyre and Fernando Martinez (Lonely Hearts), Marvin Trill (Area 53)",
+      "logoUrl": "https://gta.wiki/images/WCTR-GTASA-Logo.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/West_Coast_Talk_Radio_(3D_Universe)"
+      ],
+      "notes": "Barbara Fox provides station announcements. The station’s shows change as the story progresses."
+    },
+    {
+      "id": "gta-san-andreas/user-track-player",
+      "gameId": "gta-san-andreas",
+      "name": "User Track Player / Mixtape",
+      "kind": "custom",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Player-selected music",
+      "hostOrDj": null,
+      "logoUrl": "https://gta.wiki/images/CustomRadioStations-GTASA-UserTrackPlayerLogo.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/Radio_Stations_in_GTA_San_Andreas#User_Track_Player/Mixtape",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12120/manuals/GTASA_PC_MANUAL_FINAL.pdf"
+      ],
+      "notes": "Introduced on Windows and Xbox on June 7, 2005. The iOS port calls it Mixtape. The player supplies the tracks."
+    }
+  ],
+  "releases": [
+    {
+      "id": "gta-san-andreas/releases/original-ps2",
+      "gameId": "gta-san-andreas",
+      "name": "Grand Theft Auto: San Andreas launch",
+      "date": "2004-10-26",
+      "scope": "PlayStation 2, North America",
+      "notes": "First release of the original San Andreas radio lineup. Europe followed on October 29, 2004.",
+      "sourceUrls": [
+        "https://www.rockstargames.com/games/sanandreas",
+        "https://ir.take2games.com/static-files/a4e0cafd-319d-41e2-9ac7-581e1c543a66#page=5",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12120/manuals/GTASA_PC_MANUAL_FINAL.pdf#page=32",
+        "https://gta.wiki/w/Radio_Stations_in_GTA_San_Andreas"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/releases/windows-xbox",
+      "gameId": "gta-san-andreas",
+      "name": "Grand Theft Auto: San Andreas Windows and Xbox release",
+      "date": "2005-06-07",
+      "scope": "Windows and Xbox, North America",
+      "notes": "These ports added a custom station for player-selected music, listed here as User Track Player.",
+      "sourceUrls": [
+        "https://ir.take2games.com/static-files/1c51bb96-ce76-4be3-9611-43565851c460#page=1",
+        "https://gta.wiki/w/Radio_Stations_in_GTA_San_Andreas#User_Track_Player/Mixtape",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/12120/manuals/GTASA_PC_MANUAL_FINAL.pdf"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/releases/ios",
+      "gameId": "gta-san-andreas",
+      "name": "Grand Theft Auto: San Andreas iOS release",
+      "date": "2013-12-12",
+      "scope": "iOS mobile port debut",
+      "notes": "This port calls its custom station Mixtape. Many licensed tracks from the original rotation are absent from the mobile ports.",
+      "sourceUrls": [
+        "https://www.rockstargames.com/newswire/article/9k124883835743/san-andreas-now-available-for-ios.html",
+        "https://gta.wiki/w/Radio_Stations_in_GTA_San_Andreas",
+        "https://store.steampowered.com/news/posts/?enddate=1415571579&feed=pcgamer"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/releases/xbox-360",
+      "gameId": "gta-san-andreas",
+      "name": "Grand Theft Auto: San Andreas tenth-anniversary re-release",
+      "date": "2014-10-26",
+      "scope": "Xbox 360 download",
+      "notes": "The Xbox 360 re-release used the mobile version as its base and carried over its shorter soundtrack.",
+      "sourceUrls": [
+        "https://gta.wiki/w/Radio_Stations_in_GTA_San_Andreas",
+        "https://www.pcgamesn.com/grand-theft-auto-san-andreas/steam-update-for-gta-san-andreas-renders-old-saves-useless-removes-songs-and-resolution-options",
+        "https://store.steampowered.com/news/posts/?enddate=1415571579&feed=pcgamer"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/releases/steam-2014",
+      "gameId": "gta-san-andreas",
+      "name": "November 2014 radio track removals",
+      "date": "2014-11-07",
+      "scope": "Original Windows release on Steam",
+      "notes": "Contemporary reporting identifies 17 original tracks removed by this Steam update. Track notes distinguish those reports from other edition differences.",
+      "sourceUrls": [
+        "https://steamdb.info/patchnotes/409966/",
+        "https://www.pcgamesn.com/grand-theft-auto-san-andreas/steam-update-for-gta-san-andreas-renders-old-saves-useless-removes-songs-and-resolution-options"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/releases/definitive-edition",
+      "gameId": "gta-san-andreas",
+      "name": "Grand Theft Auto: San Andreas – The Definitive Edition",
+      "date": "2021-11-11",
+      "scope": "Digital console and Windows remaster debut",
+      "notes": "The remaster uses a shorter radio lineup. Track notes flag documented omissions and a few titles whose presence is disputed across published sources.",
+      "sourceUrls": [
+        "https://www.rockstargames.com/newswire/article/4kaa7414o5k979/grand-theft-auto-the-trilogy-the-definitive-edition-coming-november-11",
+        "https://www.videogameschronicle.com/news/gta-trilogy-definitive-edition-music-list/",
+        "https://www.pushsquare.com/guides/gta-san-andreas-definitive-edition-all-songs-soundtracks-and-music",
+        "https://gta.wiki/w/Radio_Stations_in_GTA_San_Andreas"
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "id": "gta-san-andreas/playback-fm/playlists/original-lineup",
+      "stationId": "gta-san-andreas/playback-fm",
+      "releaseId": "gta-san-andreas/releases/original-ps2",
+      "label": "Original San Andreas lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "stationId": "gta-san-andreas/k-rose",
+      "releaseId": "gta-san-andreas/releases/original-ps2",
+      "label": "Original San Andreas lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "stationId": "gta-san-andreas/k-dst",
+      "releaseId": "gta-san-andreas/releases/original-ps2",
+      "label": "Original San Andreas lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "stationId": "gta-san-andreas/bounce-fm",
+      "releaseId": "gta-san-andreas/releases/original-ps2",
+      "label": "Original San Andreas lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "stationId": "gta-san-andreas/sf-ur",
+      "releaseId": "gta-san-andreas/releases/original-ps2",
+      "label": "Original San Andreas lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "stationId": "gta-san-andreas/radio-los-santos",
+      "releaseId": "gta-san-andreas/releases/original-ps2",
+      "label": "Original San Andreas lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "stationId": "gta-san-andreas/radio-x",
+      "releaseId": "gta-san-andreas/releases/original-ps2",
+      "label": "Original San Andreas lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "stationId": "gta-san-andreas/csr-103-9",
+      "releaseId": "gta-san-andreas/releases/original-ps2",
+      "label": "Original San Andreas lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "stationId": "gta-san-andreas/k-jah-west",
+      "releaseId": "gta-san-andreas/releases/original-ps2",
+      "label": "Original San Andreas lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "stationId": "gta-san-andreas/master-sounds-98-3",
+      "releaseId": "gta-san-andreas/releases/original-ps2",
+      "label": "Original San Andreas lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "id": "recordings/1eb798c669b8d5ae",
+      "title": "Road to the Riches",
+      "artistCredit": "Kool G Rap & DJ Polo"
+    },
+    {
+      "id": "recordings/a5788943e4d74ce1",
+      "title": "Warm It Up, Kane",
+      "artistCredit": "Big Daddy Kane"
+    },
+    {
+      "id": "recordings/0784a378462bff39",
+      "title": "The Godfather",
+      "artistCredit": "Spoonie Gee"
+    },
+    {
+      "id": "recordings/7ca3f6ecd8e6fed0",
+      "title": "Me and the Biz",
+      "artistCredit": "Masta Ace"
+    },
+    {
+      "id": "recordings/62aaef26c4d7bcce",
+      "title": "Children's Story",
+      "artistCredit": "Slick Rick"
+    },
+    {
+      "id": "recordings/8cc64322ac4cf7a2",
+      "title": "Rebel Without a Pause",
+      "artistCredit": "Public Enemy"
+    },
+    {
+      "id": "recordings/efe08ccad94bef4c",
+      "title": "I Know You Got Soul",
+      "artistCredit": "Eric B. & Rakim"
+    },
+    {
+      "id": "recordings/f10927bb15e3d79f",
+      "title": "It Takes Two",
+      "artistCredit": "Rob Base and DJ E-Z Rock"
+    },
+    {
+      "id": "recordings/136949db554f3f88",
+      "title": "B.Y.S.",
+      "artistCredit": "Gang Starr"
+    },
+    {
+      "id": "recordings/e036ab65830ff501",
+      "title": "Vapors",
+      "artistCredit": "Biz Markie"
+    },
+    {
+      "id": "recordings/a10e05b99a8ea916",
+      "title": "Brand Nubian",
+      "artistCredit": "Brand Nubian"
+    },
+    {
+      "id": "recordings/3f98f695e318da0b",
+      "title": "Critical Beatdown",
+      "artistCredit": "Ultramagnetic MCs"
+    },
+    {
+      "id": "recordings/87fbdd074440aeae",
+      "title": "Amos Moses",
+      "artistCredit": "Jerry Reed"
+    },
+    {
+      "id": "recordings/ef896793153f9bbd",
+      "title": "Louisiana Woman, Mississippi Man",
+      "artistCredit": "Conway Twitty and Loretta Lynn"
+    },
+    {
+      "id": "recordings/308c252cf2bc5a9e",
+      "title": "Hey Good Lookin'",
+      "artistCredit": "Hank Williams"
+    },
+    {
+      "id": "recordings/8c08a425a782acb7",
+      "title": "Queen of Hearts",
+      "artistCredit": "Juice Newton"
+    },
+    {
+      "id": "recordings/8c08f473d0a9dbe7",
+      "title": "New York City",
+      "artistCredit": "The Statler Brothers"
+    },
+    {
+      "id": "recordings/a02b52393b43fa91",
+      "title": "The Letter That Johnny Walker Read",
+      "artistCredit": "Asleep At The Wheel"
+    },
+    {
+      "id": "recordings/fb63788b26624e27",
+      "title": "One Step Forward",
+      "artistCredit": "The Desert Rose Band"
+    },
+    {
+      "id": "recordings/9af39aea2d01f47f",
+      "title": "Crazy (1961 Demo)",
+      "artistCredit": "Willie Nelson"
+    },
+    {
+      "id": "recordings/4e8a5119a7123421",
+      "title": "Three Cigarettes in an Ashtray",
+      "artistCredit": "Patsy Cline"
+    },
+    {
+      "id": "recordings/27721a24ffd333ea",
+      "title": "Bed of Roses",
+      "artistCredit": "The Statler Brothers"
+    },
+    {
+      "id": "recordings/f6826fbece9da3da",
+      "title": "Make the World Go Away",
+      "artistCredit": "Mickey Gilley"
+    },
+    {
+      "id": "recordings/111f185c128d149a",
+      "title": "Mammas Don't Let Your Babies Grow Up to Be Cowboys",
+      "artistCredit": "Ed Bruce"
+    },
+    {
+      "id": "recordings/47794cabf78b79cb",
+      "title": "Always Wanting You (2004 Re-Record)",
+      "artistCredit": "Merle Haggard"
+    },
+    {
+      "id": "recordings/3d890893077c5305",
+      "title": "All My Ex's Live in Texas",
+      "artistCredit": "Whitey Shafer"
+    },
+    {
+      "id": "recordings/7c943cb8cc50ce59",
+      "title": "I Love a Rainy Night",
+      "artistCredit": "The Hit Crew"
+    },
+    {
+      "id": "recordings/cbefd996a67b14c7",
+      "title": "Slow Ride",
+      "artistCredit": "Foghat"
+    },
+    {
+      "id": "recordings/6cfb846247c4f093",
+      "title": "Green River",
+      "artistCredit": "Creedence Clearwater Revival"
+    },
+    {
+      "id": "recordings/f8080646c023d0fd",
+      "title": "Barracuda",
+      "artistCredit": "Heart"
+    },
+    {
+      "id": "recordings/bc1051bcb6f27b18",
+      "title": "Strutter",
+      "artistCredit": "Kiss"
+    },
+    {
+      "id": "recordings/03e9379018e3016b",
+      "title": "Hold the Line",
+      "artistCredit": "Toto"
+    },
+    {
+      "id": "recordings/68709119f44a4ffe",
+      "title": "Young Turks",
+      "artistCredit": "Rod Stewart"
+    },
+    {
+      "id": "recordings/79895dc752291d31",
+      "title": "Runnin' Down a Dream",
+      "artistCredit": "Tom Petty"
+    },
+    {
+      "id": "recordings/f81b563263ed0c58",
+      "title": "Woman to Woman",
+      "artistCredit": "Joe Cocker"
+    },
+    {
+      "id": "recordings/b2c2e6c4108d5f7c",
+      "title": "Get Down to It",
+      "artistCredit": "Humble Pie"
+    },
+    {
+      "id": "recordings/cd5eb356b79fffa4",
+      "title": "Some Kind of Wonderful",
+      "artistCredit": "Grand Funk Railroad"
+    },
+    {
+      "id": "recordings/f0ddb80f26f8d534",
+      "title": "Free Bird",
+      "artistCredit": "Lynyrd Skynyrd"
+    },
+    {
+      "id": "recordings/11d998b2a3dec8be",
+      "title": "A Horse with No Name",
+      "artistCredit": "America"
+    },
+    {
+      "id": "recordings/802797a5887c98d9",
+      "title": "Eminence Front",
+      "artistCredit": "The Who"
+    },
+    {
+      "id": "recordings/8b4ad3035708eb17",
+      "title": "Smokin'",
+      "artistCredit": "Boston"
+    },
+    {
+      "id": "recordings/5f0c3ca6e0814c81",
+      "title": "Somebody Up There Likes Me",
+      "artistCredit": "David Bowie"
+    },
+    {
+      "id": "recordings/5b934b88247d89bb",
+      "title": "Two Tickets to Paradise",
+      "artistCredit": "Eddie Money"
+    },
+    {
+      "id": "recordings/bb4fce987dbe71ba",
+      "title": "White Wedding",
+      "artistCredit": "Billy Idol"
+    },
+    {
+      "id": "recordings/175f4ab35fbd152e",
+      "title": "Let It Whip",
+      "artistCredit": "Dazz Band"
+    },
+    {
+      "id": "recordings/1a1cb2bbee5ca0e3",
+      "title": "Yum Yum (Gimme Some)",
+      "artistCredit": "Fatback Band"
+    },
+    {
+      "id": "recordings/cdea887ee965acb0",
+      "title": "You Dropped a Bomb on Me",
+      "artistCredit": "The Gap Band"
+    },
+    {
+      "id": "recordings/13f30881aa920092",
+      "title": "Hollywood Swinging",
+      "artistCredit": "Kool & the Gang"
+    },
+    {
+      "id": "recordings/c872507cb17508d7",
+      "title": "Candy",
+      "artistCredit": "Cameo"
+    },
+    {
+      "id": "recordings/f37c2d8615a6b12c",
+      "title": "Love Is The Message (Love Groove Bonus)",
+      "artistCredit": "MFSB feat. The Three Degrees"
+    },
+    {
+      "id": "recordings/dae2947798b841e5",
+      "title": "Odyssey (7\" Single)",
+      "artistCredit": "Johnny Harris"
+    },
+    {
+      "id": "recordings/b69957a71d3e96f5",
+      "title": "Running Away",
+      "artistCredit": "Roy Ayers"
+    },
+    {
+      "id": "recordings/c64adc874abc9371",
+      "title": "Love Rollercoaster",
+      "artistCredit": "Ohio Players"
+    },
+    {
+      "id": "recordings/aa9f785175067932",
+      "title": "Between The Sheets",
+      "artistCredit": "The Isley Brothers"
+    },
+    {
+      "id": "recordings/81825a0bd181cfd5",
+      "title": "I Can Make You Dance",
+      "artistCredit": "Zapp"
+    },
+    {
+      "id": "recordings/cc709934fb03981a",
+      "title": "Cold Blooded",
+      "artistCredit": "Rick James"
+    },
+    {
+      "id": "recordings/61f126c34f482cce",
+      "title": "West Coast Poplock",
+      "artistCredit": "Ronnie Hudson and The Street People"
+    },
+    {
+      "id": "recordings/3aa84e009b9a8716",
+      "title": "Loopzilla",
+      "artistCredit": "George Clinton"
+    },
+    {
+      "id": "recordings/4fab55c289f09145",
+      "title": "Funky Worm",
+      "artistCredit": "Ohio Players"
+    },
+    {
+      "id": "recordings/fd5f0ae562da82e5",
+      "title": "Twilight",
+      "artistCredit": "Maze"
+    },
+    {
+      "id": "recordings/fa6241b90099fa2f",
+      "title": "Fantastic Voyage",
+      "artistCredit": "Lakeside"
+    },
+    {
+      "id": "recordings/6749f3f698f4552d",
+      "title": "Promised Land (Club Mix)",
+      "artistCredit": "Joe Smooth feat. Anthony Thomas"
+    },
+    {
+      "id": "recordings/5d046b0ef45cebb3",
+      "title": "Pacific 202",
+      "artistCredit": "808 State"
+    },
+    {
+      "id": "recordings/9107f590a5f76111",
+      "title": "Voodoo Ray (Original Mix)",
+      "artistCredit": "A Guy Called Gerald"
+    },
+    {
+      "id": "recordings/aeae718262d48f6d",
+      "title": "Your Love",
+      "artistCredit": "Frankie Knuckles feat. Jamie Principle"
+    },
+    {
+      "id": "recordings/8459310b91270a7c",
+      "title": "Break 4 Love",
+      "artistCredit": "Raze"
+    },
+    {
+      "id": "recordings/61cd2070304d240b",
+      "title": "Ma Foom Bey (Love Chant Version)",
+      "artistCredit": "Cultural Vibe"
+    },
+    {
+      "id": "recordings/7ce2e6908d79b70b",
+      "title": "Make My Body Rock (The Basic Mix)",
+      "artistCredit": "Jomanda"
+    },
+    {
+      "id": "recordings/f1fc919c48b02a77",
+      "title": "Someday",
+      "artistCredit": "CeCe Rogers"
+    },
+    {
+      "id": "recordings/1f926dcad1da456c",
+      "title": "Let The Music Use You",
+      "artistCredit": "Nightwriters"
+    },
+    {
+      "id": "recordings/96d199e06449dcbc",
+      "title": "Can You Feel It? (Chuck D. Mix)",
+      "artistCredit": "Mr. Fingers"
+    },
+    {
+      "id": "recordings/2533671bb91fe3f3",
+      "title": "Move Your Body",
+      "artistCredit": "Marshall Jefferson"
+    },
+    {
+      "id": "recordings/f70245b26a83e109",
+      "title": "This Is Acid (A New Dance Craze) (K & T Mix)",
+      "artistCredit": "Maurice"
+    },
+    {
+      "id": "recordings/a1dcd36bb96c9663",
+      "title": "Weekend",
+      "artistCredit": "The Todd Terry Project"
+    },
+    {
+      "id": "recordings/3484ff9ad95b53aa",
+      "title": "The Morning After (Sunrise Mix)",
+      "artistCredit": "Fallout"
+    },
+    {
+      "id": "recordings/2a2fc29b34f19168",
+      "title": "I'll Be Your Friend (Original DEF Mix)",
+      "artistCredit": "Robert Owens"
+    },
+    {
+      "id": "recordings/6f98eb9e4688a3d1",
+      "title": "I Need A Rhythm",
+      "artistCredit": "The 28th Street Crew"
+    },
+    {
+      "id": "recordings/2a84b9f3f73b2d0b",
+      "title": "I Don't Give a Fuck",
+      "artistCredit": "2Pac feat. Pogo"
+    },
+    {
+      "id": "recordings/86f4df881088febf",
+      "title": "Hood Took Me Under",
+      "artistCredit": "Compton's Most Wanted"
+    },
+    {
+      "id": "recordings/b4f81848a8556dd9",
+      "title": "Nuthin' But A 'G' Thang",
+      "artistCredit": "Dr. Dre feat. Snoop Dogg"
+    },
+    {
+      "id": "recordings/a2ba188b9a5d131e",
+      "title": "The Ghetto",
+      "artistCredit": "Too $hort"
+    },
+    {
+      "id": "recordings/8a359cef9e3c430d",
+      "title": "Alwayz into Somethin'",
+      "artistCredit": "N.W.A. feat. Admiral Dancehall"
+    },
+    {
+      "id": "recordings/fb16137fd502cc74",
+      "title": "Check Yo Self (The Message Remix) (Clean Edit)",
+      "artistCredit": "Ice Cube feat. Das EFX"
+    },
+    {
+      "id": "recordings/d03120c77cb75a5f",
+      "title": "La Raza",
+      "artistCredit": "Kid Frost"
+    },
+    {
+      "id": "recordings/b8278cc75c7be1a8",
+      "title": "How I Could Just Kill a Man",
+      "artistCredit": "Cypress Hill"
+    },
+    {
+      "id": "recordings/01e02bb7842812c6",
+      "title": "Fuck wit Dre Day (And Everybody's Celebratin')",
+      "artistCredit": "Dr. Dre feat. Snoop Dogg, RBX, Jewell"
+    },
+    {
+      "id": "recordings/7e706dbcd8eb7327",
+      "title": "It's Funky Enough",
+      "artistCredit": "The D.O.C."
+    },
+    {
+      "id": "recordings/599570c0353bd825",
+      "title": "Express Yourself",
+      "artistCredit": "N.W.A."
+    },
+    {
+      "id": "recordings/5a783ff94568c218",
+      "title": "It Was a Good Day",
+      "artistCredit": "Ice Cube"
+    },
+    {
+      "id": "recordings/3dd7ac456abe2827",
+      "title": "Eazy-Er Said Than Dunn",
+      "artistCredit": "Eazy-E"
+    },
+    {
+      "id": "recordings/6447fd3f3095dc7b",
+      "title": "Murder Rap",
+      "artistCredit": "Above the Law"
+    },
+    {
+      "id": "recordings/53817f82fff73323",
+      "title": "Deep Cover",
+      "artistCredit": "Dr. Dre feat. Snoop Dogg"
+    },
+    {
+      "id": "recordings/90d7177e4e6a7427",
+      "title": "Guerillas in tha Mist",
+      "artistCredit": "Da Lench Mob feat. Ice Cube"
+    },
+    {
+      "id": "recordings/61aa8c556e3abe1e",
+      "title": "Unsung",
+      "artistCredit": "Helmet"
+    },
+    {
+      "id": "recordings/114a65bf5d366170",
+      "title": "Personal Jesus",
+      "artistCredit": "Depeche Mode"
+    },
+    {
+      "id": "recordings/30d37c93ab56a4f7",
+      "title": "Midlife Crisis",
+      "artistCredit": "Faith No More"
+    },
+    {
+      "id": "recordings/ec24634bfac4ce13",
+      "title": "Mother",
+      "artistCredit": "Danzig"
+    },
+    {
+      "id": "recordings/2fbb744016701c29",
+      "title": "Cult of Personality",
+      "artistCredit": "Living Colour"
+    },
+    {
+      "id": "recordings/6f8ffb4db078b7ce",
+      "title": "Movin' on Up",
+      "artistCredit": "Primal Scream"
+    },
+    {
+      "id": "recordings/8c5cf3459125fbbe",
+      "title": "Welcome to the Jungle",
+      "artistCredit": "Guns N' Roses"
+    },
+    {
+      "id": "recordings/5c52928558ce6930",
+      "title": "Pretend We're Dead",
+      "artistCredit": "L7"
+    },
+    {
+      "id": "recordings/7d0153dfe827271e",
+      "title": "Hellraiser",
+      "artistCredit": "Ozzy Osbourne"
+    },
+    {
+      "id": "recordings/15531c5ff861922e",
+      "title": "Rusty Cage",
+      "artistCredit": "Soundgarden"
+    },
+    {
+      "id": "recordings/fd7e22271064ae95",
+      "title": "Killing in the Name",
+      "artistCredit": "Rage Against the Machine"
+    },
+    {
+      "id": "recordings/b9379a7bdfa84d67",
+      "title": "Been Caught Stealing",
+      "artistCredit": "Jane's Addiction"
+    },
+    {
+      "id": "recordings/adf2a3b620bd35d2",
+      "title": "Fools Gold",
+      "artistCredit": "The Stone Roses"
+    },
+    {
+      "id": "recordings/fc6b2ce33442208a",
+      "title": "Them Bones",
+      "artistCredit": "Alice in Chains"
+    },
+    {
+      "id": "recordings/9f42a287fb5ce138",
+      "title": "Plush",
+      "artistCredit": "Stone Temple Pilots"
+    },
+    {
+      "id": "recordings/654dd6c42974f1b1",
+      "title": "I'm So Into You",
+      "artistCredit": "SWV"
+    },
+    {
+      "id": "recordings/65a8e712b0d11b2e",
+      "title": "Keep On Movin'",
+      "artistCredit": "Soul II Soul"
+    },
+    {
+      "id": "recordings/6a81666eec42cf1d",
+      "title": "So You Like What You See",
+      "artistCredit": "Samuelle"
+    },
+    {
+      "id": "recordings/dfb2a65378033eb9",
+      "title": "Rub You the Right Way",
+      "artistCredit": "Johnny Gill"
+    },
+    {
+      "id": "recordings/e088067b69cb5b51",
+      "title": "Sensitivity",
+      "artistCredit": "Ralph Tresvant"
+    },
+    {
+      "id": "recordings/8c9fa9f86d33682f",
+      "title": "Groove Me",
+      "artistCredit": "Guy"
+    },
+    {
+      "id": "recordings/cfa14d9074d4828f",
+      "title": "Don't Be Afraid",
+      "artistCredit": "Aaron Hall"
+    },
+    {
+      "id": "recordings/6a8132e007403859",
+      "title": "Motownphilly",
+      "artistCredit": "Boyz II Men"
+    },
+    {
+      "id": "recordings/b87c2a6e60a16c6f",
+      "title": "Poison",
+      "artistCredit": "Bell Biv DeVoe"
+    },
+    {
+      "id": "recordings/f000cc4e3880b85d",
+      "title": "I Got the Feeling",
+      "artistCredit": "Today"
+    },
+    {
+      "id": "recordings/8e37847c863d086d",
+      "title": "New Jack Swing",
+      "artistCredit": "Wreckx-n-Effect"
+    },
+    {
+      "id": "recordings/864c317fd298f37e",
+      "title": "Don't Be Cruel",
+      "artistCredit": "Bobby Brown"
+    },
+    {
+      "id": "recordings/212a78308a9963da",
+      "title": "My Lovin' (You're Never Gonna Get It)",
+      "artistCredit": "En Vogue"
+    },
+    {
+      "id": "recordings/26374c8b3c5e3b19",
+      "title": "Don't Let It Go to Your Head",
+      "artistCredit": "Black Harmony"
+    },
+    {
+      "id": "recordings/d5283cddac5396aa",
+      "title": "Ring My Bell",
+      "artistCredit": "Blood Sisters"
+    },
+    {
+      "id": "recordings/9e6d782d8afbf458",
+      "title": "Wicked Inna Bed",
+      "artistCredit": "Shabba Ranks"
+    },
+    {
+      "id": "recordings/c37dfa29d0330de2",
+      "title": "Batty Rider",
+      "artistCredit": "Buju Banton"
+    },
+    {
+      "id": "recordings/dd81a392e8e45231",
+      "title": "King Tubby Meets Rockers Uptown",
+      "artistCredit": "Augustus Pablo"
+    },
+    {
+      "id": "recordings/d112a89c09ec1203",
+      "title": "Revolution",
+      "artistCredit": "Dennis Brown"
+    },
+    {
+      "id": "recordings/2f0183906db136d2",
+      "title": "Armagideon Time",
+      "artistCredit": "Willi Williams"
+    },
+    {
+      "id": "recordings/221ada8d959bfcde",
+      "title": "Sidewalk Killer",
+      "artistCredit": "I-Roy"
+    },
+    {
+      "id": "recordings/98c409efd9762f6e",
+      "title": "Funky Kingston",
+      "artistCredit": "Toots & The Maytals"
+    },
+    {
+      "id": "recordings/c0cd15595e2253c1",
+      "title": "Cokane in My Brain",
+      "artistCredit": "Dillinger"
+    },
+    {
+      "id": "recordings/1d8bd29fc26b1b4a",
+      "title": "Pressure Drop",
+      "artistCredit": "Toots & The Maytals"
+    },
+    {
+      "id": "recordings/64ef3114525b5b86",
+      "title": "Bam Bam",
+      "artistCredit": "Pliers"
+    },
+    {
+      "id": "recordings/d6739cdd48cc4399",
+      "title": "Here I Come",
+      "artistCredit": "Barrington Levy"
+    },
+    {
+      "id": "recordings/3fff1d132ba489f1",
+      "title": "Drum Pan Sound",
+      "artistCredit": "Reggie Stepper"
+    },
+    {
+      "id": "recordings/c44bd0f5c5def707",
+      "title": "Great Train Robbery",
+      "artistCredit": "Black Uhuru"
+    },
+    {
+      "id": "recordings/026f7d30aec50e1b",
+      "title": "Chase The Devil",
+      "artistCredit": "Max Romeo & The Upsetters"
+    },
+    {
+      "id": "recordings/cb113e83b1eac495",
+      "title": "Express Yourself",
+      "artistCredit": "Charles Wright & the Watts 103rd Street Rhythm Band"
+    },
+    {
+      "id": "recordings/897bef27d28fb80b",
+      "title": "Cross The Tracks (We Better Go Back)",
+      "artistCredit": "Maceo & The Macks"
+    },
+    {
+      "id": "recordings/514e3f8ca0d595ea",
+      "title": "Smokin' Cheeba Cheeba",
+      "artistCredit": "Harlem Underground Band"
+    },
+    {
+      "id": "recordings/d279fd4d72724ae3",
+      "title": "Jungle Fever",
+      "artistCredit": "The Chakachas"
+    },
+    {
+      "id": "recordings/bf852adbe35bfcdb",
+      "title": "Nautilus",
+      "artistCredit": "Bob James"
+    },
+    {
+      "id": "recordings/fcd783fd1bbb054e",
+      "title": "Green Onions",
+      "artistCredit": "Booker T. & the MG's"
+    },
+    {
+      "id": "recordings/3e82998494b6ce45",
+      "title": "Rock Creek Park",
+      "artistCredit": "The Blackbyrds"
+    },
+    {
+      "id": "recordings/99f5f490d0463b49",
+      "title": "Hot Pants - I'm Coming, I'm Coming, I'm Coming",
+      "artistCredit": "Bobby Byrd"
+    },
+    {
+      "id": "recordings/98ec18a831db2ae2",
+      "title": "Funky President (People It's Bad)",
+      "artistCredit": "James Brown"
+    },
+    {
+      "id": "recordings/c2a6fae90106f189",
+      "title": "Rock Me Again And Again",
+      "artistCredit": "Lyn Collins"
+    },
+    {
+      "id": "recordings/229f9199f562dd39",
+      "title": "Soul Power '74",
+      "artistCredit": "Maceo & The Macks"
+    },
+    {
+      "id": "recordings/ad342c0ce23f902b",
+      "title": "I Know You Got Soul",
+      "artistCredit": "Bobby Byrd"
+    },
+    {
+      "id": "recordings/032af495e22217df",
+      "title": "The Payback",
+      "artistCredit": "James Brown"
+    },
+    {
+      "id": "recordings/a31d5bb8e3a98170",
+      "title": "Think (About It)",
+      "artistCredit": "Lyn Collins"
+    },
+    {
+      "id": "recordings/5c8c98f5d88a7738",
+      "title": "The Grunt",
+      "artistCredit": "The JB's"
+    },
+    {
+      "id": "recordings/466d90d33eaa2580",
+      "title": "Low Rider",
+      "artistCredit": "War"
+    },
+    {
+      "id": "recordings/f40a4cb56b50a164",
+      "title": "Tainted Love",
+      "artistCredit": "Gloria Jones"
+    },
+    {
+      "id": "recordings/f489a63efc2df58f",
+      "title": "(I Got) So Much Trouble In My Mind",
+      "artistCredit": "Sir Joe Quarterman & Free Soul"
+    }
+  ],
+  "appearances": [
+    {
+      "playlistId": "gta-san-andreas/playback-fm/playlists/original-lineup",
+      "recordingId": "recordings/1eb798c669b8d5ae",
+      "position": 1,
+      "spotifyUrl": null,
+      "sourceUrl": "https://gta.wiki/w/Playback_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/playback-fm/playlists/original-lineup",
+      "recordingId": "recordings/a5788943e4d74ce1",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/6l1tmVO6bRmV7kSMsYaHZm",
+      "sourceUrl": "https://gta.wiki/w/Playback_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/playback-fm/playlists/original-lineup",
+      "recordingId": "recordings/0784a378462bff39",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/5Y6IzsuFmYtju3LDWBRWI0",
+      "sourceUrl": "https://gta.wiki/w/Playback_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/playback-fm/playlists/original-lineup",
+      "recordingId": "recordings/7ca3f6ecd8e6fed0",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/1jQMQgw3EtIoIToc79X2a4",
+      "sourceUrl": "https://gta.wiki/w/Playback_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/playback-fm/playlists/original-lineup",
+      "recordingId": "recordings/62aaef26c4d7bcce",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/15HgR9Ht4obJOcMG4wregp",
+      "sourceUrl": "https://gta.wiki/w/Playback_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/playback-fm/playlists/original-lineup",
+      "recordingId": "recordings/8cc64322ac4cf7a2",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/1JJ8D0KE144weLOGrjqJrb",
+      "sourceUrl": "https://gta.wiki/w/Playback_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/playback-fm/playlists/original-lineup",
+      "recordingId": "recordings/efe08ccad94bef4c",
+      "position": 7,
+      "spotifyUrl": "https://open.spotify.com/track/5D2lp16FQ0VIfLGRDn5jcG",
+      "sourceUrl": "https://gta.wiki/w/Playback_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/playback-fm/playlists/original-lineup",
+      "recordingId": "recordings/f10927bb15e3d79f",
+      "position": 8,
+      "spotifyUrl": "https://open.spotify.com/track/5zSgoxf0CLfgyanlEciV4R",
+      "sourceUrl": "https://gta.wiki/w/Playback_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/playback-fm/playlists/original-lineup",
+      "recordingId": "recordings/136949db554f3f88",
+      "position": 9,
+      "spotifyUrl": "https://open.spotify.com/track/1YvfwfLjfKNrO5Iz8obuqD",
+      "sourceUrl": "https://gta.wiki/w/Playback_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/playback-fm/playlists/original-lineup",
+      "recordingId": "recordings/e036ab65830ff501",
+      "position": 10,
+      "spotifyUrl": "https://open.spotify.com/track/76oB6OFO1i4UFHL9rUXRlh",
+      "sourceUrl": "https://gta.wiki/w/Playback_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/playback-fm/playlists/original-lineup",
+      "recordingId": "recordings/a10e05b99a8ea916",
+      "position": 11,
+      "spotifyUrl": "https://open.spotify.com/track/2g12SSaNzMe1ly7dK0wLlT",
+      "sourceUrl": "https://gta.wiki/w/Playback_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/playback-fm/playlists/original-lineup",
+      "recordingId": "recordings/3f98f695e318da0b",
+      "position": 12,
+      "spotifyUrl": "https://open.spotify.com/track/3O6x1B9uvMAnZJpLfzWzCM",
+      "sourceUrl": "https://gta.wiki/w/Playback_FM#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Reports disagree about its availability in The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/87fbdd074440aeae",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/7zVZF0OgDJkFJohnlKwEpa",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/ef896793153f9bbd",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/6sdEfhHYqyByt7AFfab6L1",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/308c252cf2bc5a9e",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/0deAIqyKFFw55JDMGWTcdA",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/8c08a425a782acb7",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/6R6ib5FgDYlG0rPA9c5DVv",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/8c08f473d0a9dbe7",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/5arnJj92N08FfBrWcCtIRs",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": "The track is heard in the original release. The first PlayStation 2 manual omits its credit."
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/a02b52393b43fa91",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/2mcRo3ZsDAxqFtN7JLe5bf",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/fb63788b26624e27",
+      "position": 7,
+      "spotifyUrl": "https://open.spotify.com/track/0hDIl9KjY96g5tNNVxvg3a",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": "Sources disagree about its availability in The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/9af39aea2d01f47f",
+      "position": 8,
+      "spotifyUrl": "https://open.spotify.com/track/3tmX51N2ohplqYGSXW20iL",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/4e8a5119a7123421",
+      "position": 9,
+      "spotifyUrl": "https://open.spotify.com/track/347aUb0sWgpiRYbephovQP",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/27721a24ffd333ea",
+      "position": 10,
+      "spotifyUrl": "https://open.spotify.com/track/7GJHKjgG9MZEAbTc0xCN7K",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/f6826fbece9da3da",
+      "position": 11,
+      "spotifyUrl": "https://open.spotify.com/track/1i4TAdVaOxneXM6tHMJ7L0",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/111f185c128d149a",
+      "position": 12,
+      "spotifyUrl": "https://open.spotify.com/track/7s0woWugBfXOW3cRjKRpUG",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/47794cabf78b79cb",
+      "position": 13,
+      "spotifyUrl": "https://open.spotify.com/track/00d6IXxKALDRA4Ttwg0UFM",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": "The in-game re-recording is linked here. The official soundtrack box set uses Merle Haggard and The Strangers’ 1975 recording."
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/3d890893077c5305",
+      "position": 14,
+      "spotifyUrl": "https://open.spotify.com/track/4NQniCZkW4n5M8IXnd5VXR",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-rose/playlists/original-lineup",
+      "recordingId": "recordings/7c943cb8cc50ce59",
+      "position": 15,
+      "spotifyUrl": "https://open.spotify.com/track/1MQRIJxqwIdC35y6TtJBKC",
+      "sourceUrl": "https://gta.wiki/w/K-Rose#Tracklist",
+      "notes": "The game is reported to use The Hit Crew’s cover, linked here. The manual and the official soundtrack box set credit Eddie Rabbitt’s original."
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/cbefd996a67b14c7",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/4MYb7NWLwXNDB7bYs3HeX8",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/6cfb846247c4f093",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/11DjZQEZ69EXLo77HVj6yW",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/f8080646c023d0fd",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/4KfSdst7rW39C0sfhArdrz",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/bc1051bcb6f27b18",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/0UCg6lnG2MXpuEpf8Pk1MV",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/03e9379018e3016b",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/4aVuWgvD0X63hcOCnZtNFA",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/68709119f44a4ffe",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/4eQZqersC68HlUw3zRYz2f",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/79895dc752291d31",
+      "position": 7,
+      "spotifyUrl": "https://open.spotify.com/track/5yAu4njFSdM47dfsTkQPZ2",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/f81b563263ed0c58",
+      "position": 8,
+      "spotifyUrl": "https://open.spotify.com/track/0ELfmuIf68BQeGeHseSFjt",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/b2c2e6c4108d5f7c",
+      "position": 9,
+      "spotifyUrl": "https://open.spotify.com/track/0Byswn2MzjKrOiY62JBMZo",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/cd5eb356b79fffa4",
+      "position": 10,
+      "spotifyUrl": "https://open.spotify.com/track/1cU34sZG9kF4FYHCoAD0Ib",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/f0ddb80f26f8d534",
+      "position": 11,
+      "spotifyUrl": "https://open.spotify.com/track/5EWPGh7jbTNO2wakv8LjUI",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/11d998b2a3dec8be",
+      "position": 12,
+      "spotifyUrl": "https://open.spotify.com/track/54eZmuggBFJbV7k248bTTt",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/802797a5887c98d9",
+      "position": 13,
+      "spotifyUrl": "https://open.spotify.com/track/0LN5gIsS5tQSmRzQrHSaTR",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/8b4ad3035708eb17",
+      "position": 14,
+      "spotifyUrl": "https://open.spotify.com/track/37neU3YM4yysrailQPlMl6",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/5f0c3ca6e0814c81",
+      "position": 15,
+      "spotifyUrl": "https://open.spotify.com/track/1OfSGTcLJwvun8KRLsg53d",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/5b934b88247d89bb",
+      "position": 16,
+      "spotifyUrl": "https://open.spotify.com/track/22CIOfLZB9z8He7WgHYAgH",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-dst/playlists/original-lineup",
+      "recordingId": "recordings/bb4fce987dbe71ba",
+      "position": 17,
+      "spotifyUrl": "https://open.spotify.com/track/1gzIbdFnGJ226LTl0Cn2SX",
+      "sourceUrl": "https://gta.wiki/w/K-DST#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/175f4ab35fbd152e",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/2UCgWpa2r4ytWueNItYbWE",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/1a1cb2bbee5ca0e3",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/3cxfUgWIrj0is6kZBED65i",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/cdea887ee965acb0",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/1VKPiQJnV15flF5B3zeocD",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/13f30881aa920092",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/6igsoAR6Co9u7Rq3U7mlOD",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/c872507cb17508d7",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/0Aj8EagrPfDoOe5OlUdrLC",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/f37c2d8615a6b12c",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/3rwrt4Ks6N6EWIfjfIfLAP",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/dae2947798b841e5",
+      "position": 7,
+      "spotifyUrl": null,
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/b69957a71d3e96f5",
+      "position": 8,
+      "spotifyUrl": "https://open.spotify.com/track/42kFGNfCDZQWnql4rSiKhT",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/c64adc874abc9371",
+      "position": 9,
+      "spotifyUrl": "https://open.spotify.com/track/1hRDHWWealh2Pk3fnpIe75",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/aa9f785175067932",
+      "position": 10,
+      "spotifyUrl": "https://open.spotify.com/track/3ApIYu95WxjzpQCnsLBbrv",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/81825a0bd181cfd5",
+      "position": 11,
+      "spotifyUrl": "https://open.spotify.com/track/5r5s1o2BFnuO1zJhhBCZP9",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/cc709934fb03981a",
+      "position": 12,
+      "spotifyUrl": "https://open.spotify.com/track/7LHfhusSfulgzuiMg7e3Cz",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/61f126c34f482cce",
+      "position": 13,
+      "spotifyUrl": "https://open.spotify.com/track/4feA9qWutYe5V4MHlxtiVu",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/3aa84e009b9a8716",
+      "position": 14,
+      "spotifyUrl": "https://open.spotify.com/track/1uDo3aV0mG2SDkSMoPwm0m",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": "Sources disagree about its availability in The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/4fab55c289f09145",
+      "position": 15,
+      "spotifyUrl": "https://open.spotify.com/track/4UDgg6XL6hRkR7naHh6kze",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/fd5f0ae562da82e5",
+      "position": 16,
+      "spotifyUrl": "https://open.spotify.com/track/0WA6sOhiywy0IGfxo4X6Ux",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/bounce-fm/playlists/original-lineup",
+      "recordingId": "recordings/fa6241b90099fa2f",
+      "position": 17,
+      "spotifyUrl": "https://open.spotify.com/track/1as5cZ7qrIemgp2BbqE4JN",
+      "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/6749f3f698f4552d",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/4hnxvT9Api0zn2IrYCRSW8",
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/5d046b0ef45cebb3",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/5mvkOONaApbeTziZvLRo86",
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/9107f590a5f76111",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/1Ex3FSidOBkODU3pcsCRYK",
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": "Sources disagree about its availability in The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/aeae718262d48f6d",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/0vryyKyxCFXT0gg670yNEw",
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/8459310b91270a7c",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/4mk4dIw4updA2XbWQOZCoA",
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/61cd2070304d240b",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/2OaZqGUkuIVzzc8C3NRu2z",
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/7ce2e6908d79b70b",
+      "position": 7,
+      "spotifyUrl": null,
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/f1fc919c48b02a77",
+      "position": 8,
+      "spotifyUrl": "https://open.spotify.com/track/5bGlU4BXhMRMMHWZnHuKhj",
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/1f926dcad1da456c",
+      "position": 9,
+      "spotifyUrl": "https://open.spotify.com/track/1625ER4xx3r4P8kBcOCVPY",
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/96d199e06449dcbc",
+      "position": 10,
+      "spotifyUrl": null,
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/2533671bb91fe3f3",
+      "position": 11,
+      "spotifyUrl": "https://open.spotify.com/track/4dKi8v4oeEpGDz18UXF2E5",
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/f70245b26a83e109",
+      "position": 12,
+      "spotifyUrl": null,
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": "The game uses the Trax Records 20th Anniversary mix, bookended by excerpts of Farley “Jackmaster” Funk’s “Jack the Bass” and The Housemaster Boyz’s “House Nation”."
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/a1dcd36bb96c9663",
+      "position": 13,
+      "spotifyUrl": "https://open.spotify.com/track/2VZBKkBC59IE6NbiDWzL65",
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/3484ff9ad95b53aa",
+      "position": 14,
+      "spotifyUrl": "https://open.spotify.com/track/0y2H89pNuR7niAVuHhA1Le",
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/2a2fc29b34f19168",
+      "position": 15,
+      "spotifyUrl": "https://open.spotify.com/track/5ZYVjWoREJbwcU9EiiSKZF",
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
+      "recordingId": "recordings/6f98eb9e4688a3d1",
+      "position": 16,
+      "spotifyUrl": null,
+      "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/2a84b9f3f73b2d0b",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/2EMauqGtcQBe2WpALvKh3j",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/86f4df881088febf",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/6QJOEIPT8g3fjdFxibpy2F",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/b4f81848a8556dd9",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/5Tbpp3OLLClPJF8t1DmrFD",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/a2ba188b9a5d131e",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/0X9dXbxqD6S1dwjXLqZwQJ",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/8a359cef9e3c430d",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/6phmKeRhJUsiSBJgMkgjg8",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/fb16137fd502cc74",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/0dhxE0JTayqMycMva3D3rM",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": "The game uses the clean edit of The Message Remix. The Spotify link is the commercially released remix."
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/d03120c77cb75a5f",
+      "position": 7,
+      "spotifyUrl": "https://open.spotify.com/track/3zCg6CUmhxHukbUs0nd7ar",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/b8278cc75c7be1a8",
+      "position": 8,
+      "spotifyUrl": "https://open.spotify.com/track/6l4wMAXzI8RxIysQMYZY0w",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/01e02bb7842812c6",
+      "position": 9,
+      "spotifyUrl": "https://open.spotify.com/track/21NA5Zggba7pyACm25h6k4",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/7e706dbcd8eb7327",
+      "position": 10,
+      "spotifyUrl": "https://open.spotify.com/track/63LiOsvf1w1DSbmjbxjh4b",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/599570c0353bd825",
+      "position": 11,
+      "spotifyUrl": "https://open.spotify.com/track/55JYAswiVAIhO8mK2VVLe1",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/5a783ff94568c218",
+      "position": 12,
+      "spotifyUrl": "https://open.spotify.com/track/2qOm7ukLyHUXWyR4ZWLwxA",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/3dd7ac456abe2827",
+      "position": 13,
+      "spotifyUrl": "https://open.spotify.com/track/5jG3djnKEjdcJwidjYWtxL",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/6447fd3f3095dc7b",
+      "position": 14,
+      "spotifyUrl": "https://open.spotify.com/track/0tVSehz9YkXjtlMjtmQwLz",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/53817f82fff73323",
+      "position": 15,
+      "spotifyUrl": "https://open.spotify.com/track/3AK1FxCiH9DQijxVHhW667",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-los-santos/playlists/original-lineup",
+      "recordingId": "recordings/90d7177e4e6a7427",
+      "position": 16,
+      "spotifyUrl": "https://open.spotify.com/track/16ePc0XhC3QFiC6qr6ZETA",
+      "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/61aa8c556e3abe1e",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/0z25tUQgEI4cIyNZ1TgWig",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/114a65bf5d366170",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/4UCTgh5jvtqoaMX6MAhUNn",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/30d37c93ab56a4f7",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/3Ph7fws05DvPwpn5CQHTBy",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/ec24634bfac4ce13",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/7txxAtOMwLLnQTpKeBL6bp",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/2fbb744016701c29",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/4WG7Z3bNM3iE4vCYcXsxNx",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/6f8ffb4db078b7ce",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/67ncFJWaIbJdqZl1bpEppz",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/8c5cf3459125fbbe",
+      "position": 7,
+      "spotifyUrl": "https://open.spotify.com/track/0G21yYKMZoHa30cYVi1iA8",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/5c52928558ce6930",
+      "position": 8,
+      "spotifyUrl": "https://open.spotify.com/track/3z5ggGtcs4t8pizW521gW9",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/7d0153dfe827271e",
+      "position": 9,
+      "spotifyUrl": "https://open.spotify.com/track/4nvYDy427VvA1TcEkdgZII",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/15531c5ff861922e",
+      "position": 10,
+      "spotifyUrl": "https://open.spotify.com/track/6hqIXyo6GxydAnoI8XeIrV",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/fd7e22271064ae95",
+      "position": 11,
+      "spotifyUrl": "https://open.spotify.com/track/59WN2psjkt1tyaxjspN8fp",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/b9379a7bdfa84d67",
+      "position": 12,
+      "spotifyUrl": "https://open.spotify.com/track/4Qievb8Mqy0qxdLNVl02zt",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/adf2a3b620bd35d2",
+      "position": 13,
+      "spotifyUrl": "https://open.spotify.com/track/2NoZvPnFbvGhWT08b8U1kV",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/fc6b2ce33442208a",
+      "position": 14,
+      "spotifyUrl": "https://open.spotify.com/track/4A065x9kJt955eGVqf813g",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/radio-x/playlists/original-lineup",
+      "recordingId": "recordings/9f42a287fb5ce138",
+      "position": 15,
+      "spotifyUrl": "https://open.spotify.com/track/3jJZVeExYzVYiV6Y9Fl3DX",
+      "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "recordingId": "recordings/654dd6c42974f1b1",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/5A0aUvnfAEcmUx3hoXjI8R",
+      "sourceUrl": "https://gta.wiki/w/CSR_103.9#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "recordingId": "recordings/65a8e712b0d11b2e",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/7upgDi9C0pQn9HZzGfksJq",
+      "sourceUrl": "https://gta.wiki/w/CSR_103.9#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "recordingId": "recordings/6a81666eec42cf1d",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/6rVDypmrk2ub86XUF402uU",
+      "sourceUrl": "https://gta.wiki/w/CSR_103.9#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "recordingId": "recordings/dfb2a65378033eb9",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/0SvAJbrDvE9Rk4DcS0nPfz",
+      "sourceUrl": "https://gta.wiki/w/CSR_103.9#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "recordingId": "recordings/e088067b69cb5b51",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/3wY9vnTmLC4XVHHbbFmgj0",
+      "sourceUrl": "https://gta.wiki/w/CSR_103.9#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "recordingId": "recordings/8c9fa9f86d33682f",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/52S4QPlEwa8qkiC2jr6CGp",
+      "sourceUrl": "https://gta.wiki/w/CSR_103.9#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "recordingId": "recordings/cfa14d9074d4828f",
+      "position": 7,
+      "spotifyUrl": "https://open.spotify.com/track/3eUsSFWf6Aq5oCK9lTI4Q8",
+      "sourceUrl": "https://gta.wiki/w/CSR_103.9#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "recordingId": "recordings/6a8132e007403859",
+      "position": 8,
+      "spotifyUrl": "https://open.spotify.com/track/4LxIGAVfcQIw0zAQRyFhU8",
+      "sourceUrl": "https://gta.wiki/w/CSR_103.9#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "recordingId": "recordings/b87c2a6e60a16c6f",
+      "position": 9,
+      "spotifyUrl": "https://open.spotify.com/track/6m59VvDUi0UQsB2eZ9wVbH",
+      "sourceUrl": "https://gta.wiki/w/CSR_103.9#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "recordingId": "recordings/f000cc4e3880b85d",
+      "position": 10,
+      "spotifyUrl": "https://open.spotify.com/track/5w565nTr2LjqdGVtyGpUbe",
+      "sourceUrl": "https://gta.wiki/w/CSR_103.9#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "recordingId": "recordings/8e37847c863d086d",
+      "position": 11,
+      "spotifyUrl": "https://open.spotify.com/track/5qGIsQVWC725BvwHwxgbKz",
+      "sourceUrl": "https://gta.wiki/w/CSR_103.9#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "recordingId": "recordings/864c317fd298f37e",
+      "position": 12,
+      "spotifyUrl": "https://open.spotify.com/track/3YDlzGn9svFtz7uPVWThCZ",
+      "sourceUrl": "https://gta.wiki/w/CSR_103.9#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/csr-103-9/playlists/original-lineup",
+      "recordingId": "recordings/212a78308a9963da",
+      "position": 13,
+      "spotifyUrl": "https://open.spotify.com/track/3R97rNX7JnmshCWBwOSFet",
+      "sourceUrl": "https://gta.wiki/w/CSR_103.9#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/26374c8b3c5e3b19",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/6y9C8Way0NXbxKSrKVKDC1",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/d5283cddac5396aa",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/2jRhkz2ty1odx9FciAM1fp",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/9e6d782d8afbf458",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/6ROKfetauVULhaA4kVL5Kr",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/c37dfa29d0330de2",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/2KBhQoB9ppXnSNncNdRtV2",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/dd81a392e8e45231",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/0Mx3BZtH58ASK4XFg9TKWB",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/d112a89c09ec1203",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/2vX5UnTA2hQ0P29nTV9RWv",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/2f0183906db136d2",
+      "position": 7,
+      "spotifyUrl": "https://open.spotify.com/track/4ppSgNGp77RumknP8RyAKs",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/221ada8d959bfcde",
+      "position": 8,
+      "spotifyUrl": "https://open.spotify.com/track/6XZ1AfKtT7sf9e1oii3Lzt",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/98c409efd9762f6e",
+      "position": 9,
+      "spotifyUrl": "https://open.spotify.com/track/26WPI2aksB9XdqmeLfca5z",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/c0cd15595e2253c1",
+      "position": 10,
+      "spotifyUrl": "https://open.spotify.com/track/4P1DSdIDarFYImRbqIG52a",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/1d8bd29fc26b1b4a",
+      "position": 11,
+      "spotifyUrl": "https://open.spotify.com/track/2GImcOxFZ0GP49rmPnPOjT",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/64ef3114525b5b86",
+      "position": 12,
+      "spotifyUrl": "https://open.spotify.com/track/5xzZjSmYJLoLfztia9iHt2",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/d6739cdd48cc4399",
+      "position": 13,
+      "spotifyUrl": "https://open.spotify.com/track/4abVwdCy5QUcyI3KS2lMJK",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/3fff1d132ba489f1",
+      "position": 14,
+      "spotifyUrl": "https://open.spotify.com/track/1X13Gm0ZyKCL24FZ2YS7xI",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/c44bd0f5c5def707",
+      "position": 15,
+      "spotifyUrl": "https://open.spotify.com/track/7ebXdnRLEboF7oT0h6v9Pw",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/k-jah-west/playlists/original-lineup",
+      "recordingId": "recordings/026f7d30aec50e1b",
+      "position": 16,
+      "spotifyUrl": "https://open.spotify.com/track/1XRW0FW61bznuK3XDKFiKv",
+      "sourceUrl": "https://gta.wiki/w/K-JAH_West#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/cb113e83b1eac495",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/4pW3aTX3kAmOaPJfc9UM12",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/897bef27d28fb80b",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/0fp8XEUc9Yxxd1Ago0VgyA",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/514e3f8ca0d595ea",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/3ZhVqCQDqx6LfmXoPZKCpX",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/d279fd4d72724ae3",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/53d3lGEb9rQLuc0wS8jBFx",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/bf852adbe35bfcdb",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/2emP5oaNH6cwFsugIPqVau",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/fcd783fd1bbb054e",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/4fQMGlCawbTkH9yPPZ49kP",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/3e82998494b6ce45",
+      "position": 7,
+      "spotifyUrl": "https://open.spotify.com/track/2JgBVzKUpiMSxPb4H9tbQV",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/99f5f490d0463b49",
+      "position": 8,
+      "spotifyUrl": "https://open.spotify.com/track/7JHptW8NXkfjCIIiBshGel",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/98ec18a831db2ae2",
+      "position": 9,
+      "spotifyUrl": "https://open.spotify.com/track/1lZN7GqnaZYrrCYqNiw9N5",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": "Absent from the station in the mobile ports and The Definitive Edition. The contemporary list of Steam removals does not mention this track."
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/c2a6fae90106f189",
+      "position": 10,
+      "spotifyUrl": "https://open.spotify.com/track/7cwuk7OJRQQEbuPMB1u67e",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/229f9199f562dd39",
+      "position": 11,
+      "spotifyUrl": "https://open.spotify.com/track/7rFS1AleVTvi4Ye5fzLL44",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/ad342c0ce23f902b",
+      "position": 12,
+      "spotifyUrl": "https://open.spotify.com/track/2kNG9FJB7FVN7BffCY56sh",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/032af495e22217df",
+      "position": 13,
+      "spotifyUrl": "https://open.spotify.com/track/5OcyX5eg7VrJuI833qOCUc",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/a31d5bb8e3a98170",
+      "position": 14,
+      "spotifyUrl": "https://open.spotify.com/track/1kG2PZ8geznbDA8I6iWeDi",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/5c8c98f5d88a7738",
+      "position": 15,
+      "spotifyUrl": "https://open.spotify.com/track/1DVpPAU2rReoyUk5Zfrmox",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": "Omitted in the 2013 mobile port and the November 2014 Steam update. Also absent from The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/466d90d33eaa2580",
+      "position": 16,
+      "spotifyUrl": "https://open.spotify.com/track/7Bz8yww6UMbTgTVLG6zbI4",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/f40a4cb56b50a164",
+      "position": 17,
+      "spotifyUrl": "https://open.spotify.com/track/0BbA7S30mOQB94e4IBnqCt",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-san-andreas/master-sounds-98-3/playlists/original-lineup",
+      "recordingId": "recordings/f489a63efc2df58f",
+      "position": 18,
+      "spotifyUrl": "https://open.spotify.com/track/6SgpqxZDVN1zBsHodwiqy3",
+      "sourceUrl": "https://gta.wiki/w/Master_Sounds_98.3#Tracklist",
+      "notes": null
+    }
+  ]
+}

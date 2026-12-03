@@ -11,7 +11,8 @@
     ".": "./src/catalog.ts",
     "./data": "./data/catalog.json",
     "./data/gta-v": "./data/catalog.json",
-    "./data/gta-iv": "./data/gta-iv.json"
+    "./data/gta-iv": "./data/gta-iv.json",
+    "./data/gta-san-andreas": "./data/gta-san-andreas.json"
   },
   "scripts": {
     "import:workbook": "node scripts/import-gta-v.ts",
