@@ -9,6 +9,7 @@ const catalogPaths = requestedPath ? [requestedPath] : [
   fileURLToPath(new URL("../data/catalog.json", import.meta.url)),
   fileURLToPath(new URL("../data/gta-iv.json", import.meta.url)),
   fileURLToPath(new URL("../data/gta-san-andreas.json", import.meta.url)),
+  fileURLToPath(new URL("../data/gta-vice-city.json", import.meta.url)),
 ];
 
 for (const path of catalogPaths) {
