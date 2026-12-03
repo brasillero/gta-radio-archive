@@ -13,7 +13,8 @@
     "./data/gta-v": "./data/catalog.json",
     "./data/gta-iv": "./data/gta-iv.json",
     "./data/gta-san-andreas": "./data/gta-san-andreas.json",
-    "./data/gta-vice-city": "./data/gta-vice-city.json"
+    "./data/gta-vice-city": "./data/gta-vice-city.json",
+    "./data/gta-iii": "./data/gta-iii.json"
   },
   "scripts": {
     "import:workbook": "node scripts/import-gta-v.ts",

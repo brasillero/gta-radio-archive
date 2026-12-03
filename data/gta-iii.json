@@ -1,0 +1,1039 @@
+{
+  "schemaVersion": 1,
+  "games": [
+    {
+      "id": "gta-iii",
+      "name": "Grand Theft Auto III",
+      "modes": [
+        {
+          "id": "story-mode",
+          "name": "Liberty City Story Mode"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "gta-iii/head-radio",
+      "gameId": "gta-iii",
+      "name": "Head Radio",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Pop, alternative rock, and adult contemporary",
+      "hostOrDj": "Michael Hunt",
+      "logoUrl": "https://gta.wiki/images/HeadRadio-GTAIII-BuildingLogoTexture.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/Head_Radio_(3D_Universe)",
+        "https://open.spotify.com/playlist/4HyGfV4Urw8mFj09H4CYVX"
+      ],
+      "notes": null
+    },
+    {
+      "id": "gta-iii/double-clef-fm",
+      "gameId": "gta-iii",
+      "name": "Double Clef FM",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Classical music and opera",
+      "hostOrDj": "Morgan Merryweather",
+      "logoUrl": "https://gta.wiki/images/DoubleClefFM-GTAIII-Logo.svg",
+      "sourceUrls": [
+        "https://gta.wiki/w/Double_Clef_FM",
+        "https://open.spotify.com/playlist/5hdetHbeSuhSSlULLx7wfD",
+        "https://gamerant.com/gta-trilogy-soundtrack-music-list-san-andreas-vice-city/"
+      ],
+      "notes": "The HUD spells the station “Double Cleff FM”."
+    },
+    {
+      "id": "gta-iii/k-jah",
+      "gameId": "gta-iii",
+      "name": "K-JAH",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Dub and reggae",
+      "hostOrDj": "Horace “The Pacifist” Walsh",
+      "logoUrl": "https://gta.wiki/images/K-JahRadio-GTAIII-Logo.svg",
+      "sourceUrls": [
+        "https://gta.wiki/w/K-JAH",
+        "https://open.spotify.com/playlist/7hGaFO5IZcsziKBR6bXT7e"
+      ],
+      "notes": "All tracks come from Scientist’s 1981 album Scientist Rids the World of the Evil Curse of the Vampires. The HUD names the station “JAH Radio”."
+    },
+    {
+      "id": "gta-iii/rise-fm",
+      "gameId": "gta-iii",
+      "name": "Rise FM",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Trance and house",
+      "hostOrDj": "Andre the Accelerator",
+      "logoUrl": "https://gta.wiki/images/RiseFM-GTAIII-Logo.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/Rise_FM"
+      ],
+      "notes": "A continuous live DJ set mixed by Terry Donovan, with no commercials."
+    },
+    {
+      "id": "gta-iii/lips-106",
+      "gameId": "gta-iii",
+      "name": "Lips 106",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Top 40 pop",
+      "hostOrDj": "Andee",
+      "logoUrl": "https://gta.wiki/images/Lips106.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/Lips_106",
+        "https://open.spotify.com/playlist/7ylEy6p511DTGJqiGvyXmQ"
+      ],
+      "notes": null
+    },
+    {
+      "id": "gta-iii/game-radio",
+      "gameId": "gta-iii",
+      "name": "Game Radio",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "East Coast hip-hop",
+      "hostOrDj": "Stretch Armstrong and Lord Sear",
+      "logoUrl": "https://gta.wiki/images/GameRadio.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/Game_Radio",
+        "https://open.spotify.com/playlist/47vpidZnevNMznnxbnPjcH"
+      ],
+      "notes": "Mixed by Stretch Armstrong. Reef’s “Scary Movies (Instrumental)” and two Rush instrumental beds play under the hosts’ talk segments and are not listed as songs."
+    },
+    {
+      "id": "gta-iii/msx-fm",
+      "gameId": "gta-iii",
+      "name": "MSX FM",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Drum and bass and jungle",
+      "hostOrDj": "MC Codebreaker",
+      "logoUrl": "https://gta.wiki/images/MSXFM-GTAIII-Logo.svg",
+      "sourceUrls": [
+        "https://gta.wiki/w/MSX_FM"
+      ],
+      "notes": "A continuous mix taken from DJ Timecode’s Moving Shadow mix CD 01.1, with no commercials."
+    },
+    {
+      "id": "gta-iii/flashback-95-6",
+      "gameId": "gta-iii",
+      "name": "Flashback 95.6",
+      "kind": "music",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "1980s pop and post-disco from the Scarface soundtrack",
+      "hostOrDj": "Toni",
+      "logoUrl": "https://gta.wiki/images/FlashbackFM-GTA3-logo.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/Flashback_95.6",
+        "https://open.spotify.com/playlist/59zTkA41aBjPA2xdIiSCtT"
+      ],
+      "notes": "Every song comes from Giorgio Moroder’s soundtrack for the 1983 film Scarface."
+    },
+    {
+      "id": "gta-iii/chatterbox-fm",
+      "gameId": "gta-iii",
+      "name": "Chatterbox FM",
+      "kind": "talk",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Call-in talk radio",
+      "hostOrDj": "Lazlow",
+      "logoUrl": "https://gta.wiki/images/ChatterboxFM-GTAIII-Logo.svg",
+      "sourceUrls": [
+        "https://gta.wiki/w/Chatterbox_FM_(3D_Universe)"
+      ],
+      "notes": "The first talk radio station in the series. Callers phone in to host Lazlow, and the show includes interviews with Reed Tucker and Fernando Martinez."
+    },
+    {
+      "id": "gta-iii/mp3-player",
+      "gameId": "gta-iii",
+      "name": "MP3 Player / CD Changer",
+      "kind": "custom",
+      "modeIds": [
+        "story-mode"
+      ],
+      "musicStyle": "Player-selected music",
+      "hostOrDj": null,
+      "logoUrl": "https://gta.wiki/images/CustomRadioStations-GTAIII-MP3PlayerLogo.png",
+      "sourceUrls": [
+        "https://gta.wiki/w/Radio_Stations_in_GTA_III#MP3_Player/CD_Changer",
+        "https://ir.take2games.com/static-files/8f1a3e16-66c5-42ec-9f8f-9b63311149bd"
+      ],
+      "notes": "Available in the Windows and Xbox ports. Windows calls it MP3 Player and Xbox calls it CD Changer. The player supplies the tracks."
+    }
+  ],
+  "releases": [
+    {
+      "id": "gta-iii/releases/original-ps2",
+      "gameId": "gta-iii",
+      "name": "Grand Theft Auto III launch",
+      "date": "2001-10-23",
+      "scope": "PlayStation 2, North America",
+      "notes": "First release of the radio lineup, including Puccini’s “O mio babbino caro” on Double Clef FM. Some sources date the North American launch to October 22.",
+      "sourceUrls": [
+        "https://www.rockstargames.com/games/grandtheftauto3",
+        "https://gta.wiki/w/Grand_Theft_Auto_III",
+        "https://gta.wiki/w/Radio_Stations_in_GTA_III"
+      ]
+    },
+    {
+      "id": "gta-iii/releases/windows",
+      "gameId": "gta-iii",
+      "name": "Grand Theft Auto III Windows release",
+      "date": "2002-05-20",
+      "scope": "Windows, North America",
+      "notes": "Introduced the custom MP3 Player station. “O mio babbino caro” is absent from the Windows port.",
+      "sourceUrls": [
+        "https://ir.take2games.com/static-files/8f1a3e16-66c5-42ec-9f8f-9b63311149bd",
+        "https://gta.wiki/w/Grand_Theft_Auto_III",
+        "https://gta.wiki/w/Radio_Stations_in_GTA_III#MP3_Player/CD_Changer"
+      ]
+    },
+    {
+      "id": "gta-iii/releases/xbox-double-pack",
+      "gameId": "gta-iii",
+      "name": "Grand Theft Auto Double Pack on Xbox",
+      "date": "2003-11-04",
+      "scope": "Xbox, North America",
+      "notes": "GTA III shipped on Xbox alongside Vice City. Its custom station, named CD Changer, uses music ripped to the console. GTA Wiki dates the Xbox release to October 31, 2003.",
+      "sourceUrls": [
+        "https://ir.take2games.com/static-files/0bd22ef4-814a-437f-aa3e-a7887202a5cc#page=6",
+        "https://gta.wiki/w/Grand_Theft_Auto_III",
+        "https://gta.wiki/w/Radio_Stations_in_GTA_III#MP3_Player/CD_Changer"
+      ]
+    },
+    {
+      "id": "gta-iii/releases/10-year-anniversary",
+      "gameId": "gta-iii",
+      "name": "Grand Theft Auto III: 10 Year Anniversary Edition",
+      "date": "2011-12-15",
+      "scope": "iOS and Android",
+      "notes": "Mobile edition of the game. It carries the post-launch radio lineup without “O mio babbino caro”.",
+      "sourceUrls": [
+        "https://www.rockstargames.com/newswire/article/75o941131oo154/grand-theft-auto-iii-10-year-anniversary-edition-now-available-f.html",
+        "https://gta.wiki/w/Grand_Theft_Auto_III"
+      ]
+    },
+    {
+      "id": "gta-iii/releases/definitive-edition",
+      "gameId": "gta-iii",
+      "name": "Grand Theft Auto III – The Definitive Edition",
+      "date": "2021-11-11",
+      "scope": "Digital console and Windows remaster debut",
+      "notes": "Rockstar said the remasters would carry each game’s most recent soundtrack, so “O mio babbino caro” stays absent even though a remix of it plays in the trailer.",
+      "sourceUrls": [
+        "https://www.rockstargames.com/newswire/article/4kaa7414o5k979/grand-theft-auto-the-trilogy-the-definitive-edition-coming-november-11",
+        "https://gamerant.com/gta-trilogy-soundtrack-music-list-san-andreas-vice-city/",
+        "https://gta.wiki/w/Double_Clef_FM#Trivia"
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "id": "gta-iii/head-radio/playlists/original-lineup",
+      "stationId": "gta-iii/head-radio",
+      "releaseId": "gta-iii/releases/original-ps2",
+      "label": "Original GTA III lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-iii/double-clef-fm/playlists/original-lineup",
+      "stationId": "gta-iii/double-clef-fm",
+      "releaseId": "gta-iii/releases/original-ps2",
+      "label": "Original GTA III lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-iii/k-jah/playlists/original-lineup",
+      "stationId": "gta-iii/k-jah",
+      "releaseId": "gta-iii/releases/original-ps2",
+      "label": "Original GTA III lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-iii/rise-fm/playlists/original-lineup",
+      "stationId": "gta-iii/rise-fm",
+      "releaseId": "gta-iii/releases/original-ps2",
+      "label": "Original GTA III lineup",
+      "mix": "Terry Donovan",
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-iii/lips-106/playlists/original-lineup",
+      "stationId": "gta-iii/lips-106",
+      "releaseId": "gta-iii/releases/original-ps2",
+      "label": "Original GTA III lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-iii/game-radio/playlists/original-lineup",
+      "stationId": "gta-iii/game-radio",
+      "releaseId": "gta-iii/releases/original-ps2",
+      "label": "Original GTA III lineup",
+      "mix": "Stretch Armstrong",
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-iii/msx-fm/playlists/original-lineup",
+      "stationId": "gta-iii/msx-fm",
+      "releaseId": "gta-iii/releases/original-ps2",
+      "label": "Original GTA III lineup",
+      "mix": "DJ Timecode",
+      "modeIds": [
+        "story-mode"
+      ]
+    },
+    {
+      "id": "gta-iii/flashback-95-6/playlists/original-lineup",
+      "stationId": "gta-iii/flashback-95-6",
+      "releaseId": "gta-iii/releases/original-ps2",
+      "label": "Original GTA III lineup",
+      "mix": null,
+      "modeIds": [
+        "story-mode"
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "id": "recordings/a2a01f59bb944249",
+      "title": "Stripe Summer",
+      "artistCredit": "Dil-Don't"
+    },
+    {
+      "id": "recordings/57e8d7d2f67fe7e3",
+      "title": "Good Thing",
+      "artistCredit": "Whatever"
+    },
+    {
+      "id": "recordings/a460e3b48ebe2e1d",
+      "title": "Fade Away",
+      "artistCredit": "Craig Gray"
+    },
+    {
+      "id": "recordings/d755c433542252b5",
+      "title": "Change",
+      "artistCredit": "Conor & Jay"
+    },
+    {
+      "id": "recordings/8b4bc1ef59af84db",
+      "title": "See Through You",
+      "artistCredit": "Frankie Fame"
+    },
+    {
+      "id": "recordings/f1180bb4b4de5ca1",
+      "title": "Electronic Go Go",
+      "artistCredit": "Scatwerk"
+    },
+    {
+      "id": "recordings/a6094c056061c5fd",
+      "title": "Life Is But A Mere Supply",
+      "artistCredit": "Dezma"
+    },
+    {
+      "id": "recordings/7aa431cea7668749",
+      "title": "Le Nozze di Figaro: Non più andrai farfallone amoroso",
+      "artistCredit": "Wolfgang Amadeus Mozart; performed by Orchestra e Coro di Roma della RAI, Zubin Mehta, Sesto Bruscantini and Teresa Berganza"
+    },
+    {
+      "id": "recordings/978bfbdb644acd55",
+      "title": "Gianni Schicchi: O mio babbino caro",
+      "artistCredit": "Giacomo Puccini; performed by Orchestra Sinfonica e Coro di Milano della RAI, Massimo Pradella and Cecilia Fusco"
+    },
+    {
+      "id": "recordings/9f32fed977397e76",
+      "title": "La traviata: Libiamo ne' lieti calici",
+      "artistCredit": "Giuseppe Verdi; performed by Nino Verchi, Renata Scotto, José Carreras and Sesto Bruscantini"
+    },
+    {
+      "id": "recordings/1ffbb8c2a09c538c",
+      "title": "Lucia di Lammermoor: Chi mi frena in tal momento",
+      "artistCredit": "Gaetano Donizetti; performed by Orchestra Sinfonica e Coro di Torino della RAI, Francesco Molinari-Pradelli, Renata Scotto, Luciano Pavarotti and Piero Cappuccilli"
+    },
+    {
+      "id": "recordings/22df57226a52e851",
+      "title": "Rigoletto: La donna è mobile",
+      "artistCredit": "Giuseppe Verdi; performed by Orchestra and Chorus of Teatro Comunale of Florence, Carlo Maria Giulini, Luciano Pavarotti and Renata Scotto"
+    },
+    {
+      "id": "recordings/97bc6ec1c9ec4336",
+      "title": "Don Giovanni: Finch'han del vino",
+      "artistCredit": "Wolfgang Amadeus Mozart; performed by Orchestra e Coro di Roma della RAI, Carlo Maria Giulini, Sesto Bruscantini, Nicolai Ghiaurov and Alfredo Kraus"
+    },
+    {
+      "id": "recordings/d1ca96c8d06c1110",
+      "title": "Dance of the Vampires",
+      "artistCredit": "Scientist"
+    },
+    {
+      "id": "recordings/b6b258a451699482",
+      "title": "Your Teeth In My Neck",
+      "artistCredit": "Scientist"
+    },
+    {
+      "id": "recordings/26dbad698cd36d55",
+      "title": "The Corpse Rises",
+      "artistCredit": "Scientist"
+    },
+    {
+      "id": "recordings/9533faca50a32540",
+      "title": "The Mummy's Shroud",
+      "artistCredit": "Scientist"
+    },
+    {
+      "id": "recordings/e7cb2a359044ea55",
+      "title": "Plague of Zombies",
+      "artistCredit": "Scientist"
+    },
+    {
+      "id": "recordings/0b1edd74290356ba",
+      "title": "Shake (Revolt Clogrock Remix)",
+      "artistCredit": "Chris Walsh & Dave Beran"
+    },
+    {
+      "id": "recordings/7b4078a148d5f162",
+      "title": "Deep Time",
+      "artistCredit": "Shiver"
+    },
+    {
+      "id": "recordings/31fb0118f1474b3d",
+      "title": "Innerbattle",
+      "artistCredit": "R.R.D.S."
+    },
+    {
+      "id": "recordings/81b0e573b9842789",
+      "title": "Score (Original Mix)",
+      "artistCredit": "Slyder"
+    },
+    {
+      "id": "recordings/0638c3b9dd9a66f7",
+      "title": "Neo (The One)",
+      "artistCredit": "Slyder"
+    },
+    {
+      "id": "recordings/4deb08fdc9ad43a1",
+      "title": "Wash Him Off",
+      "artistCredit": "Marydancin"
+    },
+    {
+      "id": "recordings/803f669a3eb66ad1",
+      "title": "Bump To The Music",
+      "artistCredit": "Fatamarse"
+    },
+    {
+      "id": "recordings/61006e66ccd2b3cf",
+      "title": "Feels Like I Just Can't Take No More",
+      "artistCredit": "April's In Paris"
+    },
+    {
+      "id": "recordings/dd2e54217d84e4d7",
+      "title": "Forever",
+      "artistCredit": "Lucy"
+    },
+    {
+      "id": "recordings/c062553312c415f6",
+      "title": "Pray It Goes Ok?",
+      "artistCredit": "Boyz 2 Girlz"
+    },
+    {
+      "id": "recordings/8fcb2f6295795b43",
+      "title": "Grand Theft Auto",
+      "artistCredit": "Da Shootaz"
+    },
+    {
+      "id": "recordings/47601227928e0375",
+      "title": "Rubber Tip",
+      "artistCredit": "Funky BJs"
+    },
+    {
+      "id": "recordings/e0f37f665a908fa5",
+      "title": "We're Live (Danger)",
+      "artistCredit": "Royce Da 5'9\""
+    },
+    {
+      "id": "recordings/120a0932fcc83744",
+      "title": "Nature Freestyle",
+      "artistCredit": "Nature"
+    },
+    {
+      "id": "recordings/acc18ff6ea8431cb",
+      "title": "JoJo Pellegrino Freestyle",
+      "artistCredit": "JoJo Pellegrino"
+    },
+    {
+      "id": "recordings/9f292fc8a8022fbf",
+      "title": "Spit Game",
+      "artistCredit": "Royce Da 5'9\" & Pretty Ugly"
+    },
+    {
+      "id": "recordings/3839109a5575e477",
+      "title": "I'm the King",
+      "artistCredit": "Royce Da 5'9\""
+    },
+    {
+      "id": "recordings/9447ee16b8d71841",
+      "title": "By a Stranger",
+      "artistCredit": "Black Rob"
+    },
+    {
+      "id": "recordings/6ecf4a7bd6fa6b8a",
+      "title": "Rising to the Top",
+      "artistCredit": "Agallah & Sean Price"
+    },
+    {
+      "id": "recordings/393a92d9280cd2f9",
+      "title": "Quagmire",
+      "artistCredit": "Calyx"
+    },
+    {
+      "id": "recordings/fa7ec6b72e933460",
+      "title": "Get Wild",
+      "artistCredit": "Rascal & Klone"
+    },
+    {
+      "id": "recordings/513c5bb2a2100fca",
+      "title": "Judgement Day",
+      "artistCredit": "Ryme Tyme"
+    },
+    {
+      "id": "recordings/1a41fcb60d5649a8",
+      "title": "Force",
+      "artistCredit": "Hex"
+    },
+    {
+      "id": "recordings/6dab867052ebb895",
+      "title": "First Contact",
+      "artistCredit": "Omni Trio"
+    },
+    {
+      "id": "recordings/347a8a44b082e981",
+      "title": "Spectre",
+      "artistCredit": "Aquasky"
+    },
+    {
+      "id": "recordings/610b805355593308",
+      "title": "Winner Takes All",
+      "artistCredit": "Rascal & Klone"
+    },
+    {
+      "id": "recordings/b2f39c4d95afa874",
+      "title": "T Minus",
+      "artistCredit": "Ryme Tyme"
+    },
+    {
+      "id": "recordings/46f316eac70aa772",
+      "title": "Spasm",
+      "artistCredit": "nCode"
+    },
+    {
+      "id": "recordings/5c4b9092a0cb92de",
+      "title": "Monolith",
+      "artistCredit": "D. Kay"
+    },
+    {
+      "id": "recordings/bbbf44346dc0b074",
+      "title": "Iceberg",
+      "artistCredit": "Dom & Ryme Tyme"
+    },
+    {
+      "id": "recordings/f5e03403c9360168",
+      "title": "Agent 007",
+      "artistCredit": "TJ Rizing"
+    },
+    {
+      "id": "recordings/656b1d80ec8518f4",
+      "title": "Rush Rush",
+      "artistCredit": "Debbie Harry"
+    },
+    {
+      "id": "recordings/e8ce468d8fe8f244",
+      "title": "Shake It Up",
+      "artistCredit": "Elizabeth Daily"
+    },
+    {
+      "id": "recordings/886db9da4c4c7eb2",
+      "title": "Scarface (Push It to the Limit)",
+      "artistCredit": "Paul Engemann"
+    },
+    {
+      "id": "recordings/a9d67f9edcea1093",
+      "title": "She's On Fire",
+      "artistCredit": "Amy Holland"
+    },
+    {
+      "id": "recordings/7fe9fc979fa63384",
+      "title": "I'm Hot Tonight",
+      "artistCredit": "Elizabeth Daily"
+    }
+  ],
+  "appearances": [
+    {
+      "playlistId": "gta-iii/head-radio/playlists/original-lineup",
+      "recordingId": "recordings/a2a01f59bb944249",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/5hW667Mdvc1HKWFv3B9CeG",
+      "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/head-radio/playlists/original-lineup",
+      "recordingId": "recordings/57e8d7d2f67fe7e3",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/6rCZjqfoTrOKXbbeEVhjDD",
+      "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/head-radio/playlists/original-lineup",
+      "recordingId": "recordings/a460e3b48ebe2e1d",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/1BUZ8xsTdOFFq8Qxichblb",
+      "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/head-radio/playlists/original-lineup",
+      "recordingId": "recordings/d755c433542252b5",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/2cynDwURUjGR7ZXhJ0Ipll",
+      "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/head-radio/playlists/original-lineup",
+      "recordingId": "recordings/8b4bc1ef59af84db",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/6wol9dKx8ork7pDRF8dGZl",
+      "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/head-radio/playlists/original-lineup",
+      "recordingId": "recordings/f1180bb4b4de5ca1",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/0Td8xtwzlQkBid117VmDC0",
+      "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/head-radio/playlists/original-lineup",
+      "recordingId": "recordings/a6094c056061c5fd",
+      "position": 7,
+      "spotifyUrl": "https://open.spotify.com/track/6RyZYHKb44gI6HSwy8cusB",
+      "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/double-clef-fm/playlists/original-lineup",
+      "recordingId": "recordings/7aa431cea7668749",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/6MTs9kdVCowg6cVlBb8m6c",
+      "sourceUrl": "https://gta.wiki/w/Double_Clef_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/double-clef-fm/playlists/original-lineup",
+      "recordingId": "recordings/978bfbdb644acd55",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/3cXmuIEWWjU5RPUEx2SlPf",
+      "sourceUrl": "https://gta.wiki/w/Double_Clef_FM#Grand_Theft_Auto_III_2",
+      "notes": "Heard only on the original PlayStation 2 release. Absent from later ports, the 10 Year Anniversary Edition, and The Definitive Edition."
+    },
+    {
+      "playlistId": "gta-iii/double-clef-fm/playlists/original-lineup",
+      "recordingId": "recordings/9f32fed977397e76",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/5ZFO3QlBkxsXbUm5o66xdf",
+      "sourceUrl": "https://gta.wiki/w/Double_Clef_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/double-clef-fm/playlists/original-lineup",
+      "recordingId": "recordings/1ffbb8c2a09c538c",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/0jbkaTv36thXxiy791EX2Y",
+      "sourceUrl": "https://gta.wiki/w/Double_Clef_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/double-clef-fm/playlists/original-lineup",
+      "recordingId": "recordings/22df57226a52e851",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/7g7l4IvGpNWXHzHxqu6Cir",
+      "sourceUrl": "https://gta.wiki/w/Double_Clef_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/double-clef-fm/playlists/original-lineup",
+      "recordingId": "recordings/97bc6ec1c9ec4336",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/5tNxpz5DAmfiPLeUTXCJgD",
+      "sourceUrl": "https://gta.wiki/w/Double_Clef_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/k-jah/playlists/original-lineup",
+      "recordingId": "recordings/d1ca96c8d06c1110",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/1vexvgYQCSVjT8yPB5ZFcx",
+      "sourceUrl": "https://gta.wiki/w/K-JAH#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/k-jah/playlists/original-lineup",
+      "recordingId": "recordings/b6b258a451699482",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/64Feu35n4vHRll3my5xReI",
+      "sourceUrl": "https://gta.wiki/w/K-JAH#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/k-jah/playlists/original-lineup",
+      "recordingId": "recordings/26dbad698cd36d55",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/4gHhBrG6Yq8dWNDAJk3tge",
+      "sourceUrl": "https://gta.wiki/w/K-JAH#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/k-jah/playlists/original-lineup",
+      "recordingId": "recordings/9533faca50a32540",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/1lnyNmZQ0gSeHjeMqB1PcC",
+      "sourceUrl": "https://gta.wiki/w/K-JAH#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/k-jah/playlists/original-lineup",
+      "recordingId": "recordings/e7cb2a359044ea55",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/4JLXnzqN0tM50obScvVNqy",
+      "sourceUrl": "https://gta.wiki/w/K-JAH#Grand_Theft_Auto_III_2",
+      "notes": "Game edit ends at 2:31."
+    },
+    {
+      "playlistId": "gta-iii/rise-fm/playlists/original-lineup",
+      "recordingId": "recordings/0b1edd74290356ba",
+      "position": 1,
+      "spotifyUrl": null,
+      "sourceUrl": "https://gta.wiki/w/Rise_FM#Grand_Theft_Auto_III",
+      "notes": "Mixes in again at the end of the set to complete the loop."
+    },
+    {
+      "playlistId": "gta-iii/rise-fm/playlists/original-lineup",
+      "recordingId": "recordings/7b4078a148d5f162",
+      "position": 2,
+      "spotifyUrl": null,
+      "sourceUrl": "https://gta.wiki/w/Rise_FM#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/rise-fm/playlists/original-lineup",
+      "recordingId": "recordings/31fb0118f1474b3d",
+      "position": 3,
+      "spotifyUrl": null,
+      "sourceUrl": "https://gta.wiki/w/Rise_FM#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/rise-fm/playlists/original-lineup",
+      "recordingId": "recordings/81b0e573b9842789",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/4OGb8IOVLtaWtZM6KlaEx2",
+      "sourceUrl": "https://gta.wiki/w/Rise_FM#Grand_Theft_Auto_III",
+      "notes": "The Spotify release credits this recording to Raving Loonatics as “Pounding Music Culture”."
+    },
+    {
+      "playlistId": "gta-iii/rise-fm/playlists/original-lineup",
+      "recordingId": "recordings/0638c3b9dd9a66f7",
+      "position": 5,
+      "spotifyUrl": null,
+      "sourceUrl": "https://gta.wiki/w/Rise_FM#Grand_Theft_Auto_III",
+      "notes": "Spotify only has a different version, credited to Raving Loonatics as “The One”."
+    },
+    {
+      "playlistId": "gta-iii/lips-106/playlists/original-lineup",
+      "recordingId": "recordings/4deb08fdc9ad43a1",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/67GibVD2gYnawwA2QKaEDK",
+      "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
+      "notes": "Cut from the final playlist. Only a brief excerpt plays in the station’s opening promo. Rockstar later released the full song."
+    },
+    {
+      "playlistId": "gta-iii/lips-106/playlists/original-lineup",
+      "recordingId": "recordings/803f669a3eb66ad1",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/0pVOwTf0BoqYRhNOqLKm4r",
+      "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/lips-106/playlists/original-lineup",
+      "recordingId": "recordings/61006e66ccd2b3cf",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/3cpsDJjWqjO71MuKUP0Rsq",
+      "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/lips-106/playlists/original-lineup",
+      "recordingId": "recordings/dd2e54217d84e4d7",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/7JZjHHg0Wtledq3vFEVkLB",
+      "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/lips-106/playlists/original-lineup",
+      "recordingId": "recordings/c062553312c415f6",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/4fkexLeiIta9SkyifNXq5d",
+      "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/lips-106/playlists/original-lineup",
+      "recordingId": "recordings/8fcb2f6295795b43",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/6fgs51z23fXGoRLkQJyFl6",
+      "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
+      "notes": "Originally featured in the first Grand Theft Auto."
+    },
+    {
+      "playlistId": "gta-iii/lips-106/playlists/original-lineup",
+      "recordingId": "recordings/47601227928e0375",
+      "position": 7,
+      "spotifyUrl": "https://open.spotify.com/track/4zQ3lqo51WscxVHZ6ZbAEA",
+      "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/game-radio/playlists/original-lineup",
+      "recordingId": "recordings/e0f37f665a908fa5",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/2nEsXVeTIFjOAeiAe02zQF",
+      "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
+      "notes": "Game edit ends at 2:10."
+    },
+    {
+      "playlistId": "gta-iii/game-radio/playlists/original-lineup",
+      "recordingId": "recordings/120a0932fcc83744",
+      "position": 2,
+      "spotifyUrl": null,
+      "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/game-radio/playlists/original-lineup",
+      "recordingId": "recordings/acc18ff6ea8431cb",
+      "position": 3,
+      "spotifyUrl": null,
+      "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/game-radio/playlists/original-lineup",
+      "recordingId": "recordings/9f292fc8a8022fbf",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/4kDf04OtbWSGSqro4pgJg1",
+      "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
+      "notes": "Game edit ends at 2:28."
+    },
+    {
+      "playlistId": "gta-iii/game-radio/playlists/original-lineup",
+      "recordingId": "recordings/3839109a5575e477",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/6KBgHS3uvznYP1ngp0CtdX",
+      "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
+      "notes": "Game edit ends at 2:39."
+    },
+    {
+      "playlistId": "gta-iii/game-radio/playlists/original-lineup",
+      "recordingId": "recordings/9447ee16b8d71841",
+      "position": 6,
+      "spotifyUrl": null,
+      "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/game-radio/playlists/original-lineup",
+      "recordingId": "recordings/6ecf4a7bd6fa6b8a",
+      "position": 7,
+      "spotifyUrl": "https://open.spotify.com/track/3eFyL2sxUrjWxtJsAMe9VE",
+      "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
+      "notes": "Game edit ends at 2:21."
+    },
+    {
+      "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
+      "recordingId": "recordings/393a92d9280cd2f9",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/2NvSTBEwHxJq3cMuwP2aYd",
+      "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
+      "recordingId": "recordings/fa7ec6b72e933460",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/5ORgYL4pWLmxIimhmTdICj",
+      "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
+      "recordingId": "recordings/513c5bb2a2100fca",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/33zcJX5LkzU6JuztW1npBz",
+      "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
+      "recordingId": "recordings/1a41fcb60d5649a8",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/5yYpb2KydUKOmlWnLSZ3lf",
+      "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
+      "recordingId": "recordings/6dab867052ebb895",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/3HdCfmoVtfL9rJmXejlSYT",
+      "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
+      "recordingId": "recordings/347a8a44b082e981",
+      "position": 6,
+      "spotifyUrl": "https://open.spotify.com/track/51fVdAb5WmTBLHzaYABBTq",
+      "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
+      "recordingId": "recordings/610b805355593308",
+      "position": 7,
+      "spotifyUrl": "https://open.spotify.com/track/1faF5FvkbykeEp5yKvjs7E",
+      "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
+      "recordingId": "recordings/b2f39c4d95afa874",
+      "position": 8,
+      "spotifyUrl": "https://open.spotify.com/track/5dIWIH6lG92lOUAlGLPAwE",
+      "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
+      "recordingId": "recordings/46f316eac70aa772",
+      "position": 9,
+      "spotifyUrl": "https://open.spotify.com/track/1ABCRNjFNpo8ZtF46hUsHP",
+      "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
+      "recordingId": "recordings/5c4b9092a0cb92de",
+      "position": 10,
+      "spotifyUrl": "https://open.spotify.com/track/4Dxl6rTCRVFdmyvyXDFWL1",
+      "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
+      "recordingId": "recordings/bbbf44346dc0b074",
+      "position": 11,
+      "spotifyUrl": "https://open.spotify.com/track/0RaCZD0OjitjpIcXrRYL8S",
+      "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
+      "notes": null
+    },
+    {
+      "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
+      "recordingId": "recordings/f5e03403c9360168",
+      "position": 12,
+      "spotifyUrl": "https://open.spotify.com/track/4U8SkeDiv4Iu8K9lXJBfKa",
+      "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
+      "notes": "Not a standalone track. The game manual credits it, and it is mixed into other songs in the set."
+    },
+    {
+      "playlistId": "gta-iii/flashback-95-6/playlists/original-lineup",
+      "recordingId": "recordings/656b1d80ec8518f4",
+      "position": 1,
+      "spotifyUrl": "https://open.spotify.com/track/3CmRWiI6G11QnjjYiFzM0Y",
+      "sourceUrl": "https://gta.wiki/w/Flashback_95.6#Grand_Theft_Auto_III",
+      "notes": "Game edit starts at 0:13 and ends at 3:20."
+    },
+    {
+      "playlistId": "gta-iii/flashback-95-6/playlists/original-lineup",
+      "recordingId": "recordings/e8ce468d8fe8f244",
+      "position": 2,
+      "spotifyUrl": "https://open.spotify.com/track/1Gul5TEz2cI4uE7t1DuPjY",
+      "sourceUrl": "https://gta.wiki/w/Flashback_95.6#Grand_Theft_Auto_III",
+      "notes": "Game edit ends at 3:17."
+    },
+    {
+      "playlistId": "gta-iii/flashback-95-6/playlists/original-lineup",
+      "recordingId": "recordings/886db9da4c4c7eb2",
+      "position": 3,
+      "spotifyUrl": "https://open.spotify.com/track/0H6rpW1xnJ8qRQwSrIADPE",
+      "sourceUrl": "https://gta.wiki/w/Flashback_95.6#Grand_Theft_Auto_III",
+      "notes": "Game edit ends at 2:35."
+    },
+    {
+      "playlistId": "gta-iii/flashback-95-6/playlists/original-lineup",
+      "recordingId": "recordings/a9d67f9edcea1093",
+      "position": 4,
+      "spotifyUrl": "https://open.spotify.com/track/6mfOyqROx7tnXkL9pNAp75",
+      "sourceUrl": "https://gta.wiki/w/Flashback_95.6#Grand_Theft_Auto_III",
+      "notes": "Game edit ends at 3:19."
+    },
+    {
+      "playlistId": "gta-iii/flashback-95-6/playlists/original-lineup",
+      "recordingId": "recordings/7fe9fc979fa63384",
+      "position": 5,
+      "spotifyUrl": "https://open.spotify.com/track/0NyHYTAbkw7AEXs1Z47rsb",
+      "sourceUrl": "https://gta.wiki/w/Flashback_95.6#Grand_Theft_Auto_III",
+      "notes": null
+    }
+  ]
+}
