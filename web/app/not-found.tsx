@@ -15,20 +15,20 @@ export default function NotFound() {
     <>
       <ArchiveHeader />
       <main id="main" tabIndex={-1} className="shell page">
-        <div className="split split--search">
-          <div className="split__main not-found__actions">
+        <div className="split split--recovery">
+          <div className="split__main">
             <h1 className="page-title">Page not found</h1>
             <p className="lede">
               This address does not match a game, station or page in the archive. Search for a track, or pick a game
               to browse its stations.
             </p>
             <p className="not-found__home">
-              <Link href={searchHref()} className="button">
+              <Link prefetch={false} href={searchHref()} className="button">
                 Find a track
               </Link>
             </p>
             <p className="not-found__home">
-              <Link href={homeHref()}>Go to the home page</Link>
+              <Link prefetch={false} href={homeHref()}>Go to the home page</Link>
             </p>
           </div>
           <nav aria-labelledby="browse-heading" className="split__side browse">
@@ -38,7 +38,7 @@ export default function NotFound() {
             <ul>
               {games.map((game) => (
                 <li key={game.slug}>
-                  <Link href={game.href}>
+                  <Link prefetch={false} href={game.href}>
                     <span className="browse__name">{game.game.name}</span>
                     <span className="browse__meta">
                       {game.launchYear}, {plural(game.stations.length, "station")}

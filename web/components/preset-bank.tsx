@@ -17,7 +17,7 @@ export function PresetBank({ games }: { games: GameView[] }) {
         <ol className={styles.housing}>
           {games.map((game) => (
             <li key={game.slug} className={styles.slot}>
-              <Link href={game.href} className={styles.key}>
+              <Link prefetch={false} href={game.href} className={styles.key}>
                 <span className={styles.name}>
                   {game.title.series ? <span className={styles.series}>{game.title.series} </span> : null}
                   <span className={styles.distinct}>{game.title.distinct}</span>

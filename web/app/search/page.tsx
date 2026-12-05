@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { ArchiveHeader } from "@/components/archive-header";
 import { TrackSearch, type SearchGameOption } from "@/components/track-search";
-import { searchableSongCount } from "@/lib/search-index.server";
+import { searchableSongCount, songCountForGame } from "@/lib/search-index.server";
 import { getArchive, type GameView } from "@/lib/catalog.server";
 import { plural } from "@/lib/format";
 import { searchHref } from "@/lib/routes";
@@ -55,6 +55,7 @@ export default function SearchPage() {
     id: game.game.id,
     name: game.game.name,
     modes: game.game.modes.map(({ id, name }) => ({ id, name })),
+    songCount: songCountForGame(game.game.id),
   }));
 
   return (
@@ -77,7 +78,7 @@ export default function SearchPage() {
             <ul>
               {games.map((game) => (
                 <li key={game.slug}>
-                  <Link href={game.href}>
+                  <Link prefetch={false} href={game.href}>
                     <span className="browse__name">{game.game.name}</span>
                     <span className="browse__meta">
                       {game.launchYear}, {plural(game.stations.length, "station")}

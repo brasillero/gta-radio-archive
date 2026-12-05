@@ -60,9 +60,23 @@ export default async function StationPage({ params }: StationPageProps) {
   if (!view) notFound();
 
   const { station, game, playlists } = view;
-  const multiMode = game.game.modes.length > 1;
+  // Modes are worth repeating in the jump list only when this station's playlists differ in them;
+  // otherwise the station facts above already say it.
+  const multiMode = new Set(playlists.map((playlist) => playlist.playlist.modeIds.join(","))).size > 1;
   const sources = sourceLinks(station.sourceUrls);
   const caveat = playlists.length > 0 ? game.playbackCaveat : null;
+  const sourceLabel = sources.length === 1 ? "Station source" : "Station sources";
+  const sourceList = sources.map((source, index) => (
+    <span key={source.href}>
+      {index > 0 ? ", " : null}
+      <a href={source.href} rel="external noreferrer">
+        {source.label}
+      </a>
+    </span>
+  ));
+  const navNameCounts = new Map<string, number>();
+  for (const playlist of playlists) navNameCounts.set(playlist.navName, (navNameCounts.get(playlist.navName) ?? 0) + 1);
+  const firstPlaylist = playlists[0];
 
   return (
     <>
@@ -70,7 +84,7 @@ export default async function StationPage({ params }: StationPageProps) {
       <main id="main" tabIndex={-1} className="shell page">
         <div className="page-intro">
           <nav aria-label="Breadcrumb" className="breadcrumb">
-            <Link href={game.href}>{game.game.name}</Link>
+            <Link prefetch={false} href={game.href}>{game.game.name}</Link>
           </nav>
           <h1 className="page-title">{station.name}</h1>
           <p className="lede">{station.musicStyle}</p>
@@ -85,18 +99,9 @@ export default async function StationPage({ params }: StationPageProps) {
               <dt>{view.modeNames.length === 1 ? "Mode" : "Modes"}</dt>
               <dd>{formatList(view.modeNames)}</dd>
             </div>
-            <div>
-              <dt>{sources.length === 1 ? "Station source" : "Station sources"}</dt>
-              <dd>
-                {sources.map((source, index) => (
-                  <span key={source.href}>
-                    {index > 0 ? ", " : null}
-                    <a href={source.href} rel="external noreferrer">
-                      {source.label}
-                    </a>
-                  </span>
-                ))}
-              </dd>
+            <div className="facts__sources">
+              <dt>{sourceLabel}</dt>
+              <dd>{sourceList}</dd>
             </div>
           </dl>
           {station.notes ? <p className="station-notes">{station.notes}</p> : null}
@@ -113,21 +118,35 @@ export default async function StationPage({ params }: StationPageProps) {
         >
           {playlists.length > 1 ? (
             <nav aria-labelledby="playlists-heading" className="split__nav playlist-nav">
-              <h2 id="playlists-heading" className="side-title">
-                Playlists
-              </h2>
+              <div className="playlist-nav__head">
+                <h2 id="playlists-heading" className="side-title">
+                  Playlists
+                </h2>
+                {firstPlaylist ? (
+                  <a href={`#${firstPlaylist.anchor}`} className="skip-to-tracks">
+                    Skip to the first tracklist
+                  </a>
+                ) : null}
+              </div>
               {caveat ? <p className="caveat">{caveat}</p> : null}
               <ol className="playlist-nav__groups">
                 {navGroups(playlists).map((group) => (
                   <li key={group.key}>
                     <p className="playlist-nav__group">
                       <span className="playlist-nav__release">{group.first.release.release.name}</span>
+                      <span className="playlist-nav__sep">, </span>
                       <span className="playlist-nav__when">{navWhen(group.first, multiMode)}</span>
                     </p>
                     <ul>
                       {group.playlists.map((playlist) => (
                         <li key={playlist.playlist.id}>
-                          <a href={`#${playlist.anchor}`}>{playlist.navName}</a>
+                          <a href={`#${playlist.anchor}`}>
+                            {playlist.navName}
+                            {(navNameCounts.get(playlist.navName) ?? 0) > 1 ? (
+                              // The visible group heading says which release; screen readers get it in the name.
+                              <span className="visually-hidden">, {playlist.release.release.name}</span>
+                            ) : null}
+                          </a>
                         </li>
                       ))}
                     </ul>
@@ -154,6 +173,11 @@ export default async function StationPage({ params }: StationPageProps) {
                 ))}
               </>
             )}
+            {/* On narrow screens the station sources follow the tracklists instead of preceding them. */}
+            <p className="sources station-sources--narrow">
+              <span className="sources__label">{sourceLabel}: </span>
+              {sourceList}
+            </p>
           </div>
 
           <nav aria-labelledby="game-stations-heading" className="split__stations station-nav">

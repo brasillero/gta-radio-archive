@@ -33,7 +33,7 @@ export function buildSearchIndex(): SearchIndex {
           index.playlists.push([
             stationPosition,
             playlist.label,
-            playlistView.mixCredit,
+            playlistView.subtitle,
             release.release.date,
             [...playlist.modeIds],
             playlistView.slug,
@@ -59,6 +59,15 @@ export function buildSearchIndex(): SearchIndex {
 
   cached = index;
   return index;
+}
+
+/** Number of distinct songs with at least one appearance in the given game. */
+export function songCountForGame(gameId: string): number {
+  const index = buildSearchIndex();
+  const gamePosition = index.games.findIndex((game) => game.id === gameId);
+  return index.recordings.filter(([, , refs]) =>
+    refs.some(([playlist]) => index.stations[index.playlists[playlist]?.[0] ?? -1]?.[1] === gamePosition),
+  ).length;
 }
 
 /** Number of distinct songs the search covers. */

@@ -11,7 +11,10 @@ export interface SearchGameOption {
   id: string;
   name: string;
   modes: { id: string; name: string }[];
+  songCount: number;
 }
+
+type FocusTarget = { kind: "results" } | { kind: "game" } | { kind: "retry" } | { kind: "more"; index: number };
 
 interface TrackSearchProps {
   games: SearchGameOption[];
@@ -78,7 +81,9 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
   const headingRef = useRef<HTMLHeadingElement>(null);
   const queryRef = useRef<HTMLInputElement>(null);
   const gameRef = useRef<HTMLSelectElement>(null);
-  const pendingFocus = useRef<"results" | "game" | null>(null);
+  const errorRef = useRef<HTMLHeadingElement>(null);
+  const resultsRef = useRef<HTMLOListElement>(null);
+  const pendingFocus = useRef<FocusTarget | null>(null);
   const [focusRequest, setFocusRequest] = useState(0);
 
   useEffect(() => {
@@ -102,12 +107,20 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
 
   // Focus requests wait for the render that shows their target.
   useEffect(() => {
-    if (focusRequest === 0) return;
-    if (pendingFocus.current === "results" && headingRef.current) {
-      headingRef.current.focus();
-      pendingFocus.current = null;
-    } else if (pendingFocus.current === "game" && gameRef.current) {
-      gameRef.current.focus();
+    const target = pendingFocus.current;
+    if (focusRequest === 0 || !target) return;
+    let element: HTMLElement | null = null;
+    if (target.kind === "results") element = headingRef.current;
+    else if (target.kind === "game") element = gameRef.current;
+    else if (target.kind === "more") {
+      // The first result that "Show more" revealed: its first station link.
+      element = resultsRef.current?.children.item(target.index)?.querySelector<HTMLElement>("a") ?? null;
+    } else if (indexState.status !== "loading") {
+      // After a retry settles: the results heading, the error heading, or the query field.
+      element = headingRef.current ?? errorRef.current ?? queryRef.current;
+    }
+    if (element) {
+      element.focus();
       pendingFocus.current = null;
     }
   });
@@ -122,7 +135,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
     window.history.replaceState(null, "", href);
   }
 
-  function requestFocus(target: "results" | "game") {
+  function requestFocus(target: FocusTarget) {
     pendingFocus.current = target;
     setFocusRequest((count) => count + 1);
   }
@@ -146,18 +159,24 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
   function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (hrefFor({ ...latest, q: draft }) !== hrefFor(latest)) writeUrl({ ...latest, q: draft });
-    if (draft.trim()) requestFocus("results");
+    if (draft.trim()) requestFocus({ kind: "results" });
     else queryRef.current?.focus();
   }
 
   function clearFilters() {
     writeUrl({ q: draft, game: "", mode: "" });
-    requestFocus("game");
+    requestFocus({ kind: "game" });
   }
 
   function retry() {
     setIndexState({ status: "loading" });
     setAttempt((count) => count + 1);
+    requestFocus({ kind: "retry" });
+  }
+
+  function showMore() {
+    setMore({ params: paramString, limit: limit + PAGE_SIZE });
+    requestFocus({ kind: "more", index: limit });
   }
 
   let summary = "";
@@ -241,7 +260,10 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
 
         {indexState.status === "error" ? (
           <div className="empty-note" role="alert">
-            <p className="empty-note__text">The track index did not load. Check your connection and try again.</p>
+            <h2 ref={errorRef} tabIndex={-1} className="search-heading">
+              The track index did not load
+            </h2>
+            <p className="empty-note__text">Check your connection and try again.</p>
             <button type="button" className="button button--quiet" onClick={retry}>
               Retry
             </button>
@@ -250,11 +272,26 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
 
         {!hasQuery && indexState.status !== "error" ? (
           <div className="search-hint">
-            <p>Search {plural(recordingCount, "song")} by title or artist.</p>
-            <p>
-              Try <Link href={searchHref({ q: "Tainted Love" })}>Tainted Love</Link> or{" "}
-              <Link href={searchHref({ q: "Bob Marley" })}>Bob Marley</Link>.
-            </p>
+            {selectedGame ? (
+              <p>
+                Search {plural(selectedGame.songCount, "song")} in {selectedGame.name} by title or artist.
+              </p>
+            ) : (
+              <>
+                <p>Search {plural(recordingCount, "song")} by title or artist.</p>
+                <p>
+                  Try{" "}
+                  <Link prefetch={false} href={searchHref({ q: "Tainted Love" })}>
+                    Tainted Love
+                  </Link>{" "}
+                  or{" "}
+                  <Link prefetch={false} href={searchHref({ q: "Bob Marley" })}>
+                    Bob Marley
+                  </Link>
+                  .
+                </p>
+              </>
+            )}
           </div>
         ) : null}
 
@@ -272,7 +309,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
         ) : null}
 
         {visible.length > 0 ? (
-          <ol className="results">
+          <ol ref={resultsRef} className="results">
             {visible.map((result) => (
               <li key={result.key} className="result">
                 <div className="result__track">
@@ -299,10 +336,10 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
                         <span className="visually-hidden">, </span>
                         <span className="hit__playlist">
                           {hit.playlistLabel}
-                          {hit.mix ? (
+                          {hit.subtitle ? (
                             <>
                               <span className="visually-hidden">, </span>
-                              <span className="hit__sub">{hit.mix}</span>
+                              <span className="hit__sub">{hit.subtitle}</span>
                             </>
                           ) : null}
                         </span>
@@ -326,7 +363,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
             <button
               type="button"
               className="button button--quiet"
-              onClick={() => setMore({ params: paramString, limit: limit + PAGE_SIZE })}
+              onClick={showMore}
             >
               Show more
             </button>

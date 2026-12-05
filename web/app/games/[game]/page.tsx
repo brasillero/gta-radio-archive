@@ -54,7 +54,7 @@ export default async function GamePage({ params }: GamePageProps) {
           </p>
           <p className="page-intro__jump">
             <a href="#releases">Release history</a>
-            <Link href={searchHref({ game: game.slug })}>Search this game</Link>
+            <Link prefetch={false} href={searchHref({ game: game.slug })}>Search this game</Link>
           </p>
         </div>
 

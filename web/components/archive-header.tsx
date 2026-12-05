@@ -16,7 +16,7 @@ export function ArchiveHeader({ currentGame, onGamePage = false, onSearchPage = 
   return (
     <header className="site-header">
       <div className="shell site-header__inner">
-        <Link href={homeHref()} className="wordmark">
+        <Link prefetch={false} href={homeHref()} className="wordmark">
           GTA Radio Archive
         </Link>
         <nav aria-label="Games" className="preset-strip">
@@ -25,7 +25,7 @@ export function ArchiveHeader({ currentGame, onGamePage = false, onSearchPage = 
               const current = game.slug === currentGame;
               return (
                 <li key={game.slug}>
-                  <Link
+                  <Link prefetch={false}
                     href={game.href}
                     className="preset-strip__key"
                     aria-current={current ? (onGamePage ? "page" : "true") : undefined}
@@ -38,7 +38,7 @@ export function ArchiveHeader({ currentGame, onGamePage = false, onSearchPage = 
             })}
           </ul>
         </nav>
-        <Link href={searchHref()} className="site-header__search" aria-current={onSearchPage ? "page" : undefined}>
+        <Link prefetch={false} href={searchHref()} className="site-header__search" aria-current={onSearchPage ? "page" : undefined}>
           Find a track
         </Link>
       </div>

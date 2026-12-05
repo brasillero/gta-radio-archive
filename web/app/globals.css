@@ -286,8 +286,15 @@ main:focus {
   display: flex;
   align-items: center;
   gap: 16px 40px;
-  min-height: 72px;
-  padding-block: 12px;
+  min-height: 64px;
+  padding-block: 10px;
+}
+
+@media (min-width: 768px) {
+  .site-header__inner {
+    min-height: 72px;
+    padding-block: 12px;
+  }
 }
 
 .wordmark {
@@ -340,7 +347,7 @@ main:focus {
   .preset-strip__key {
     display: inline-flex;
     align-items: center;
-    min-height: 40px;
+    min-height: 44px;
     padding: 0 16px;
     color: var(--key-dark-text);
     font-size: 15px;
@@ -363,9 +370,16 @@ main:focus {
     box-shadow: 0 3px 0 var(--gold-lip);
   }
 
+  /* The ring stays inside the housing's 4px padding. */
   .preset-strip__key:focus-visible {
-    outline: 3px solid var(--white);
-    outline-offset: 2px;
+    outline: 2px solid var(--white);
+    outline-offset: 1px;
+  }
+
+  .preset-strip__key[aria-current]:focus-visible {
+    box-shadow:
+      0 3px 0 var(--gold-lip),
+      inset 0 0 0 2px var(--ink);
   }
 }
 
@@ -470,11 +484,23 @@ main:focus {
 /* Inner pages */
 
 .page {
-  padding-block: 32px 72px;
+  padding-block: 16px 72px;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding-top: 32px;
+  }
 }
 
 .page-intro {
-  margin-bottom: 32px;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .page-intro {
+    margin-bottom: 32px;
+  }
 }
 
 @media (min-width: 1200px) {
@@ -508,7 +534,7 @@ main:focus {
 .split {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 40px;
+  gap: 24px;
 }
 
 @media (min-width: 768px) {
@@ -796,6 +822,62 @@ main:focus {
   }
 }
 
+.station-sources--narrow {
+  margin-top: 40px;
+}
+
+@media (max-width: 759px) {
+  /* Facts read as compact "label value" lines so the tracklists start sooner. */
+  .facts {
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .facts dt,
+  .facts dd {
+    display: inline;
+  }
+
+  .facts dt {
+    margin-right: 6px;
+  }
+
+  .facts__sources {
+    display: none;
+  }
+
+  .station-notes {
+    margin-top: 12px;
+  }
+}
+
+@media (min-width: 760px) {
+  .station-sources--narrow {
+    display: none;
+  }
+}
+
+.playlist-nav__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 16px;
+}
+
+.skip-to-tracks {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+}
+
+@media (min-width: 1200px) {
+  .skip-to-tracks {
+    display: none;
+  }
+}
+
 .station-notes {
   max-width: 65ch;
   margin-top: 20px;
@@ -814,7 +896,7 @@ main:focus {
 }
 
 .playlist-nav__groups {
-  margin: 16px 0 0;
+  margin: 8px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -829,12 +911,10 @@ main:focus {
 }
 
 .playlist-nav__release {
-  display: block;
   font-weight: 600;
 }
 
 .playlist-nav__when {
-  display: block;
   color: var(--slate);
   font-variant-numeric: tabular-nums;
 }
@@ -864,6 +944,17 @@ main:focus {
   border-left-color: var(--blue);
 }
 
+@media (min-width: 1200px) {
+  .playlist-nav__release,
+  .playlist-nav__when {
+    display: block;
+  }
+
+  .playlist-nav__sep {
+    display: none;
+  }
+}
+
 @media (max-width: 1199px) {
   /* A group's entries share lines on narrow screens so the first tracklist starts sooner. */
   .playlist-nav ul {
@@ -887,8 +978,7 @@ main:focus {
 
 @media (min-width: 1200px) {
   .playlist-nav a {
-    min-height: 40px;
-    padding-block: 8px;
+    padding-block: 10px;
   }
 }
 
@@ -928,8 +1018,7 @@ main:focus {
   }
 
   .station-nav a {
-    min-height: 40px;
-    padding-block: 8px;
+    padding-block: 10px;
   }
 }
 
@@ -1179,11 +1268,8 @@ main:focus {
 }
 
 .search-hint {
-  margin-top: 32px;
-}
-
-.search-hint {
   max-width: 60ch;
+  margin-top: 32px;
   color: var(--slate);
 }
 
@@ -1381,8 +1467,13 @@ main:focus {
 
 /* 404 */
 
-.not-found__actions {
-  max-width: 65ch;
+@media (min-width: 1200px) {
+  /* One recovery area: the message and the game list sit together instead of at opposite edges. */
+  .split--recovery {
+    grid-template-columns: minmax(0, 1fr) 340px;
+    column-gap: 64px;
+    max-width: 1200px;
+  }
 }
 
 .not-found__home {
@@ -1399,6 +1490,13 @@ main:focus {
   .preset-strip__key,
   .button {
     border: 1px solid ButtonText;
+  }
+
+  .preset-strip__key[aria-current] {
+    border-color: Highlight;
+    outline: 2px solid Highlight;
+    outline-offset: 1px;
+    text-decoration: underline;
   }
 
   .track:target,

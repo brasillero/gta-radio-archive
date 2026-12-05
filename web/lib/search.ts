@@ -6,7 +6,7 @@ export interface SearchIndex {
   games: { id: string; name: string; shortName: string; href: string; modes: { id: string; name: string }[] }[];
   /** [name, game index, page href] */
   stations: [string, number, string][];
-  /** [station index, label, mix credit or null, ISO date or null, mode IDs, playlist slug] */
+  /** [station index, label, subtitle (mix credit, or release name for a repeated label) or null, ISO date or null, mode IDs, playlist slug] */
   playlists: [number, string, string | null, string | null, string[], string][];
   /** [title, artist credit, [playlist index, position][]] */
   recordings: [string, string, [number, number][]][];
@@ -25,7 +25,8 @@ export interface AppearanceHit {
   gameName: string;
   gameShortName: string;
   playlistLabel: string;
-  mix: string | null;
+  /** Mix credit, or the release name when the station repeats the label. */
+  subtitle: string | null;
   date: string | null;
   /** Empty for games with a single mode, where the mode adds nothing. */
   modeNames: string[];
@@ -120,7 +121,7 @@ export function search(prepared: PreparedIndex, filters: SearchFilters): SearchR
     for (const [playlistIndex, position] of refs) {
       const playlist = index.playlists[playlistIndex];
       if (!playlist) continue;
-      const [stationIndex, label, mix, date, modeIds, slug] = playlist;
+      const [stationIndex, label, subtitle, date, modeIds, slug] = playlist;
       const station = index.stations[stationIndex];
       if (!station) continue;
       const [stationName, stationGame, stationHref] = station;
@@ -136,7 +137,7 @@ export function search(prepared: PreparedIndex, filters: SearchFilters): SearchR
         gameName: game.name,
         gameShortName: game.shortName,
         playlistLabel: label,
-        mix,
+        subtitle,
         date,
         modeNames:
           game.modes.length > 1 ? modeIds.map((id) => game.modes.find((mode) => mode.id === id)?.name ?? id) : [],
