@@ -84,7 +84,7 @@
   display: none;
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
   .bank {
     --bank-pad: 20px;
     --bank-gap: 16px;

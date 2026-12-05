@@ -13,14 +13,32 @@ export const metadata: Metadata = {
 };
 
 /**
- * Rendered into the static HTML and replaced once the search script runs. The form only
- * appears after hydration; without JavaScript readers are pointed to the game pages.
+ * Rendered into the static HTML and replaced once the search script runs.
+ *
+ * An invisible, inert copy of the form built from the same classes reserves the form's real size
+ * at every width, and the results area keeps its minimum height, so nothing below moves when the
+ * live form replaces it. Without JavaScript the copy stays hidden and a message covers its space,
+ * pointing readers to the game list instead of a form that cannot search.
  */
 function SearchFallback() {
   return (
     <div className="search search--fallback">
+      <div className="search-form search-form--placeholder js-reserve" aria-hidden="true" inert>
+        <div className="field field--query">
+          <span className="field__label">Track or artist</span>
+          <span className="input" />
+        </div>
+        <div className="field">
+          <span className="field__label">Game</span>
+          <span className="select" />
+        </div>
+        <div className="field field--submit">
+          <span className="button">Search</span>
+        </div>
+      </div>
+      <div className="search-results js-reserve" />
       <noscript>
-        <div className="empty-note">
+        <div className="search__nojs">
           <p className="empty-note__text">
             Track search needs JavaScript. Use <a href="#browse-heading">Browse by game</a> to find a station instead.
           </p>
@@ -43,7 +61,7 @@ export default function SearchPage() {
   return (
     <>
       <ArchiveHeader onSearchPage />
-      <main id="main" tabIndex={-1} className="shell page">
+      <main id="main" tabIndex={-1} className="shell page page--search">
         <div className="page-intro">
           <h1 className="page-title">Find a track</h1>
         </div>

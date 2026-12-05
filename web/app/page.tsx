@@ -18,7 +18,13 @@ export default function HomePage() {
             editions that added or cut each song.
           </p>
         </div>
-        <form className="quick-search" role="search" action={searchHref()} method="get">
+        <noscript>
+          <p className="quick-search quick-search__nojs">
+            Track search needs JavaScript. Pick a game from the <a href="#preset-heading">presets below</a> to browse
+            its stations.
+          </p>
+        </noscript>
+        <form className="quick-search js-only" role="search" action={searchHref()} method="get">
           <label htmlFor="home-search" className="quick-search__label">
             Find a track
           </label>

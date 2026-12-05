@@ -34,6 +34,18 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   const { games } = getArchive();
   return (
     <html lang="en" className={`${display.variable} ${text.variable}`}>
+      <head>
+        {/*
+          Without JavaScript, controls that only work with it (track search) are hidden, and
+          space reserved for them before hydration is released.
+        */}
+        <noscript>
+          <style>
+            {".js-only, .js-reserve { display: none !important; } .page--search { min-height: 0 !important; }" +
+              " .search__nojs { position: static !important; }"}
+          </style>
+        </noscript>
+      </head>
       <body>
         <a className="skip-link" href="#main">
           Skip to content

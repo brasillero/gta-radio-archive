@@ -472,7 +472,7 @@ main:focus {
   padding-bottom: 72px;
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
   .home-top {
     grid-template-columns: minmax(0, 1fr) minmax(380px, 560px);
     align-items: end;
@@ -1089,6 +1089,11 @@ main:focus {
   line-height: 20px;
 }
 
+.quick-search__nojs {
+  max-width: 48ch;
+  align-self: end;
+}
+
 .playlist__meta div {
   display: flex;
   gap: 8px;
@@ -1228,6 +1233,25 @@ main:focus {
   margin-top: 12px;
 }
 
+@media (max-width: 1199px) {
+  /* Standalone links in metadata and source lists get touch-sized hit areas. */
+  .playlist__meta a,
+  .sources a,
+  .facts a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .playlist__meta {
+    row-gap: 0;
+  }
+
+  .playlist__meta div {
+    align-items: baseline;
+  }
+}
+
 /* Search */
 
 .search-form {
@@ -1269,15 +1293,58 @@ main:focus {
 }
 
 .search--fallback {
-  min-height: 96px;
+  position: relative;
+}
+
+.search-form--placeholder {
+  visibility: hidden;
+}
+
+.search-form--placeholder .field__label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.search-form--placeholder .input,
+.search-form--placeholder .select {
+  display: block;
+}
+
+/* Without JavaScript the message takes the reserved form space. */
+.search__nojs {
+  position: absolute;
+  inset: 0 0 auto;
+  max-width: 65ch;
+}
+
+/*
+ * Before the search script runs, the page is already as tall as the viewport and the results
+ * area reserves room, so the browse list (narrow screens) and footer (wide screens) start below
+ * the first screen and arriving results never move anything the reader can see.
+ */
+.page--search {
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+@media (max-width: 1199px) {
+  .search-results {
+    min-height: max(330px, calc(100vh - 380px));
+    min-height: max(330px, calc(100svh - 380px));
+  }
 }
 
 #browse-heading {
   scroll-margin-top: 24px;
 }
 
+.search-results {
+  padding-top: 32px;
+}
+
 .search-heading {
-  margin: 32px 0 12px;
+  margin: 0 0 12px;
   font-size: 18px;
   font-weight: 600;
   line-height: 28px;
@@ -1289,7 +1356,6 @@ main:focus {
 
 .search-hint {
   max-width: 60ch;
-  margin-top: 32px;
   color: var(--slate);
 }
 
@@ -1512,11 +1578,15 @@ main:focus {
     border: 1px solid ButtonText;
   }
 
+  /* Current state: border and underline only, so the outline stays free for focus. */
   .preset-strip__key[aria-current] {
-    border-color: Highlight;
-    outline: 2px solid Highlight;
-    outline-offset: 1px;
+    border: 2px solid Highlight;
     text-decoration: underline;
+  }
+
+  .preset-strip__key:focus-visible {
+    outline: 2px solid CanvasText;
+    outline-offset: 2px;
   }
 
   .track:target,
