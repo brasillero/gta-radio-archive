@@ -43,7 +43,7 @@ const TYPES = {
 const COMPRESSIBLE = new Set([".html", ".js", ".mjs", ".css", ".json", ".txt", ".svg", ".ico", ".map"]);
 const MIN_COMPRESS_BYTES = 512;
 
-/** Compressed bodies keyed by path, version and encoding. */
+/** Compressed bodies keyed by path and encoding, each tagged with the file version it came from. */
 const compressedCache = new Map();
 
 /** Picks br, then gzip, honouring q=0 exclusions; returns null for identity. */
@@ -127,13 +127,15 @@ async function send(req, res, filePath, info, status, pathname) {
     headers.Vary = "Accept-Encoding";
     const encoding = body.length >= MIN_COMPRESS_BYTES ? negotiateEncoding(req.headers["accept-encoding"]) : null;
     if (encoding) {
-      const key = `${filePath}\n${info.mtimeMs}\n${info.size}\n${encoding}`;
-      let compressed = compressedCache.get(key);
-      if (!compressed) {
-        compressed = compress(body, encoding);
-        compressedCache.set(key, compressed);
+      // One entry per file and encoding, replaced when the file changes, so rebuilds don't grow memory.
+      const key = `${filePath}\n${encoding}`;
+      const version = `${info.mtimeMs}\n${info.size}`;
+      let cached = compressedCache.get(key);
+      if (cached?.version !== version) {
+        cached = { version, body: compress(body, encoding) };
+        compressedCache.set(key, cached);
       }
-      body = compressed;
+      body = cached.body;
       headers["Content-Encoding"] = encoding;
     }
   }
