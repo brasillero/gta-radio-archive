@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { GameView, PlaylistView } from "@/lib/catalog.server";
 import { formatDate, UNDATED_LABEL } from "@/lib/format";
 import { SourceList } from "./source-list";
@@ -32,7 +31,8 @@ export function ReleaseHistory({ game }: { game: GameView }) {
                 {stations.map((playlist, index) => (
                   <span key={playlist.playlist.id}>
                     {index > 0 ? ", " : null}
-                    <Link href={playlist.href}>{playlist.station.station.name}</Link>
+                    {/* Plain link so the station page loads with the playlist marked as :target. */}
+                    <a href={playlist.href}>{playlist.station.station.name}</a>
                   </span>
                 ))}
               </p>

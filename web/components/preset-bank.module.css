@@ -1,7 +1,7 @@
 .bank {
-  --bank-pad: 16px;
-  --bank-gap: 12px;
-  --lip: 6px;
+  --bank-pad: 14px;
+  --bank-gap: 8px;
+  --lip: 5px;
 }
 
 .housing {
@@ -25,8 +25,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  min-height: 76px;
-  padding: 12px 18px;
+  min-height: 62px;
+  padding: 8px 16px;
   color: var(--ink);
   text-decoration: none;
   background: var(--gold);
@@ -61,17 +61,16 @@
 }
 
 .series {
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
-  line-height: 20px;
+  line-height: 18px;
 }
 
 .distinct {
   font-family: var(--font-display), "Arial Narrow", sans-serif;
-  font-size: 34px;
+  font-size: 30px;
   font-weight: 700;
-  line-height: 36px;
-  overflow-wrap: anywhere;
+  line-height: 32px;
 }
 
 .year {
@@ -89,6 +88,7 @@
   .bank {
     --bank-pad: 20px;
     --bank-gap: 16px;
+    --lip: 6px;
   }
 
   .housing {
@@ -110,7 +110,8 @@
   }
 
   .distinct {
-    font-size: clamp(40px, 3.1vw, 60px);
+    /* Sized so "San Andreas" stays on one line from 1280px up. */
+    font-size: clamp(32px, 2.85vw, 60px);
     line-height: 1;
   }
 
@@ -139,6 +140,7 @@
 
   .station {
     display: flex;
+    font-variant-numeric: tabular-nums;
     align-items: center;
     min-height: 44px;
     padding-block: 10px;

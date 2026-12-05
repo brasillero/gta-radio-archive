@@ -67,6 +67,11 @@ export interface PlaylistView {
   navName: string;
   /** Secondary line under the label, or null when it would repeat the label. */
   mixCredit: string | null;
+  /**
+   * Line under the label that tells this playlist apart from others on the station:
+   * the mix credit, or the release name when the station repeats the label without a mix.
+   */
+  subtitle: string | null;
   modeNames: string[];
   tracks: TrackView[];
   sourceUrls: string[];
@@ -103,7 +108,6 @@ export interface GameView {
 export interface Archive {
   games: GameView[];
   catalogs: Map<string, Catalog>;
-  recordingCount: number;
   appearanceCount: number;
 }
 
@@ -201,6 +205,9 @@ function buildGame(catalog: Catalog, file: string): GameView {
       requireValue(releaseById.get(playlist.releaseId), `${file}: unknown release ${playlist.releaseId}`).release.date,
     );
 
+    const labelCounts = new Map<string, number>();
+    for (const playlist of playlists) labelCounts.set(playlist.label, (labelCounts.get(playlist.label) ?? 0) + 1);
+
     const playlistSlugs = new Set<string>();
     for (const playlist of ordered) {
       const playlistSlug = playlistSlugFromId(playlist.id, station.id);
@@ -217,6 +224,8 @@ function buildGame(catalog: Catalog, file: string): GameView {
         }));
       const anchor = playlistAnchor(playlistSlug);
       const mixCredit = playlist.mix && playlist.mix !== playlist.label ? playlist.mix : null;
+      const repeatedLabel = (labelCounts.get(playlist.label) ?? 0) > 1;
+      const subtitle = mixCredit ?? (repeatedLabel ? release.release.name : null);
 
       const playlistView: PlaylistView = {
         playlist,
@@ -227,6 +236,7 @@ function buildGame(catalog: Catalog, file: string): GameView {
         release,
         navName: playlist.mix ?? playlist.label,
         mixCredit,
+        subtitle,
         modeNames: namesFor(playlist.modeIds),
         tracks,
         sourceUrls: [...new Set(tracks.map((track) => track.appearance.sourceUrl))],
@@ -249,7 +259,6 @@ export function getArchive(): Archive {
 
   const catalogs = new Map<string, Catalog>();
   const games: GameView[] = [];
-  const recordingIds = new Set<string>();
   let appearanceCount = 0;
 
   for (const { file, data } of SOURCES) {
@@ -258,12 +267,11 @@ export function getArchive(): Archive {
     if (catalogs.has(view.game.id)) throw new Error(`${file}: duplicate game ${view.game.id}`);
     catalogs.set(view.game.id, catalog);
     games.push(view);
-    for (const recording of catalog.recordings) recordingIds.add(recording.id);
     appearanceCount += catalog.appearances.length;
   }
 
   games.sort((a, b) => (a.launchDate < b.launchDate ? -1 : a.launchDate > b.launchDate ? 1 : 0));
-  cached = { games, catalogs, recordingCount: recordingIds.size, appearanceCount };
+  cached = { games, catalogs, appearanceCount };
   return cached;
 }
 

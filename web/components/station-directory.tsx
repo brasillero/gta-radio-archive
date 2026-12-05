@@ -16,7 +16,7 @@ export function StationDirectory({ game }: { game: GameView }) {
     <ul className={showModes ? "directory directory--modes" : "directory"}>
       {game.stations.map((station) => (
         <li key={station.slug} className="directory__item">
-          <Link href={station.href} className="directory__name">
+          <Link href={station.href} className="directory__name" prefetch={false}>
             {station.station.name}
           </Link>
           <p className="directory__style">{station.station.musicStyle}</p>

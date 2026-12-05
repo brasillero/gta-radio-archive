@@ -22,35 +22,64 @@ type IndexState = { status: "loading" } | { status: "error" } | { status: "ready
 
 const PAGE_SIZE = 25;
 
-function filtersFrom(params: URLSearchParams, games: SearchGameOption[]): SearchFilters {
+function filtersFrom(paramString: string, games: SearchGameOption[]): SearchFilters {
+  const params = new URLSearchParams(paramString);
   const q = params.get("q") ?? "";
   const game = games.find((option) => option.id === params.get("game"));
   const mode = game?.modes.find((option) => option.id === params.get("mode"));
   return { q, game: game?.id ?? "", mode: game && game.modes.length > 1 && mode ? mode.id : "" };
 }
 
+function hrefFor(filters: SearchFilters): string {
+  return searchHref({ q: filters.q || undefined, game: filters.game, mode: filters.mode });
+}
+
+function paramsOf(href: string): string {
+  const at = href.indexOf("?");
+  return at < 0 ? "" : href.slice(at + 1);
+}
+
 export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
-  const params = useSearchParams();
-  const paramString = params.toString();
-
-  const [filters, setFilters] = useState<SearchFilters>(() => filtersFrom(new URLSearchParams(paramString), games));
-  // The params last seen from the router, and the params this component last wrote itself.
+  // The URL is the source of truth for the query and filters. Only the text being typed is
+  // held locally, and it is replaced whenever the URL changes from outside the input
+  // (Back, Forward, or a link to another query).
+  const paramString = useSearchParams().toString();
+  const filters = useMemo(() => filtersFrom(paramString, games), [paramString, games]);
+  const [draft, setDraft] = useState(filters.q);
+  // URLs this component wrote that useSearchParams has not reported yet, oldest first.
+  const [pending, setPending] = useState<string[]>([]);
   const [observedParams, setObservedParams] = useState(paramString);
-  const [writtenParams, setWrittenParams] = useState<string | null>(null);
-  const [limit, setLimit] = useState(PAGE_SIZE);
-  const [indexState, setIndexState] = useState<IndexState>({ status: "loading" });
-  const [attempt, setAttempt] = useState(0);
-  const statusRef = useRef<HTMLParagraphElement>(null);
-
-  // Links such as "Find a track" or the example queries change the URL from outside the form;
-  // changes this component wrote with replaceState arrive here too and must not reset the inputs.
   if (paramString !== observedParams) {
     setObservedParams(paramString);
-    if (paramString !== writtenParams) {
-      setFilters(filtersFrom(new URLSearchParams(paramString), games));
-      setLimit(PAGE_SIZE);
+    const at = pending.indexOf(paramString);
+    if (paramString === pending.at(-1)) {
+      // The router caught up with our latest write.
+      setPending([]);
+    } else if (at >= 0) {
+      // An older write of ours arriving after newer keystrokes; the input already holds newer text.
+      setPending(pending.slice(at + 1));
+    } else {
+      // Back, Forward or a link changed the URL: the URL wins.
+      setPending([]);
+      if (filters.q !== draft) setDraft(filters.q);
     }
   }
+  // Filters as last written to the address bar, which may be ahead of useSearchParams for a moment.
+  const latest = useMemo(() => {
+    const last = pending.at(-1);
+    return last === undefined ? filters : filtersFrom(last, games);
+  }, [pending, filters, games]);
+
+  const [more, setMore] = useState({ params: paramString, limit: PAGE_SIZE });
+  const limit = more.params === paramString ? more.limit : PAGE_SIZE;
+
+  const [indexState, setIndexState] = useState<IndexState>({ status: "loading" });
+  const [attempt, setAttempt] = useState(0);
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  const queryRef = useRef<HTMLInputElement>(null);
+  const gameRef = useRef<HTMLSelectElement>(null);
+  const pendingFocus = useRef<"results" | "game" | null>(null);
+  const [focusRequest, setFocusRequest] = useState(0);
 
   useEffect(() => {
     let cancelled = false;
@@ -71,29 +100,59 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
     };
   }, [attempt]);
 
+  // Focus requests wait for the render that shows their target.
+  useEffect(() => {
+    if (focusRequest === 0) return;
+    if (pendingFocus.current === "results" && headingRef.current) {
+      headingRef.current.focus();
+      pendingFocus.current = null;
+    } else if (pendingFocus.current === "game" && gameRef.current) {
+      gameRef.current.focus();
+      pendingFocus.current = null;
+    }
+  });
+
+  /**
+   * Writes filters to the address bar. Next.js integrates replaceState into its router when the
+   * state argument is null, and useSearchParams follows in a transition.
+   */
+  function writeUrl(next: SearchFilters) {
+    const href = hrefFor(next);
+    setPending((list) => [...list, paramsOf(href)]);
+    window.history.replaceState(null, "", href);
+  }
+
+  function requestFocus(target: "results" | "game") {
+    pendingFocus.current = target;
+    setFocusRequest((count) => count + 1);
+  }
+
   const results = useMemo(
     () => (indexState.status === "ready" ? search(indexState.prepared, filters) : []),
     [indexState, filters],
   );
 
-  const selectedGame = games.find((game) => game.id === filters.game);
+  const selectedGame = games.find((game) => game.id === latest.game);
   const showModes = (selectedGame?.modes.length ?? 0) > 1;
   const hasQuery = filters.q.trim().length > 0;
   const hasFilters = filters.game !== "";
+  const ready = indexState.status === "ready";
 
-  function update(next: SearchFilters) {
-    setFilters(next);
-    setLimit(PAGE_SIZE);
-    const href = searchHref({ q: next.q.trim() ? next.q : undefined, game: next.game, mode: next.mode });
-    const nextParams = href.includes("?") ? href.slice(href.indexOf("?") + 1) : "";
-    setWrittenParams(nextParams);
-    window.history.replaceState(window.history.state, "", href);
+  function onQueryChange(value: string) {
+    setDraft(value);
+    writeUrl({ ...latest, q: value });
   }
 
   function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    update(filters);
-    statusRef.current?.focus();
+    if (hrefFor({ ...latest, q: draft }) !== hrefFor(latest)) writeUrl({ ...latest, q: draft });
+    if (draft.trim()) requestFocus("results");
+    else queryRef.current?.focus();
+  }
+
+  function clearFilters() {
+    writeUrl({ q: draft, game: "", mode: "" });
+    requestFocus("game");
   }
 
   function retry() {
@@ -101,15 +160,11 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
     setAttempt((count) => count + 1);
   }
 
-  let status = "";
-  if (hasQuery && indexState.status === "loading") status = "Loading the track index.";
-  else if (hasQuery && indexState.status === "ready") {
-    status = results.length > 0 ? `${plural(results.length, "track")} found` : "No tracks found.";
-  }
+  let summary = "";
+  if (hasQuery && indexState.status === "loading") summary = "Loading the track index";
+  else if (hasQuery && ready) summary = results.length > 0 ? `${plural(results.length, "track")} found` : "No tracks found";
 
   const visible = results.slice(0, limit);
-  // The empty-state message below says the same thing visibly, so the status line is only announced.
-  const noResults = hasQuery && indexState.status === "ready" && results.length === 0;
 
   return (
     <div className="search">
@@ -117,24 +172,26 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
         <div className="field field--query">
           <label htmlFor="search-q">Track or artist</label>
           <input
+            ref={queryRef}
             id="search-q"
             name="q"
             type="search"
             className="input"
             autoComplete="off"
             spellCheck={false}
-            value={filters.q}
-            onChange={(event) => update({ ...filters, q: event.target.value })}
+            value={draft}
+            onChange={(event) => onQueryChange(event.target.value)}
           />
         </div>
         <div className="field">
           <label htmlFor="search-game">Game</label>
           <select
+            ref={gameRef}
             id="search-game"
             name="game"
             className="select"
-            value={filters.game}
-            onChange={(event) => update({ ...filters, game: event.target.value, mode: "" })}
+            value={latest.game}
+            onChange={(event) => writeUrl({ q: draft, game: event.target.value, mode: "" })}
           >
             <option value="">All games</option>
             {games.map((game) => (
@@ -151,8 +208,8 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
               id="search-mode"
               name="mode"
               className="select"
-              value={filters.mode}
-              onChange={(event) => update({ ...filters, mode: event.target.value })}
+              value={latest.mode}
+              onChange={(event) => writeUrl({ ...latest, q: draft, mode: event.target.value })}
             >
               <option value="">All modes</option>
               {selectedGame.modes.map((mode) => (
@@ -171,15 +228,16 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
       </form>
 
       <div className="search-results">
-        <p
-          ref={statusRef}
-          tabIndex={-1}
-          className={noResults ? "search-status visually-hidden" : "search-status"}
-          role="status"
-          aria-live="polite"
-        >
-          {status}
+        {/* Announcements only; the visible heading below carries the same words. */}
+        <p className="visually-hidden" role="status" aria-live="polite">
+          {summary ? `${summary}.` : ""}
         </p>
+
+        {summary ? (
+          <h2 ref={headingRef} tabIndex={-1} className="search-heading">
+            {summary}
+          </h2>
+        ) : null}
 
         {indexState.status === "error" ? (
           <div className="empty-note" role="alert">
@@ -192,7 +250,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
 
         {!hasQuery && indexState.status !== "error" ? (
           <div className="search-hint">
-            <p>Search {plural(recordingCount, "recording")} by song title or artist.</p>
+            <p>Search {plural(recordingCount, "song")} by title or artist.</p>
             <p>
               Try <Link href={searchHref({ q: "Tainted Love" })}>Tainted Love</Link> or{" "}
               <Link href={searchHref({ q: "Bob Marley" })}>Bob Marley</Link>.
@@ -200,13 +258,13 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
           </div>
         ) : null}
 
-        {noResults ? (
-          <div className="empty-note">
+        {hasQuery && ready && results.length === 0 ? (
+          <div className="empty-note empty-note--search">
             <p className="empty-note__text">
-              No tracks found. Try a different title or artist{hasFilters ? ", or clear the filters" : ""}.
+              Try a different title or artist{hasFilters ? ", or clear the filters" : ""}.
             </p>
             {hasFilters ? (
-              <button type="button" className="button button--quiet" onClick={() => update({ ...filters, game: "", mode: "" })}>
+              <button type="button" className="button button--quiet" onClick={clearFilters}>
                 Clear filters
               </button>
             ) : null}
@@ -218,28 +276,43 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
             {visible.map((result) => (
               <li key={result.key} className="result">
                 <div className="result__track">
-                  <h2 className="result__title">{result.title}</h2>
+                  <h3 className="result__title">{result.title}</h3>
                   <p className="result__artist">{result.artist}</p>
                 </div>
                 <ul className="result__appearances">
                   {result.appearances.map((hit) => (
                     <li key={hit.key}>
-                      <Link href={hit.href} className="hit">
+                      {/* A plain link so the station page loads with the track row marked as :target. */}
+                      <a href={hit.href} className="hit">
                         <span className="hit__station">{hit.stationName}</span>
+                        <span className="visually-hidden">, </span>
                         <span className="hit__game">
                           <span className="visually-hidden">{hit.gameName}</span>
                           <span aria-hidden="true">{hit.gameShortName}</span>
-                          {hit.modeNames.length > 0 ? <span className="hit__sub">{formatList(hit.modeNames)}</span> : null}
+                          {hit.modeNames.length > 0 ? (
+                            <>
+                              <span className="visually-hidden">, </span>
+                              <span className="hit__sub">{formatList(hit.modeNames)}</span>
+                            </>
+                          ) : null}
                         </span>
+                        <span className="visually-hidden">, </span>
                         <span className="hit__playlist">
                           {hit.playlistLabel}
-                          {hit.mix ? <span className="hit__sub">{hit.mix}</span> : null}
+                          {hit.mix ? (
+                            <>
+                              <span className="visually-hidden">, </span>
+                              <span className="hit__sub">{hit.mix}</span>
+                            </>
+                          ) : null}
                         </span>
+                        <span className="visually-hidden">, </span>
                         <span className="hit__when">
                           <span className="hit__position">Track {hit.position}</span>
+                          <span className="visually-hidden">, </span>
                           <span className="hit__sub">{formatDate(hit.date)}</span>
                         </span>
-                      </Link>
+                      </a>
                     </li>
                   ))}
                 </ul>
@@ -250,7 +323,11 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
 
         {results.length > visible.length ? (
           <p className="show-more">
-            <button type="button" className="button button--quiet" onClick={() => setLimit((count) => count + PAGE_SIZE)}>
+            <button
+              type="button"
+              className="button button--quiet"
+              onClick={() => setMore({ params: paramString, limit: limit + PAGE_SIZE })}
+            >
               Show more
             </button>
             <span className="show-more__count">

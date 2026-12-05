@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { ArchiveHeader } from "@/components/archive-header";
 import { TrackSearch, type SearchGameOption } from "@/components/track-search";
+import { searchableSongCount } from "@/lib/search-index.server";
 import { getArchive, type GameView } from "@/lib/catalog.server";
 import { plural } from "@/lib/format";
 import { searchHref } from "@/lib/routes";
@@ -48,7 +49,8 @@ function SearchFallback({ games }: { games: GameView[] }) {
 }
 
 export default function SearchPage() {
-  const { games, recordingCount } = getArchive();
+  const { games } = getArchive();
+  const recordingCount = searchableSongCount();
   const options: SearchGameOption[] = games.map((game) => ({
     id: game.game.id,
     name: game.game.name,

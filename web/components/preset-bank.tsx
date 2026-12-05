@@ -42,7 +42,7 @@ export function PresetBank({ games }: { games: GameView[] }) {
             <ul className={styles.stations}>
               {game.stations.map((station) => (
                 <li key={station.slug}>
-                  <Link href={station.href} className={styles.station}>
+                  <Link href={station.href} className={styles.station} prefetch={false}>
                     {station.station.name}
                   </Link>
                 </li>

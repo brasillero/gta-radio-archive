@@ -36,6 +36,24 @@ function navWhen(playlist: PlaylistView, multiMode: boolean): string {
   return playlist.release.release.date ? `${date} in ${modes}` : `${date}, ${modes}`;
 }
 
+interface NavGroup {
+  key: string;
+  first: PlaylistView;
+  playlists: PlaylistView[];
+}
+
+/** Groups adjacent playlists that share a release and modes, so the jump list shows that line once. */
+function navGroups(playlists: PlaylistView[]): NavGroup[] {
+  const groups: NavGroup[] = [];
+  for (const playlist of playlists) {
+    const key = `${playlist.release.release.id}|${playlist.playlist.modeIds.join(",")}`;
+    const last = groups.at(-1);
+    if (last && last.key === key) last.playlists.push(playlist);
+    else groups.push({ key, first: playlist, playlists: [playlist] });
+  }
+  return groups;
+}
+
 export default async function StationPage({ params }: StationPageProps) {
   const { game: gameSlug, station: stationSlug } = await params;
   const view = getStation(gameSlug, stationSlug);
@@ -59,7 +77,7 @@ export default async function StationPage({ params }: StationPageProps) {
           <dl className="facts">
             {station.hostOrDj ? (
               <div>
-                <dt>Hosts and DJs</dt>
+                <dt>Hosted by</dt>
                 <dd className="facts__multiline">{station.hostOrDj}</dd>
               </div>
             ) : null}
@@ -99,14 +117,20 @@ export default async function StationPage({ params }: StationPageProps) {
                 Playlists
               </h2>
               {caveat ? <p className="caveat">{caveat}</p> : null}
-              <ol>
-                {playlists.map((playlist) => (
-                  <li key={playlist.playlist.id}>
-                    <a href={`#${playlist.anchor}`}>
-                      <span className="playlist-nav__name">{playlist.navName}</span>
-                      {playlist.mixCredit ? <span className="playlist-nav__meta">{playlist.playlist.label}</span> : null}
-                      <span className="playlist-nav__meta">{navWhen(playlist, multiMode)}</span>
-                    </a>
+              <ol className="playlist-nav__groups">
+                {navGroups(playlists).map((group) => (
+                  <li key={group.key}>
+                    <p className="playlist-nav__group">
+                      <span className="playlist-nav__release">{group.first.release.release.name}</span>
+                      <span className="playlist-nav__when">{navWhen(group.first, multiMode)}</span>
+                    </p>
+                    <ul>
+                      {group.playlists.map((playlist) => (
+                        <li key={playlist.playlist.id}>
+                          <a href={`#${playlist.anchor}`}>{playlist.navName}</a>
+                        </li>
+                      ))}
+                    </ul>
                   </li>
                 ))}
               </ol>
@@ -139,7 +163,7 @@ export default async function StationPage({ params }: StationPageProps) {
             <ul>
               {game.stations.map((other) => (
                 <li key={other.slug}>
-                  <Link href={other.href} aria-current={other.slug === view.slug ? "page" : undefined}>
+                  <Link href={other.href} prefetch={false} aria-current={other.slug === view.slug ? "page" : undefined}>
                     {other.station.name}
                   </Link>
                 </li>

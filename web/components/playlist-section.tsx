@@ -1,26 +1,30 @@
-import Link from "next/link";
 import type { PlaylistView } from "@/lib/catalog.server";
 import { formatDate, formatList, UNDATED_LABEL } from "@/lib/format";
 import { SourceList } from "./source-list";
 
-export function PlaylistSection({ view, headingLevel = 2 }: { view: PlaylistView; headingLevel?: 2 | 3 }) {
+export function PlaylistSection({ view }: { view: PlaylistView }) {
   const { playlist, release, tracks } = view;
-  const Heading = headingLevel === 2 ? "h2" : "h3";
   const date = release.release.date;
+  const hasNotes = tracks.some((track) => track.appearance.notes);
   return (
     <section id={view.anchor} className="playlist" aria-labelledby={`${view.anchor}-heading`}>
       <header className="playlist__header">
-        <Heading id={`${view.anchor}-heading`} className="playlist__title">
+        <h2 id={`${view.anchor}-heading`} className="playlist__title">
           <span className="playlist__label">{playlist.label}</span>
-          {view.mixCredit ? <span className="playlist__mix">{view.mixCredit}</span> : null}
-        </Heading>
+          {view.subtitle ? <span className="playlist__mix">{view.subtitle}</span> : null}
+        </h2>
         <dl className="playlist__meta">
           <div>
             <dt>Release</dt>
             <dd>
               {date ? <time dateTime={date}>{formatDate(date)}</time> : UNDATED_LABEL},{" "}
-              <Link href={release.href}>{release.release.name}</Link>
+              {/* A plain link: the game page loads with the release marked as :target. */}
+              <a href={release.href}>{release.release.name}</a>
             </dd>
+          </div>
+          <div>
+            <dt>Scope</dt>
+            <dd>{release.release.scope}</dd>
           </div>
           <div>
             <dt>{view.modeNames.length === 1 ? "Mode" : "Modes"}</dt>
@@ -29,7 +33,7 @@ export function PlaylistSection({ view, headingLevel = 2 }: { view: PlaylistView
         </dl>
       </header>
 
-      <ol className="tracklist">
+      <ol className={hasNotes ? "tracklist" : "tracklist tracklist--no-notes"}>
         {tracks.map(({ appearance, recording, anchor }) => (
           <li key={anchor} id={anchor} className="track">
             <span className="track__position" aria-hidden="true">
@@ -48,7 +52,7 @@ export function PlaylistSection({ view, headingLevel = 2 }: { view: PlaylistView
                 <a
                   href={appearance.spotifyUrl}
                   rel="external noreferrer"
-                  aria-label={`Open “${recording.title}” by ${recording.artistCredit} on Spotify`}
+                  aria-label={`Open on Spotify: ${recording.title} by ${recording.artistCredit}`}
                 >
                   Open on Spotify
                 </a>

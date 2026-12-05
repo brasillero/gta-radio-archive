@@ -1,10 +1,12 @@
 import { PresetBank } from "@/components/preset-bank";
+import { searchableSongCount } from "@/lib/search-index.server";
 import { getArchive } from "@/lib/catalog.server";
 import { plural } from "@/lib/format";
 import { searchHref } from "@/lib/routes";
 
 export default function HomePage() {
-  const { games, recordingCount } = getArchive();
+  const { games } = getArchive();
+  const recordingCount = searchableSongCount();
   const stationCount = games.reduce((total, game) => total + game.stations.length, 0);
   return (
     <>
@@ -35,7 +37,7 @@ export default function HomePage() {
             </button>
           </div>
           <p id="home-search-hint" className="quick-search__hint">
-            Song title or artist, across {plural(recordingCount, "recording")} on {plural(stationCount, "station")}.
+            Song title or artist, across {plural(recordingCount, "song")} on {plural(stationCount, "station")}.
           </p>
         </form>
       </header>

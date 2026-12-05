@@ -39,13 +39,17 @@ export interface SearchResult {
   appearances: AppearanceHit[];
 }
 
-/** Lowercases, strips accents and folds punctuation so "Beyoncé" matches "beyonce". */
+/**
+ * Lowercases, strips accents and folds punctuation so "Beyoncé" matches "beyonce"
+ * and the initialisms "N.W.A." and "R.E.M." match "nwa" and "rem".
+ */
 export function normalize(text: string): string {
   return text
     .normalize("NFKD")
     .replace(/[̀-ͯ]/g, "")
     .toLowerCase()
     .replace(/['‘’`]/g, "")
+    .replace(/(?<![\p{L}\p{N}])(?:\p{L}\.){2,}\p{L}?(?![\p{L}\p{N}])/gu, (initialism) => initialism.replace(/\./g, ""))
     .replace(/&/g, " and ")
     .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim();
