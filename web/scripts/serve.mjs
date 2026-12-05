@@ -115,6 +115,8 @@ async function send(req, res, filePath, info, status, pathname) {
   };
   const etag = `W/"${info.size.toString(16)}-${Math.floor(info.mtimeMs).toString(16)}"`;
   if (status === 200) headers.ETag = etag;
+  // Set before the 304 branch so revalidation responses carry the same Vary as the 200.
+  if (COMPRESSIBLE.has(ext)) headers.Vary = "Accept-Encoding";
 
   if (status === 200 && req.headers["if-none-match"] === etag) {
     res.writeHead(304, headers);
@@ -124,7 +126,6 @@ async function send(req, res, filePath, info, status, pathname) {
 
   let body = await readFile(filePath);
   if (COMPRESSIBLE.has(ext)) {
-    headers.Vary = "Accept-Encoding";
     const encoding = body.length >= MIN_COMPRESS_BYTES ? negotiateEncoding(req.headers["accept-encoding"]) : null;
     if (encoding) {
       // One entry per file and encoding, replaced when the file changes, so rebuilds don't grow memory.

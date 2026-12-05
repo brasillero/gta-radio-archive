@@ -7,7 +7,6 @@ import { searchHref } from "@/lib/routes";
 export default function HomePage() {
   const { games } = getArchive();
   const recordingCount = searchableSongCount();
-  const stationCount = games.reduce((total, game) => total + game.stations.length, 0);
   return (
     <>
       <header className="shell home-top">
@@ -43,7 +42,7 @@ export default function HomePage() {
             </button>
           </div>
           <p id="home-search-hint" className="quick-search__hint">
-            Song title or artist, across {plural(recordingCount, "song")} on {plural(stationCount, "station")}.
+            Search {plural(recordingCount, "song")} by title or artist.
           </p>
         </form>
       </header>
