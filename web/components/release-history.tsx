@@ -26,16 +26,19 @@ export function ReleaseHistory({ game }: { game: GameView }) {
             <p className="timeline__scope">{release.scope}</p>
             <p className="timeline__notes">{release.notes}</p>
             {stations.length > 0 ? (
-              <p className="timeline__links">
-                <span className="timeline__label">Playlists added on </span>
-                {stations.map((playlist, index) => (
-                  <span key={playlist.playlist.id}>
-                    {index > 0 ? ", " : null}
-                    {/* Plain link so the station page loads with the playlist marked as :target. */}
-                    <a href={playlist.href}>{playlist.station.station.name}</a>
-                  </span>
-                ))}
-              </p>
+              <div className="timeline__links">
+                <p className="timeline__label" id={`${anchor}-added`}>
+                  Playlists added on
+                </p>
+                <ul className="timeline__stations" aria-labelledby={`${anchor}-added`}>
+                  {stations.map((playlist) => (
+                    <li key={playlist.playlist.id}>
+                      {/* Plain link so the station page loads with the playlist marked as :target. */}
+                      <a href={playlist.href}>{playlist.station.station.name}</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ) : null}
             <SourceList urls={release.sourceUrls} className="timeline__links" />
           </li>

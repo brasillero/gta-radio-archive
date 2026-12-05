@@ -4,46 +4,28 @@ import { Suspense } from "react";
 import { ArchiveHeader } from "@/components/archive-header";
 import { TrackSearch, type SearchGameOption } from "@/components/track-search";
 import { searchableSongCount, songCountForGame } from "@/lib/search-index.server";
-import { getArchive, type GameView } from "@/lib/catalog.server";
+import { getArchive } from "@/lib/catalog.server";
 import { plural } from "@/lib/format";
-import { searchHref } from "@/lib/routes";
 
 export const metadata: Metadata = {
   title: "Find a track",
   description: "Search GTA radio tracklists by song title or artist and jump to the station and playlist that play it.",
 };
 
-/** Rendered into the static HTML; replaced once the search script runs. */
-function SearchFallback({ games }: { games: GameView[] }) {
+/**
+ * Rendered into the static HTML and replaced once the search script runs. The form only
+ * appears after hydration; without JavaScript readers are pointed to the game pages.
+ */
+function SearchFallback() {
   return (
-    <div className="search">
-      <form className="search-form" role="search" action={searchHref()} method="get">
-        <div className="field field--query">
-          <label htmlFor="search-q-static">Track or artist</label>
-          <input id="search-q-static" name="q" type="search" className="input" autoComplete="off" />
+    <div className="search search--fallback">
+      <noscript>
+        <div className="empty-note">
+          <p className="empty-note__text">
+            Track search needs JavaScript. Use <a href="#browse-heading">Browse by game</a> to find a station instead.
+          </p>
         </div>
-        <div className="field">
-          <label htmlFor="search-game-static">Game</label>
-          <select id="search-game-static" name="game" className="select" defaultValue="">
-            <option value="">All games</option>
-            {games.map((game) => (
-              <option key={game.slug} value={game.game.id}>
-                {game.game.name}
-              </option>
-            ))}
-          </select>
-        </div>
-        <div className="field field--submit">
-          <button type="submit" className="button">
-            Search
-          </button>
-        </div>
-      </form>
-      <div className="search-results">
-        <noscript>
-          <p className="empty-note__text">Search needs JavaScript. Browse the stations by game instead.</p>
-        </noscript>
-      </div>
+      </noscript>
     </div>
   );
 }
@@ -67,7 +49,7 @@ export default function SearchPage() {
         </div>
         <div className="split split--search">
           <div className="split__main">
-            <Suspense fallback={<SearchFallback games={games} />}>
+            <Suspense fallback={<SearchFallback />}>
               <TrackSearch games={options} recordingCount={recordingCount} />
             </Suspense>
           </div>

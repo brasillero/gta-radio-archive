@@ -67,7 +67,7 @@ body {
 .directory__name,
 .directory__count,
 .station-nav a,
-.playlist-nav a,
+.playlist-nav__groups a,
 .timeline__links,
 .hit__station,
 .browse__meta,
@@ -548,10 +548,6 @@ main:focus {
     padding-top: 40px;
   }
 
-  .page-intro__jump a[href="#releases"] {
-    display: none;
-  }
-
   .split--game {
     grid-template-columns: minmax(0, 1fr) minmax(320px, 380px);
     column-gap: 64px;
@@ -606,6 +602,10 @@ main:focus {
     grid-template-columns: minmax(0, 1fr) minmax(380px, 460px);
     column-gap: 96px;
   }
+}
+
+.side-block {
+  scroll-margin-top: 24px;
 }
 
 .side-block + .side-block {
@@ -786,6 +786,28 @@ main:focus {
   line-height: 22px;
 }
 
+.timeline__stations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 1199px) {
+  /* Touch-sized targets where the history is read on narrow screens. */
+  .timeline__stations {
+    column-gap: 20px;
+  }
+
+  .timeline__stations a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
 .timeline__label,
 .sources__label {
   color: var(--slate);
@@ -919,14 +941,14 @@ main:focus {
   font-variant-numeric: tabular-nums;
 }
 
-.playlist-nav ul {
+.playlist-nav__groups ul {
   margin: 4px 0 0;
   padding: 0;
   list-style: none;
   border-left: 2px solid var(--rule);
 }
 
-.playlist-nav a {
+.playlist-nav__groups a {
   display: flex;
   align-items: center;
   min-height: 44px;
@@ -938,7 +960,7 @@ main:focus {
   border-left: 2px solid transparent;
 }
 
-.playlist-nav a:hover {
+.playlist-nav__groups a:hover {
   color: var(--blue);
   text-decoration-color: currentColor;
   border-left-color: var(--blue);
@@ -957,7 +979,7 @@ main:focus {
 
 @media (max-width: 1199px) {
   /* A group's entries share lines on narrow screens so the first tracklist starts sooner. */
-  .playlist-nav ul {
+  .playlist-nav__groups ul {
     display: flex;
     flex-wrap: wrap;
     column-gap: 24px;
@@ -965,7 +987,7 @@ main:focus {
     border-left: 0;
   }
 
-  .playlist-nav a {
+  .playlist-nav__groups a {
     margin-left: 0;
     padding: 0;
     border-left: 0;
@@ -973,12 +995,6 @@ main:focus {
 
   .playlist-nav__groups > li + li {
     margin-top: 8px;
-  }
-}
-
-@media (min-width: 1200px) {
-  .playlist-nav a {
-    padding-block: 10px;
   }
 }
 
@@ -1006,19 +1022,15 @@ main:focus {
 }
 
 .station-nav a[aria-current="page"] {
-  padding-left: 12px;
+  padding-left: 9px;
   font-weight: 600;
   text-decoration: none;
-  box-shadow: inset 3px 0 0 var(--gold-lip);
+  border-left: 3px solid var(--gold-lip);
 }
 
 @media (min-width: 1200px) {
   .station-nav ul {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .station-nav a {
-    padding-block: 10px;
   }
 }
 
@@ -1254,6 +1266,14 @@ main:focus {
   .field--submit .button {
     width: 100%;
   }
+}
+
+.search--fallback {
+  min-height: 96px;
+}
+
+#browse-heading {
+  scroll-margin-top: 24px;
 }
 
 .search-heading {

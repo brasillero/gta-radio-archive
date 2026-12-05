@@ -29,9 +29,9 @@ export function ArchiveHeader({ currentGame, onGamePage = false, onSearchPage = 
                     href={game.href}
                     className="preset-strip__key"
                     aria-current={current ? (onGamePage ? "page" : "true") : undefined}
+                    title={game.game.name}
                   >
-                    <span className="visually-hidden">{game.game.name}</span>
-                    <span aria-hidden="true">{game.shortName}</span>
+                    {game.shortName}
                   </Link>
                 </li>
               );
