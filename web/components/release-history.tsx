@@ -1,0 +1,46 @@
+import Link from "next/link";
+import type { GameView, PlaylistView } from "@/lib/catalog.server";
+import { formatDate, UNDATED_LABEL } from "@/lib/format";
+import { SourceList } from "./source-list";
+
+/** One link per station, pointing at the first playlist this release added there. */
+function introducedStations(playlists: PlaylistView[]): PlaylistView[] {
+  const seen = new Set<string>();
+  return playlists.filter((playlist) => {
+    if (seen.has(playlist.station.slug)) return false;
+    seen.add(playlist.station.slug);
+    return true;
+  });
+}
+
+export function ReleaseHistory({ game }: { game: GameView }) {
+  return (
+    <ol className="timeline">
+      {game.releases.map(({ release, anchor, playlists }) => {
+        const stations = introducedStations(playlists);
+        return (
+          <li key={release.id} id={anchor} className="timeline__item">
+            <p className="timeline__date">
+              {release.date ? <time dateTime={release.date}>{formatDate(release.date)}</time> : UNDATED_LABEL}
+            </p>
+            <h3 className="timeline__name">{release.name}</h3>
+            <p className="timeline__scope">{release.scope}</p>
+            <p className="timeline__notes">{release.notes}</p>
+            {stations.length > 0 ? (
+              <p className="timeline__links">
+                <span className="timeline__label">Playlists added on </span>
+                {stations.map((playlist, index) => (
+                  <span key={playlist.playlist.id}>
+                    {index > 0 ? ", " : null}
+                    <Link href={playlist.href}>{playlist.station.station.name}</Link>
+                  </span>
+                ))}
+              </p>
+            ) : null}
+            <SourceList urls={release.sourceUrls} className="timeline__links" />
+          </li>
+        );
+      })}
+    </ol>
+  );
+}

@@ -1,0 +1,65 @@
+import type { Metadata, Viewport } from "next";
+import { Barlow_Condensed, Instrument_Sans } from "next/font/google";
+import Link from "next/link";
+import type { ReactNode } from "react";
+import { getArchive } from "@/lib/catalog.server";
+import { searchHref } from "@/lib/routes";
+import "./globals.css";
+
+const display = Barlow_Condensed({
+  weight: "700",
+  subsets: ["latin", "latin-ext"],
+  display: "swap",
+  variable: "--font-display",
+});
+
+const text = Instrument_Sans({
+  subsets: ["latin", "latin-ext"],
+  display: "swap",
+  variable: "--font-text",
+});
+
+export const metadata: Metadata = {
+  title: { default: "GTA Radio Archive", template: "%s – GTA Radio Archive" },
+  description:
+    "Radio stations, playlists and tracklists from Grand Theft Auto III to Grand Theft Auto V, with the edition changes each source documents.",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#F4F8FB",
+  colorScheme: "light",
+};
+
+export default function RootLayout({ children }: { children: ReactNode }) {
+  const { games } = getArchive();
+  return (
+    <html lang="en" className={`${display.variable} ${text.variable}`}>
+      <body>
+        <a className="skip-link" href="#main">
+          Skip to content
+        </a>
+        {children}
+        <footer className="site-footer">
+          <div className="shell site-footer__inner">
+            <p className="site-footer__note">
+              Compiled from game manuals, Rockstar announcements and GTA Wiki. Every release and playlist links to its
+              sources. Not affiliated with Rockstar Games.
+            </p>
+            <nav aria-label="Footer" className="site-footer__nav">
+              <ul>
+                {games.map((game) => (
+                  <li key={game.slug}>
+                    <Link href={game.href}>{game.game.name}</Link>
+                  </li>
+                ))}
+                <li>
+                  <Link href={searchHref()}>Find a track</Link>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </footer>
+      </body>
+    </html>
+  );
+}

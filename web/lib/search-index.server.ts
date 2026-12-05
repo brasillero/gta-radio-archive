@@ -1,0 +1,53 @@
+import "server-only";
+
+import { getArchive } from "./catalog.server";
+import type { SearchIndex } from "./search";
+
+/** Builds the search index: each recording once, with references to every playlist row it appears in. */
+export function buildSearchIndex(): SearchIndex {
+  const archive = getArchive();
+  const index: SearchIndex = { version: 1, games: [], stations: [], playlists: [], recordings: [] };
+  const recordingIndex = new Map<string, number>();
+
+  archive.games.forEach((gameView, gamePosition) => {
+    index.games.push({
+      id: gameView.game.id,
+      name: gameView.game.name,
+      shortName: gameView.shortName,
+      href: gameView.href,
+      modes: gameView.game.modes.map(({ id, name }) => ({ id, name })),
+    });
+
+    for (const stationView of gameView.stations) {
+      const stationPosition = index.stations.push([stationView.station.name, gamePosition, stationView.href]) - 1;
+      for (const playlistView of stationView.playlists) {
+        const { playlist, release } = playlistView;
+        const playlistPosition =
+          index.playlists.push([
+            stationPosition,
+            playlist.label,
+            playlistView.mixCredit,
+            release.release.date,
+            [...playlist.modeIds],
+            playlistView.slug,
+          ]) - 1;
+
+        for (const track of playlistView.tracks) {
+          const ref: [number, number] = [playlistPosition, track.appearance.position];
+          const existing = recordingIndex.get(track.recording.id);
+          const entry = existing === undefined ? undefined : index.recordings[existing];
+          if (entry) {
+            entry[2].push(ref);
+          } else {
+            recordingIndex.set(
+              track.recording.id,
+              index.recordings.push([track.recording.title, track.recording.artistCredit, [ref]]) - 1,
+            );
+          }
+        }
+      }
+    }
+  });
+
+  return index;
+}
