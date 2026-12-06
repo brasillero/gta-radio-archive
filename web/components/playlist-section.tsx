@@ -1,5 +1,5 @@
 import type { PlaylistView } from "@/lib/catalog.server";
-import { formatDate, formatList, plural, UNDATED_LABEL } from "@/lib/format";
+import { formatDate, formatList, keepPlatformsTogether, plural, UNDATED_LABEL } from "@/lib/format";
 import { SourceList } from "./source-list";
 import { NoteText } from "./note-text";
 
@@ -8,7 +8,7 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
   const { playlist, release, tracks } = view;
   const date = release.release.date;
   const hasNotes = tracks.some((track) => track.appearance.notes);
-  const context = `On ${view.station.station.name}, ${playlist.label}${view.subtitle ? ` (${view.subtitle})` : ""}`;
+  const context = `On ${view.station.station.name}, ${playlist.label}${view.subtitle ? `, ${view.subtitle}` : ""}`;
   return (
     <section id={view.anchor} className="playlist" aria-labelledby={`${view.anchor}-heading`}>
       <header className="playlist__header">
@@ -28,7 +28,7 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
               {date ? <time dateTime={date}>{formatDate(date)}</time> : <span>{UNDATED_LABEL}</span>}
               <span className="playlist__release-sep">, </span>
               {/* A plain link: the game page loads with the release marked as :target. */}
-              <a href={release.href}>{release.release.name}</a>
+              <a href={release.href}>{keepPlatformsTogether(release.release.name)}</a>
             </dd>
           </div>
           <div>

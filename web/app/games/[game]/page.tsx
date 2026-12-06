@@ -6,7 +6,7 @@ import { Dial, yearLabels } from "@/components/broadcast-graphics";
 import { ReleaseHistory } from "@/components/release-history";
 import { defaultModes, modeAbbreviation, StationDirectory } from "@/components/station-directory";
 import { getArchive, getGame, type GameView } from "@/lib/catalog.server";
-import { formatDate, formatList, plural } from "@/lib/format";
+import { formatDate, formatList, keepPlatformsTogether, plural } from "@/lib/format";
 import { searchHref } from "@/lib/routes";
 
 export const dynamicParams = false;
@@ -70,7 +70,7 @@ function releasePlatform(name: string, scope: string): string | null {
     .map((part) => part.trim())
     .filter(Boolean)
     .map((part) => PLATFORM_NAMES[part] ?? part);
-  return formatList(platforms);
+  return keepPlatformsTogether(formatList(platforms));
 }
 
 const KINDS: { kind: GameView["stations"][number]["station"]["kind"]; label: string }[] = [

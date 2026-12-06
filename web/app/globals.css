@@ -1821,13 +1821,16 @@ main:focus {
 }
 
 @media (min-width: 1200px) {
+  /*
+   * The playlist list runs down the left beside the tracklists and stays in view; the stations
+   * card follows the tracklists in the main column (its own column from 1600px).
+   */
   .split--station {
     grid-template-columns: 300px minmax(0, 1fr);
-    /* The playlist list's row runs the length of the tracklists, so it can stay in view. */
-    grid-template-rows: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
     grid-template-areas:
       "nav main"
-      "stations main";
+      "nav stations";
     column-gap: 56px;
     row-gap: 32px;
   }
@@ -1839,26 +1842,19 @@ main:focus {
 
   /*
    * Side cards size to their content instead of stretching to the tracklists' height. The
-   * playlist list stays in view while the tracklists scroll (scrolling inside itself when taller
-   * than the screen) and marks the playlist in view; the stations card stays too when it fits.
+   * playlist list stays in view while the tracklists scroll when it fits the screen (the station
+   * page script adds is-sticky) and marks the playlist in view.
    */
   .split--station .split__nav {
     grid-area: nav;
     align-self: start;
-    position: sticky;
-    top: 16px;
-    max-height: calc(100vh - 32px);
-    overflow-y: auto;
-    overscroll-behavior: contain;
   }
 
-  .split--station .station-nav {
+  .split--station .split__nav.is-sticky {
     position: sticky;
     top: 16px;
-    max-height: calc(100vh - 32px);
-    overflow-y: auto;
-    overscroll-behavior: contain;
   }
+
 
   .playlist-nav__groups a[aria-current] {
     color: var(--ink);
@@ -1874,6 +1870,11 @@ main:focus {
   .split--station .split__stations {
     grid-area: stations;
     align-self: start;
+  }
+
+  .split--station:not(.split--no-nav) .station-nav ul {
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    column-gap: 16px;
   }
 
   /* 4. Note-free tracklists keep a reading measure; any notes on the station keep one wide edge. */
@@ -1914,6 +1915,11 @@ main:focus {
     column-gap: 44px;
   }
 
+  /* In its own column the stations card is one list at its natural height. */
+  .split--station:not(.split--no-nav) .station-nav ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   /* Without a playlist list the tracklist starts at the left edge; stations stay on the right. */
   .split--station.split--no-nav {
     grid-template-columns: minmax(0, 1fr) 300px;
@@ -1933,6 +1939,25 @@ main:focus {
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
     column-gap: 16px;
   }
+}
+
+/* A jump from the playlist list to the stations card. */
+.playlist-nav__stations {
+  margin-top: 10px;
+  padding-top: 6px;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.playlist-nav__stations a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#game-stations-heading {
+  scroll-margin-top: 24px;
 }
 
 /* Stations without a tracklist: the note and sources under the notice. */
@@ -2520,6 +2545,7 @@ main:focus {
 }
 
 .facts dt {
+  white-space: nowrap;
   color: var(--gold);
   font-size: 13px;
   font-weight: 700;
@@ -2551,7 +2577,7 @@ main:focus {
  */
 @media (min-width: 900px) {
   .facts {
-    grid-template-columns: fit-content(36rem) fit-content(28rem) minmax(0, 1fr);
+    grid-template-columns: fit-content(36rem) fit-content(28rem) minmax(max-content, 1fr);
     column-gap: 48px;
     margin-top: 22px;
     padding-top: 18px;
@@ -3252,9 +3278,9 @@ main:focus {
 /* Search */
 
 .search-form {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: end;
   gap: 14px 16px;
   padding: 18px 20px 20px;
   background: var(--white);
@@ -3289,26 +3315,21 @@ main:focus {
   .search-form {
     padding: 14px;
   }
+}
 
-  .field,
-  .field--query,
-  .field--submit {
-    flex-basis: 100%;
-  }
-
-  .field--submit .button {
-    width: 100%;
-  }
+/* Stacked, the Search button spans the form. */
+.search-form .field--submit .button {
+  width: 100%;
 }
 
 /*
- * From 600px the form is laid out by the search column's own width. Selects take the width of
- * their longest option ("Grand Theft Auto: San Andreas", "Episodes from Liberty City") and only
- * the query field shrinks.
- *   Without Mode: the query on its own row with Game and Search below it, one row from 760px.
- *   With Mode:    the query on its own row with Game, Mode and Search below it, one row from 1080px.
- * Before the script runs, the placeholder takes the same shape: `has-mode` (set on the search
- * page when the address selects a game with modes) shows its Mode field.
+ * The form follows the search column's own width, with no range where a control clips or Search
+ * sits alone. Fields stack at full width by default. When the second row fits whole (Game, Mode if
+ * shown, and Search, with selects at the width of their longest option), the query takes the
+ * first row and the rest the second; when everything fits, it is one row. Without Mode: two rows
+ * from 520px, one row from 720px. With Mode: two rows from 800px, one row from 1080px.
+ * The placeholder shown before the script runs takes the same shape: `has-mode` (set on the
+ * search page when the address selects a game with modes) shows its Mode field.
  */
 .split--search > .split__main {
   container: search-panel / inline-size;
@@ -3326,13 +3347,22 @@ html.has-mode .field--mode-reserve {
   text-overflow: ellipsis;
 }
 
-@container search-panel (min-width: 600px) {
-  .search-form {
-    display: grid;
+/* Two rows: query above; Game (and Mode) with Search below, each select as wide as its options. */
+@container search-panel (min-width: 520px) {
+  .search-form:not(:has(.field--mode)),
+  html:not(.has-mode) .search-form--placeholder {
     grid-template-columns: max-content max-content minmax(0, 1fr);
-    align-items: end;
   }
+}
 
+@container search-panel (min-width: 800px) {
+  .search-form:has(.field--mode),
+  html.has-mode .search-form--placeholder {
+    grid-template-columns: max-content max-content max-content minmax(0, 1fr);
+  }
+}
+
+@container search-panel (min-width: 520px) {
   .search-form .field--query {
     grid-column: 1 / -1;
   }
@@ -3343,8 +3373,8 @@ html.has-mode .field--mode-reserve {
     min-width: 200px;
   }
 
-  .search-form .field--submit {
-    justify-self: start;
+  .search-form .field--submit .button {
+    width: auto;
   }
 
   /* The placeholder's empty selects get the width of the longest option, like the real ones. */
@@ -3352,12 +3382,28 @@ html.has-mode .field--mode-reserve {
     width: 300px;
   }
 
-  .search-form--placeholder .field--mode .select {
+  .search-form--placeholder .field--mode-reserve .select {
     width: 260px;
   }
 }
 
-@container search-panel (min-width: 760px) {
+/* Below the two-row width with Mode, everything stays stacked and full width. */
+@container search-panel (max-width: 799px) {
+  .search-form:has(.field--mode) .field--game .select,
+  .search-form:has(.field--mode) .field--mode .select,
+  html.has-mode .search-form--placeholder .field--game .select,
+  html.has-mode .search-form--placeholder .field--mode-reserve .select {
+    width: 100%;
+  }
+
+  .search-form:has(.field--mode) .field--submit .button,
+  html.has-mode .search-form--placeholder .field--submit .button {
+    width: 100%;
+  }
+}
+
+/* One row. */
+@container search-panel (min-width: 720px) {
   .search-form:not(:has(.field--mode)),
   html:not(.has-mode) .search-form--placeholder {
     grid-template-columns: minmax(0, 1fr) max-content max-content;
@@ -3370,14 +3416,17 @@ html.has-mode .field--mode-reserve {
 }
 
 @container search-panel (min-width: 1080px) {
-  .search-form {
+  .search-form:has(.field--mode),
+  html.has-mode .search-form--placeholder {
     grid-template-columns: minmax(0, 1fr) max-content max-content max-content;
   }
 
-  .search-form .field--query {
+  .search-form:has(.field--mode) .field--query,
+  html.has-mode .search-form--placeholder .field--query {
     grid-column: auto;
   }
 }
+
 
 
 .search--fallback {
@@ -3449,7 +3498,7 @@ html.has-mode .field--mode-reserve {
  * row under a header row. Header and hits share one column template.
  */
 .search-results {
-  --hit-columns: minmax(0, 1.15fr) minmax(0, 0.8fr) minmax(0, 1.25fr) 7.5rem;
+  --hit-columns: minmax(0, 0.9fr) minmax(0, 1.35fr) minmax(0, 1fr) 7.5rem;
   --track-column: 200px;
   container: results / inline-size;
   padding-top: 28px;
@@ -3609,7 +3658,7 @@ html.has-mode .field--mode-reserve {
 
 .mode-stations__link {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 10px;
   min-height: 48px;
   padding: 6px 8px;
@@ -3671,6 +3720,20 @@ html.has-mode .field--mode-reserve {
   display: none;
 }
 
+.results__head-long {
+  display: none;
+}
+
+@container results (min-width: 960px) {
+  .results__head-short {
+    display: none;
+  }
+
+  .results__head-long {
+    display: inline;
+  }
+}
+
 /* From 720px the header names the four hit columns; from 960px it adds the Track column. */
 @container results (min-width: 720px) and (max-width: 959px) {
   .results__head {
@@ -3709,6 +3772,10 @@ html.has-mode .field--mode-reserve {
     grid-template-columns: var(--hit-columns);
     column-gap: 16px;
     padding-inline: 5px 2px;
+  }
+
+  .results__head-hits > span:not(.results__head-when) {
+    justify-self: start;
   }
 
   /* Wider than its column; it extends left into the gap after Playlist, kept on one line. */
@@ -4210,6 +4277,11 @@ html.has-mode .field--mode-reserve {
   }
 
   .split--search .browse__distinct {
+    display: block;
+    font-family: var(--font-head);
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 26px;
     text-decoration: underline;
     text-decoration-color: var(--underline-quiet);
     text-underline-offset: 0.18em;

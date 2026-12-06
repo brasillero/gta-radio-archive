@@ -298,7 +298,8 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
           </div>
         ) : null}
 
-        {indexState.status === "error" ? (
+        {/* The index matters only for track queries; a mode's station list needs no index. */}
+        {indexState.status === "error" && hasQuery ? (
           <div className="empty-note" role="alert">
             <h2 ref={errorRef} tabIndex={-1} className="search-heading">
               The track index did not load
@@ -310,7 +311,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
           </div>
         ) : null}
 
-        {!hasQuery && indexState.status !== "error" ? (
+        {!hasQuery ? (
           <div className="search-hint">
             {selectedGame ? (
               <p>
@@ -341,7 +342,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
           </div>
         ) : null}
 
-        {!hasQuery && selectedGame && selectedMode && indexState.status !== "error" ? (
+        {!hasQuery && selectedGame && selectedMode ? (
           <section className="mode-stations" aria-labelledby="mode-stations-heading">
             <h2 id="mode-stations-heading" className="search-heading">
               {plural(selectedMode.stations.length, "station")} in {modeLabel(selectedMode.name, selectedGame)}
@@ -404,7 +405,11 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
           <div className="results__head" aria-hidden="true">
             <span>Track</span>
             <span className="results__head-hits">
-              <span>Station</span>
+              {/* With the track title above each row (narrower panels), the first column holds both. */}
+              <span>
+                <span className="results__head-short">Track and station</span>
+                <span className="results__head-long">Station</span>
+              </span>
               <span>Game and mode</span>
               <span>Playlist</span>
               <span className="results__head-when">Position and release</span>

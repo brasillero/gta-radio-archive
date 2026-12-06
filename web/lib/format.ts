@@ -64,3 +64,8 @@ export function sourceLinks(urls: readonly string[]): { href: string; label: str
     return { href, label: (totals.get(host) ?? 0) > 1 ? `${host} (${count})` : host };
   });
 }
+
+/** Platform names kept on one line ("Xbox 360", "PlayStation 3", "PS4"), so a number never sits alone. */
+export function keepPlatformsTogether(text: string): string {
+  return text.replace(/\b(Xbox|PlayStation|PS) (\d+|One|Series [XS])\b/g, "$1\u00a0$2");
+}

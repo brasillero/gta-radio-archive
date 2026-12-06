@@ -34,7 +34,7 @@ function SearchFallback() {
           <span className="select" />
         </div>
         {/* Shown before hydration only when the address selects a game that has modes. */}
-        <div className="field field--mode field--mode-reserve">
+        <div className="field field--mode-reserve">
           <span className="field__label">Mode</span>
           <span className="select" />
         </div>
@@ -94,8 +94,7 @@ export default function SearchPage() {
             __html:
               'var p=new URLSearchParams(location.search),c=document.documentElement.classList;' +
               'if(p.get("q")||p.get("game")||p.get("mode"))c.add("has-query");' +
-              `if(${JSON.stringify(gamesWithModes)}.indexOf(p.get("game"))>=0)c.add("has-mode");` +
-              'if(p.get("mode")&&!p.get("q"))c.add("has-mode-list");',
+              `if(${JSON.stringify(gamesWithModes)}.indexOf(p.get("game"))>=0)c.add("has-mode");`,
           }}
         />
         <div className="page-banner page-banner--compact page-banner--search">

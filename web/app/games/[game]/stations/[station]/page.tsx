@@ -10,10 +10,11 @@ import {
   TapeArt,
 } from "@/components/broadcast-graphics";
 import { PlaylistSection } from "@/components/playlist-section";
+import { StationPageEffects } from "@/components/station-page-effects";
 import { stationSummary } from "@/components/station-directory";
 import { StationMark } from "@/components/station-mark";
 import { getArchive, getStation, type PlaylistView, type StationView } from "@/lib/catalog.server";
-import { formatDate, formatList, sourceLinks } from "@/lib/format";
+import { formatDate, formatList, keepPlatformsTogether, sourceLinks } from "@/lib/format";
 import { stationFrequency } from "@/lib/station-code";
 import { NoteText } from "@/components/note-text";
 
@@ -187,85 +188,6 @@ function stationDial(view: StationView) {
   );
 }
 
-const TRACK_LANDING = `(function () {
-  function land() {
-    var id;
-    try { id = decodeURIComponent(location.hash.slice(1)); } catch (error) { return; }
-    var row = document.getElementById(id);
-    if (!row || !row.classList.contains("track")) return;
-    var rows = Array.prototype.slice.call(row.parentElement.children);
-    var index = rows.indexOf(row);
-    var section = row.closest(".playlist");
-    var top = row.getBoundingClientRect().top;
-    var margin = 0;
-    if (index < 6 && section) margin = top - section.getBoundingClientRect().top + 16;
-    if (!margin || margin > innerHeight * 0.66) {
-      margin = 0;
-      for (var k = index - 1; k >= 0; k--) {
-        var height = rows[k].getBoundingClientRect().height;
-        if (margin + height > innerHeight * 0.25) break;
-        margin += height;
-      }
-      if (!margin) margin = 16;
-    }
-    // Near the end of the page the scroll would stop short: add space after the content (below
-    // everything on screen, so nothing moves) so the target can still reach the upper half.
-    var rowTop = top + scrollY;
-    var limit = document.documentElement.scrollHeight - innerHeight;
-    if (rowTop - margin > limit) {
-      var main = document.getElementById("main");
-      var pad = parseFloat(getComputedStyle(main).paddingBottom) || 0;
-      main.style.paddingBottom = pad + (rowTop - margin - limit) + "px";
-    }
-    row.style.scrollMarginTop = margin + "px";
-    // Instant, so the arrival does not slide (the page otherwise scrolls smoothly).
-    row.scrollIntoView({ behavior: "instant" });
-  }
-  // Measure again once fonts and the page have loaded, unless the reader has moved already.
-  var moved = false;
-  ["wheel", "touchstart", "keydown", "mousedown"].forEach(function (type) {
-    addEventListener(type, function () { moved = true; }, { once: true, passive: true });
-  });
-  function settle() { if (!moved) land(); }
-  land();
-  addEventListener("hashchange", land);
-  addEventListener("load", settle);
-  if (document.fonts) document.fonts.ready.then(settle);
-})();`;
-
-/**
- * From 1200px: the playlist list is sticky (see the stylesheet) and marks the playlist in view,
- * the one whose section crosses the upper third of the screen, keeping it in view inside the list.
- */
-const STATION_NAV = `(function () {
-  var nav = document.querySelector(".playlist-nav");
-  var links = nav ? Array.prototype.slice.call(nav.querySelectorAll(".playlist-nav__groups a")) : [];
-  var sections = links.map(function (link) { return document.getElementById(link.getAttribute("href").slice(1)); });
-  var current = null;
-  function mark() {
-    var line = innerHeight / 3, found = null;
-    for (var i = 0; i < sections.length; i++) {
-      if (sections[i] && sections[i].getBoundingClientRect().top <= line) found = links[i];
-    }
-    if (!found) found = links[0] || null;
-    if (found === current) return;
-    if (current) current.removeAttribute("aria-current");
-    current = found;
-    if (!current) return;
-    current.setAttribute("aria-current", "location");
-    var box = nav.getBoundingClientRect(), item = current.getBoundingClientRect();
-    if (item.top < box.top || item.bottom > box.bottom) nav.scrollTop += item.top - box.top - box.height / 3;
-  }
-  var queued = false;
-  addEventListener("scroll", function () {
-    if (queued) return;
-    queued = true;
-    requestAnimationFrame(function () { queued = false; mark(); });
-  }, { passive: true });
-  addEventListener("resize", mark);
-  mark();
-})();`;
-
 export default async function StationPage({ params }: StationPageProps) {
   const { game: gameSlug, station: stationSlug } = await params;
   const view = getStation(gameSlug, stationSlug);
@@ -390,7 +312,7 @@ export default async function StationPage({ params }: StationPageProps) {
                   {navGroups(playlists).map((group) => (
                     <li key={group.key}>
                       <p className="playlist-nav__group">
-                        <span className="playlist-nav__release">{group.first.release.release.name}</span>
+                        <span className="playlist-nav__release">{keepPlatformsTogether(group.first.release.release.name)}</span>
                         <span className="playlist-nav__sep">, </span>
                         <span className="playlist-nav__when">{navWhen(group.first, multiMode)}</span>
                       </p>
@@ -410,6 +332,9 @@ export default async function StationPage({ params }: StationPageProps) {
                     </li>
                   ))}
                 </ol>
+                <p className="playlist-nav__stations">
+                  <a href="#game-stations-heading">Stations in {game.shortName}</a>
+                </p>
               </nav>
             ) : null}
 
@@ -490,15 +415,7 @@ export default async function StationPage({ params }: StationPageProps) {
             </nav>
           </div>
         </div>
-        {/*
-          Landing on a track (a link from search): when it is among the first six rows of its
-          playlist and the heading fits in two thirds of the screen, the playlist heading shows
-          above it; otherwise the top of the screen falls between two rows, with up to a quarter of
-          a screen of earlier rows in view (or the last row edge reachable near the page end).
-          Without JavaScript the stylesheet's scroll margin applies.
-        */}
-        <script dangerouslySetInnerHTML={{ __html: TRACK_LANDING }} />
-        <script dangerouslySetInnerHTML={{ __html: STATION_NAV }} />
+        <StationPageEffects />
       </main>
     </>
   );
