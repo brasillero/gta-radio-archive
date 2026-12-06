@@ -189,7 +189,9 @@ function stationDial(view: StationView) {
 
 const TRACK_LANDING = `(function () {
   function land() {
-    var row = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    var id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch (error) { return; }
+    var row = document.getElementById(id);
     if (!row || !row.classList.contains("track")) return;
     var rows = Array.prototype.slice.call(row.parentElement.children);
     var index = rows.indexOf(row);
