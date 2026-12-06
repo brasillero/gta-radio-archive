@@ -1,5 +1,5 @@
 import type { PlaylistView } from "@/lib/catalog.server";
-import { formatDate, formatList, UNDATED_LABEL } from "@/lib/format";
+import { formatDate, formatList, plural, UNDATED_LABEL } from "@/lib/format";
 import { SourceList } from "./source-list";
 
 export function PlaylistSection({ view }: { view: PlaylistView }) {
@@ -9,10 +9,15 @@ export function PlaylistSection({ view }: { view: PlaylistView }) {
   return (
     <section id={view.anchor} className="playlist" aria-labelledby={`${view.anchor}-heading`}>
       <header className="playlist__header">
-        <h2 id={`${view.anchor}-heading`} className="playlist__title">
-          <span className="playlist__label">{playlist.label}</span>
-          {view.subtitle ? <span className="playlist__mix">{view.subtitle}</span> : null}
-        </h2>
+        <div className="playlist__title-row">
+          <h2 id={`${view.anchor}-heading`} className="playlist__title">
+            <span className="playlist__label">{playlist.label}</span>
+            {view.subtitle ? <span className="playlist__mix">{view.subtitle}</span> : null}
+          </h2>
+          <span className="playlist__count" aria-hidden="true">
+            {plural(tracks.length, "track")}
+          </span>
+        </div>
         <dl className="playlist__meta">
           <div>
             <dt>Release</dt>
@@ -52,9 +57,13 @@ export function PlaylistSection({ view }: { view: PlaylistView }) {
                 <a
                   href={appearance.spotifyUrl}
                   rel="external noreferrer"
+                  className="spotify-pill"
                   aria-label={`Open on Spotify: ${recording.title} by ${recording.artistCredit}`}
                 >
-                  Open on Spotify
+                  <svg className="spotify-pill__icon" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false">
+                    <polygon points="2,1 11,6 2,11" fill="currentColor" />
+                  </svg>
+                  <span>Open on Spotify</span>
                 </a>
               ) : (
                 <span className="track__no-link">No Spotify link.</span>

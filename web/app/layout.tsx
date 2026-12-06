@@ -2,12 +2,13 @@ import type { Metadata, Viewport } from "next";
 import { Barlow_Condensed, Instrument_Sans } from "next/font/google";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { FrequencyRule } from "@/components/broadcast-graphics";
 import { getArchive } from "@/lib/catalog.server";
 import { searchHref } from "@/lib/routes";
 import "./globals.css";
 
 const display = Barlow_Condensed({
-  weight: "700",
+  weight: ["600", "700", "800"],
   subsets: ["latin", "latin-ext"],
   display: "swap",
   variable: "--font-display",
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#F4F8FB",
+  themeColor: "#172B42",
   colorScheme: "light",
 };
 
@@ -52,11 +53,19 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         </a>
         {children}
         <footer className="site-footer">
+          <div className="site-footer__scale">
+            <div className="shell">
+              <FrequencyRule />
+            </div>
+          </div>
           <div className="shell site-footer__inner">
-            <p className="site-footer__note">
-              Compiled from game manuals, Rockstar announcements and GTA Wiki. Every release and playlist links to its
-              sources. Not affiliated with Rockstar Games.
-            </p>
+            <div className="site-footer__brand">
+              <p className="site-footer__title">GTA Radio Archive</p>
+              <p className="site-footer__note">
+                Compiled from game manuals, Rockstar announcements and GTA Wiki. Every release and playlist links to its
+                sources. Not affiliated with Rockstar Games.
+              </p>
+            </div>
             <nav aria-label="Footer" className="site-footer__nav">
               <ul>
                 {games.map((game) => (

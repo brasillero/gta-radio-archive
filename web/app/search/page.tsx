@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { ArchiveHeader } from "@/components/archive-header";
+import { FrequencyRule, StationWaveArt } from "@/components/broadcast-graphics";
 import { TrackSearch, type SearchGameOption } from "@/components/track-search";
 import { searchableSongCount, songCountForGame } from "@/lib/search-index.server";
 import { getArchive } from "@/lib/catalog.server";
@@ -61,33 +62,57 @@ export default function SearchPage() {
   return (
     <>
       <ArchiveHeader onSearchPage />
-      <main id="main" tabIndex={-1} className="shell page page--search">
-        <div className="page-intro">
-          <h1 className="page-title">Find a track</h1>
-        </div>
-        <div className="split split--search">
-          <div className="split__main">
-            <Suspense fallback={<SearchFallback />}>
-              <TrackSearch games={options} recordingCount={recordingCount} />
-            </Suspense>
+      <main id="main" tabIndex={-1} className="page-wrap page--search">
+        <div className="page-banner page-banner--compact">
+          <div className="shell page-intro page-intro--compact">
+            <div className="station-banner__layout">
+              <div>
+                <h1 className="page-title">Find a track</h1>
+                <p className="lede">
+                  Search {plural(recordingCount, "song")} across every Grand Theft Auto station and edition from III to V.
+                </p>
+              </div>
+              <div className="station-banner__art">
+                <StationWaveArt kind="music" />
+              </div>
+            </div>
           </div>
-          <nav aria-labelledby="browse-heading" className="split__side browse">
-            <h2 id="browse-heading" className="side-title">
-              Browse by game
-            </h2>
-            <ul>
-              {games.map((game) => (
-                <li key={game.slug}>
-                  <Link prefetch={false} href={game.href}>
-                    <span className="browse__name">{game.game.name}</span>
-                    <span className="browse__meta">
-                      {game.launchYear}, {plural(game.stations.length, "station")}
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
+          <div className="page-banner__rule">
+            <div className="shell">
+              <FrequencyRule />
+            </div>
+          </div>
+        </div>
+        <div className="shell page">
+          <div className="split split--search">
+            <div className="split__main">
+              <Suspense fallback={<SearchFallback />}>
+                <TrackSearch games={options} recordingCount={recordingCount} />
+              </Suspense>
+            </div>
+            <nav aria-labelledby="browse-heading" className="split__side browse">
+              <h2 id="browse-heading" className="side-title">
+                Browse by game
+              </h2>
+              <ul>
+                {games.map((game, index) => (
+                  <li key={game.slug}>
+                    <Link prefetch={false} href={game.href}>
+                      <span className="browse__index" aria-hidden="true">
+                        {index + 1}
+                      </span>
+                      <span className="browse__copy">
+                        <span className="browse__name">{game.game.name}</span>
+                        <span className="browse__meta">
+                          {game.launchYear}, {plural(game.stations.length, "station")}
+                        </span>
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </div>
         </div>
       </main>
     </>

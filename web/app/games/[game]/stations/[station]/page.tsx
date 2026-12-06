@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArchiveHeader } from "@/components/archive-header";
+import { BroadcastNoticeGraphic, FrequencyRule, StationWaveArt } from "@/components/broadcast-graphics";
 import { PlaylistSection } from "@/components/playlist-section";
 import { stationSummary } from "@/components/station-directory";
+import { StationMark } from "@/components/station-mark";
 import { getArchive, getStation, type PlaylistView } from "@/lib/catalog.server";
 import { formatDate, formatList, sourceLinks } from "@/lib/format";
 
@@ -68,10 +70,10 @@ export default async function StationPage({ params }: StationPageProps) {
   const sourceLabel = sources.length === 1 ? "Station source" : "Station sources";
   const sourceList = sources.map((source, index) => (
     <span key={source.href}>
-      {index > 0 ? ", " : null}
       <a href={source.href} rel="external noreferrer">
         {source.label}
       </a>
+      {index < sources.length - 1 ? ", " : null}
     </span>
   ));
   const navNameCounts = new Map<string, number>();
@@ -81,119 +83,154 @@ export default async function StationPage({ params }: StationPageProps) {
   return (
     <>
       <ArchiveHeader currentGame={game.slug} />
-      <main id="main" tabIndex={-1} className="shell page">
-        <div className="page-intro">
-          <nav aria-label="Breadcrumb" className="breadcrumb">
-            <Link prefetch={false} href={game.href}>{game.game.name}</Link>
-          </nav>
-          <h1 className="page-title">{station.name}</h1>
-          <p className="lede">{station.musicStyle}</p>
-          <dl className="facts">
-            {station.hostOrDj ? (
-              <div>
-                <dt>Hosted by</dt>
-                <dd className="facts__multiline">{station.hostOrDj}</dd>
+      <main id="main" tabIndex={-1} className="page-wrap">
+        <div className="page-banner page-banner--station">
+          <div className="shell page-intro page-intro--station">
+            <div className="station-banner__layout">
+              <div className="station-banner__primary">
+                <nav aria-label="Breadcrumb" className="breadcrumb">
+                  <Link prefetch={false} href={game.href}>{game.game.name}</Link>
+                </nav>
+                <div className="station-hero">
+                  <StationMark
+                    name={station.name}
+                    slug={view.slug}
+                    kind={station.kind}
+                    musicStyle={station.musicStyle}
+                    size="lg"
+                  />
+                  <div className="station-hero__copy">
+                    <h1 className="page-title">{station.name}</h1>
+                    <p className="lede">{station.musicStyle}</p>
+                  </div>
+                </div>
               </div>
-            ) : null}
-            <div>
-              <dt>{view.modeNames.length === 1 ? "Mode" : "Modes"}</dt>
-              <dd>{formatList(view.modeNames)}</dd>
+              <div className="station-banner__art">
+                <StationWaveArt kind={station.kind} />
+              </div>
             </div>
-            <div className="facts__sources">
-              <dt>{sourceLabel}</dt>
-              <dd>{sourceList}</dd>
+            <dl className="facts">
+              {station.hostOrDj ? (
+                <div>
+                  <dt>Hosted by</dt>
+                  <dd className="facts__multiline">{station.hostOrDj}</dd>
+                </div>
+              ) : null}
+              <div>
+                <dt>{view.modeNames.length === 1 ? "Mode" : "Modes"}</dt>
+                <dd>{formatList(view.modeNames)}</dd>
+              </div>
+              <div className="facts__sources">
+                <dt>{sourceLabel}</dt>
+                <dd>{sourceList}</dd>
+              </div>
+            </dl>
+            {station.notes ? <p className="station-notes">{station.notes}</p> : null}
+          </div>
+          <div className="page-banner__rule">
+            <div className="shell">
+              <FrequencyRule />
             </div>
-          </dl>
-          {station.notes ? <p className="station-notes">{station.notes}</p> : null}
+          </div>
         </div>
 
-        <div
-          className={
-            playlists.length === 0
-              ? "split split--untracked"
-              : playlists.length > 1
-                ? "split split--station"
-                : "split split--station split--no-nav"
-          }
-        >
-          {playlists.length > 1 ? (
-            <nav aria-labelledby="playlists-heading" className="split__nav playlist-nav">
-              <div className="playlist-nav__head">
-                <h2 id="playlists-heading" className="side-title">
-                  Playlists
-                </h2>
-                {firstPlaylist ? (
-                  <a href={`#${firstPlaylist.anchor}`} className="skip-to-tracks">
-                    Skip to the first tracklist
-                  </a>
-                ) : null}
-              </div>
-              {caveat ? <p className="caveat">{caveat}</p> : null}
-              <ol className="playlist-nav__groups">
-                {navGroups(playlists).map((group) => (
-                  <li key={group.key}>
-                    <p className="playlist-nav__group">
-                      <span className="playlist-nav__release">{group.first.release.release.name}</span>
-                      <span className="playlist-nav__sep">, </span>
-                      <span className="playlist-nav__when">{navWhen(group.first, multiMode)}</span>
-                    </p>
-                    <ul>
-                      {group.playlists.map((playlist) => (
-                        <li key={playlist.playlist.id}>
-                          <a href={`#${playlist.anchor}`}>
-                            {playlist.navName}
-                            {(navNameCounts.get(playlist.navName) ?? 0) > 1 ? (
-                              // The visible group heading says which release; screen readers get it in the name.
-                              <span className="visually-hidden">, {playlist.release.release.name}</span>
-                            ) : null}
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
+        <div className="shell page">
+          <div
+            className={
+              playlists.length === 0
+                ? "split split--untracked"
+                : playlists.length > 1
+                  ? "split split--station"
+                  : "split split--station split--no-nav"
+            }
+          >
+            {playlists.length > 1 ? (
+              <nav aria-labelledby="playlists-heading" className="split__nav playlist-nav">
+                <div className="playlist-nav__head">
+                  <h2 id="playlists-heading" className="side-title">
+                    Playlists
+                  </h2>
+                  {firstPlaylist ? (
+                    <a href={`#${firstPlaylist.anchor}`} className="skip-to-tracks">
+                      Skip to the first tracklist
+                    </a>
+                  ) : null}
+                </div>
+                {caveat ? <p className="caveat">{caveat}</p> : null}
+                <ol className="playlist-nav__groups">
+                  {navGroups(playlists).map((group) => (
+                    <li key={group.key}>
+                      <p className="playlist-nav__group">
+                        <span className="playlist-nav__release">{group.first.release.release.name}</span>
+                        <span className="playlist-nav__sep">, </span>
+                        <span className="playlist-nav__when">{navWhen(group.first, multiMode)}</span>
+                      </p>
+                      <ul>
+                        {group.playlists.map((playlist) => (
+                          <li key={playlist.playlist.id}>
+                            <a href={`#${playlist.anchor}`}>
+                              {playlist.navName}
+                              {(navNameCounts.get(playlist.navName) ?? 0) > 1 ? (
+                                // The visible group heading says which release; screen readers get it in the name.
+                                <span className="visually-hidden">, {playlist.release.release.name}</span>
+                              ) : null}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            ) : null}
+
+            <div className="split__main">
+              {playlists.length === 0 ? (
+                <div className="empty-note empty-note--station">
+                  <BroadcastNoticeGraphic kind={station.kind} />
+                  <p className="empty-note__text">
+                    {station.kind === "custom"
+                      ? "This station plays music you add to the game."
+                      : "No tracklist is documented for this station."}
+                  </p>
+                </div>
+              ) : (
+                <>
+                  {caveat && playlists.length === 1 ? <p className="caveat">{caveat}</p> : null}
+                  {playlists.map((playlist) => (
+                    <PlaylistSection key={playlist.playlist.id} view={playlist} />
+                  ))}
+                </>
+              )}
+              {/* On narrow screens the station sources follow the tracklists instead of preceding them. */}
+              <p className="sources station-sources--narrow">
+                <span className="sources__label">{sourceLabel}: </span>
+                {sourceList}
+              </p>
+            </div>
+
+            <nav aria-labelledby="game-stations-heading" className="split__stations station-nav">
+              <h2 id="game-stations-heading" className="side-title">
+                Stations in {game.shortName}
+              </h2>
+              <ul>
+                {game.stations.map((other) => (
+                  <li key={other.slug}>
+                    <Link href={other.href} prefetch={false} aria-current={other.slug === view.slug ? "page" : undefined}>
+                      <StationMark
+                        name={other.station.name}
+                        slug={other.slug}
+                        kind={other.station.kind}
+                        musicStyle={other.station.musicStyle}
+                        size="sm"
+                      />
+                      <span className="station-nav__name">{other.station.name}</span>
+                    </Link>
                   </li>
                 ))}
-              </ol>
+              </ul>
             </nav>
-          ) : null}
-
-          <div className="split__main">
-            {playlists.length === 0 ? (
-              <div className="empty-note">
-                <p className="empty-note__text">
-                  {station.kind === "custom"
-                    ? "This station plays music you add to the game."
-                    : "No tracklist is documented for this station."}
-                </p>
-              </div>
-            ) : (
-              <>
-                {caveat && playlists.length === 1 ? <p className="caveat">{caveat}</p> : null}
-                {playlists.map((playlist) => (
-                  <PlaylistSection key={playlist.playlist.id} view={playlist} />
-                ))}
-              </>
-            )}
-            {/* On narrow screens the station sources follow the tracklists instead of preceding them. */}
-            <p className="sources station-sources--narrow">
-              <span className="sources__label">{sourceLabel}: </span>
-              {sourceList}
-            </p>
           </div>
-
-          <nav aria-labelledby="game-stations-heading" className="split__stations station-nav">
-            <h2 id="game-stations-heading" className="side-title">
-              Stations in {game.shortName}
-            </h2>
-            <ul>
-              {game.stations.map((other) => (
-                <li key={other.slug}>
-                  <Link href={other.href} prefetch={false} aria-current={other.slug === view.slug ? "page" : undefined}>
-                    {other.station.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
         </div>
       </main>
     </>

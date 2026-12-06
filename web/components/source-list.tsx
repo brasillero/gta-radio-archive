@@ -9,10 +9,10 @@ export function SourceList({ urls, className }: { urls: readonly string[]; class
       <span className="sources__label">{links.length === 1 ? "Source: " : "Sources: "}</span>
       {links.map((link, index) => (
         <span key={link.href}>
-          {index > 0 ? ", " : null}
           <a href={link.href} rel="external noreferrer">
             {link.label}
           </a>
+          {index < links.length - 1 ? ", " : null}
         </span>
       ))}
     </p>
