@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArchiveHeader } from "@/components/archive-header";
 import { Dial, yearLabels } from "@/components/broadcast-graphics";
+import { RadioReceiver } from "@/components/radio-receiver";
 import { ReleaseHistory } from "@/components/release-history";
 import { defaultModes, modeAbbreviation, StationDirectory } from "@/components/station-directory";
 import { getArchive, getGame, type GameView } from "@/lib/catalog.server";
@@ -106,41 +107,46 @@ export default async function GamePage({ params }: GamePageProps) {
   return (
     <>
       <ArchiveHeader currentGame={game.slug} onGamePage />
-      <main id="main" tabIndex={-1} className="page-wrap">
-        <div className="page-banner page-banner--dial">
-          <div className="shell page-intro page-intro--game">
-            <div className="game-hero__head">
-              <div className="game-hero__copy">
-                <h1 className="page-title">{game.game.name}</h1>
-                <p className="lede">
-                  <span className="visually-hidden dial-fallback">Released in {game.launchYear}. </span>
-                  {summary(game)} {game.playbackCaveat}
+      <main id="main" tabIndex={-1} className="page-wrap" data-game={game.slug}>
+        <div className="page-banner page-banner--receiver">
+          <div className="shell page-intro page-intro--game receiver-layout">
+            <div>
+              <div className="game-hero__head">
+                <div className="game-hero__copy">
+                  <h1 className="page-title">
+                    {game.title.series ? `${game.title.series} ` : null}<span className="nowrap">{game.title.distinct}</span>
+                  </h1>
+                  <p className="lede">
+                    <span className="visually-hidden dial-fallback">Released in {game.launchYear}. </span>
+                    {summary(game)} {game.playbackCaveat}
+                  </p>
+                </div>
+                <p className="page-intro__jump">
+                  <a href="#releases" className="banner-action banner-action--outline">
+                    Release history
+                  </a>
+                  <Link prefetch={false} href={searchHref({ game: game.slug })} className="banner-action banner-action--gold">
+                    Search this game
+                  </Link>
                 </p>
               </div>
-              <p className="page-intro__jump">
-                <a href="#releases" className="banner-action banner-action--outline">
-                  Release history
-                </a>
-                <Link prefetch={false} href={searchHref({ game: game.slug })} className="banner-action banner-action--gold">
-                  Search this game
-                </Link>
-              </p>
+              <Dial
+                className="dial--years"
+                min={firstYear}
+                max={lastYear}
+                labels={yearLabels(firstYear, lastYear, [game.launchYear])}
+                steps={(lastYear - firstYear) * 4}
+                major={4}
+                marks={games.map((other) => ({
+                  value: other.launchYear,
+                  label: other.shortName,
+                  short: scaleLabel(other),
+                  lit: other.slug === game.slug,
+                }))}
+                needle={game.launchYear}
+              />
             </div>
-            <Dial
-              className="dial--years"
-              min={firstYear}
-              max={lastYear}
-              labels={yearLabels(firstYear, lastYear, [game.launchYear])}
-              steps={(lastYear - firstYear) * 4}
-              major={4}
-              marks={games.map((other) => ({
-                value: other.launchYear,
-                label: other.shortName,
-                short: scaleLabel(other),
-                lit: other.slug === game.slug,
-              }))}
-              needle={game.launchYear}
-            />
+            <RadioReceiver games={[game]} />
           </div>
         </div>
 

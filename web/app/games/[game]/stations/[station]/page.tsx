@@ -1,21 +1,14 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArchiveHeader } from "@/components/archive-header";
-import {
-  Dial,
-  FrequencyDial,
-  FrequencyRule,
-  TalkWaveArt,
-  TapeArt,
-} from "@/components/broadcast-graphics";
+import { Dial } from "@/components/broadcast-graphics";
+import { RadioReceiver } from "@/components/radio-receiver";
 import { PlaylistSection } from "@/components/playlist-section";
 import { StationPageEffects } from "@/components/station-page-effects";
 import { stationSummary } from "@/components/station-directory";
 import { StationMark } from "@/components/station-mark";
 import { getArchive, getStation, type PlaylistView, type StationView } from "@/lib/catalog.server";
-import { formatDate, formatList, keepPlatformsTogether, sourceLinks } from "@/lib/format";
-import { stationFrequency } from "@/lib/station-code";
+import { formatDate, formatList, keepPlatformsTogether, plural, sourceLinks } from "@/lib/format";
 import { NoteText } from "@/components/note-text";
 
 export const dynamicParams = false;
@@ -82,40 +75,6 @@ function yearSpan(years: number[]): string | null {
   return first === last ? String(first) : `${first}–${last}`;
 }
 
-/**
- * The banner's right-hand side: a compact summary of the station's playlists, sized to its
- * content, or the talk-wave motif for talk stations without a tracklist. It repeats what the page
- * shows below, so it is hidden from assistive technology.
- */
-function StationAccent({ playlists, kind }: { playlists: PlaylistView[]; kind: StationView["station"]["kind"] }) {
-  if (playlists.length === 0) {
-    if (kind === "talk" || kind === "custom") {
-      return <div className="station-banner__art">{kind === "talk" ? <TalkWaveArt /> : <TapeArt />}</div>;
-    }
-    return null;
-  }
-  const trackCount = playlists.reduce((total, playlist) => total + playlist.tracks.length, 0);
-  const years = yearSpan(playlistYears(playlists));
-  return (
-    <dl className="station-readout" aria-hidden="true">
-      <div>
-        <dt>{playlists.length === 1 ? "Playlist" : "Playlists"}</dt>
-        <dd>{playlists.length}</dd>
-      </div>
-      <div>
-        <dt>{trackCount === 1 ? "Track" : "Tracks"}</dt>
-        <dd>{trackCount}</dd>
-      </div>
-      {years ? (
-        <div>
-          <dt>{years.includes("–") ? "Years" : "Year"}</dt>
-          <dd>{years}</dd>
-        </div>
-      ) : null}
-    </dl>
-  );
-}
-
 const monthYear = new Intl.DateTimeFormat("en-US", { month: "short", timeZone: "UTC" });
 
 /** "Sep ’13" from "2013-09-17". */
@@ -147,15 +106,9 @@ function yearPosition(isoDate: string): number {
 }
 
 /**
- * The dial along the bottom of the banner. A station whose name carries a frequency shows it on
- * the FM band. Otherwise, when its playlists come from two or more dated releases, the dial shows
- * those releases at their real dates on a scale of whole years (numerals centred on each year),
- * each labelled with its date and short release name. A station with a single release, or with
- * all its releases in one year, gets no dial: the summary beside the title already gives the year.
+ * When a station spans multiple years, mark the dates of its releases on a separate timeline.
  */
 function stationDial(view: StationView) {
-  const frequency = stationFrequency(view.station.name);
-  if (frequency !== null) return <FrequencyDial frequency={frequency} />;
   const releases = new Map<string, { date: string; name: string }>();
   for (const playlist of view.playlists) {
     const { date, name } = playlist.release.release;
@@ -215,6 +168,7 @@ export default async function StationPage({ params }: StationPageProps) {
   for (const playlist of playlists) navNameCounts.set(playlist.navName, (navNameCounts.get(playlist.navName) ?? 0) + 1);
   const firstPlaylist = playlists[0];
   const untracked = playlists.length === 0;
+  const years = yearSpan(playlistYears(playlists));
   const dial = stationDial(view);
   const stationModes = station.modeIds.join(",");
   // Note-free tracklists read at a comfortable measure; a station with any notes keeps one edge.
@@ -223,62 +177,59 @@ export default async function StationPage({ params }: StationPageProps) {
   return (
     <>
       <ArchiveHeader currentGame={game.slug} />
-      <main id="main" tabIndex={-1} className="page-wrap">
-        <div className={dial ? "page-banner page-banner--station page-banner--dial" : "page-banner page-banner--station"}>
-          <div className="shell page-intro page-intro--station">
-            <div className="station-banner__layout">
-              <div className="station-banner__primary">
-                <nav aria-label="Breadcrumb" className="breadcrumb">
-                  <Link prefetch={false} href={game.href}>{game.game.name}</Link>
-                </nav>
-                <div className="station-hero">
-                  <StationMark
-                    name={station.name}
-                    slug={view.slug}
-                    kind={station.kind}
-                    musicStyle={station.musicStyle}
-                    size="lg"
-                  />
-                  <div className="station-hero__copy">
-                    <h1 className="page-title">{station.name}</h1>
-                    <p className="lede">{station.musicStyle}</p>
+      <main id="main" tabIndex={-1} className="page-wrap" data-game={game.slug}>
+        <div className="page-banner page-banner--station page-banner--receiver">
+          <div className="shell page-intro page-intro--station receiver-layout">
+            <div>
+              <nav aria-label="Breadcrumb" className="breadcrumb">
+                <a href={game.href}>{game.game.name}</a>
+              </nav>
+              <div className="station-hero">
+                <StationMark
+                  name={station.name}
+                  slug={view.slug}
+                  kind={station.kind}
+                  musicStyle={station.musicStyle}
+                  size="lg"
+                />
+                <div className="station-hero__copy">
+                  <h1 className="page-title">{station.name}</h1>
+                  <p className="lede">{station.musicStyle}</p>
+                </div>
+              </div>
+              <dl className="facts">
+                {playlists.length ? (
+                  <div>
+                    <dt>Tracklists</dt>
+                    <dd>{playlists.length} / {plural(view.trackCount, "track")}{years ? ` / ${years}` : ""}</dd>
                   </div>
-                </div>
-              </div>
-              <StationAccent playlists={playlists} kind={station.kind} />
-            </div>
-            <dl className="facts">
-              {station.hostOrDj ? (
+                ) : null}
+                {station.hostOrDj ? (
+                  <div>
+                    <dt>Hosted by</dt>
+                    <dd className="facts__multiline">{station.hostOrDj}</dd>
+                  </div>
+                ) : null}
                 <div>
-                  <dt>Hosted by</dt>
-                  <dd className="facts__multiline">{station.hostOrDj}</dd>
+                  <dt>{view.modeNames.length === 1 ? "Mode" : "Modes"}</dt>
+                  <dd>{formatList(view.modeNames)}</dd>
                 </div>
+                {untracked ? null : (
+                  <div className="facts__sources">
+                    <dt>{sourceLabel}</dt>
+                    <dd>{sourceList}</dd>
+                  </div>
+                )}
+              </dl>
+              {station.notes && !untracked ? (
+                <p className="station-notes">
+                  <NoteText text={station.notes} />
+                </p>
               ) : null}
-              <div>
-                <dt>{view.modeNames.length === 1 ? "Mode" : "Modes"}</dt>
-                <dd>{formatList(view.modeNames)}</dd>
-              </div>
-              {untracked ? null : (
-                <div className="facts__sources">
-                  <dt>{sourceLabel}</dt>
-                  <dd>{sourceList}</dd>
-                </div>
-              )}
-            </dl>
-            {station.notes && !untracked ? (
-              <p className="station-notes">
-                <NoteText text={station.notes} />
-              </p>
-            ) : null}
-            {dial ? <div className="page-banner__dial">{dial}</div> : null}
-          </div>
-          {dial ? null : (
-            <div className="page-banner__rule">
-              <div className="shell">
-                <FrequencyRule />
-              </div>
+              {dial ? <div className="page-banner__dial">{dial}</div> : null}
             </div>
-          )}
+            <RadioReceiver games={[game]} current={view} />
+          </div>
         </div>
 
         <div className="shell page">
@@ -399,7 +350,7 @@ export default async function StationPage({ params }: StationPageProps) {
               <ul>
                 {game.stations.map((other) => (
                   <li key={other.slug}>
-                    <Link href={other.href} prefetch={false} aria-current={other.slug === view.slug ? "page" : undefined}>
+                    <a href={other.href} aria-current={other.slug === view.slug ? "page" : undefined}>
                       <StationMark
                         name={other.station.name}
                         slug={other.slug}
@@ -408,7 +359,7 @@ export default async function StationPage({ params }: StationPageProps) {
                         size="sm"
                       />
                       <span className="station-nav__name">{other.station.name}</span>
-                    </Link>
+                    </a>
                   </li>
                 ))}
               </ul>

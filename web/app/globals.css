@@ -1,15 +1,4 @@
-/*
- * GTA Radio Archive: a graphic broadcast identity in ink, cobalt and gold. The home page opens
- * on a city at dusk with the car-radio preset bank; inner pages open on a navy banner with a
- * frequency rule; reading happens on calm light paper with soft, layered cards.
- */
-
-/* The tuner needle's position on the home preset bank, registered so it can transition. */
-@property --needle {
-  syntax: "<number>";
-  inherits: true;
-  initial-value: 2.5;
-}
+/* Archive layout, reading styles and shared controls. The receiver is styled in receiver.css. */
 
 :root {
   color-scheme: light;
@@ -49,13 +38,6 @@
   --lift-raised:
     0 1px 2px rgb(23 43 66 / 0.08),
     0 18px 40px -20px rgb(23 43 66 / 0.38);
-
-  /* Dusk: the home sky from night blue down to the warm haze on the horizon. */
-  --dusk-0: #0f1e33;
-  --dusk-1: #172f50;
-  --dusk-2: #22477a;
-  --dusk-3: #2f5d99;
-  --haze: #f6c9a0;
 
   --gutter: clamp(16px, 4.2vw, 80px);
   --shell: 1760px;
@@ -121,7 +103,6 @@ body {
 .playlist__count,
 .home-stats dd,
 .dial,
-.station-readout,
 .station-mark__code,
 .hit {
   font-variant-numeric: tabular-nums;
@@ -777,20 +758,8 @@ main:focus {
 
 /* Footer */
 
-/* Footer: the road out of town, its lane dashes running under the archive's sign-off. */
 .site-footer {
   margin-top: auto;
-  background: var(--ink);
-  color: var(--sky-on-ink);
-  border-top: 4px solid var(--gold);
-}
-
-.site-footer__road {
-  height: 22px;
-  background:
-    linear-gradient(90deg, rgb(243 199 106 / 0.75) 0 50%, transparent 50%) left 0 center / 64px 3px repeat-x,
-    var(--ink-deep);
-  border-bottom: 1px solid #26405f;
 }
 
 .site-footer__inner {
@@ -845,75 +814,9 @@ main:focus {
   outline-offset: 2px;
 }
 
-/*
- * Home masthead: a city at dusk. The sky runs from night blue down to warm haze on the horizon;
- * the generated skyline stands below all the text, on a street-level band that the preset bank
- * overlaps. Nothing is ever drawn behind the words.
- */
-
-.home-hero {
-  --horizon: 76px;
-  --ground: 40px;
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  padding-bottom: calc(var(--horizon) + var(--ground));
-  color: var(--white);
-  background:
-    radial-gradient(70% 160px at 72% calc(100% - var(--ground)), rgb(255 214 160 / 0.85), rgb(246 201 160 / 0.35) 45%, transparent 75%),
-    radial-gradient(40% 90px at 18% calc(100% - var(--ground)), rgb(246 201 160 / 0.45), transparent 80%),
-    linear-gradient(
-      0deg,
-      #f3d3a8 var(--ground),
-      #e9b993 calc(var(--ground) + var(--horizon) * 0.3),
-      #8fa3c6 calc(var(--ground) + var(--horizon) * 0.75),
-      var(--dusk-3) calc(var(--ground) + var(--horizon) + 24px),
-      var(--dusk-2) calc(var(--ground) + var(--horizon) + 140px),
-      var(--dusk-1) 72%,
-      var(--dusk-0) 100%
-    );
-}
-
-/* Street level: the city's base runs on behind the preset bank, a faint gold kerb line along it. */
-.home-hero::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: var(--ground);
-  background:
-    linear-gradient(90deg, transparent, rgb(243 199 106 / 0.3) 15% 85%, transparent) left 0 top 0 / 100% 2px no-repeat,
-    linear-gradient(180deg, var(--dusk-1), #13253d);
-}
-
-.skyline {
-  position: absolute;
-  z-index: -1;
-  left: 0;
-  bottom: var(--ground);
-  width: 100%;
-  height: var(--horizon);
-  pointer-events: none;
-}
-
-.skyline__far {
-  fill: #5f78a3;
-  opacity: 0.55;
-}
-
-.skyline__near {
-  fill: var(--dusk-1);
-}
-
-.skyline__windows {
-  fill: #f6d488;
-  opacity: 0.85;
-}
+/* Home masthead */
 
 .home-top {
-  position: relative;
   display: grid;
   gap: 16px;
   padding-block: 18px 14px;
@@ -945,24 +848,6 @@ main:focus {
   color: var(--sky-on-ink);
   font-size: 15px;
   line-height: 22px;
-}
-
-.home-stats {
-  display: none;
-}
-
-/* The quick search sits recessed into the sky: dark glass, a white field and the gold button. */
-.quick-search {
-  padding: 14px;
-  color: var(--white);
-  background: linear-gradient(180deg, rgb(8 17 30 / 0.62), rgb(8 17 30 / 0.46));
-  border: 1px solid rgb(210 226 242 / 0.2);
-  border-radius: 14px;
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.08),
-    inset 0 3px 14px rgb(0 0 0 / 0.28),
-    0 20px 40px -24px rgb(5 12 22 / 0.8);
-  backdrop-filter: blur(8px);
 }
 
 .quick-search__label {
@@ -1000,121 +885,6 @@ main:focus {
 
 .quick-search__nojs a {
   color: var(--gold);
-}
-
-.home-main {
-  position: relative;
-  z-index: 1;
-  margin-top: -40px;
-  padding-bottom: 72px;
-}
-
-@media (min-width: 768px) {
-  .home-hero {
-    --horizon: 120px;
-    --ground: 64px;
-  }
-
-  .home-top {
-    padding-block: 40px 20px;
-    gap: 24px;
-  }
-
-  .home-top__intro .lede {
-    margin-top: 16px;
-    font-size: 20px;
-    line-height: 30px;
-  }
-
-  /* Archive totals on a solid readout plate, so they never sit on artwork. */
-  .home-stats {
-    display: inline-flex;
-    margin-top: 24px;
-    background: var(--ink-deep);
-    border: 1px solid rgb(210 226 242 / 0.16);
-    border-radius: 10px;
-    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.06);
-  }
-
-  .home-stats div {
-    display: flex;
-    align-items: baseline;
-    gap: 10px;
-    padding: 10px 20px;
-  }
-
-  .home-stats div + div {
-    border-left: 1px solid rgb(210 226 242 / 0.16);
-  }
-
-  .home-stats dt {
-    color: var(--sky-on-ink);
-    font-size: 14px;
-    font-weight: 600;
-  }
-
-  .home-stats dd {
-    color: var(--gold);
-    font-family: var(--font-head);
-    font-size: 30px;
-    font-weight: 800;
-    line-height: 1;
-    font-variant-numeric: tabular-nums;
-  }
-
-  .quick-search {
-    padding: 20px 22px;
-  }
-
-  .quick-search__hint {
-    font-size: 14px;
-    line-height: 20px;
-  }
-
-  .home-main {
-    margin-top: -64px;
-  }
-}
-
-@media (min-width: 1200px) {
-  .home-hero {
-    --horizon: 150px;
-    --ground: 84px;
-  }
-
-  .home-top {
-    grid-template-columns: minmax(0, 1fr) minmax(420px, 580px);
-    align-items: end;
-    column-gap: 80px;
-    padding-block: 56px 28px;
-  }
-
-  .quick-search {
-    padding: 24px 26px;
-  }
-
-  .home-main {
-    margin-top: -84px;
-  }
-}
-
-/*
- * Short laptop screens (1280x800, 1366x768): a lower sky and street, so the whole radio and the
- * station column headings come into the first screen. Tall screens and phones are unchanged.
- */
-@media (min-width: 1200px) and (max-height: 920px) {
-  .home-hero {
-    --horizon: 108px;
-    --ground: 64px;
-  }
-
-  .home-top {
-    padding-block: 30px 14px;
-  }
-
-  .home-main {
-    margin-top: -64px;
-  }
 }
 
 /* Inner Page Banners */
@@ -1211,6 +981,7 @@ main:focus {
   --needle-top: 17px;
   --needle-bottom: 31px;
   position: relative;
+  container: dial / inline-size;
   padding: 7px 18px 5px;
   overflow: hidden;
   background: linear-gradient(180deg, #08121f, #0f2035 70%, #0b1828);
@@ -1247,15 +1018,19 @@ main:focus {
 /*
  * Which labels show, which text a mark label uses and where it is anchored are decided at build
  * time per layer (see Dial). Numerals carry "show" or "none"; mark labels carry "none" or their
- * text and anchor, such as "short start": data-phone below 768px, data-tablet to 1199px,
- * data-desk to 1599px and data-wide from 1600px.
+ * text and anchor, such as "short start": the dial picks the layer that fits its scale.
  */
 .dial__full,
 .dial__short {
   display: none;
 }
 
-@media (max-width: 767px) {
+@container dial (width < 640px) {
+  .dial .dial__label,
+  .dial .dial__mark-label {
+    font-size: 12px;
+  }
+
   .dial [data-phone~="none"] {
     display: none;
   }
@@ -1274,7 +1049,7 @@ main:focus {
   }
 }
 
-@media (min-width: 768px) and (max-width: 1199px) {
+@container dial (640px <= width < 1040px) {
   .dial [data-tablet~="none"] {
     display: none;
   }
@@ -1293,7 +1068,7 @@ main:focus {
   }
 }
 
-@media (min-width: 1200px) and (max-width: 1599px) {
+@container dial (1040px <= width < 1400px) {
   .dial [data-desk~="none"] {
     display: none;
   }
@@ -1312,7 +1087,7 @@ main:focus {
   }
 }
 
-@media (min-width: 1600px) {
+@container dial (width >= 1400px) {
   .dial [data-wide~="none"] {
     display: none;
   }
@@ -1459,106 +1234,6 @@ main:focus {
 
   .page-banner--dial .page-intro {
     padding-bottom: 28px;
-  }
-}
-
-/* Game banner: title and one stat line beside the actions, the release-year dial beneath both. */
-
-.game-hero__head {
-  display: grid;
-  gap: 14px;
-}
-
-.game-hero__copy {
-  min-width: 0;
-}
-
-.game-hero__head .page-intro__jump {
-  margin-top: 0;
-}
-
-.page-intro--game > .dial {
-  margin-top: 20px;
-}
-
-@media (min-width: 1200px) {
-  .page-intro--game > .dial {
-    margin-top: 28px;
-  }
-}
-
-@media (min-width: 1100px) {
-  .game-hero__head {
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: end;
-    column-gap: 48px;
-  }
-}
-
-/* Station banner: badge and title lead; a summary sized to its content sits on the right. */
-
-.station-banner__layout {
-  display: grid;
-  gap: 16px;
-}
-
-.station-banner__art,
-.station-readout {
-  display: none;
-}
-
-@media (min-width: 1024px) {
-  .station-banner__layout {
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: end;
-    column-gap: 48px;
-  }
-
-  .station-banner__art {
-    display: block;
-    width: 340px;
-  }
-
-  .banner-art {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
-
-  .station-readout {
-    display: flex;
-    margin: 0;
-    background: rgb(8 17 30 / 0.55);
-    border: 1px solid rgb(210 226 242 / 0.16);
-    border-top: 3px solid var(--gold);
-    border-radius: 12px;
-    box-shadow: inset 0 2px 10px rgb(0 0 0 / 0.25);
-  }
-
-  .station-readout div {
-    display: flex;
-    flex-direction: column-reverse;
-    padding: 12px 22px 14px;
-  }
-
-  .station-readout div + div {
-    border-left: 1px solid rgb(210 226 242 / 0.14);
-  }
-
-  .station-readout dt {
-    color: var(--sky-on-ink);
-    font-size: 13px;
-    font-weight: 600;
-    line-height: 18px;
-  }
-
-  .station-readout dd {
-    color: var(--white);
-    font-family: var(--font-head);
-    font-size: 34px;
-    font-weight: 800;
-    line-height: 1;
-    font-variant-numeric: tabular-nums;
   }
 }
 
@@ -3045,61 +2720,6 @@ main:focus {
   line-height: 18px;
 }
 
-.track:target .track__position {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 6px;
-  color: var(--ink);
-}
-
-.track:target .track__position::after {
-  content: "";
-  width: 17px;
-  height: 14px;
-  background:
-    linear-gradient(var(--gold-lip), var(--gold-lip)) 0 100% / 3px 60% no-repeat,
-    linear-gradient(var(--gold-lip), var(--gold-lip)) 7px 100% / 3px 100% no-repeat,
-    linear-gradient(var(--gold-lip), var(--gold-lip)) 14px 100% / 3px 40% no-repeat;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .track:target .track__position::after {
-    /* Two full cycles on arrival, then the meter rests. */
-    animation: level-meter 900ms ease-in-out 4 alternate;
-  }
-}
-
-@keyframes level-meter {
-  0% {
-    background-size:
-      3px 60%,
-      3px 100%,
-      3px 40%;
-  }
-
-  33% {
-    background-size:
-      3px 100%,
-      3px 45%,
-      3px 80%;
-  }
-
-  66% {
-    background-size:
-      3px 35%,
-      3px 80%,
-      3px 100%;
-  }
-
-  100% {
-    background-size:
-      3px 85%,
-      3px 60%,
-      3px 55%;
-  }
-}
-
 .track__position {
   grid-row: 1 / span 3;
   color: var(--blue);
@@ -4223,7 +3843,7 @@ html.has-mode .field--mode-reserve {
     padding: 14px;
   }
 
-  /* Series small, distinct name large, as on the home keys, so no name wraps mid-title. */
+  /* Keep the series and subtitle separate so each can wrap on word boundaries. */
   .recovery__browse .browse__name {
     text-decoration: none;
   }
@@ -4234,7 +3854,7 @@ html.has-mode .field--mode-reserve {
     font-size: 13px;
     font-weight: 600;
     line-height: 18px;
-    white-space: nowrap;
+    white-space: normal;
   }
 
   .recovery__browse .browse__distinct {
@@ -4243,7 +3863,7 @@ html.has-mode .field--mode-reserve {
     font-size: 28px;
     font-weight: 800;
     line-height: 30px;
-    white-space: nowrap;
+    white-space: normal;
     text-decoration: underline;
     text-decoration-color: var(--underline-quiet);
     text-decoration-thickness: 2px;
@@ -4324,8 +3944,7 @@ html.has-mode .field--mode-reserve {
   .recovery,
   .empty-note,
   .quick-search,
-  .home-stats,
-  .station-readout {
+  .home-stats {
     border: 1px solid ButtonText;
     box-shadow: none;
   }
@@ -4351,27 +3970,14 @@ html.has-mode .field--mode-reserve {
   }
 
   /* Decorative drawings go; the words and controls stay. */
-  .skyline,
-  .home-hero::before,
   .station-mark__art,
   .spotify-link__icon,
   .scale-ticks,
   .dial,
   .page-banner__dial,
-  .banner-art,
-  .frequency-rule,
-  .site-footer__road,
-  .track:target .track__position::after {
+  .frequency-rule {
     display: none;
   }
-
-  /* Without the skyline the sky needs no room for it. */
-  .home-hero {
-    --horizon: 16px;
-    background: Canvas;
-  }
-
-
 
   /* Current state: border and underline only, so the outline stays free for focus. */
   .preset-strip__key[aria-current],

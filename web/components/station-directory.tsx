@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { StationMark } from "@/components/station-mark";
 import type { GameView, StationView } from "@/lib/catalog.server";
 import { formatList, plural } from "@/lib/format";
@@ -76,7 +75,7 @@ export function StationDirectory({ game }: { game: GameView }) {
         {game.stations.map((station) => (
           <li key={station.slug} className="directory__item">
             <div className="directory__station">
-              <Link href={station.href} className="directory__name" prefetch={false}>
+              <a href={station.href} className="directory__name">
                 <StationMark
                   name={station.station.name}
                   slug={station.slug}
@@ -91,7 +90,7 @@ export function StationDirectory({ game }: { game: GameView }) {
                     {modesTag(station, defaults)}
                   </span>
                 ) : null}
-              </Link>
+              </a>
             </div>
             <p className="directory__style">{station.station.musicStyle}</p>
             <div className="directory__facts">

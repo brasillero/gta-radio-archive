@@ -46,10 +46,14 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
 
       <ol className={hasNotes ? "tracklist" : "tracklist tracklist--no-notes"}>
         {tracks.map(({ appearance, recording, anchor }) => (
-          <li key={anchor} id={anchor} className="track">
-            <span className="track__position" aria-hidden="true">
-              {appearance.position}
-            </span>
+          <li key={anchor} id={anchor} className="track" data-title={recording.title}>
+            <div className="track__position">
+              <button type="button" className="track__cue js-only" aria-label={`Cue ${recording.title} by ${recording.artistCredit}`}>
+                <span aria-hidden="true">{appearance.position}</span>
+                <span className="track__levels" aria-hidden="true"><i /><i /><i /></span>
+              </button>
+              <noscript><span aria-hidden="true">{appearance.position}</span></noscript>
+            </div>
             {/* Shown only on the row a link points at (see .track:target), naming where it plays. */}
             <div className="track__main" data-context={context}>
               <p className="track__title">

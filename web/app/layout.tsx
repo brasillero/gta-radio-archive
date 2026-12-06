@@ -5,17 +5,19 @@ import type { ReactNode } from "react";
 import { getArchive } from "@/lib/catalog.server";
 import { searchHref } from "@/lib/routes";
 import "./globals.css";
+import "./receiver.css";
 
+// Hold the size-adjusted fallback for the page view if a preloaded face misses first paint.
 const display = Barlow_Condensed({
   weight: ["600", "700", "800"],
   subsets: ["latin", "latin-ext"],
-  display: "swap",
+  display: "optional",
   variable: "--font-display",
 });
 
 const text = Instrument_Sans({
   subsets: ["latin", "latin-ext"],
-  display: "swap",
+  display: "optional",
   variable: "--font-text",
 });
 
@@ -26,7 +28,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#172B42",
+  themeColor: "#171b24",
   colorScheme: "light",
 };
 
@@ -52,7 +54,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         </a>
         {children}
         <footer className="site-footer">
-          <div className="site-footer__road" aria-hidden="true" />
           <div className="shell site-footer__inner">
             <div className="site-footer__brand">
               <p className="site-footer__title">GTA Radio Archive</p>
@@ -65,7 +66,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               <ul>
                 {games.map((game) => (
                   <li key={game.slug}>
-                    <Link prefetch={false} href={game.href}>{game.game.name}</Link>
+                    <a href={game.href}>{game.game.name}</a>
                   </li>
                 ))}
                 <li>

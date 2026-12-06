@@ -1,5 +1,6 @@
-import { BrandEmblem, Skyline } from "@/components/broadcast-graphics";
+import { BrandEmblem } from "@/components/broadcast-graphics";
 import { PresetBank } from "@/components/preset-bank";
+import { RadioReceiver } from "@/components/radio-receiver";
 import { searchableSongCount } from "@/lib/search-index.server";
 import { getArchive } from "@/lib/catalog.server";
 import { plural } from "@/lib/format";
@@ -12,15 +13,13 @@ export default function HomePage() {
   const playlistCount = games.reduce((total, game) => total + game.playlistCount, 0);
 
   return (
-    <>
+    <main id="main" tabIndex={-1} className="home-main">
       <header className="home-hero">
         <div className="shell home-top">
           <div className="home-top__intro">
             <div className="home-brand-row">
               <BrandEmblem />
-              <span className="home-brand-span" aria-hidden="true">
-                {games[0]?.launchYear}–{games.at(-1)?.launchYear} Broadcast Catalog
-              </span>
+              <span className="home-brand-span">On the air, {games[0]?.launchYear}–{games.at(-1)?.launchYear}</span>
             </div>
             <h1 className="home-title">GTA Radio Archive</h1>
             <p className="lede">
@@ -72,11 +71,11 @@ export default function HomePage() {
             </p>
           </form>
         </div>
-        <Skyline />
+        <div className="shell home-receiver"><RadioReceiver games={games} /></div>
       </header>
-      <main id="main" tabIndex={-1} className="shell home-main">
+      <div className="shell home-directory">
         <PresetBank games={games} />
-      </main>
-    </>
+      </div>
+    </main>
   );
 }

@@ -17,20 +17,20 @@ export function ArchiveHeader({ currentGame, onGamePage = false, onSearchPage = 
   return (
     <header className="site-header">
       <div className="shell site-header__inner">
-        <Link prefetch={false} href={homeHref()} className="wordmark">
+        <a href={homeHref()} className="wordmark">
           <BrandEmblem />
           <span>GTA Radio Archive</span>
-        </Link>
+        </a>
         <nav aria-label="Games" className="preset-strip">
           <ul>
             {games.map((game, index) => {
               const current = game.slug === currentGame;
               return (
                 <li key={game.slug}>
-                  <Link
-                    prefetch={false}
+                  <a
                     href={game.href}
                     className="preset-strip__key"
+                    data-game={game.slug}
                     aria-current={current ? (onGamePage ? "page" : "true") : undefined}
                     title={game.game.name}
                   >
@@ -38,7 +38,7 @@ export function ArchiveHeader({ currentGame, onGamePage = false, onSearchPage = 
                       {index + 1}
                     </span>
                     {game.shortName}
-                  </Link>
+                  </a>
                 </li>
               );
             })}
