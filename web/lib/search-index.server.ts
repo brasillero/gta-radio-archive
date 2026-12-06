@@ -77,6 +77,18 @@ export function songCountForGame(gameId: string): number {
   ).length;
 }
 
+/** Number of distinct songs with at least one appearance in the given game mode. */
+export function songCountForMode(gameId: string, modeId: string): number {
+  const index = buildSearchIndex();
+  const gamePosition = index.games.findIndex((game) => game.id === gameId);
+  return index.recordings.filter(([, , refs]) =>
+    refs.some(([playlistPosition]) => {
+      const playlist = index.playlists[playlistPosition];
+      return playlist !== undefined && index.stations[playlist[0]]?.[1] === gamePosition && playlist[4].includes(modeId);
+    }),
+  ).length;
+}
+
 /** Number of distinct songs the search covers. */
 export function searchableSongCount(): number {
   return buildSearchIndex().recordings.length;

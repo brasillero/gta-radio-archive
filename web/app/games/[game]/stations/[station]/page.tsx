@@ -208,17 +208,22 @@ const TRACK_LANDING = `(function () {
       }
       if (!margin) margin = 16;
     }
-    // Near the end of the page the scroll stops short: land on the last row edge it can reach.
+    // Near the end of the page the scroll stops short: land on the last edge it can reach, taken
+    // from every row, playlist and playlist header in the page, so no earlier row is sliced.
     var rowTop = top + scrollY;
     var limit = document.documentElement.scrollHeight - innerHeight;
     if (rowTop - margin > limit) {
-      for (var j = index; j >= 0; j--) {
-        var edge = rows[j].getBoundingClientRect().top + scrollY;
-        if (edge <= limit) { margin = rowTop - edge; break; }
+      var edges = document.querySelectorAll("main .track, main .playlist, main .playlist__header");
+      var best = -1;
+      for (var j = 0; j < edges.length; j++) {
+        var edge = edges[j].getBoundingClientRect().top + scrollY;
+        if (edge <= limit && edge <= rowTop && edge > best) best = edge;
       }
+      if (best >= 0) margin = rowTop - best;
     }
     row.style.scrollMarginTop = margin + "px";
-    row.scrollIntoView();
+    // Instant, so the arrival does not slide (the page otherwise scrolls smoothly).
+    row.scrollIntoView({ behavior: "instant" });
   }
   // Measure again once fonts and the page have loaded, unless the reader has moved already.
   var moved = false;

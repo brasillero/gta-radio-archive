@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import { ArchiveHeader } from "@/components/archive-header";
 import { FrequencyRule } from "@/components/broadcast-graphics";
 import { TrackSearch, type SearchGameOption } from "@/components/track-search";
-import { searchableSongCount, songCountForGame } from "@/lib/search-index.server";
+import { searchableSongCount, songCountForGame, songCountForMode } from "@/lib/search-index.server";
 import { getArchive } from "@/lib/catalog.server";
 import { plural } from "@/lib/format";
 
@@ -57,7 +57,7 @@ export default function SearchPage() {
     name: game.game.name,
     shortName: game.shortName,
     href: game.href,
-    modes: game.game.modes.map(({ id, name }) => ({ id, name })),
+    modes: game.game.modes.map(({ id, name }) => ({ id, name, songCount: songCountForMode(game.game.id, id) })),
     songCount: songCountForGame(game.game.id),
   }));
 
@@ -66,12 +66,13 @@ export default function SearchPage() {
       <ArchiveHeader onSearchPage />
       <main id="main" tabIndex={-1} className="page-wrap page--search">
         {/*
-          Runs before the results area renders: with a query in the address, room is reserved for
-          the results that will load, so nothing below them moves. An empty search reserves nothing.
+          Runs before the results area renders: with a query or filters in the address, room is
+          reserved for the results (and the Mode field a filter can add), so nothing below them
+          moves. A plain empty search reserves only the hint's height.
         */}
         <script
           dangerouslySetInnerHTML={{
-            __html: 'if(/[?&]q=[^&]/.test(location.search))document.documentElement.classList.add("has-query")',
+            __html: 'if(/[?&](q|game|mode)=[^&]/.test(location.search))document.documentElement.classList.add("has-query")',
           }}
         />
         <div className="page-banner page-banner--compact page-banner--search">

@@ -1098,6 +1098,25 @@ main:focus {
   }
 }
 
+/*
+ * Short laptop screens (1280x800, 1366x768): a lower sky and street, so the whole radio and the
+ * station column headings come into the first screen. Tall screens and phones are unchanged.
+ */
+@media (min-width: 1200px) and (max-height: 920px) {
+  .home-hero {
+    --horizon: 108px;
+    --ground: 64px;
+  }
+
+  .home-top {
+    padding-block: 30px 14px;
+  }
+
+  .home-main {
+    margin-top: -64px;
+  }
+}
+
 /* Inner Page Banners */
 
 .page-wrap {
@@ -1718,15 +1737,27 @@ main:focus {
   display: contents;
 }
 
+/*
+ * Game pages from 1200px: stations and the sticky At a glance card share a first row (the card
+ * cannot leave it); Release history runs below at full width as a grid of cards on one rule,
+ * two columns to 1599px and three from 1600px.
+ */
 @media (min-width: 1200px) {
   .split--game {
-    grid-template-columns: minmax(0, 1fr) minmax(340px, 400px);
-    grid-template-rows: auto 1fr;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
-      "main modes"
-      "main releases";
-    column-gap: 56px;
-    row-gap: 36px;
+      "top"
+      "releases";
+    row-gap: 48px;
+  }
+
+  .split__top {
+    grid-area: top;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
+    grid-template-areas: "main modes";
+    column-gap: 40px;
+    align-items: start;
   }
 
   .split--game .split__main {
@@ -1735,13 +1766,61 @@ main:focus {
 
   .split--game .split__modes {
     grid-area: modes;
-    align-self: start;
+    position: sticky;
+    top: 24px;
   }
 
   .split--game .split__releases {
     grid-area: releases;
   }
 
+  .split--game .timeline {
+    display: grid;
+    grid-template-columns: repeat(var(--timeline-columns, 2), minmax(0, 1fr));
+    align-items: start;
+    gap: 28px 24px;
+    padding: 0;
+    border-left: 0;
+  }
+
+  .split--game .timeline__item,
+  .split--game .timeline__item:last-child {
+    margin: 26px 0 0;
+  }
+
+  .split--game .timeline__item::before {
+    top: -26px;
+    left: 18px;
+    z-index: 1;
+  }
+
+  /* Segments overlap by a pixel at each end so the rule reads as one continuous line. */
+  .split--game .timeline__item::after {
+    content: "";
+    position: absolute;
+    top: -20px;
+    left: -1px;
+    right: -25px;
+    height: 3px;
+    background: var(--ink);
+  }
+
+  .split--game .timeline__item:last-child::after {
+    right: 0;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1599px) {
+  .split--game .timeline__item:nth-child(2n + 1)::after {
+    left: 0;
+  }
+
+  .split--game .timeline__item:nth-child(2n)::after {
+    right: 0;
+  }
+}
+
+@media (min-width: 1200px) {
   .split--station {
     grid-template-columns: 300px minmax(0, 1fr);
     grid-template-rows: auto 1fr;
@@ -1789,9 +1868,10 @@ main:focus {
     column-gap: 16px;
   }
 
+  /* A narrower Browse column on laptops leaves the results room for their columns. */
   .split--search {
-    grid-template-columns: minmax(0, 1fr) 380px;
-    column-gap: 64px;
+    grid-template-columns: minmax(0, 1fr) 310px;
+    column-gap: 36px;
   }
 }
 
@@ -1861,72 +1941,26 @@ main:focus {
 }
 
 @media (min-width: 1600px) {
+  .split--search {
+    grid-template-columns: minmax(0, 1fr) 380px;
+    column-gap: 64px;
+  }
+
   .split--game {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto;
-    grid-template-areas:
-      "top"
-      "releases";
+    --timeline-columns: 3;
     row-gap: 56px;
   }
 
-  /* Stations and the At a glance card in their own row; the sticky card cannot leave it. */
   .split__top {
-    grid-area: top;
-    display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(390px, 470px);
-    grid-template-areas: "main modes";
     column-gap: 76px;
-    align-items: start;
-  }
-
-  .split--game .split__modes {
-    position: sticky;
-    top: 24px;
-  }
-
-  /*
-   * Release history as a row of cards hanging from one ink rule, in release order. Each card
-   * draws the rule above itself and across the gap to its right (except the last in a row and the
-   * last card), and its dot sits on top of the rule.
-   */
-  .split--game .timeline {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    align-items: start;
-    gap: 28px 24px;
-    padding: 0;
-    border-left: 0;
-  }
-
-  .split--game .timeline__item,
-  .split--game .timeline__item:last-child {
-    margin: 26px 0 0;
-  }
-
-  .split--game .timeline__item::before {
-    top: -26px;
-    left: 18px;
-    z-index: 1;
-  }
-
-  /* Segments overlap by a pixel at each end so the rule reads as one continuous line. */
-  .split--game .timeline__item::after {
-    content: "";
-    position: absolute;
-    top: -20px;
-    left: -1px;
-    right: -25px;
-    height: 3px;
-    background: var(--ink);
   }
 
   .split--game .timeline__item:nth-child(3n + 1)::after {
     left: 0;
   }
 
-  .split--game .timeline__item:nth-child(3n)::after,
-  .split--game .timeline__item:last-child::after {
+  .split--game .timeline__item:nth-child(3n)::after {
     right: 0;
   }
 }
@@ -1961,7 +1995,7 @@ main:focus {
   display: none;
 }
 
-/* Below 1360px the directory is one panel of compact rows: badge and name, then style and counts. */
+/* Below 1200px the directory is one panel of compact rows: badge and name, then style and counts. */
 .directory-wrap {
   background: var(--white);
   border: 1px solid var(--edge);
@@ -2080,7 +2114,7 @@ main:focus {
   grid-column: 2;
 }
 
-/* Below 1360px modes and the catalog count each take a line; from 1360px each is a column. */
+/* Below 1200px modes and the catalog count each take a line; from 1200px each is a column. */
 .directory__facts {
   display: flex;
   flex-direction: column;
@@ -2107,12 +2141,13 @@ main:focus {
   font-variant-numeric: tabular-nums;
 }
 
-@media (min-width: 1360px) {
+@media (min-width: 1200px) {
   .directory__head {
     display: grid;
     grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.1fr) 11.5rem;
     column-gap: 24px;
-    padding: 10px 24px;
+    /* Matches the rows: 20px padding plus their 4px hover rail on the left, 20px on the right. */
+    padding: 10px 20px 10px 24px;
     background: var(--ink);
     color: var(--gold);
     font-family: var(--font-head);
@@ -2273,10 +2308,18 @@ main:focus {
   padding-block: 0;
 }
 
-/* 8. Game hero buttons share the row equally on narrow phones. */
+/* Game hero buttons share one row in equal halves on narrow phones, as on the 404. */
 @media (max-width: 419px) {
+  .page-intro__jump {
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+
   .page-intro__jump .banner-action {
-    flex: 1 1 100%;
+    flex: 1 1 0;
+    min-width: 0;
+    padding-inline: 10px;
+    text-align: center;
   }
 }
 
@@ -2415,7 +2458,6 @@ main:focus {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 10px 36px;
-  max-width: 1280px;
   margin-top: 16px;
   padding-top: 14px;
   border-top: 1px solid rgb(210 226 242 / 0.22);
@@ -2429,6 +2471,7 @@ main:focus {
 }
 
 .facts dd {
+  max-width: 62ch;
   margin-top: 2px;
   color: var(--white);
   font-size: 15px;
@@ -3178,6 +3221,44 @@ main:focus {
   }
 }
 
+/*
+ * From 600px the form is laid out by the search column's own width: two deliberate rows below
+ * 720px (the query, then game, mode and Search), one row from 720px. Search never wraps alone.
+ */
+.split--search > .split__main {
+  container: search-panel / inline-size;
+}
+
+@container search-panel (min-width: 600px) {
+  .search-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+  }
+
+  .search-form:has(#search-mode) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  }
+
+  .search-form .field--query {
+    grid-column: 1 / -1;
+  }
+}
+
+@container search-panel (min-width: 720px) {
+  .search-form {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1.3fr) auto;
+  }
+
+  .search-form:has(#search-mode) {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.2fr) minmax(0, 1fr) auto;
+  }
+
+  .search-form .field--query {
+    grid-column: auto;
+  }
+}
+
 .search--fallback {
   position: relative;
 }
@@ -3243,12 +3324,12 @@ main:focus {
 
 /*
  * Result rows follow the results panel's own width (a container), not the window's: hits stack
- * in a narrow panel, spread into four columns from 840px, and from 1000px each result is one table
+ * in a narrow panel, spread into four columns from 800px, and from 960px each result is one table
  * row under a header row. Header and hits share one column template.
  */
 .search-results {
   --hit-columns: minmax(0, 1.15fr) minmax(0, 0.8fr) minmax(0, 1.25fr) 8.5rem;
-  --track-column: 220px;
+  --track-column: 200px;
   container: results / inline-size;
   padding-top: 28px;
 }
@@ -3419,8 +3500,8 @@ main:focus {
   display: none;
 }
 
-/* From 840px the header names the four hit columns; from 1000px it adds the Track column. */
-@container results (min-width: 840px) and (max-width: 999px) {
+/* From 800px the header names the four hit columns; from 960px it adds the Track column. */
+@container results (min-width: 800px) and (max-width: 959px) {
   .results__head {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -3430,13 +3511,13 @@ main:focus {
   }
 }
 
-@container results (min-width: 1000px) {
+@container results (min-width: 960px) {
   .results__head {
     grid-template-columns: var(--track-column) minmax(0, 1fr);
   }
 }
 
-@container results (min-width: 840px) {
+@container results (min-width: 800px) {
   .results__head {
     display: grid;
     column-gap: 32px;
@@ -3498,7 +3579,9 @@ main:focus {
 
 .hit {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  /* Stacked: the track number and release date sit right after the station name, not far right. */
+  grid-template-columns: minmax(0, max-content) auto;
+  justify-content: start;
   grid-template-areas:
     "station when"
     "game game"
@@ -3554,7 +3637,7 @@ main:focus {
 
 .hit__when {
   grid-area: when;
-  text-align: right;
+  text-align: left;
   font-variant-numeric: tabular-nums;
 }
 
@@ -3582,15 +3665,16 @@ main:focus {
   content: ", " / "";
 }
 
-.hit__when .hit__sub {
-  display: none;
-}
-
-@container results (min-width: 840px) {
+@container results (min-width: 800px) {
   .hit {
     grid-template-columns: var(--hit-columns);
+    justify-content: stretch;
     grid-template-areas: "station game playlist when";
     align-items: start;
+  }
+
+  .hit__when {
+    text-align: right;
   }
 
   .hit__game,
@@ -3610,7 +3694,7 @@ main:focus {
   }
 }
 
-@container results (min-width: 1000px) {
+@container results (min-width: 960px) {
   .result {
     grid-template-columns: var(--track-column) minmax(0, 1fr);
   }
@@ -3818,18 +3902,43 @@ main:focus {
   }
 }
 
+/*
+ * From 900px the advice runs as one row above the games (copy beside its buttons); from 1640px
+ * it becomes a column beside them. The games follow their own panel's width: a row of five cards
+ * when the longest name fits, three and two below that, and a list in a narrow panel.
+ */
 @media (min-width: 900px) {
-  .recovery {
-    grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
-  }
-
   .recovery__actions {
-    padding: 28px 32px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 32px;
+    padding: 24px 30px 4px;
   }
 
   .recovery__copy {
     font-size: 18px;
     line-height: 28px;
+  }
+
+  .not-found__actions {
+    margin-top: 0;
+  }
+
+  .recovery .recovery__browse {
+    padding: 18px 30px 26px;
+  }
+}
+
+@media (min-width: 1640px) {
+  .recovery {
+    grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+  }
+
+  .recovery__actions {
+    display: block;
+    padding: 28px 32px;
   }
 
   .not-found__actions {
@@ -3842,11 +3951,21 @@ main:focus {
   }
 }
 
-/* Wide screens: the five games run across the panel as a row of presets. */
-@media (min-width: 1200px) {
+.recovery__browse {
+  container: recovery-browse / inline-size;
+}
+
+/* A game name never splits inside a word. */
+.browse__name,
+.browse__distinct {
+  overflow-wrap: normal;
+  hyphens: none;
+}
+
+@container recovery-browse (min-width: 560px) {
   .recovery__browse ul {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
     margin-top: 14px;
     border-top: 0;
@@ -3875,6 +3994,7 @@ main:focus {
     font-size: 13px;
     font-weight: 600;
     line-height: 18px;
+    white-space: nowrap;
   }
 
   .recovery__browse .browse__distinct {
@@ -3883,6 +4003,7 @@ main:focus {
     font-size: 28px;
     font-weight: 800;
     line-height: 30px;
+    white-space: nowrap;
     text-decoration: underline;
     text-decoration-color: var(--underline-quiet);
     text-decoration-thickness: 2px;
@@ -3891,6 +4012,20 @@ main:focus {
 
   .recovery__browse a:hover .browse__distinct {
     text-decoration-color: currentColor;
+  }
+}
+
+/* Five across only when each card fits "Grand Theft Auto: San Andreas" on its lines. */
+@container recovery-browse (min-width: 1000px) {
+  .recovery__browse ul {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+/* The search sidebar is narrower on laptops; its game names step down a size to fit. */
+@media (min-width: 1200px) and (max-width: 1599px) {
+  .split--search .browse__name {
+    font-size: 15px;
   }
 }
 

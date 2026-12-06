@@ -45,6 +45,20 @@ function scaleLabel(game: GameView): string {
     .join("");
 }
 
+const PLATFORM_WORDS = /PlayStation|Xbox|PS\d|Windows|PC\b|iOS|Android|Switch|console/i;
+
+/**
+ * The platform of a release, for display: the parenthesised part of its name when that names a
+ * platform ("GTA V launch (PS3 / Xbox 360)" gives "PS3 / Xbox 360"), else its scope when the scope
+ * names one ("PlayStation 2, North America"). Null when neither does, so a scope such as
+ * "Original stations" is never shown as a platform.
+ */
+function releasePlatform(name: string, scope: string): string | null {
+  const parenthesised = /\(([^)]+)\)/.exec(name)?.[1];
+  if (parenthesised && PLATFORM_WORDS.test(parenthesised)) return parenthesised;
+  return PLATFORM_WORDS.test(scope) ? scope : null;
+}
+
 const KINDS: { kind: GameView["stations"][number]["station"]["kind"]; label: string }[] = [
   { kind: "music", label: "Music" },
   { kind: "talk", label: "Talk" },
@@ -69,6 +83,7 @@ export default async function GamePage({ params }: GamePageProps) {
     ).length,
   }));
   const firstRelease = game.releases.find((release) => release.release.date === game.launchDate);
+  const platform = firstRelease ? releasePlatform(firstRelease.release.name, firstRelease.release.scope) : null;
   const kindCounts = KINDS.map((kind) => ({
     ...kind,
     count: game.stations.filter((station) => station.station.kind === kind.kind).length,
@@ -155,10 +170,12 @@ export default async function GamePage({ params }: GamePageProps) {
                         <dt>First release</dt>
                         <dd>{formatDate(firstRelease.release.date)}</dd>
                       </div>
-                      <div>
-                        <dt>Platform</dt>
-                        <dd>{firstRelease.release.scope}</dd>
-                      </div>
+                      {platform ? (
+                        <div>
+                          <dt>Platform</dt>
+                          <dd>{platform}</dd>
+                        </div>
+                      ) : null}
                     </>
                   ) : null}
                   <div>

@@ -534,6 +534,24 @@
   }
 }
 
+/* Short laptop screens: lower keys and a tighter gap above the columns (see globals.css). */
+@media (min-width: 1200px) and (max-height: 920px) {
+  .console {
+    padding-top: 14px;
+    row-gap: 12px;
+  }
+
+  .key {
+    min-height: 112px;
+    gap: 10px 10px;
+    padding-block: 12px 14px;
+  }
+
+  .roll {
+    margin-top: 18px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .key,
   .mark,

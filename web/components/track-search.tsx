@@ -14,7 +14,7 @@ export interface SearchGameOption {
   name: string;
   shortName: string;
   href: string;
-  modes: { id: string; name: string }[];
+  modes: { id: string; name: string; songCount: number }[];
   songCount: number;
 }
 
@@ -158,6 +158,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
 
   const selectedGame = games.find((game) => game.id === latest.game);
   const showModes = (selectedGame?.modes.length ?? 0) > 1;
+  const selectedMode = showModes ? selectedGame?.modes.find((mode) => mode.id === latest.mode) : undefined;
   const hasQuery = filters.q.trim().length > 0;
   const hasFilters = filters.game !== "";
   const ready = indexState.status === "ready";
@@ -165,7 +166,9 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
   // card (below the reserved space, off-screen) is hidden, so the games are listed only once.
   const noResults = hasQuery && ready && results.length === 0;
   useEffect(() => {
-    document.documentElement.classList.toggle("search-no-results", noResults);
+    const root = document.documentElement;
+    root.classList.toggle("search-no-results", noResults);
+    return () => root.classList.remove("search-no-results");
   }, [noResults]);
 
 
@@ -299,7 +302,9 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
           <div className="search-hint">
             {selectedGame ? (
               <p>
-                Search {plural(selectedGame.songCount, "song")} in {selectedGame.name} by title or artist.
+                {selectedMode
+                  ? `Search ${plural(selectedMode.songCount, "song")} in ${selectedGame.name}, ${selectedMode.name}, by title or artist.`
+                  : `Search ${plural(selectedGame.songCount, "song")} in ${selectedGame.name} by title or artist.`}
               </p>
             ) : (
               <>
