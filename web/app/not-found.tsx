@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArchiveHeader } from "@/components/archive-header";
-import { FrequencyRule } from "@/components/broadcast-graphics";
+import { OffAirDial } from "@/components/broadcast-graphics";
 import { getArchive } from "@/lib/catalog.server";
 import { plural } from "@/lib/format";
 import { homeHref, searchHref } from "@/lib/routes";
@@ -38,25 +38,21 @@ export default function NotFound() {
     <>
       <ArchiveHeader />
       <main id="main" tabIndex={-1} className="page-wrap">
-        <div className="page-banner page-banner--compact">
+        <div className="page-banner page-banner--dial page-banner--off-air">
           <div className="shell page-intro page-intro--compact">
             <div className="station-hero station-hero--off-air">
               <OffAirMark />
               <div className="station-hero__copy">
                 <h1 className="page-title">Page not found</h1>
-                <p className="lede">
-                  This address does not match a game, station or page in the archive.
-                </p>
+                <p className="lede">This address does not match a game, station or page in the archive.</p>
               </div>
             </div>
-          </div>
-          <div className="page-banner__rule">
-            <div className="shell">
-              <FrequencyRule />
+            <div className="page-banner__dial">
+              <OffAirDial />
             </div>
           </div>
         </div>
-        <div className="shell page">
+        <div className="shell page page--recovery">
           <div className="recovery">
             <div className="recovery__actions">
               <p className="recovery__copy">Search for a track by title or artist, or pick a game to browse its stations.</p>
@@ -65,7 +61,7 @@ export default function NotFound() {
                   Find a track
                 </Link>
                 <Link prefetch={false} href={homeHref()} className="button button--quiet">
-                  Go to the home page
+                  Home
                 </Link>
               </div>
             </div>

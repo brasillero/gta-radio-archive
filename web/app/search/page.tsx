@@ -55,6 +55,8 @@ export default function SearchPage() {
   const options: SearchGameOption[] = games.map((game) => ({
     id: game.game.id,
     name: game.game.name,
+    shortName: game.shortName,
+    href: game.href,
     modes: game.game.modes.map(({ id, name }) => ({ id, name })),
     songCount: songCountForGame(game.game.id),
   }));
@@ -63,8 +65,8 @@ export default function SearchPage() {
     <>
       <ArchiveHeader onSearchPage />
       <main id="main" tabIndex={-1} className="page-wrap page--search">
-        <div className="page-banner page-banner--compact">
-          <div className="shell page-intro page-intro--compact">
+        <div className="page-banner page-banner--compact page-banner--search">
+          <div className="shell page-intro page-intro--search">
             <h1 className="page-title">Find a track</h1>
             <p className="lede">
               Look up any song by title or artist and see every station, edition and playlist that plays it.

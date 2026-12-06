@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArchiveHeader } from "@/components/archive-header";
-import { FrequencyRule, YearScale } from "@/components/broadcast-graphics";
+import { Dial, yearLabels } from "@/components/broadcast-graphics";
 import { ReleaseHistory } from "@/components/release-history";
-import { StationDirectory } from "@/components/station-directory";
+import { defaultModes, StationDirectory } from "@/components/station-directory";
 import { getArchive, getGame, type GameView } from "@/lib/catalog.server";
-import { plural } from "@/lib/format";
+import { formatList, plural } from "@/lib/format";
 import { searchHref } from "@/lib/routes";
 
 export const dynamicParams = false;
@@ -50,6 +50,9 @@ export default async function GamePage({ params }: GamePageProps) {
   if (!game) notFound();
 
   const { games } = getArchive();
+  const firstYear = games[0]?.launchYear ?? game.launchYear;
+  const lastYear = Math.max(games.at(-1)?.launchYear ?? game.launchYear, firstYear + 1);
+  const defaults = defaultModes(game);
   const modeCounts = game.game.modes.map((mode) => ({
     ...mode,
     stations: game.stations.filter((station) => station.station.modeIds.includes(mode.id)).length,
@@ -59,34 +62,40 @@ export default async function GamePage({ params }: GamePageProps) {
     <>
       <ArchiveHeader currentGame={game.slug} onGamePage />
       <main id="main" tabIndex={-1} className="page-wrap">
-        <div className="page-banner">
+        <div className="page-banner page-banner--dial">
           <div className="shell page-intro page-intro--game">
-            <div className="game-banner__layout">
-              <div className="game-banner__copy">
+            <div className="game-hero__head">
+              <div className="game-hero__copy">
                 <h1 className="page-title">{game.game.name}</h1>
                 <p className="lede">
                   <span className="visually-hidden">Released in {game.launchYear}. </span>
                   {summary(game)} {game.playbackCaveat}
                 </p>
-                <p className="page-intro__jump">
-                  <a href="#releases" className="banner-action banner-action--outline">
-                    Release history
-                  </a>
-                  <Link prefetch={false} href={searchHref({ game: game.slug })} className="banner-action banner-action--gold">
-                    Search this game
-                  </Link>
-                </p>
               </div>
-              <YearScale
-                current={game.launchYear}
-                marks={games.map((other) => ({ year: other.launchYear, label: scaleLabel(other) }))}
-              />
+              <p className="page-intro__jump">
+                <a href="#releases" className="banner-action banner-action--outline">
+                  Release history
+                </a>
+                <Link prefetch={false} href={searchHref({ game: game.slug })} className="banner-action banner-action--gold">
+                  Search this game
+                </Link>
+              </p>
             </div>
-          </div>
-          <div className="page-banner__rule">
-            <div className="shell">
-              <FrequencyRule />
-            </div>
+            <Dial
+              className="dial--years"
+              min={firstYear}
+              max={lastYear}
+              labels={yearLabels(firstYear, lastYear, [game.launchYear])}
+              steps={(lastYear - firstYear) * 4}
+              major={4}
+              marks={games.map((other) => ({
+                value: other.launchYear,
+                label: other.shortName,
+                narrow: scaleLabel(other),
+                lit: other.slug === game.slug,
+              }))}
+              needle={game.launchYear}
+            />
           </div>
         </div>
 
@@ -105,6 +114,12 @@ export default async function GamePage({ params }: GamePageProps) {
                   <h2 id="modes-heading" className="section-title">
                     Game modes
                   </h2>
+                  {defaults ? (
+                    <p className="mode-default">
+                      {defaults.count} of {game.stations.length} stations play in {formatList(defaults.names)}; the
+                      others are marked in the list.
+                    </p>
+                  ) : null}
                   <ul className="mode-list">
                     {modeCounts.map((mode) => (
                       <li key={mode.id}>

@@ -136,62 +136,132 @@ function ScaleTicks({ count, major }: { count: number; major: number }) {
   );
 }
 
-const FM_LOW = 88;
-const FM_HIGH = 108;
+export interface DialLabel {
+  value: number;
+  text: string;
+  /** Kept on narrow screens, where only the ends and emphasised numerals show. */
+  emphasis?: boolean;
+}
+
+export interface DialMark {
+  value: number;
+  /** Short name under the mark; `narrow` replaces it on small screens. */
+  label?: string;
+  narrow?: string;
+  lit?: boolean;
+}
+
+interface DialProps {
+  min: number;
+  max: number;
+  labels: DialLabel[];
+  /** Number of minor steps across the scale and how many make a major tick. */
+  steps: number;
+  major: number;
+  marks: DialMark[];
+  needle?: number;
+  /** Text under the needle, such as "No station on this frequency". */
+  needleLabel?: string;
+  className?: string;
+}
 
 /**
- * The station's own frequency on an 88–108 MHz scale, for stations whose name carries one.
- * The needle position is the real frequency; frequencies past the band sit at its end.
+ * The tuning window shared by inner-page banners: a recessed glass strip with numerals, ticks,
+ * marks sitting on the baseline and an optional vermilion needle. It always restates facts the
+ * page gives in text, so it is hidden from assistive technology.
  */
-export function StationTuning({ frequency }: { frequency: number }) {
-  const position = Math.min(100, Math.max(0, ((frequency - FM_LOW) / (FM_HIGH - FM_LOW)) * 100));
+export function Dial({ min, max, labels, steps, major, marks, needle, needleLabel, className }: DialProps) {
+  const at = (value: number) => `${((Math.min(max, Math.max(min, value)) - min) / Math.max(1e-9, max - min)) * 100}%`;
   return (
-    <div className="station-tuning" aria-hidden="true">
-      <div className="station-tuning__labels">
-        {[88, 92, 96, 100, 104, 108].map((label) => (
-          <span key={label} style={{ left: `${((label - FM_LOW) / (FM_HIGH - FM_LOW)) * 100}%` }}>
-            {label}
+    <div className={className ? `dial ${className}` : "dial"} aria-hidden="true">
+      <div className="dial__scale">
+        {labels.map((label, index) => (
+          <span
+            key={label.value}
+            className={[
+              "dial__label",
+              label.emphasis || index === 0 || index === labels.length - 1 ? "dial__label--keep" : "",
+              label.emphasis ? "dial__label--emphasis" : "",
+            ]
+              .filter(Boolean)
+              .join(" ")}
+            style={{ left: at(label.value) }}
+          >
+            {label.text}
           </span>
         ))}
-      </div>
-      <ScaleTicks count={40} major={8} />
-      <span className="station-tuning__needle" style={{ left: `${position}%` }} />
-    </div>
-  );
-}
-
-interface YearMark {
-  year: number;
-  label: string;
-}
-
-/**
- * The game's launch year on a scale running from the first game's year to the last one's,
- * with every game in the archive marked and this one lit. Decorative; the page states the year
- * in text for assistive technology.
- */
-export function YearScale({ marks, current }: { marks: YearMark[]; current: number }) {
-  const first = marks[0]?.year ?? current;
-  const last = marks.at(-1)?.year ?? current;
-  const span = Math.max(1, last - first);
-  const at = (year: number) => `${((year - first) / span) * 100}%`;
-  return (
-    <div className="year-scale" aria-hidden="true">
-      <span className="year-scale__year">{current}</span>
-      <div className="year-scale__track">
-        <ScaleTicks count={span} major={span} />
+        <ScaleTicks count={steps} major={major} />
         {marks.map((mark) => (
           <span
-            key={mark.year}
-            className={mark.year === current ? "year-scale__mark year-scale__mark--current" : "year-scale__mark"}
-            style={{ left: at(mark.year) }}
+            key={mark.value}
+            className={mark.lit ? "dial__mark dial__mark--lit" : "dial__mark"}
+            style={{ left: at(mark.value) }}
           >
-            <span className="year-scale__label">{mark.label}</span>
+            {mark.label ? (
+              <span className="dial__mark-label">
+                <span className={mark.narrow ? "dial__wide" : undefined}>{mark.label}</span>
+                {mark.narrow ? <span className="dial__narrow">{mark.narrow}</span> : null}
+              </span>
+            ) : null}
           </span>
         ))}
+        {needle === undefined ? null : (
+          <span className="dial__needle" style={{ left: at(needle) }}>
+            {needleLabel ? <span className="dial__needle-label">{needleLabel}</span> : null}
+          </span>
+        )}
       </div>
     </div>
   );
+}
+
+const FM_LOW = 88;
+const FM_HIGH = 108;
+const FM_LABELS = [88, 92, 96, 100, 104, 108];
+
+/**
+ * A station's own frequency on the FM band. The band runs 88–108 MHz and stretches past 108 when
+ * a station's name puts it higher (Jazz Nation Radio 108.5), so the needle is never clamped.
+ */
+export function FrequencyDial({ frequency }: { frequency: number }) {
+  const max = Math.max(FM_HIGH, Math.ceil(frequency + 0.5));
+  return (
+    <Dial
+      className="dial--band"
+      min={FM_LOW}
+      max={max}
+      labels={FM_LABELS.map((value) => ({ value, text: String(value) }))}
+      steps={(max - FM_LOW) * 2}
+      major={8}
+      marks={[{ value: frequency, label: `${frequency} MHz`, lit: true }]}
+      needle={frequency}
+    />
+  );
+}
+
+/** The 404's dial: the five preset marks of the home bank, the needle parked between two of them. */
+export function OffAirDial() {
+  return (
+    <Dial
+      className="dial--band dial--off-air"
+      min={FM_LOW}
+      max={FM_HIGH}
+      labels={FM_LABELS.map((value) => ({ value, text: String(value) }))}
+      steps={40}
+      major={8}
+      marks={[90, 94, 98, 102, 106].map((value) => ({ value }))}
+      needle={100}
+      needleLabel="No station on this frequency"
+    />
+  );
+}
+
+/** Every year from `first` to `last` as dial numerals, with the given years kept on narrow screens. */
+export function yearLabels(first: number, last: number, emphasised: number[] = []): DialLabel[] {
+  return Array.from({ length: last - first + 1 }, (_, index) => {
+    const value = first + index;
+    return { value, text: String(value), emphasis: emphasised.includes(value) };
+  });
 }
 
 /** The talk-radio wave for talk station banners: two voices trading lines around a microphone. */

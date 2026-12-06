@@ -10,6 +10,8 @@ import { isSearchIndex, prepareIndex, search, type PreparedIndex, type SearchFil
 export interface SearchGameOption {
   id: string;
   name: string;
+  shortName: string;
+  href: string;
   modes: { id: string; name: string }[];
   songCount: number;
 }
@@ -292,6 +294,10 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
                 </p>
               </>
             )}
+            {/* On narrow screens the game list sits far below; this jumps to it. */}
+            <p className="search-hint__jump">
+              <a href="#browse-heading">Browse by game</a>
+            </p>
           </div>
         ) : null}
 
@@ -305,6 +311,18 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
                 Clear filters
               </button>
             ) : null}
+            <nav aria-label="Browse by game" className="game-chips">
+              <p className="game-chips__label">Or browse by game:</p>
+              <ul>
+                {games.map((game) => (
+                  <li key={game.id}>
+                    <Link prefetch={false} href={game.href} title={game.name}>
+                      {game.shortName}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </div>
         ) : null}
 

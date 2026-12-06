@@ -142,11 +142,17 @@
   --needle: 4;
 }
 
-.console:has(.slot:nth-child(1) .key:is(:hover, :focus-visible)) .mark:nth-of-type(1),
-.console:has(.slot:nth-child(2) .key:is(:hover, :focus-visible)) .mark:nth-of-type(2),
-.console:has(.slot:nth-child(3) .key:is(:hover, :focus-visible)) .mark:nth-of-type(3),
-.console:has(.slot:nth-child(4) .key:is(:hover, :focus-visible)) .mark:nth-of-type(4),
-.console:has(.slot:nth-child(5) .key:is(:hover, :focus-visible)) .mark:nth-of-type(5) {
+/* The lit mark follows the same selection as the needle: the hovered key unless a key has focus. */
+.console:not(:has(.key:focus-visible)):has(.slot:nth-child(1) .key:hover) .mark:nth-of-type(1),
+.console:not(:has(.key:focus-visible)):has(.slot:nth-child(2) .key:hover) .mark:nth-of-type(2),
+.console:not(:has(.key:focus-visible)):has(.slot:nth-child(3) .key:hover) .mark:nth-of-type(3),
+.console:not(:has(.key:focus-visible)):has(.slot:nth-child(4) .key:hover) .mark:nth-of-type(4),
+.console:not(:has(.key:focus-visible)):has(.slot:nth-child(5) .key:hover) .mark:nth-of-type(5),
+.console:has(.slot:nth-child(1) .key:focus-visible) .mark:nth-of-type(1),
+.console:has(.slot:nth-child(2) .key:focus-visible) .mark:nth-of-type(2),
+.console:has(.slot:nth-child(3) .key:focus-visible) .mark:nth-of-type(3),
+.console:has(.slot:nth-child(4) .key:focus-visible) .mark:nth-of-type(4),
+.console:has(.slot:nth-child(5) .key:focus-visible) .mark:nth-of-type(5) {
   opacity: 1;
   box-shadow: 0 0 10px 2px rgb(243 199 106 / 0.85);
 }
@@ -412,21 +418,38 @@
     line-height: 0.96;
   }
 
+  /*
+   * Same five columns, gap and inset as the keys above (the console's padding plus its 1px
+   * border), so each column hangs exactly under its key. Columns share the longest one's height;
+   * a short list ends on a quiet tinted tail instead of a blank block.
+   */
   .roll {
     display: grid;
     grid-template-columns: repeat(var(--slots), minmax(0, 1fr));
     column-gap: var(--bank-gap);
-    align-items: start;
+    align-items: stretch;
     margin-top: 28px;
-    padding-inline: 2px;
+    padding-inline: calc(var(--bank-pad) + 1px);
   }
 
   .column {
+    display: flex;
+    flex-direction: column;
     background: var(--white);
     border: 1px solid var(--edge);
     border-radius: 12px;
     overflow: hidden;
     box-shadow: var(--lift);
+  }
+
+  .column::after {
+    content: "";
+    flex: 1 1 auto;
+    min-height: 0;
+    background:
+      repeating-linear-gradient(-45deg, rgb(23 43 66 / 0.035) 0 1px, transparent 1px 10px),
+      linear-gradient(180deg, #f3f7fb, #f7fafc);
+    border-top: 1px solid var(--rule-soft);
   }
 
   .columnTop {

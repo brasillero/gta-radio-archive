@@ -2,7 +2,8 @@ import type { PlaylistView } from "@/lib/catalog.server";
 import { formatDate, formatList, plural, UNDATED_LABEL } from "@/lib/format";
 import { SourceList } from "./source-list";
 
-export function PlaylistSection({ view }: { view: PlaylistView }) {
+/** `showModes` is false when the playlist plays in exactly the station's modes, which the banner states. */
+export function PlaylistSection({ view, showModes }: { view: PlaylistView; showModes: boolean }) {
   const { playlist, release, tracks } = view;
   const date = release.release.date;
   const hasNotes = tracks.some((track) => track.appearance.notes);
@@ -21,8 +22,9 @@ export function PlaylistSection({ view }: { view: PlaylistView }) {
         <dl className="playlist__meta">
           <div>
             <dt>Release</dt>
-            <dd>
-              {date ? <time dateTime={date}>{formatDate(date)}</time> : UNDATED_LABEL},{" "}
+            <dd className="playlist__release">
+              {date ? <time dateTime={date}>{formatDate(date)}</time> : <span>{UNDATED_LABEL}</span>}
+              <span className="playlist__release-sep">, </span>
               {/* A plain link: the game page loads with the release marked as :target. */}
               <a href={release.href}>{release.release.name}</a>
             </dd>
@@ -31,10 +33,12 @@ export function PlaylistSection({ view }: { view: PlaylistView }) {
             <dt>Scope</dt>
             <dd>{release.release.scope}</dd>
           </div>
-          <div>
-            <dt>{view.modeNames.length === 1 ? "Mode" : "Modes"}</dt>
-            <dd>{formatList(view.modeNames)}</dd>
-          </div>
+          {showModes ? (
+            <div>
+              <dt>{view.modeNames.length === 1 ? "Mode" : "Modes"}</dt>
+              <dd>{formatList(view.modeNames)}</dd>
+            </div>
+          ) : null}
         </dl>
       </header>
 

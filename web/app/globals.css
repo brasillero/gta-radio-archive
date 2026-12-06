@@ -119,7 +119,7 @@ body {
 .playlist__meta,
 .playlist__count,
 .home-stats dd,
-.year-scale,
+.dial,
 .station-readout,
 .station-mark__code,
 .hit {
@@ -479,9 +479,11 @@ main:focus {
   letter-spacing: 0;
 }
 
+/* Four and five characters at 32px: a lighter weight with a little air keeps them apart at 1x. */
 .station-mark--sm .station-mark__code--tight {
-  font-size: 11.5px;
-  letter-spacing: -0.01em;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
 }
 
 /* At 32px the motif steps back so the code stays legible. */
@@ -947,7 +949,7 @@ main:focus {
   margin-bottom: 8px;
   color: var(--white);
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .quick-search__row {
@@ -1149,81 +1151,81 @@ main:focus {
   }
 }
 
-/* Game banner: the title and one stat line, and the launch year on the 2001–2013 scale. */
+/*
+ * The dial: a recessed tuning window shared by inner-page banners. Numerals run along the top,
+ * ticks sit on a baseline, marks are centred on that baseline with the ticks behind them, and the
+ * vermilion needle (gold cap) stops above the mark labels so it never strikes through one.
+ */
 
-.game-banner__layout {
-  display: grid;
-  gap: 18px;
-}
-
-.game-banner__copy {
-  min-width: 0;
-}
-
-.year-scale {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: center;
-  gap: 16px;
-  max-width: 420px;
-}
-
-.year-scale__year {
-  color: var(--gold);
-  font-family: var(--font-head);
-  font-size: 36px;
-  font-weight: 800;
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
-}
-
-.year-scale__track {
+.dial {
   position: relative;
-  height: 16px;
-  margin-inline: 6px;
+  height: 66px;
+  padding: 9px 22px 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, #08121f, #0f2035 70%, #0b1828);
+  border: 1px solid rgb(210 226 242 / 0.14);
+  border-radius: 10px;
+  box-shadow:
+    inset 0 2px 8px rgb(0 0 0 / 0.5),
+    inset 0 0 0 1px rgb(255 255 255 / 0.03);
 }
 
-.scale-ticks {
-  display: block;
-  width: 100%;
-  height: 16px;
+.dial__scale {
+  position: relative;
+  height: 100%;
 }
 
-.year-scale__mark {
+.dial__label {
   position: absolute;
-  top: 3px;
-  width: 9px;
-  height: 9px;
-  margin-left: -4.5px;
-  background: #33557e;
-  border: 1.5px solid #8eb1d9;
+  top: 0;
+  display: none;
+  transform: translateX(-50%);
+  color: var(--sky-on-ink);
+  font-family: var(--font-head);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 13px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.dial__label--keep {
+  display: block;
+}
+
+.dial__label--emphasis {
+  color: var(--gold);
+}
+
+.dial .scale-ticks {
+  position: absolute;
+  top: 16px;
+  left: 0;
+  width: 100%;
+  height: 14px;
+}
+
+.dial__mark {
+  position: absolute;
+  top: 29px;
+  z-index: 1;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  background: #2b4b70;
+  border: 2px solid #8eb1d9;
   border-radius: 50%;
 }
 
-.year-scale__mark--current {
-  top: -6px;
-  width: 3px;
-  height: 26px;
-  margin-left: -1.5px;
-  background: var(--vermilion);
-  border: 0;
-  border-radius: 2px;
-  box-shadow: 0 0 10px 2px rgb(209 65 42 / 0.5);
+.dial__mark--lit {
+  background: var(--gold);
+  border-color: #ffe9b0;
+  box-shadow: 0 0 10px 2px rgb(243 199 106 / 0.7);
 }
 
-.year-scale__mark--current::before {
-  content: "";
+.dial__mark-label {
   position: absolute;
-  top: 0;
-  left: -3.5px;
-  border-left: 5px solid transparent;
-  border-right: 5px solid transparent;
-  border-top: 6px solid var(--gold);
-}
-
-.year-scale__label {
-  position: absolute;
-  top: 17px;
+  top: 12px;
   left: 50%;
   transform: translateX(-50%);
   color: #a9c3e0;
@@ -1234,72 +1236,177 @@ main:focus {
   white-space: nowrap;
 }
 
-.year-scale__mark--current .year-scale__label {
-  top: 26px;
+.dial__mark--lit .dial__mark-label {
   color: var(--gold);
 }
 
-.year-scale {
-  padding-bottom: 14px;
+.dial__wide {
+  display: none;
 }
 
-@media (min-width: 1100px) {
-  .game-banner__layout {
-    grid-template-columns: minmax(0, 1fr) minmax(360px, 440px);
-    align-items: center;
-    column-gap: 64px;
+.dial__needle {
+  position: absolute;
+  top: 13px;
+  z-index: 2;
+  width: 3px;
+  height: 25px;
+  margin-left: -1.5px;
+  background: var(--vermilion);
+  border-radius: 2px;
+  box-shadow: 0 0 10px 2px rgb(209 65 42 / 0.5);
+}
+
+.dial__needle::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: -3.5px;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid var(--gold);
+}
+
+.dial__needle-label {
+  position: absolute;
+  top: 29px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--gold);
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 14px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .dial {
+    height: 76px;
+    padding: 10px 28px 0;
   }
 
-  .year-scale {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 14px;
-    max-width: none;
-    padding: 18px 22px 30px;
-    background: rgb(8 17 30 / 0.55);
-    border: 1px solid rgb(210 226 242 / 0.16);
-    border-top: 3px solid var(--gold);
-    border-radius: 12px;
-    box-shadow: inset 0 2px 10px rgb(0 0 0 / 0.25);
+  .dial__label {
+    display: block;
+    font-size: 13px;
+    line-height: 14px;
   }
 
-  .year-scale__year {
-    font-size: 64px;
-    line-height: 0.9;
+  .dial .scale-ticks {
+    top: 19px;
+    height: 16px;
   }
 
-  .year-scale__label {
-    top: 22px;
+  .dial__mark,
+  .dial__needle-label {
+    top: 34px;
+  }
+
+  .dial__mark {
+    width: 12px;
+    height: 12px;
+    margin: -6px 0 0 -6px;
+  }
+
+  .dial__mark-label {
+    top: 15px;
     font-size: 14px;
     line-height: 15px;
   }
 
-  .year-scale__mark--current .year-scale__label {
-    top: 31px;
+  .dial__needle {
+    top: 15px;
+    height: 30px;
+  }
+
+  .dial__needle-label {
+    font-size: 15px;
+    line-height: 16px;
+  }
+
+  .dial__wide {
+    display: inline;
+  }
+
+  .dial__narrow {
+    display: none;
   }
 }
 
-/* Station banner: badge and title, and on wide screens the frequency and a playlist summary. */
+/* Banners that end in a dial: it takes the place of the frequency rule. */
+.page-banner__dial {
+  margin-top: 18px;
+}
+
+.page-banner--dial .page-intro {
+  padding-bottom: 20px;
+}
+
+@media (min-width: 1200px) {
+  .page-banner__dial {
+    margin-top: 26px;
+  }
+
+  .page-banner--dial .page-intro {
+    padding-bottom: 28px;
+  }
+}
+
+/* Game banner: title and one stat line beside the actions, the release-year dial beneath both. */
+
+.game-hero__head {
+  display: grid;
+  gap: 14px;
+}
+
+.game-hero__copy {
+  min-width: 0;
+}
+
+.game-hero__head .page-intro__jump {
+  margin-top: 0;
+}
+
+.page-intro--game > .dial {
+  margin-top: 20px;
+}
+
+@media (min-width: 1200px) {
+  .page-intro--game > .dial {
+    margin-top: 28px;
+  }
+}
+
+@media (min-width: 1100px) {
+  .game-hero__head {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    column-gap: 48px;
+  }
+}
+
+/* Station banner: badge and title lead; a summary sized to its content sits on the right. */
 
 .station-banner__layout {
   display: grid;
   gap: 16px;
 }
 
-.station-banner__art {
+.station-banner__art,
+.station-readout {
   display: none;
 }
 
 @media (min-width: 1024px) {
   .station-banner__layout {
-    grid-template-columns: minmax(0, 1fr) 400px;
-    align-items: center;
-    column-gap: 56px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    column-gap: 48px;
   }
 
   .station-banner__art {
     display: block;
-    justify-self: end;
-    width: 100%;
+    width: 340px;
   }
 
   .banner-art {
@@ -1307,87 +1414,76 @@ main:focus {
     width: 100%;
     height: auto;
   }
+
+  .station-readout {
+    display: flex;
+    margin: 0;
+    background: rgb(8 17 30 / 0.55);
+    border: 1px solid rgb(210 226 242 / 0.16);
+    border-top: 3px solid var(--gold);
+    border-radius: 12px;
+    box-shadow: inset 0 2px 10px rgb(0 0 0 / 0.25);
+  }
+
+  .station-readout div {
+    display: flex;
+    flex-direction: column-reverse;
+    padding: 12px 22px 14px;
+  }
+
+  .station-readout div + div {
+    border-left: 1px solid rgb(210 226 242 / 0.14);
+  }
+
+  .station-readout dt {
+    color: var(--sky-on-ink);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 18px;
+  }
+
+  .station-readout dd {
+    color: var(--white);
+    font-family: var(--font-head);
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
 }
 
-.station-readout {
-  padding: 14px 20px 16px;
-  background: rgb(8 17 30 / 0.55);
-  border: 1px solid rgb(210 226 242 / 0.16);
-  border-top: 3px solid var(--gold);
-  border-radius: 12px;
-  box-shadow: inset 0 2px 10px rgb(0 0 0 / 0.25);
+/* Station dials are a wide-screen accent; phones keep the compact banner and the plain rule. */
+.page-banner--station .page-banner__dial {
+  display: none;
 }
 
-.station-tuning {
-  position: relative;
-  padding-top: 18px;
-  margin-inline: 8px;
+@media (min-width: 760px) {
+  .page-banner--station .page-banner__dial {
+    display: block;
+  }
+
+  .page-banner__rule--narrow {
+    display: none;
+  }
 }
 
-.station-tuning__labels span {
-  position: absolute;
-  top: 0;
-  transform: translateX(-50%);
-  color: var(--sky-on-ink);
-  font-family: var(--font-head);
-  font-size: 13px;
-  font-weight: 700;
-  line-height: 14px;
-  font-variant-numeric: tabular-nums;
-}
+/* Search banner: a compact masthead so the form leads. */
+@media (min-width: 1024px) {
+  .page-intro--search {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 32px;
+    padding-block: 22px 24px;
+  }
 
-.station-tuning__needle {
-  position: absolute;
-  top: 12px;
-  bottom: -4px;
-  width: 3px;
-  margin-left: -1.5px;
-  background: var(--vermilion);
-  border-radius: 2px;
-  box-shadow: 0 0 10px 2px rgb(209 65 42 / 0.5);
-}
+  .page-intro--search .page-title {
+    font-size: 52px;
+  }
 
-.station-tuning__needle::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -3.5px;
-  border-left: 5px solid transparent;
-  border-right: 5px solid transparent;
-  border-top: 6px solid var(--gold);
-}
-
-.station-readout__stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 28px;
-}
-
-.station-tuning + .station-readout__stats {
-  margin-top: 16px;
-  padding-top: 12px;
-  border-top: 1px solid rgb(210 226 242 / 0.14);
-}
-
-.station-readout__stats div {
-  display: flex;
-  flex-direction: column-reverse;
-}
-
-.station-readout__stats dt {
-  color: var(--sky-on-ink);
-  font-size: 13px;
-  font-weight: 600;
-  line-height: 18px;
-}
-
-.station-readout__stats dd {
-  color: var(--white);
-  font-family: var(--font-head);
-  font-size: 30px;
-  font-weight: 800;
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
+  .page-intro--search .lede {
+    margin-top: 0;
+  }
 }
 
 .page-intro__jump {
@@ -1520,8 +1616,10 @@ main:focus {
     grid-template-areas: "stations main";
   }
 
+  /* Side cards size to their content instead of stretching to the tracklists' height. */
   .split--station .split__nav {
     grid-area: nav;
+    align-self: start;
   }
 
   .split--station .split__main {
@@ -1530,6 +1628,24 @@ main:focus {
 
   .split--station .split__stations {
     grid-area: stations;
+    align-self: start;
+  }
+
+  /* 4. Note-free tracklists keep a reading measure; any notes on the station keep one wide edge. */
+  .split--measure .split__main > * {
+    max-width: 980px;
+  }
+
+  /* 5. A station without a tracklist: its notice beside the station list. */
+  .split--untracked {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    align-items: start;
+    column-gap: 40px;
+  }
+
+  .split--untracked .station-nav ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
   }
 
   .split--search {
@@ -1538,9 +1654,18 @@ main:focus {
   }
 }
 
-@media (min-width: 1200px) {
-  .split--untracked .station-nav ul {
-    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+
+/*
+ * From 1600px a station with a playlist list gets three columns: playlists, tracklists, other
+ * stations. Every tracklist on the page shares one width (about 1,100px at 1920), so stations
+ * that mix noted and note-free playlists keep one right edge at a readable measure.
+ */
+@media (min-width: 1600px) {
+  .split--station:not(.split--no-nav) {
+    grid-template-columns: 270px minmax(0, 1fr) 270px;
+    grid-template-rows: auto;
+    grid-template-areas: "nav main stations";
+    column-gap: 48px;
   }
 }
 
@@ -1603,6 +1728,36 @@ main:focus {
   column-gap: 12px;
   padding: 8px 14px 10px;
   border-bottom: 1px solid var(--rule-soft);
+}
+
+.directory__station {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  column-gap: 12px;
+  min-width: 0;
+}
+
+/* Modes that differ from the game's default, tagged beside the name. */
+.mode-tag {
+  grid-column: 2;
+  justify-self: start;
+  margin: 2px 0 2px;
+  padding: 1px 9px;
+  color: var(--blue-deep);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 18px;
+  background: var(--blue-tint);
+  border: 1px solid rgb(25 76 163 / 0.25);
+  border-radius: 999px;
+}
+
+.mode-default {
+  margin: 0 0 12px;
+  color: var(--slate);
+  font-size: 14px;
+  line-height: 20px;
 }
 
 .directory__name {
@@ -1698,7 +1853,7 @@ main:focus {
     box-shadow: none;
   }
 
-  .directory__name {
+  .directory__station {
     grid-column: auto;
   }
 
@@ -1947,7 +2102,7 @@ main:focus {
 
 .station-sources--narrow {
   margin-top: 28px;
-  padding: 14px 16px;
+  padding: 0 16px;
   background: var(--white);
   border: 1px solid var(--edge);
   border-radius: 10px;
@@ -2121,19 +2276,19 @@ main:focus {
 
 @media (max-width: 1199px) {
   .playlist-nav {
-    padding: 10px 14px;
+    padding: 6px 14px 4px;
   }
 
   /* A group's entries share lines on narrow screens so the first tracklist starts sooner. */
   .playlist-nav__groups {
-    margin-top: 6px;
+    margin-top: 2px;
   }
 
   .playlist-nav__groups ul {
     display: flex;
     flex-wrap: wrap;
-    column-gap: 20px;
-    margin-top: 0;
+    column-gap: 16px;
+    margin-top: -4px;
     border-left: 0;
   }
 
@@ -2144,8 +2299,8 @@ main:focus {
   }
 
   .playlist-nav__groups > li + li {
-    margin-top: 8px;
-    padding-top: 8px;
+    margin-top: 2px;
+    padding-top: 6px;
   }
 }
 
@@ -2209,12 +2364,13 @@ main:focus {
 
 .empty-note {
   max-width: 65ch;
-  padding: 20px 24px;
+  padding: 20px 24px 20px 28px;
   background: var(--white);
   border: 1px solid var(--edge);
-  border-left: 5px solid var(--gold);
   border-radius: 12px;
-  box-shadow: var(--lift);
+  box-shadow:
+    inset 5px 0 0 var(--gold),
+    var(--lift);
 }
 
 .empty-note--station {
@@ -2222,6 +2378,33 @@ main:focus {
   flex-wrap: wrap;
   align-items: center;
   gap: 20px;
+}
+
+.empty-note__hint {
+  margin-top: 6px;
+  color: var(--slate);
+  font-size: 15px;
+  line-height: 22px;
+}
+
+@media (min-width: 1200px) {
+  .empty-note--station {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    max-width: none;
+    padding: 32px 36px 32px 40px;
+  }
+
+  .empty-note--station .notice-graphic {
+    width: 220px;
+    height: auto;
+  }
+
+  .empty-note--station .empty-note__text {
+    font-size: 24px;
+    line-height: 32px;
+  }
 }
 
 .notice-graphic {
@@ -2564,6 +2747,24 @@ main:focus {
   border-top: 1px solid var(--rule);
 }
 
+/* 6. Release date and release link: one line on wide screens, two lines (no comma) below 1200px. */
+@media (max-width: 1199px) {
+  .playlist__release {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .playlist__release-sep {
+    display: none;
+  }
+
+  .playlist__release a {
+    margin-top: -12px;
+    margin-bottom: -10px;
+  }
+}
+
 @media (max-width: 1199px) {
   /* Standalone links in metadata and source lists get touch-sized hit areas. */
   .playlist__meta a,
@@ -2702,13 +2903,72 @@ main:focus {
 
 .search-hint {
   max-width: 62ch;
-  padding: 18px 20px;
+  padding: 18px 20px 18px 24px;
   background: var(--white);
   border: 1px solid var(--edge);
-  border-left: 5px solid var(--blue);
   border-radius: 12px;
-  box-shadow: var(--lift);
+  box-shadow:
+    inset 5px 0 0 var(--blue),
+    var(--lift);
   color: var(--ink);
+}
+
+.search-hint__jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: -10px;
+  font-weight: 600;
+}
+
+@media (min-width: 1200px) {
+  .search-hint__jump {
+    display: none;
+  }
+}
+
+/* No results: the five games inline, so there is always somewhere to go. */
+.empty-note--search {
+  max-width: none;
+}
+
+.game-chips {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.game-chips__label {
+  color: var(--slate);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.game-chips ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.game-chips a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  background: var(--white);
+  border: 1px solid var(--edge-control);
+  border-radius: 999px;
+}
+
+.game-chips a:hover {
+  color: var(--blue);
+  background: var(--blue-tint);
 }
 
 .search-hint p + p {
@@ -2969,7 +3229,7 @@ main:focus {
   font-variant-numeric: tabular-nums;
 }
 
-/* 404: recovery actions and the game list in one calm panel. */
+/* 404: the off-air mark and dial in the banner, then actions and all five games in one panel. */
 
 .off-air-mark .station-mark__code {
   color: var(--gold);
@@ -2983,22 +3243,30 @@ main:focus {
   .station-hero--off-air {
     flex-direction: column;
     align-items: flex-start;
-    gap: 12px;
+    gap: 10px;
   }
 
   .station-hero--off-air .station-mark--lg {
-    width: 52px;
-    height: 52px;
+    width: 48px;
+    height: 48px;
   }
 
   .station-hero--off-air .station-mark__code {
-    font-size: 21px;
+    font-size: 20px;
+  }
+
+  .page-banner--off-air .page-intro {
+    padding-top: 14px;
+  }
+
+  .page--recovery {
+    padding-top: 14px;
   }
 }
 
 .recovery {
   display: grid;
-  max-width: 1100px;
+  align-items: start;
   background: var(--white);
   border: 1px solid var(--edge);
   border-top: 4px solid var(--gold);
@@ -3007,7 +3275,7 @@ main:focus {
 }
 
 .recovery__actions {
-  padding: 16px 16px 4px;
+  padding: 14px 16px 2px;
 }
 
 .recovery__copy {
@@ -3021,11 +3289,11 @@ main:focus {
   display: flex;
   flex-wrap: wrap;
   gap: 10px 12px;
-  margin-top: 14px;
+  margin-top: 12px;
 }
 
 .recovery .recovery__browse {
-  padding: 14px 16px 10px;
+  padding: 10px 16px 8px;
   background: none;
   border: 0;
   border-radius: 0;
@@ -3033,37 +3301,44 @@ main:focus {
 }
 
 .recovery__browse ul {
-  margin-top: 8px;
+  margin-top: 6px;
 }
 
 .recovery__browse a {
   min-height: 48px;
-  padding-block: 6px;
+  padding-block: 4px;
 }
 
-/* On phones both actions share one row; a label wraps inside its button rather than the row wrapping. */
 @media (max-width: 599px) {
-  .not-found__actions {
-    flex-wrap: nowrap;
+  .recovery__copy {
+    font-size: 15px;
+    line-height: 22px;
   }
 
+  /* Equal shares of the row, so the buttons do not resize when the web font arrives. */
   .not-found__actions .button {
     flex: 1 1 0;
     min-width: 0;
-    padding-inline: 12px;
-    line-height: 20px;
-    text-align: center;
-    white-space: normal;
+  }
+
+  /* One line per game, so a wider fallback font cannot reflow the list while the web font loads. */
+  .recovery__browse .browse__copy {
+    flex: 1 1 auto;
+  }
+
+  .recovery__browse .browse__name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 }
 
 @media (min-width: 900px) {
   .recovery {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+    grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
   }
 
   .recovery__actions {
-    align-self: center;
     padding: 28px 32px;
   }
 
@@ -3073,12 +3348,35 @@ main:focus {
   }
 
   .not-found__actions {
-    margin-top: 24px;
+    margin-top: 22px;
   }
 
   .recovery .recovery__browse {
-    padding: 24px 28px 20px;
+    padding: 26px 30px 26px;
     border-left: 1px solid var(--rule-soft);
+  }
+}
+
+/* Wide screens: the five games run across the panel as a row of presets. */
+@media (min-width: 1200px) {
+  .recovery__browse ul {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 14px;
+    border-top: 0;
+  }
+
+  .recovery__browse li,
+  .recovery__browse li:last-child {
+    border: 1px solid var(--edge);
+    border-radius: 10px;
+  }
+
+  .recovery__browse a {
+    align-items: flex-start;
+    height: 100%;
+    padding: 14px;
   }
 }
 
@@ -3115,7 +3413,6 @@ main:focus {
   .empty-note,
   .quick-search,
   .home-stats,
-  .year-scale,
   .station-readout {
     border: 1px solid ButtonText;
     box-shadow: none;
@@ -3132,8 +3429,8 @@ main:focus {
   .station-mark__art,
   .spotify-link__icon,
   .scale-ticks,
-  .year-scale__mark,
-  .station-tuning,
+  .dial,
+  .page-banner__dial,
   .banner-art,
   .notice-graphic,
   .frequency-rule,
@@ -3148,14 +3445,8 @@ main:focus {
     background: Canvas;
   }
 
-  .year-scale__track {
-    display: none;
-  }
-
-  .station-tuning + .station-readout__stats {
-    margin-top: 0;
-    padding-top: 0;
-    border-top: 0;
+  .page-banner__rule--narrow {
+    display: block;
   }
 
   /* Current state: border and underline only, so the outline stays free for focus. */

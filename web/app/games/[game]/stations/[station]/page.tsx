@@ -2,7 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArchiveHeader } from "@/components/archive-header";
-import { BroadcastNoticeGraphic, FrequencyRule, StationTuning, TalkWaveArt } from "@/components/broadcast-graphics";
+import {
+  BroadcastNoticeGraphic,
+  Dial,
+  FrequencyDial,
+  FrequencyRule,
+  TalkWaveArt,
+  yearLabels,
+} from "@/components/broadcast-graphics";
 import { PlaylistSection } from "@/components/playlist-section";
 import { stationSummary } from "@/components/station-directory";
 import { StationMark } from "@/components/station-mark";
@@ -57,64 +64,84 @@ function navGroups(playlists: PlaylistView[]): NavGroup[] {
   return groups;
 }
 
-/** "2008" or "2008–2013", from the dated releases of a station's playlists. */
-function yearSpan(playlists: PlaylistView[]): string | null {
+/** Years of a station's dated playlists, ascending and without repeats. */
+function playlistYears(playlists: PlaylistView[]): number[] {
   const years = playlists
     .map((playlist) => playlist.release.release.date?.slice(0, 4))
     .filter((year): year is string => year !== undefined)
-    .sort();
+    .map(Number);
+  return [...new Set(years)].sort((a, b) => a - b);
+}
+
+/** "2008" or "2008–2013". */
+function yearSpan(years: number[]): string | null {
   const first = years[0];
   const last = years.at(-1);
-  if (!first || !last) return null;
-  return first === last ? first : `${first}–${last}`;
+  if (first === undefined || last === undefined) return null;
+  return first === last ? String(first) : `${first}–${last}`;
 }
 
 /**
- * The banner's right-hand side on wide screens: the station's frequency on the FM scale when its
- * name has one, and a compact summary of its playlists. Talk stations without a tracklist keep the
- * talk-wave motif instead. All of it repeats facts the page states elsewhere, so it is hidden from
- * assistive technology.
+ * The banner's right-hand side: a compact summary of the station's playlists, sized to its
+ * content, or the talk-wave motif for talk stations without a tracklist. It repeats what the page
+ * shows below, so it is hidden from assistive technology.
  */
-function StationAccent({
-  frequency,
-  playlists,
-  kind,
-}: {
-  frequency: number | null;
-  playlists: PlaylistView[];
-  kind: StationView["station"]["kind"];
-}) {
-  const trackCount = playlists.reduce((total, playlist) => total + playlist.tracks.length, 0);
-  const years = yearSpan(playlists);
-  if (frequency === null && playlists.length === 0) {
+function StationAccent({ playlists, kind }: { playlists: PlaylistView[]; kind: StationView["station"]["kind"] }) {
+  if (playlists.length === 0) {
     return kind === "talk" ? (
       <div className="station-banner__art">
         <TalkWaveArt />
       </div>
     ) : null;
   }
+  const trackCount = playlists.reduce((total, playlist) => total + playlist.tracks.length, 0);
+  const years = yearSpan(playlistYears(playlists));
   return (
-    <div className="station-banner__art station-readout" aria-hidden="true">
-      {frequency !== null ? <StationTuning frequency={frequency} /> : null}
-      {playlists.length > 0 ? (
-        <dl className="station-readout__stats">
-          <div>
-            <dt>{playlists.length === 1 ? "Playlist" : "Playlists"}</dt>
-            <dd>{playlists.length}</dd>
-          </div>
-          <div>
-            <dt>{trackCount === 1 ? "Track" : "Tracks"}</dt>
-            <dd>{trackCount}</dd>
-          </div>
-          {years ? (
-            <div>
-              <dt>{years.includes("–") ? "Years" : "Year"}</dt>
-              <dd>{years}</dd>
-            </div>
-          ) : null}
-        </dl>
+    <dl className="station-readout" aria-hidden="true">
+      <div>
+        <dt>{playlists.length === 1 ? "Playlist" : "Playlists"}</dt>
+        <dd>{playlists.length}</dd>
+      </div>
+      <div>
+        <dt>{trackCount === 1 ? "Track" : "Tracks"}</dt>
+        <dd>{trackCount}</dd>
+      </div>
+      {years ? (
+        <div>
+          <dt>{years.includes("–") ? "Years" : "Year"}</dt>
+          <dd>{years}</dd>
+        </div>
       ) : null}
-    </div>
+    </dl>
+  );
+}
+
+/**
+ * The dial along the bottom of the banner: the station's frequency on the FM band when its name
+ * has one, otherwise the game's release years with this station's playlist years lit.
+ */
+function stationDial(view: StationView) {
+  const frequency = stationFrequency(view.station.name);
+  if (frequency !== null) return <FrequencyDial frequency={frequency} />;
+  const lit = playlistYears(view.playlists);
+  if (lit.length === 0) return null;
+  const releaseYears = view.game.releases
+    .map((release) => release.release.date?.slice(0, 4))
+    .filter((year): year is string => year !== undefined)
+    .map(Number);
+  const first = Math.min(view.game.launchYear, ...releaseYears, ...lit);
+  const last = Math.max(first + 1, ...releaseYears, ...lit);
+  const marks = [...new Set([...releaseYears, ...lit])].map((value) => ({ value, lit: lit.includes(value) }));
+  return (
+    <Dial
+      className="dial--years"
+      min={first}
+      max={last}
+      labels={yearLabels(first, last, lit)}
+      steps={(last - first) * 4}
+      major={4}
+      marks={marks}
+    />
   );
 }
 
@@ -141,6 +168,10 @@ export default async function StationPage({ params }: StationPageProps) {
   const navNameCounts = new Map<string, number>();
   for (const playlist of playlists) navNameCounts.set(playlist.navName, (navNameCounts.get(playlist.navName) ?? 0) + 1);
   const firstPlaylist = playlists[0];
+  const dial = stationDial(view);
+  const stationModes = station.modeIds.join(",");
+  // Note-free tracklists read at a comfortable measure; a station with any notes keeps one edge.
+  const hasNotes = playlists.some((playlist) => playlist.tracks.some((track) => track.appearance.notes));
 
   return (
     <>
@@ -167,7 +198,7 @@ export default async function StationPage({ params }: StationPageProps) {
                   </div>
                 </div>
               </div>
-              <StationAccent frequency={stationFrequency(station.name)} playlists={playlists} kind={station.kind} />
+              <StationAccent playlists={playlists} kind={station.kind} />
             </div>
             <dl className="facts">
               {station.hostOrDj ? (
@@ -186,8 +217,9 @@ export default async function StationPage({ params }: StationPageProps) {
               </div>
             </dl>
             {station.notes ? <p className="station-notes">{station.notes}</p> : null}
+            {dial ? <div className="page-banner__dial">{dial}</div> : null}
           </div>
-          <div className="page-banner__rule">
+          <div className={dial ? "page-banner__rule page-banner__rule--narrow" : "page-banner__rule"}>
             <div className="shell">
               <FrequencyRule />
             </div>
@@ -199,9 +231,13 @@ export default async function StationPage({ params }: StationPageProps) {
             className={
               playlists.length === 0
                 ? "split split--untracked"
-                : playlists.length > 1
-                  ? "split split--station"
-                  : "split split--station split--no-nav"
+                : [
+                    "split split--station",
+                    playlists.length > 1 ? "" : "split--no-nav",
+                    hasNotes ? "" : "split--measure",
+                  ]
+                    .filter(Boolean)
+                    .join(" ")
             }
           >
             {playlists.length > 1 ? (
@@ -248,17 +284,31 @@ export default async function StationPage({ params }: StationPageProps) {
               {playlists.length === 0 ? (
                 <div className="empty-note empty-note--station">
                   <BroadcastNoticeGraphic kind={station.kind} />
-                  <p className="empty-note__text">
-                    {station.kind === "custom"
-                      ? "This station plays music you add to the game."
-                      : "No tracklist is documented for this station."}
-                  </p>
+                  <div className="empty-note__body">
+                    <p className="empty-note__text">
+                      {station.kind === "custom"
+                        ? "This station plays music you add to the game."
+                        : "No tracklist is documented for this station."}
+                    </p>
+                    <p className="empty-note__hint">
+                      {station.kind === "custom"
+                        ? "There is no fixed tracklist to show. "
+                        : station.kind === "talk"
+                          ? "It is talk radio with no songs to list. "
+                          : ""}
+                      Pick another {game.shortName} station from the list.
+                    </p>
+                  </div>
                 </div>
               ) : (
                 <>
                   {caveat && playlists.length === 1 ? <p className="caveat">{caveat}</p> : null}
                   {playlists.map((playlist) => (
-                    <PlaylistSection key={playlist.playlist.id} view={playlist} />
+                    <PlaylistSection
+                      key={playlist.playlist.id}
+                      view={playlist}
+                      showModes={playlist.playlist.modeIds.join(",") !== stationModes}
+                    />
                   ))}
                 </>
               )}
