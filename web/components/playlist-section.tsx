@@ -57,11 +57,12 @@ export function PlaylistSection({ view }: { view: PlaylistView }) {
                 <a
                   href={appearance.spotifyUrl}
                   rel="external noreferrer"
-                  className="spotify-pill"
+                  className="spotify-link"
                   aria-label={`Open on Spotify: ${recording.title} by ${recording.artistCredit}`}
                 >
-                  <svg className="spotify-pill__icon" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false">
-                    <polygon points="2,1 11,6 2,11" fill="currentColor" />
+                  <svg className="spotify-link__icon" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false">
+                    <circle cx="10" cy="10" r="10" fill="currentColor" />
+                    <path d="M8 6.2v7.6L14 10z" fill="#FFFFFF" />
                   </svg>
                   <span>Open on Spotify</span>
                 </a>

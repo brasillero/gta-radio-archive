@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { Barlow_Condensed, Instrument_Sans } from "next/font/google";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { FrequencyRule } from "@/components/broadcast-graphics";
 import { getArchive } from "@/lib/catalog.server";
 import { searchHref } from "@/lib/routes";
 import "./globals.css";
@@ -53,11 +52,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         </a>
         {children}
         <footer className="site-footer">
-          <div className="site-footer__scale">
-            <div className="shell">
-              <FrequencyRule />
-            </div>
-          </div>
+          <div className="site-footer__road" aria-hidden="true" />
           <div className="shell site-footer__inner">
             <div className="site-footer__brand">
               <p className="site-footer__title">GTA Radio Archive</p>

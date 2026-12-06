@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArchiveHeader } from "@/components/archive-header";
-import { FrequencyRule } from "@/components/broadcast-graphics";
+import { FrequencyRule, YearScale } from "@/components/broadcast-graphics";
 import { ReleaseHistory } from "@/components/release-history";
 import { StationDirectory } from "@/components/station-directory";
 import { getArchive, getGame, type GameView } from "@/lib/catalog.server";
@@ -35,10 +35,21 @@ function summary(game: GameView): string {
   )}.`;
 }
 
+/** The short mark under a game on the year scale: its numeral, or the initials of its subtitle ("VC"). */
+function scaleLabel(game: GameView): string {
+  const distinct = game.title.distinct;
+  if (/^[IVX]+$/.test(distinct)) return distinct;
+  return distinct
+    .split(/\s+/)
+    .map((word) => word[0] ?? "")
+    .join("");
+}
+
 export default async function GamePage({ params }: GamePageProps) {
   const game = getGame((await params).game);
   if (!game) notFound();
 
+  const { games } = getArchive();
   const modeCounts = game.game.modes.map((mode) => ({
     ...mode,
     stations: game.stations.filter((station) => station.station.modeIds.includes(mode.id)).length,
@@ -51,40 +62,25 @@ export default async function GamePage({ params }: GamePageProps) {
         <div className="page-banner">
           <div className="shell page-intro page-intro--game">
             <div className="game-banner__layout">
-              <div className="game-banner__head">
-                <div className="game-banner__stamp" aria-hidden="true">
-                  <span className="game-banner__year">{game.launchYear}</span>
-                  <span className="game-banner__count">{plural(game.stations.length, "station")}</span>
-                </div>
-                <div className="game-banner__copy">
-                  <h1 className="page-title">{game.game.name}</h1>
-                  <p className="lede">
-                    {summary(game)} {game.playbackCaveat}
-                  </p>
-                  <p className="page-intro__jump">
-                    <a href="#releases" className="banner-action banner-action--outline">
-                      Release history
-                    </a>
-                    <Link prefetch={false} href={searchHref({ game: game.slug })} className="banner-action banner-action--gold">
-                      Search this game
-                    </Link>
-                  </p>
-                </div>
+              <div className="game-banner__copy">
+                <h1 className="page-title">{game.game.name}</h1>
+                <p className="lede">
+                  <span className="visually-hidden">Released in {game.launchYear}. </span>
+                  {summary(game)} {game.playbackCaveat}
+                </p>
+                <p className="page-intro__jump">
+                  <a href="#releases" className="banner-action banner-action--outline">
+                    Release history
+                  </a>
+                  <Link prefetch={false} href={searchHref({ game: game.slug })} className="banner-action banner-action--gold">
+                    Search this game
+                  </Link>
+                </p>
               </div>
-              <dl className="banner-metrics" aria-hidden="true">
-                <div>
-                  <dt>Stations</dt>
-                  <dd>{game.stations.length}</dd>
-                </div>
-                <div>
-                  <dt>Playlists</dt>
-                  <dd>{game.playlistCount}</dd>
-                </div>
-                <div>
-                  <dt>Tracks</dt>
-                  <dd>{game.trackCount.toLocaleString("en-US")}</dd>
-                </div>
-              </dl>
+              <YearScale
+                current={game.launchYear}
+                marks={games.map((other) => ({ year: other.launchYear, label: scaleLabel(other) }))}
+              />
             </div>
           </div>
           <div className="page-banner__rule">
@@ -97,14 +93,9 @@ export default async function GamePage({ params }: GamePageProps) {
         <div className="shell page">
           <div className="split split--game">
             <section aria-labelledby="stations-heading" className="split__main">
-              <div className="section-head">
-                <h2 id="stations-heading" className="section-title">
-                  Stations
-                </h2>
-                <span className="section-pill" aria-hidden="true">
-                  {plural(game.stations.length, "station")}
-                </span>
-              </div>
+              <h2 id="stations-heading" className="section-title">
+                Stations
+              </h2>
               <StationDirectory game={game} />
             </section>
 

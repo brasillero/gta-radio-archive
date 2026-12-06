@@ -1,4 +1,4 @@
-import { BrandEmblem, CityHorizon } from "@/components/broadcast-graphics";
+import { BrandEmblem, Skyline } from "@/components/broadcast-graphics";
 import { PresetBank } from "@/components/preset-bank";
 import { searchableSongCount } from "@/lib/search-index.server";
 import { getArchive } from "@/lib/catalog.server";
@@ -9,11 +9,11 @@ export default function HomePage() {
   const { games } = getArchive();
   const recordingCount = searchableSongCount();
   const stationCount = games.reduce((total, game) => total + game.stations.length, 0);
+  const playlistCount = games.reduce((total, game) => total + game.playlistCount, 0);
 
   return (
     <>
       <header className="home-hero">
-        <CityHorizon />
         <div className="shell home-top">
           <div className="home-top__intro">
             <div className="home-brand-row">
@@ -37,8 +37,8 @@ export default function HomePage() {
                 <dd>{stationCount}</dd>
               </div>
               <div>
-                <dt>Songs</dt>
-                <dd>{recordingCount.toLocaleString("en-US")}</dd>
+                <dt>Playlists</dt>
+                <dd>{playlistCount.toLocaleString("en-US")}</dd>
               </div>
             </dl>
           </div>
@@ -63,7 +63,7 @@ export default function HomePage() {
                 spellCheck={false}
                 aria-describedby="home-search-hint"
               />
-              <button type="submit" className="button button--gold">
+              <button type="submit" className="button">
                 Search
               </button>
             </div>
@@ -72,6 +72,7 @@ export default function HomePage() {
             </p>
           </form>
         </div>
+        <Skyline />
       </header>
       <main id="main" tabIndex={-1} className="shell home-main">
         <PresetBank games={games} />

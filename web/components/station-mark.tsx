@@ -1,4 +1,5 @@
 import type { Station } from "../../src/catalog";
+import { stationCode } from "@/lib/station-code";
 
 interface StationMarkProps {
   name: string;
@@ -8,7 +9,7 @@ interface StationMarkProps {
   size?: "sm" | "md" | "lg";
 }
 
-type PlateTone = "ink" | "cobalt" | "gold";
+type PlateTone = "ink" | "cobalt" | "gold" | "paper";
 type MusicPattern = "grooves" | "bars" | "waves" | "stripes" | "rings";
 
 /** Deterministic FNV-1a hash so every station keeps one stable graphic identity everywhere. */
@@ -21,114 +22,16 @@ function hashString(input: string): number {
   return hash >>> 0;
 }
 
-const KNOWN_CODES: Readonly<Record<string, string>> = {
-  "head-radio": "HEAD",
-  "double-clef-fm": "DCFM",
-  "k-jah": "KJAH",
-  "rise-fm": "RISE",
-  "game-radio": "GAME",
-  "msx-fm": "MSX",
-  "chatterbox-fm": "CHTX",
-  "mp3-player": "MP3",
-  wildstyle: "WLD",
-  "flash-fm": "FLSH",
-  "k-chat": "KCHT",
-  "v-rock": "V-RK",
-  vcpr: "VCPR",
-  "radio-espantoso": "ESPA",
-  "playback-fm": "PLAY",
-  "k-rose": "KRSE",
-  "k-dst": "KDST",
-  "bounce-fm": "BNCE",
-  "sf-ur": "SFUR",
-  "radio-los-santos": "RLS",
-  "radio-x": "RD-X",
-  "k-jah-west": "KJAH",
-  wctr: "WCTR",
-  "west-coast-talk-radio-wctr": "WCTR",
-  "user-track-player": "TAPE",
-  "electro-choc": "ELCH",
-  "fusion-fm": "FUSN",
-  "international-funk-99": "IF99",
-  "independence-fm": "INDY",
-  "integrity-2-0": "INT2",
-  "the-journey": "JRNY",
-  "k109-the-studio": "K109",
-  "liberty-city-hardcore": "LCHC",
-  "public-liberty-radio": "PLR",
-  "radio-broker": "BRKR",
-  "ramjam-fm": "RMJM",
-  "san-juan-sounds": "SJS",
-  "self-actualization-fm": "SAFM",
-  "tuff-gong-radio": "TUFF",
-  "vice-city-fm": "VCFM",
-  "vladivostok-fm": "VLAD",
-  "wktt-radio": "WKTT",
-  "blaine-county-radio": "BCR",
-  "blue-ark": "BARK",
-  "channel-x": "CH-X",
-  "east-los-fm": "ELOS",
-  "flylo-fm": "FLYL",
-  "ifruit-radio": "IFRT",
-  "los-santos-rock-radio": "LSRR",
-  "los-santos-underground-radio": "LSUR",
-  "non-stop-pop-fm": "NSP",
-  "radio-mirror-park": "RMP",
-  "rebel-radio": "REBL",
-  "self-radio": "SELF",
-  "soulwax-fm": "SLWX",
-  "the-lab": "LAB",
-  "vinewood-boulevard-radio": "VBR",
-  "west-coast-classics": "WCC",
-  "worldwide-fm": "WWFM",
-  "still-slipping-los-santos": "SSLS",
-  "music-locker-radio": "MLKR",
-  "motomami-los-santos": "MOTO",
-  "media-player": "MIX",
+/**
+ * Badge colour says what kind of station it is: music stations are ink, talk stations cobalt,
+ * stations that play your own music gold, and the media player a light plate.
+ */
+const KIND_TONES: Readonly<Record<Station["kind"], PlateTone>> = {
+  music: "ink",
+  talk: "cobalt",
+  custom: "gold",
+  "media-player": "paper",
 };
-
-function deriveCallsign(name: string, slug: string): { code: string; isFreq: boolean } {
-  const known = KNOWN_CODES[slug];
-  if (known) return { code: known, isFreq: false };
-
-  // Prefer a real FM frequency when present in the station name (e.g., 102.7, 98.3, 106, 105, 103).
-  const decimalFreq = /\b(\d{2,3}\.\d)\b/.exec(name);
-  if (decimalFreq?.[1]) {
-    return { code: decimalFreq[1], isFreq: true };
-  }
-  const intFreq = /\b(10[0-9]|9[0-9])\b/.exec(name);
-  if (intFreq?.[1] && !/2\.0/.test(name)) {
-    return { code: intFreq[1], isFreq: true };
-  }
-
-  const paren = /\(([A-Z0-9]{2,4})\)/.exec(name);
-  if (paren?.[1]) return { code: paren[1], isFreq: false };
-
-  const words = name
-    .replace(/[^A-Za-z0-9\s]/g, " ")
-    .split(/\s+/)
-    .filter((w) => w.length > 0 && !/^(the|fm|radio|and|of)$/i.test(w));
-
-  if (words.length >= 2) {
-    return {
-      code: words
-        .slice(0, 4)
-        .map((w) => w[0]?.toUpperCase() ?? "")
-        .join(""),
-      isFreq: false,
-    };
-  }
-  const single = words[0] ?? name.replace(/\s+/g, "");
-  return { code: single.slice(0, 4).toUpperCase(), isFreq: false };
-}
-
-function chooseTone(kind: Station["kind"], hash: number): PlateTone {
-  if (kind === "talk") return "ink";
-  if (kind === "custom") return "cobalt";
-  if (kind === "media-player") return "gold";
-  const tones: readonly PlateTone[] = ["ink", "cobalt", "gold"];
-  return tones[hash % tones.length] ?? "ink";
-}
 
 function chooseMusicPattern(musicStyle: string, hash: number): MusicPattern {
   const s = musicStyle.toLowerCase();
@@ -221,29 +124,23 @@ function renderMotif(kind: Station["kind"], pattern: MusicPattern) {
 }
 
 /**
- * Unified geometric station mark system for all 82 stations.
- * Purely decorative (aria-hidden): visible station titles always carry the accessible name.
+ * The station badge: colour by station kind, a motif for its kind or music style, and the code
+ * from `stationCode` (the frequency when the name has one). Purely decorative (aria-hidden):
+ * the visible station name always carries the accessible name.
  */
 export function StationMark({ name, slug, kind, musicStyle, size = "md" }: StationMarkProps) {
-  const hash = hashString(slug);
-  const tone = chooseTone(kind, hash);
-  const pattern = chooseMusicPattern(musicStyle, hash);
-  const { code, isFreq } = deriveCallsign(name, slug);
-  const isLong = code.length >= 5;
+  const pattern = chooseMusicPattern(musicStyle, hashString(slug));
+  const { code, isFrequency } = stationCode(name);
+  const isLong = code.length >= 4;
 
   return (
-    <span
-      className={`station-mark station-mark--${size} station-mark--${tone}`}
-      aria-hidden="true"
-    >
+    <span className={`station-mark station-mark--${size} station-mark--${KIND_TONES[kind]}`} aria-hidden="true">
       <svg className="station-mark__art" viewBox="0 0 64 64" focusable="false">
         {renderMotif(kind, pattern)}
       </svg>
-      {isFreq ? <span className="station-mark__unit">FM</span> : null}
+      {isFrequency ? <span className="station-mark__unit">FM</span> : null}
       <span className="station-mark__band">
-        <span className={isLong ? "station-mark__code station-mark__code--tight" : "station-mark__code"}>
-          {code}
-        </span>
+        <span className={isLong ? "station-mark__code station-mark__code--tight" : "station-mark__code"}>{code}</span>
       </span>
     </span>
   );

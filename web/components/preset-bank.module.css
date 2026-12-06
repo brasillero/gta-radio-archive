@@ -1,30 +1,168 @@
+/*
+ * The preset bank: a head unit with an FM tuning window and five machined gold keys.
+ * `--needle` (registered in globals.css so it can transition) is the index of the key the
+ * needle points at. It rests at 2.5, between the third and fourth presets, and moves to the mark
+ * of the key under the pointer or keyboard focus; focus wins when both apply. There is no idle
+ * animation, and under reduced motion the needle moves without transition.
+ */
+
 .bank {
   --bank-pad: 12px;
   --bank-gap: 8px;
   --lip: 5px;
+  --slots: 5;
+  --step: calc(var(--bank-gap) + var(--lip));
   position: relative;
   z-index: 2;
-  margin-top: -26px;
 }
 
-.chassis {
+.console {
+  --needle: 2.5;
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  column-gap: 10px;
   padding: var(--bank-pad) var(--bank-pad) calc(var(--bank-pad) + var(--lip));
-  background: linear-gradient(180deg, #162b44 0%, #0e1d2f 100%);
-  border: 2px solid #2b4b70;
-  border-radius: 14px;
+  background:
+    radial-gradient(120% 80% at 50% 0%, rgb(255 255 255 / 0.07), transparent 60%),
+    linear-gradient(180deg, #1a3151 0%, #13253b 45%, #0e1d2f 100%);
+  border: 1px solid #2b4b70;
+  border-radius: 16px;
   box-shadow:
     inset 0 1px 0 rgb(255 255 255 / 0.14),
-    0 14px 32px rgb(14 29 47 / 0.24);
+    inset 0 -2px 0 rgb(0 0 0 / 0.25),
+    0 24px 48px -20px rgb(9 18 31 / 0.6),
+    0 2px 6px rgb(9 18 31 / 0.2);
 }
 
-.dialSlot {
-  margin-bottom: 10px;
+/* Tuning window: a vertical rail beside the keys on narrow screens. */
+
+.window {
+  position: relative;
+  display: grid;
+  grid-template-rows: repeat(var(--slots), minmax(0, 1fr));
+  row-gap: var(--step);
+  margin-bottom: var(--lip);
+  overflow: hidden;
+  background: linear-gradient(90deg, #08121f, #0f1f35 60%, #08121f);
+  border-radius: 7px;
+  box-shadow:
+    inset 0 2px 6px rgb(0 0 0 / 0.55),
+    inset 0 0 0 1px rgb(255 255 255 / 0.06);
 }
+
+.labels {
+  display: none;
+}
+
+.ticks {
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(180deg, rgb(142 177 217 / 0.5) 0 1px, transparent 1px 7px) left 4px top 3px / 6px 100%
+      no-repeat,
+    repeating-linear-gradient(180deg, rgb(243 199 106 / 0.8) 0 2px, transparent 2px 35px) left 4px top 3px / 10px 100%
+      no-repeat;
+}
+
+.mark {
+  position: relative;
+  align-self: center;
+  justify-self: end;
+  width: 6px;
+  height: 6px;
+  margin-right: 4px;
+  background: var(--gold);
+  border-radius: 50%;
+  opacity: 0.6;
+  transition:
+    opacity 160ms ease-out,
+    box-shadow 160ms ease-out;
+}
+
+/* A full-size layer moved with a transform, so moving it never counts as layout shift. */
+.needle {
+  position: absolute;
+  inset: 0;
+  transform: translateY(
+    calc((100% - (var(--slots) - 1) * var(--step)) / var(--slots) * (var(--needle) + 0.5) + var(--needle) * var(--step))
+  );
+  pointer-events: none;
+}
+
+.needle::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 2px;
+  right: 2px;
+  height: 3px;
+  background: var(--vermilion);
+  border-radius: 2px;
+  box-shadow: 0 0 10px 2px rgb(209 65 42 / 0.55);
+}
+
+/* Hover moves the needle, then focus overrides it. */
+.console:has(.slot:nth-child(1) .key:hover) {
+  --needle: 0;
+}
+
+.console:has(.slot:nth-child(2) .key:hover) {
+  --needle: 1;
+}
+
+.console:has(.slot:nth-child(3) .key:hover) {
+  --needle: 2;
+}
+
+.console:has(.slot:nth-child(4) .key:hover) {
+  --needle: 3;
+}
+
+.console:has(.slot:nth-child(5) .key:hover) {
+  --needle: 4;
+}
+
+.console:has(.slot:nth-child(1) .key:focus-visible) {
+  --needle: 0;
+}
+
+.console:has(.slot:nth-child(2) .key:focus-visible) {
+  --needle: 1;
+}
+
+.console:has(.slot:nth-child(3) .key:focus-visible) {
+  --needle: 2;
+}
+
+.console:has(.slot:nth-child(4) .key:focus-visible) {
+  --needle: 3;
+}
+
+.console:has(.slot:nth-child(5) .key:focus-visible) {
+  --needle: 4;
+}
+
+.console:has(.slot:nth-child(1) .key:is(:hover, :focus-visible)) .mark:nth-of-type(1),
+.console:has(.slot:nth-child(2) .key:is(:hover, :focus-visible)) .mark:nth-of-type(2),
+.console:has(.slot:nth-child(3) .key:is(:hover, :focus-visible)) .mark:nth-of-type(3),
+.console:has(.slot:nth-child(4) .key:is(:hover, :focus-visible)) .mark:nth-of-type(4),
+.console:has(.slot:nth-child(5) .key:is(:hover, :focus-visible)) .mark:nth-of-type(5) {
+  opacity: 1;
+  box-shadow: 0 0 10px 2px rgb(243 199 106 / 0.85);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .console {
+    transition: --needle 420ms cubic-bezier(0.3, 0.7, 0.2, 1);
+  }
+}
+
+/* Keys: machined gold with a bevel and a fine brushed grain. */
 
 .housing {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: calc(var(--bank-gap) + var(--lip));
+  gap: var(--step);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -44,27 +182,31 @@
   padding: 8px 14px;
   color: var(--ink);
   text-decoration: none;
-  background: linear-gradient(180deg, #f8da92 0%, #f3c76a 55%, #e8b650 100%);
-  border: 1px solid #d59d37;
+  background:
+    repeating-linear-gradient(0deg, rgb(255 255 255 / 0.07) 0 1px, transparent 1px 3px),
+    linear-gradient(165deg, #ffe4a2 0%, #f3c76a 56%, #dba74f 100%);
+  border: 1px solid #ffe0a1;
   border-radius: 7px;
   box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.6),
+    inset 0 2px 0 rgb(255 245 214 / 0.9),
+    inset 0 -4px 7px rgb(125 76 33 / 0.2),
     0 var(--lip) 0 var(--gold-lip),
-    0 calc(var(--lip) + 3px) 8px rgb(0 0 0 / 0.3);
+    0 calc(var(--lip) + 3px) 8px rgb(0 0 0 / 0.32);
   transition:
     transform 75ms ease-out,
     box-shadow 75ms ease-out,
-    background 120ms ease-out;
+    filter 120ms ease-out;
 }
 
 .key:hover {
-  background: linear-gradient(180deg, #fae2a6 0%, #f6d380 55%, #eec262 100%);
+  filter: brightness(1.05) saturate(1.04);
 }
 
 .key:active {
   transform: translateY(2px);
   box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.45),
+    inset 0 2px 0 rgb(255 245 214 / 0.8),
+    inset 0 -3px 6px rgb(125 76 33 / 0.2),
     0 calc(var(--lip) - 2px) 0 var(--gold-lip),
     0 2px 4px rgb(0 0 0 / 0.28);
 }
@@ -77,13 +219,7 @@
     inset 0 0 0 3px var(--ink);
 }
 
-.keyHead {
-  display: contents;
-}
-
 .presetIndex {
-  grid-column: 1;
-  grid-row: 1;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -97,11 +233,10 @@
   font-variant-numeric: tabular-nums;
   background: var(--ink);
   border-radius: 4px;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12);
 }
 
 .name {
-  grid-column: 2;
-  grid-row: 1;
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -123,18 +258,12 @@
 }
 
 .year {
-  grid-column: 3;
-  grid-row: 1;
   font-family: var(--font-head);
   font-size: 20px;
   font-weight: 700;
   line-height: 1;
   font-variant-numeric: tabular-nums;
   color: var(--ink);
-}
-
-.keyFoot {
-  display: none;
 }
 
 .roll {
@@ -146,48 +275,130 @@
     --bank-pad: 20px;
     --bank-gap: 16px;
     --lip: 6px;
-    margin-top: -54px;
+    --step: var(--bank-gap);
   }
 
-  .chassis {
-    padding: 18px 20px calc(20px + var(--lip));
-    border-radius: 16px;
+  .console {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 16px;
+    padding: 16px 20px calc(20px + var(--lip));
+    border-radius: 18px;
   }
 
-  .dialSlot {
-    margin-bottom: 16px;
+  /* The window runs above the keys: an 88–108 MHz scale with one mark over each key. */
+  .window {
+    grid-template-rows: none;
+    grid-template-columns: repeat(var(--slots), minmax(0, 1fr));
+    column-gap: var(--bank-gap);
+    row-gap: 0;
+    height: 60px;
+    margin-bottom: 0;
+    background: linear-gradient(180deg, #08121f, #0f2035 70%, #0b1828);
+  }
+
+  .labels {
+    position: absolute;
+    top: 7px;
+    left: 22px;
+    right: 22px;
+    display: block;
+    height: 14px;
+    color: var(--sky-on-ink);
+    font-family: var(--font-head);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .labels span {
+    position: absolute;
+    top: 0;
+    transform: translateX(-50%);
+  }
+
+  .ticks {
+    inset: auto 22px 7px;
+    height: 18px;
+    background:
+      repeating-linear-gradient(90deg, rgb(142 177 217 / 0.55) 0 1px, transparent 1px calc(100% / 40)) left 0 bottom 0 /
+        calc(100% + 1px) 8px no-repeat,
+      repeating-linear-gradient(90deg, rgb(243 199 106 / 0.85) 0 2px, transparent 2px calc(100% / 5)) left 0 bottom 0 /
+        calc(100% + 2px) 16px no-repeat,
+      linear-gradient(rgb(142 177 217 / 0.4), rgb(142 177 217 / 0.4)) left 0 bottom 0 / 100% 1px no-repeat;
+  }
+
+  .mark {
+    align-self: start;
+    justify-self: center;
+    width: 28px;
+    height: 4px;
+    margin: 27px 0 0;
+    border-radius: 2px;
+  }
+
+  /* The needle hangs below the frequency numerals so it never strikes through one. */
+  .needle {
+    inset: 22px 0 4px;
+    transform: translateX(
+      calc((100% - (var(--slots) - 1) * var(--bank-gap)) / var(--slots) * (var(--needle) + 0.5) + var(--needle) * var(--bank-gap))
+    );
+  }
+
+  .needle::before {
+    top: 0;
+    bottom: 0;
+    left: -1.5px;
+    right: auto;
+    width: 3px;
+    height: auto;
+  }
+
+  /* The gold cap on the needle. */
+  .needle::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -5px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid var(--gold);
   }
 
   .housing {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(var(--slots), minmax(0, 1fr));
     gap: var(--bank-gap);
   }
 
   .key {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    justify-content: space-between;
-    gap: 10px;
-    min-height: clamp(164px, 9.6vw, 184px);
-    padding: 14px 18px 14px;
-  }
-
-  .keyHead {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas:
+      "index year"
+      "name name";
+    align-items: start;
+    gap: 14px 10px;
+    min-height: clamp(132px, 7.4vw, 146px);
+    padding: 14px 18px 16px;
+    border-radius: 9px;
   }
 
   .presetIndex {
+    grid-area: index;
     width: 28px;
     height: 28px;
     font-size: 17px;
   }
 
   .year {
+    grid-area: year;
+    justify-self: end;
     font-size: 22px;
+    line-height: 28px;
+  }
+
+  .name {
+    grid-area: name;
+    align-self: end;
   }
 
   .series {
@@ -201,22 +412,9 @@
     line-height: 0.96;
   }
 
-  .keyFoot {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding-top: 8px;
-    border-top: 1px solid rgb(23 43 66 / 0.22);
-    font-size: 13px;
-    font-weight: 600;
-    line-height: 18px;
-    font-variant-numeric: tabular-nums;
-    color: var(--ink);
-  }
-
   .roll {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(var(--slots), minmax(0, 1fr));
     column-gap: var(--bank-gap);
     align-items: start;
     margin-top: 28px;
@@ -225,10 +423,10 @@
 
   .column {
     background: var(--white);
-    border: 2px solid var(--ink);
-    border-radius: 10px;
+    border: 1px solid var(--edge);
+    border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 5px 0 rgb(23 43 66 / 0.08);
+    box-shadow: var(--lift);
   }
 
   .columnTop {
@@ -271,7 +469,7 @@
   }
 
   .stationRow + .stationRow {
-    border-top: 1px solid #e4ecf3;
+    border-top: 1px solid var(--rule-soft);
   }
 
   .station {
@@ -287,13 +485,16 @@
     font-variant-numeric: tabular-nums;
     text-decoration: none;
     border-left: 3px solid transparent;
-    transition: background-color 110ms ease-out, border-color 110ms ease-out, color 110ms ease-out;
+    transition:
+      background-color 110ms ease-out,
+      border-color 110ms ease-out,
+      color 110ms ease-out;
   }
 
   .stationName {
     min-width: 0;
     text-decoration: underline;
-    text-decoration-color: rgb(72 95 117 / 0.35);
+    text-decoration-color: var(--underline-quiet);
     text-underline-offset: 0.18em;
   }
 
@@ -315,6 +516,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .key,
+  .mark,
   .station {
     transition: none;
   }
@@ -325,7 +527,16 @@
 }
 
 @media (forced-colors: active) {
-  .chassis,
+  /* The tuning window is decorative; the keys carry everything. */
+  .window {
+    display: none;
+  }
+
+  .console {
+    grid-template-columns: minmax(0, 1fr);
+    border: 2px solid CanvasText;
+  }
+
   .column {
     border: 2px solid CanvasText;
   }
@@ -333,5 +544,14 @@
   .key {
     border: 2px solid ButtonText;
     box-shadow: none;
+  }
+
+  /* Text backplates must not overlap the series line. */
+  .name {
+    gap: 4px;
+  }
+
+  .station {
+    border-left-color: Canvas;
   }
 }

@@ -35,8 +35,10 @@ export function StationDirectory({ game }: { game: GameView }) {
               <span className="directory__title-text">{station.station.name}</span>
             </Link>
             <p className="directory__style">{station.station.musicStyle}</p>
-            {showModes ? <p className="directory__meta">{formatList(station.modeNames)}</p> : null}
-            <p className="directory__meta directory__count">{stationSummary(station)}</p>
+            <div className="directory__facts">
+              {showModes ? <p className="directory__meta">{formatList(station.modeNames)}</p> : null}
+              <p className="directory__meta directory__count">{stationSummary(station)}</p>
+            </div>
           </li>
         ))}
       </ul>

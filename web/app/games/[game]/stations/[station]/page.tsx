@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArchiveHeader } from "@/components/archive-header";
-import { BroadcastNoticeGraphic, FrequencyRule, StationWaveArt } from "@/components/broadcast-graphics";
+import { BroadcastNoticeGraphic, FrequencyRule, StationTuning, TalkWaveArt } from "@/components/broadcast-graphics";
 import { PlaylistSection } from "@/components/playlist-section";
 import { stationSummary } from "@/components/station-directory";
 import { StationMark } from "@/components/station-mark";
-import { getArchive, getStation, type PlaylistView } from "@/lib/catalog.server";
+import { getArchive, getStation, type PlaylistView, type StationView } from "@/lib/catalog.server";
 import { formatDate, formatList, sourceLinks } from "@/lib/format";
+import { stationFrequency } from "@/lib/station-code";
 
 export const dynamicParams = false;
 
@@ -54,6 +55,67 @@ function navGroups(playlists: PlaylistView[]): NavGroup[] {
     else groups.push({ key, first: playlist, playlists: [playlist] });
   }
   return groups;
+}
+
+/** "2008" or "2008–2013", from the dated releases of a station's playlists. */
+function yearSpan(playlists: PlaylistView[]): string | null {
+  const years = playlists
+    .map((playlist) => playlist.release.release.date?.slice(0, 4))
+    .filter((year): year is string => year !== undefined)
+    .sort();
+  const first = years[0];
+  const last = years.at(-1);
+  if (!first || !last) return null;
+  return first === last ? first : `${first}–${last}`;
+}
+
+/**
+ * The banner's right-hand side on wide screens: the station's frequency on the FM scale when its
+ * name has one, and a compact summary of its playlists. Talk stations without a tracklist keep the
+ * talk-wave motif instead. All of it repeats facts the page states elsewhere, so it is hidden from
+ * assistive technology.
+ */
+function StationAccent({
+  frequency,
+  playlists,
+  kind,
+}: {
+  frequency: number | null;
+  playlists: PlaylistView[];
+  kind: StationView["station"]["kind"];
+}) {
+  const trackCount = playlists.reduce((total, playlist) => total + playlist.tracks.length, 0);
+  const years = yearSpan(playlists);
+  if (frequency === null && playlists.length === 0) {
+    return kind === "talk" ? (
+      <div className="station-banner__art">
+        <TalkWaveArt />
+      </div>
+    ) : null;
+  }
+  return (
+    <div className="station-banner__art station-readout" aria-hidden="true">
+      {frequency !== null ? <StationTuning frequency={frequency} /> : null}
+      {playlists.length > 0 ? (
+        <dl className="station-readout__stats">
+          <div>
+            <dt>{playlists.length === 1 ? "Playlist" : "Playlists"}</dt>
+            <dd>{playlists.length}</dd>
+          </div>
+          <div>
+            <dt>{trackCount === 1 ? "Track" : "Tracks"}</dt>
+            <dd>{trackCount}</dd>
+          </div>
+          {years ? (
+            <div>
+              <dt>{years.includes("–") ? "Years" : "Year"}</dt>
+              <dd>{years}</dd>
+            </div>
+          ) : null}
+        </dl>
+      ) : null}
+    </div>
+  );
 }
 
 export default async function StationPage({ params }: StationPageProps) {
@@ -105,9 +167,7 @@ export default async function StationPage({ params }: StationPageProps) {
                   </div>
                 </div>
               </div>
-              <div className="station-banner__art">
-                <StationWaveArt kind={station.kind} />
-              </div>
+              <StationAccent frequency={stationFrequency(station.name)} playlists={playlists} kind={station.kind} />
             </div>
             <dl className="facts">
               {station.hostOrDj ? (

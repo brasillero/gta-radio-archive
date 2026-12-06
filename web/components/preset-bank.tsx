@@ -1,41 +1,51 @@
 import Link from "next/link";
-import { FrequencyDial } from "@/components/broadcast-graphics";
 import { StationMark } from "@/components/station-mark";
 import type { GameView } from "@/lib/catalog.server";
 import { plural } from "@/lib/format";
 import styles from "./preset-bank.module.css";
 
+const SCALE_LABELS = [88, 92, 96, 100, 104, 108];
+
 /**
- * The home page's car-radio preset bank: sculpted head-unit housing, illuminated FM scale,
- * and five tactile gold keys in launch order. On wide screens each key anchors a station column.
+ * The home page's car-radio preset bank: a head unit with an FM tuning window and five gold keys
+ * in launch order. The window has one mark per key; its needle rests between presets and moves to
+ * the mark of the key under the pointer or keyboard focus (CSS only, see the module). On wide
+ * screens the window runs above the keys and each key heads a column of that game's stations;
+ * on narrow screens it is a rail beside the stacked keys.
  */
 export function PresetBank({ games }: { games: GameView[] }) {
   return (
     <div className={styles.bank}>
-      <nav aria-labelledby="preset-heading" className={styles.chassis}>
+      <nav aria-labelledby="preset-heading" className={styles.console}>
         <h2 id="preset-heading" className="visually-hidden">
           Games
         </h2>
-        <div className={styles.dialSlot}>
-          <FrequencyDial />
+        <div className={styles.window} aria-hidden="true">
+          <div className={styles.labels}>
+            {SCALE_LABELS.map((label) => (
+              <span key={label} style={{ left: `${((label - 88) / 20) * 100}%` }}>
+                {label}
+              </span>
+            ))}
+          </div>
+          <div className={styles.ticks} />
+          {games.map((game) => (
+            <span key={game.slug} className={styles.mark} />
+          ))}
+          <span className={styles.needle} />
         </div>
         <ol className={styles.housing}>
           {games.map((game, index) => (
             <li key={game.slug} className={styles.slot}>
               <Link prefetch={false} href={game.href} className={styles.key}>
-                <span className={styles.keyHead}>
-                  <span className={styles.presetIndex} aria-hidden="true">
-                    {index + 1}
-                  </span>
-                  <span className={styles.year}>{game.launchYear}</span>
+                <span className={styles.presetIndex} aria-hidden="true">
+                  {index + 1}
                 </span>
                 <span className={styles.name}>
                   {game.title.series ? <span className={styles.series}>{game.title.series} </span> : null}
                   <span className={styles.distinct}>{game.title.distinct}</span>
                 </span>
-                <span className={styles.keyFoot} aria-hidden="true">
-                  <span>{plural(game.stations.length, "station")}</span>
-                </span>
+                <span className={styles.year}>{game.launchYear}</span>
               </Link>
             </li>
           ))}

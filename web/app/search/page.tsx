@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { ArchiveHeader } from "@/components/archive-header";
-import { FrequencyRule, StationWaveArt } from "@/components/broadcast-graphics";
+import { FrequencyRule } from "@/components/broadcast-graphics";
 import { TrackSearch, type SearchGameOption } from "@/components/track-search";
 import { searchableSongCount, songCountForGame } from "@/lib/search-index.server";
 import { getArchive } from "@/lib/catalog.server";
@@ -65,17 +65,10 @@ export default function SearchPage() {
       <main id="main" tabIndex={-1} className="page-wrap page--search">
         <div className="page-banner page-banner--compact">
           <div className="shell page-intro page-intro--compact">
-            <div className="station-banner__layout">
-              <div>
-                <h1 className="page-title">Find a track</h1>
-                <p className="lede">
-                  Search {plural(recordingCount, "song")} across every Grand Theft Auto station and edition from III to V.
-                </p>
-              </div>
-              <div className="station-banner__art">
-                <StationWaveArt kind="music" />
-              </div>
-            </div>
+            <h1 className="page-title">Find a track</h1>
+            <p className="lede">
+              Look up any song by title or artist and see every station, edition and playlist that plays it.
+            </p>
           </div>
           <div className="page-banner__rule">
             <div className="shell">
