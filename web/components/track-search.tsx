@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
+import type { Station } from "../../src/catalog";
 import { OffAirDial } from "@/components/broadcast-graphics";
 import { StationMark } from "@/components/station-mark";
 import { formatDate, formatList, plural } from "@/lib/format";
@@ -14,7 +15,13 @@ export interface SearchGameOption {
   name: string;
   shortName: string;
   href: string;
-  modes: { id: string; name: string; songCount: number }[];
+  modes: {
+    id: string;
+    name: string;
+    songCount: number;
+    /** The stations that play in this mode, listed when the mode is chosen without a query. */
+    stations: { name: string; slug: string; kind: Station["kind"]; musicStyle: string; href: string }[];
+  }[];
   songCount: number;
 }
 
@@ -28,6 +35,11 @@ interface TrackSearchProps {
 type IndexState = { status: "loading" } | { status: "error" } | { status: "ready"; prepared: PreparedIndex };
 
 const PAGE_SIZE = 25;
+
+/** A mode name without the game's short name it repeats: "GTA IV Story Mode" gives "Story Mode". */
+function modeLabel(mode: string, game: SearchGameOption): string {
+  return mode.startsWith(`${game.shortName} `) ? mode.slice(game.shortName.length + 1) : mode;
+}
 
 /** The query as quoted in the no-results dial, cut to fit the dial. */
 function shortQuery(query: string): string {
@@ -223,7 +235,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
             onChange={(event) => onQueryChange(event.target.value)}
           />
         </div>
-        <div className="field">
+        <div className="field field--game">
           <label htmlFor="search-game">Game</label>
           <select
             ref={gameRef}
@@ -242,7 +254,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
           </select>
         </div>
         {showModes && selectedGame ? (
-          <div className="field">
+          <div className="field field--mode">
             <label htmlFor="search-mode">Mode</label>
             <select
               id="search-mode"
@@ -303,7 +315,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
             {selectedGame ? (
               <p>
                 {selectedMode
-                  ? `Search ${plural(selectedMode.songCount, "song")} in ${selectedGame.name}, ${selectedMode.name}, by title or artist.`
+                  ? `Search ${plural(selectedMode.songCount, "song")} in ${selectedGame.name}, ${modeLabel(selectedMode.name, selectedGame)}, by title or artist.`
                   : `Search ${plural(selectedGame.songCount, "song")} in ${selectedGame.name} by title or artist.`}
               </p>
             ) : (
@@ -327,6 +339,33 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
               <a href="#browse-heading">Browse by game</a>
             </p>
           </div>
+        ) : null}
+
+        {!hasQuery && selectedGame && selectedMode && indexState.status !== "error" ? (
+          <section className="mode-stations" aria-labelledby="mode-stations-heading">
+            <h2 id="mode-stations-heading" className="search-heading">
+              {plural(selectedMode.stations.length, "station")} in {modeLabel(selectedMode.name, selectedGame)}
+            </h2>
+            <ul className="mode-stations__list">
+              {selectedMode.stations.map((station) => (
+                <li key={station.slug}>
+                  <Link prefetch={false} href={station.href} className="mode-stations__link">
+                    <StationMark
+                      name={station.name}
+                      slug={station.slug}
+                      kind={station.kind}
+                      musicStyle={station.musicStyle}
+                      size="sm"
+                    />
+                    <span className="mode-stations__text">
+                      <span className="mode-stations__name">{station.name}</span>
+                      <span className="mode-stations__style">{station.musicStyle}</span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
         ) : null}
 
         {noResults ? (

@@ -1823,7 +1823,8 @@ main:focus {
 @media (min-width: 1200px) {
   .split--station {
     grid-template-columns: 300px minmax(0, 1fr);
-    grid-template-rows: auto 1fr;
+    /* The playlist list's row runs the length of the tracklists, so it can stay in view. */
+    grid-template-rows: minmax(0, 1fr) auto;
     grid-template-areas:
       "nav main"
       "stations main";
@@ -1836,10 +1837,34 @@ main:focus {
     grid-template-areas: "stations main";
   }
 
-  /* Side cards size to their content instead of stretching to the tracklists' height. */
+  /*
+   * Side cards size to their content instead of stretching to the tracklists' height. The
+   * playlist list stays in view while the tracklists scroll (scrolling inside itself when taller
+   * than the screen) and marks the playlist in view; the stations card stays too when it fits.
+   */
   .split--station .split__nav {
     grid-area: nav;
     align-self: start;
+    position: sticky;
+    top: 16px;
+    max-height: calc(100vh - 32px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .split--station .station-nav {
+    position: sticky;
+    top: 16px;
+    max-height: calc(100vh - 32px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .playlist-nav__groups a[aria-current] {
+    color: var(--ink);
+    background: var(--gold-wash);
+    border-left-color: var(--gold-lip);
+    text-decoration: none;
   }
 
   .split--station .split__main {
@@ -1930,6 +1955,37 @@ main:focus {
 
 .station-about .sources {
   margin-top: 10px;
+}
+
+/* Running text in cards and results: no lone last word. */
+.result,
+.hit,
+.browse__meta,
+.recovery__copy,
+.empty-note__hint,
+.station-about__notes,
+.timeline__notes,
+.search-hint p,
+.mode-stations__style {
+  text-wrap: pretty;
+}
+
+/* Notice headings use the display face, like every other card heading. */
+.empty-note--station .empty-note__text,
+.empty-note--search .empty-note__text {
+  font-family: var(--font-head);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 28px;
+  letter-spacing: -0.005em;
+}
+
+@media (min-width: 1200px) {
+  .empty-note--station .empty-note__text,
+  .empty-note--search .empty-note__text {
+    font-size: 28px;
+    line-height: 32px;
+  }
 }
 
 /* Side lists: balanced line breaks instead of one orphaned word. */
@@ -2478,13 +2534,25 @@ main:focus {
   line-height: 22px;
 }
 
+@media (min-width: 900px) {
+  .facts__sources {
+    justify-self: end;
+    text-align: right;
+  }
+}
+
 .facts__multiline {
   white-space: pre-line;
 }
 
+/*
+ * From 900px host and modes sit together on the left under the title, and the sources end on
+ * the right edge, in line with the readout above; the divider still spans the banner.
+ */
 @media (min-width: 900px) {
   .facts {
-    grid-template-columns: minmax(0, 2fr) minmax(0, 1.4fr) minmax(0, 1fr);
+    grid-template-columns: fit-content(36rem) fit-content(28rem) minmax(0, 1fr);
+    column-gap: 48px;
     margin-top: 22px;
     padding-top: 18px;
   }
@@ -2781,10 +2849,7 @@ main:focus {
     padding: 36px 40px 36px 44px;
   }
 
-  .empty-note--station .empty-note__text {
-    font-size: 22px;
-    line-height: 30px;
-  }
+
 }
 
 
@@ -2949,9 +3014,9 @@ main:focus {
   display: block;
   margin-bottom: 2px;
   color: #6b4a0c;
-  font-size: 12px;
-  font-weight: 700;
-  line-height: 16px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
 }
 
 .track:target .track__position {
@@ -3138,10 +3203,25 @@ main:focus {
 
 /* 6. Release date and release link: one line on wide screens, two lines (no comma) below 1200px. */
 @media (max-width: 1199px) {
+  /* Values share one left edge; the release link's 44px box overlaps its padding, not its text. */
+  .playlist__meta dt {
+    flex: none;
+    min-width: 3.6rem;
+  }
+
+  .playlist__meta div {
+    gap: 10px;
+  }
+
   .playlist__release {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .playlist__meta .playlist__release a {
+    padding-block: 12px;
+    margin-block: -12px;
   }
 
   .playlist__release-sep {
@@ -3222,42 +3302,83 @@ main:focus {
 }
 
 /*
- * From 600px the form is laid out by the search column's own width: two deliberate rows below
- * 720px (the query, then game, mode and Search), one row from 720px. Search never wraps alone.
+ * From 600px the form is laid out by the search column's own width. Selects take the width of
+ * their longest option ("Grand Theft Auto: San Andreas", "Episodes from Liberty City") and only
+ * the query field shrinks.
+ *   Without Mode: the query on its own row with Game and Search below it, one row from 760px.
+ *   With Mode:    the query on its own row with Game, Mode and Search below it, one row from 1080px.
+ * Before the script runs, the placeholder takes the same shape: `has-mode` (set on the search
+ * page when the address selects a game with modes) shows its Mode field.
  */
 .split--search > .split__main {
   container: search-panel / inline-size;
 }
 
+.field--mode-reserve {
+  display: none;
+}
+
+html.has-mode .field--mode-reserve {
+  display: block;
+}
+
+.select {
+  text-overflow: ellipsis;
+}
+
 @container search-panel (min-width: 600px) {
   .search-form {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: max-content max-content minmax(0, 1fr);
     align-items: end;
-  }
-
-  .search-form:has(#search-mode) {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
   }
 
   .search-form .field--query {
     grid-column: 1 / -1;
   }
-}
 
-@container search-panel (min-width: 720px) {
-  .search-form {
-    grid-template-columns: minmax(0, 2fr) minmax(0, 1.3fr) auto;
+  .search-form .field--game .select,
+  .search-form .field--mode .select {
+    width: auto;
+    min-width: 200px;
   }
 
-  .search-form:has(#search-mode) {
-    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.2fr) minmax(0, 1fr) auto;
+  .search-form .field--submit {
+    justify-self: start;
+  }
+
+  /* The placeholder's empty selects get the width of the longest option, like the real ones. */
+  .search-form--placeholder .field--game .select {
+    width: 300px;
+  }
+
+  .search-form--placeholder .field--mode .select {
+    width: 260px;
+  }
+}
+
+@container search-panel (min-width: 760px) {
+  .search-form:not(:has(.field--mode)),
+  html:not(.has-mode) .search-form--placeholder {
+    grid-template-columns: minmax(0, 1fr) max-content max-content;
+  }
+
+  .search-form:not(:has(.field--mode)) .field--query,
+  html:not(.has-mode) .search-form--placeholder .field--query {
+    grid-column: auto;
+  }
+}
+
+@container search-panel (min-width: 1080px) {
+  .search-form {
+    grid-template-columns: minmax(0, 1fr) max-content max-content max-content;
   }
 
   .search-form .field--query {
     grid-column: auto;
   }
 }
+
 
 .search--fallback {
   position: relative;
@@ -3324,11 +3445,11 @@ main:focus {
 
 /*
  * Result rows follow the results panel's own width (a container), not the window's: hits stack
- * in a narrow panel, spread into four columns from 800px, and from 960px each result is one table
+ * in a narrow panel, spread into four columns from 720px, and from 960px each result is one table
  * row under a header row. Header and hits share one column template.
  */
 .search-results {
-  --hit-columns: minmax(0, 1.15fr) minmax(0, 0.8fr) minmax(0, 1.25fr) 8.5rem;
+  --hit-columns: minmax(0, 1.15fr) minmax(0, 0.8fr) minmax(0, 1.25fr) 7.5rem;
   --track-column: 200px;
   container: results / inline-size;
   padding-top: 28px;
@@ -3408,10 +3529,7 @@ main:focus {
     display: none;
   }
 
-  .empty-note--search .empty-note__text {
-    font-size: 17px;
-    line-height: 25px;
-  }
+
 }
 
 /* From 1200px the panel is composed like the 404: the off-air dial tuned to the query, then advice. */
@@ -3471,6 +3589,59 @@ main:focus {
   background: var(--blue-tint);
 }
 
+/* A mode chosen without a query: its stations, as a compact two-column list. */
+.mode-stations {
+  margin-top: 28px;
+}
+
+.mode-stations__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 4px 16px;
+  margin: 0;
+  padding: 12px 14px;
+  list-style: none;
+  background: var(--white);
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  box-shadow: var(--lift);
+}
+
+.mode-stations__link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 6px 8px;
+  color: var(--ink);
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.mode-stations__link:hover {
+  background: var(--blue-tint);
+}
+
+.mode-stations__text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.mode-stations__name {
+  font-weight: 600;
+  line-height: 20px;
+  text-decoration: underline;
+  text-decoration-color: var(--underline-quiet);
+  text-underline-offset: 0.18em;
+}
+
+.mode-stations__style {
+  color: var(--slate);
+  font-size: 13px;
+  line-height: 18px;
+}
+
 .search-hint p + p {
   margin-top: 6px;
   color: var(--slate);
@@ -3500,8 +3671,8 @@ main:focus {
   display: none;
 }
 
-/* From 800px the header names the four hit columns; from 960px it adds the Track column. */
-@container results (min-width: 800px) and (max-width: 959px) {
+/* From 720px the header names the four hit columns; from 960px it adds the Track column. */
+@container results (min-width: 720px) and (max-width: 959px) {
   .results__head {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -3517,7 +3688,7 @@ main:focus {
   }
 }
 
-@container results (min-width: 800px) {
+@container results (min-width: 720px) {
   .results__head {
     display: grid;
     column-gap: 32px;
@@ -3579,13 +3750,15 @@ main:focus {
 
 .hit {
   display: grid;
-  /* Stacked: the track number and release date sit right after the station name, not far right. */
-  grid-template-columns: minmax(0, max-content) auto;
-  justify-content: start;
+  /*
+   * Stacked: the station on its own row, then game and playlist on the left with the track
+   * number and release date in one right-aligned column.
+   */
+  grid-template-columns: minmax(0, 1fr) auto;
   grid-template-areas:
-    "station when"
-    "game game"
-    "playlist playlist";
+    "station station"
+    "game when"
+    "playlist when";
   gap: 2px 16px;
   margin-inline: -8px;
   padding: 9px 10px;
@@ -3637,7 +3810,7 @@ main:focus {
 
 .hit__when {
   grid-area: when;
-  text-align: left;
+  text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
@@ -3665,10 +3838,10 @@ main:focus {
   content: ", " / "";
 }
 
-@container results (min-width: 800px) {
+@container results (min-width: 720px) {
   .hit {
     grid-template-columns: var(--hit-columns);
-    justify-content: stretch;
+    column-gap: 14px;
     grid-template-areas: "station game playlist when";
     align-items: start;
   }
@@ -4022,10 +4195,28 @@ main:focus {
   }
 }
 
-/* The search sidebar is narrower on laptops; its game names step down a size to fit. */
+/* The narrower laptop search sidebar puts the series on its own small line, as on the 404 cards. */
 @media (min-width: 1200px) and (max-width: 1599px) {
+  .split--search .browse__series {
+    display: block;
+    color: var(--slate);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 17px;
+  }
+
   .split--search .browse__name {
-    font-size: 15px;
+    text-decoration: none;
+  }
+
+  .split--search .browse__distinct {
+    text-decoration: underline;
+    text-decoration-color: var(--underline-quiet);
+    text-underline-offset: 0.18em;
+  }
+
+  .split--search .browse a:hover .browse__distinct {
+    text-decoration-color: currentColor;
   }
 }
 
@@ -4124,6 +4315,10 @@ main:focus {
 
   .station-nav a[aria-current="page"] {
     border: 2px solid Highlight;
+  }
+
+  .playlist-nav__groups a[aria-current] {
+    border-left: 3px solid Highlight;
   }
 
   /* Hover rails are transparent borders; keep them invisible rather than system-coloured. */

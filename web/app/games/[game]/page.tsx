@@ -47,16 +47,30 @@ function scaleLabel(game: GameView): string {
 
 const PLATFORM_WORDS = /PlayStation|Xbox|PS\d|Windows|PC\b|iOS|Android|Switch|console/i;
 
+const PLATFORM_NAMES: Readonly<Record<string, string>> = {
+  PS2: "PlayStation 2",
+  PS3: "PlayStation 3",
+  PS4: "PlayStation 4",
+  PS5: "PlayStation 5",
+};
+
 /**
- * The platform of a release, for display: the parenthesised part of its name when that names a
- * platform ("GTA V launch (PS3 / Xbox 360)" gives "PS3 / Xbox 360"), else its scope when the scope
- * names one ("PlayStation 2, North America"). Null when neither does, so a scope such as
- * "Original stations" is never shown as a platform.
+ * The platform of a release, for display in one format ("PlayStation 3 and Xbox 360"): taken from
+ * the parenthesised part of its name when that names a platform ("GTA V launch (PS3 / Xbox 360)"),
+ * else from its scope when the scope names one ("PlayStation 2, North America"). Abbreviations are
+ * spelled out and any region after a comma is dropped (Release history keeps it). Null when
+ * neither names a platform, so a scope such as "Original stations" is never shown as one.
  */
 function releasePlatform(name: string, scope: string): string | null {
   const parenthesised = /\(([^)]+)\)/.exec(name)?.[1];
-  if (parenthesised && PLATFORM_WORDS.test(parenthesised)) return parenthesised;
-  return PLATFORM_WORDS.test(scope) ? scope : null;
+  const source = parenthesised && PLATFORM_WORDS.test(parenthesised) ? parenthesised : PLATFORM_WORDS.test(scope) ? scope : null;
+  if (!source) return null;
+  const platforms = (source.split(",")[0] ?? source)
+    .split(/\s*(?:\/|\band\b)\s*/)
+    .map((part) => part.trim())
+    .filter(Boolean)
+    .map((part) => PLATFORM_NAMES[part] ?? part);
+  return formatList(platforms);
 }
 
 const KINDS: { kind: GameView["stations"][number]["station"]["kind"]; label: string }[] = [

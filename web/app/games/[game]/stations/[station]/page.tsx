@@ -208,18 +208,14 @@ const TRACK_LANDING = `(function () {
       }
       if (!margin) margin = 16;
     }
-    // Near the end of the page the scroll stops short: land on the last edge it can reach, taken
-    // from every row, playlist and playlist header in the page, so no earlier row is sliced.
+    // Near the end of the page the scroll would stop short: add space after the content (below
+    // everything on screen, so nothing moves) so the target can still reach the upper half.
     var rowTop = top + scrollY;
     var limit = document.documentElement.scrollHeight - innerHeight;
     if (rowTop - margin > limit) {
-      var edges = document.querySelectorAll("main .track, main .playlist, main .playlist__header");
-      var best = -1;
-      for (var j = 0; j < edges.length; j++) {
-        var edge = edges[j].getBoundingClientRect().top + scrollY;
-        if (edge <= limit && edge <= rowTop && edge > best) best = edge;
-      }
-      if (best >= 0) margin = rowTop - best;
+      var main = document.getElementById("main");
+      var pad = parseFloat(getComputedStyle(main).paddingBottom) || 0;
+      main.style.paddingBottom = pad + (rowTop - margin - limit) + "px";
     }
     row.style.scrollMarginTop = margin + "px";
     // Instant, so the arrival does not slide (the page otherwise scrolls smoothly).
@@ -235,6 +231,39 @@ const TRACK_LANDING = `(function () {
   addEventListener("hashchange", land);
   addEventListener("load", settle);
   if (document.fonts) document.fonts.ready.then(settle);
+})();`;
+
+/**
+ * From 1200px: the playlist list is sticky (see the stylesheet) and marks the playlist in view,
+ * the one whose section crosses the upper third of the screen, keeping it in view inside the list.
+ */
+const STATION_NAV = `(function () {
+  var nav = document.querySelector(".playlist-nav");
+  var links = nav ? Array.prototype.slice.call(nav.querySelectorAll(".playlist-nav__groups a")) : [];
+  var sections = links.map(function (link) { return document.getElementById(link.getAttribute("href").slice(1)); });
+  var current = null;
+  function mark() {
+    var line = innerHeight / 3, found = null;
+    for (var i = 0; i < sections.length; i++) {
+      if (sections[i] && sections[i].getBoundingClientRect().top <= line) found = links[i];
+    }
+    if (!found) found = links[0] || null;
+    if (found === current) return;
+    if (current) current.removeAttribute("aria-current");
+    current = found;
+    if (!current) return;
+    current.setAttribute("aria-current", "location");
+    var box = nav.getBoundingClientRect(), item = current.getBoundingClientRect();
+    if (item.top < box.top || item.bottom > box.bottom) nav.scrollTop += item.top - box.top - box.height / 3;
+  }
+  var queued = false;
+  addEventListener("scroll", function () {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(function () { queued = false; mark(); });
+  }, { passive: true });
+  addEventListener("resize", mark);
+  mark();
 })();`;
 
 export default async function StationPage({ params }: StationPageProps) {
@@ -469,6 +498,7 @@ export default async function StationPage({ params }: StationPageProps) {
           Without JavaScript the stylesheet's scroll margin applies.
         */}
         <script dangerouslySetInnerHTML={{ __html: TRACK_LANDING }} />
+        <script dangerouslySetInnerHTML={{ __html: STATION_NAV }} />
       </main>
     </>
   );

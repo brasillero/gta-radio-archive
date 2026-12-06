@@ -29,8 +29,13 @@ function SearchFallback() {
           <span className="field__label">Track or artist</span>
           <span className="input" />
         </div>
-        <div className="field">
+        <div className="field field--game">
           <span className="field__label">Game</span>
+          <span className="select" />
+        </div>
+        {/* Shown before hydration only when the address selects a game that has modes. */}
+        <div className="field field--mode field--mode-reserve">
+          <span className="field__label">Mode</span>
           <span className="select" />
         </div>
         <div className="field field--submit">
@@ -52,12 +57,26 @@ function SearchFallback() {
 export default function SearchPage() {
   const { games } = getArchive();
   const recordingCount = searchableSongCount();
+  const gamesWithModes = games.filter((game) => game.game.modes.length > 1).map((game) => game.game.id);
   const options: SearchGameOption[] = games.map((game) => ({
     id: game.game.id,
     name: game.game.name,
     shortName: game.shortName,
     href: game.href,
-    modes: game.game.modes.map(({ id, name }) => ({ id, name, songCount: songCountForMode(game.game.id, id) })),
+    modes: game.game.modes.map(({ id, name }) => ({
+      id,
+      name,
+      songCount: songCountForMode(game.game.id, id),
+      stations: game.stations
+        .filter((station) => station.station.modeIds.includes(id))
+        .map((station) => ({
+          name: station.station.name,
+          slug: station.slug,
+          kind: station.station.kind,
+          musicStyle: station.station.musicStyle,
+          href: station.href,
+        })),
+    })),
     songCount: songCountForGame(game.game.id),
   }));
 
@@ -72,7 +91,11 @@ export default function SearchPage() {
         */}
         <script
           dangerouslySetInnerHTML={{
-            __html: 'if(/[?&](q|game|mode)=[^&]/.test(location.search))document.documentElement.classList.add("has-query")',
+            __html:
+              'var p=new URLSearchParams(location.search),c=document.documentElement.classList;' +
+              'if(p.get("q")||p.get("game")||p.get("mode"))c.add("has-query");' +
+              `if(${JSON.stringify(gamesWithModes)}.indexOf(p.get("game"))>=0)c.add("has-mode");` +
+              'if(p.get("mode")&&!p.get("q"))c.add("has-mode-list");',
           }}
         />
         <div className="page-banner page-banner--compact page-banner--search">
@@ -107,7 +130,10 @@ export default function SearchPage() {
                         {index + 1}
                       </span>
                       <span className="browse__copy">
-                        <span className="browse__name">{game.game.name}</span>
+                        <span className="browse__name">
+                          {game.title.series ? <span className="browse__series">{game.title.series} </span> : null}
+                          <span className="browse__distinct">{game.title.distinct}</span>
+                        </span>
                         <span className="browse__meta">
                           {game.launchYear}, {plural(game.stations.length, "station")}
                         </span>
