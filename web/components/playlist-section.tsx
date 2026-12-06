@@ -8,6 +8,7 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
   const { playlist, release, tracks } = view;
   const date = release.release.date;
   const hasNotes = tracks.some((track) => track.appearance.notes);
+  const context = `On ${view.station.station.name}, ${playlist.label}${view.subtitle ? ` (${view.subtitle})` : ""}`;
   return (
     <section id={view.anchor} className="playlist" aria-labelledby={`${view.anchor}-heading`}>
       <header className="playlist__header">
@@ -49,7 +50,8 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
             <span className="track__position" aria-hidden="true">
               {appearance.position}
             </span>
-            <div className="track__main">
+            {/* Shown only on the row a link points at (see .track:target), naming where it plays. */}
+            <div className="track__main" data-context={context}>
               <p className="track__title">
                 <span className="visually-hidden">{appearance.position}. </span>
                 {recording.title}

@@ -187,6 +187,49 @@ function stationDial(view: StationView) {
   );
 }
 
+const TRACK_LANDING = `(function () {
+  function land() {
+    var row = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!row || !row.classList.contains("track")) return;
+    var rows = Array.prototype.slice.call(row.parentElement.children);
+    var index = rows.indexOf(row);
+    var section = row.closest(".playlist");
+    var top = row.getBoundingClientRect().top;
+    var margin = 0;
+    if (index < 6 && section) margin = top - section.getBoundingClientRect().top + 16;
+    if (!margin || margin > innerHeight * 0.66) {
+      margin = 0;
+      for (var k = index - 1; k >= 0; k--) {
+        var height = rows[k].getBoundingClientRect().height;
+        if (margin + height > innerHeight * 0.25) break;
+        margin += height;
+      }
+      if (!margin) margin = 16;
+    }
+    // Near the end of the page the scroll stops short: land on the last row edge it can reach.
+    var rowTop = top + scrollY;
+    var limit = document.documentElement.scrollHeight - innerHeight;
+    if (rowTop - margin > limit) {
+      for (var j = index; j >= 0; j--) {
+        var edge = rows[j].getBoundingClientRect().top + scrollY;
+        if (edge <= limit) { margin = rowTop - edge; break; }
+      }
+    }
+    row.style.scrollMarginTop = margin + "px";
+    row.scrollIntoView();
+  }
+  // Measure again once fonts and the page have loaded, unless the reader has moved already.
+  var moved = false;
+  ["wheel", "touchstart", "keydown", "mousedown"].forEach(function (type) {
+    addEventListener(type, function () { moved = true; }, { once: true, passive: true });
+  });
+  function settle() { if (!moved) land(); }
+  land();
+  addEventListener("hashchange", land);
+  addEventListener("load", settle);
+  if (document.fonts) document.fonts.ready.then(settle);
+})();`;
+
 export default async function StationPage({ params }: StationPageProps) {
   const { game: gameSlug, station: stationSlug } = await params;
   const view = getStation(gameSlug, stationSlug);
@@ -201,15 +244,19 @@ export default async function StationPage({ params }: StationPageProps) {
   const sourceLabel = sources.length === 1 ? "Station source" : "Station sources";
   const sourceList = sources.map((source, index) => (
     <span key={source.href}>
-      <a href={source.href} rel="external noreferrer">
-        {source.label}
-      </a>
-      {index < sources.length - 1 ? ", " : null}
+      <span className="nowrap">
+        <a href={source.href} rel="external noreferrer">
+          {source.label}
+        </a>
+        {index < sources.length - 1 ? "," : null}
+      </span>
+      {index < sources.length - 1 ? " " : null}
     </span>
   ));
   const navNameCounts = new Map<string, number>();
   for (const playlist of playlists) navNameCounts.set(playlist.navName, (navNameCounts.get(playlist.navName) ?? 0) + 1);
   const firstPlaylist = playlists[0];
+  const untracked = playlists.length === 0;
   const dial = stationDial(view);
   const stationModes = station.modeIds.join(",");
   // Note-free tracklists read at a comfortable measure; a station with any notes keeps one edge.
@@ -253,12 +300,14 @@ export default async function StationPage({ params }: StationPageProps) {
                 <dt>{view.modeNames.length === 1 ? "Mode" : "Modes"}</dt>
                 <dd>{formatList(view.modeNames)}</dd>
               </div>
-              <div className="facts__sources">
-                <dt>{sourceLabel}</dt>
-                <dd>{sourceList}</dd>
-              </div>
+              {untracked ? null : (
+                <div className="facts__sources">
+                  <dt>{sourceLabel}</dt>
+                  <dd>{sourceList}</dd>
+                </div>
+              )}
             </dl>
-            {station.notes ? (
+            {station.notes && !untracked ? (
               <p className="station-notes">
                 <NoteText text={station.notes} />
               </p>
@@ -357,11 +406,29 @@ export default async function StationPage({ params }: StationPageProps) {
                   ))}
                 </>
               )}
-              {/* On narrow screens the station sources follow the tracklists instead of preceding them. */}
-              <p className="sources station-sources--narrow">
-                <span className="sources__label">{sourceLabel}: </span>
-                {sourceList}
-              </p>
+              {untracked ? (
+                // Without a tracklist, the note and sources sit under the notice at every width.
+                <section aria-labelledby="about-heading" className="station-about">
+                  <h2 id="about-heading" className="side-title">
+                    About this station
+                  </h2>
+                  {station.notes ? (
+                    <p className="station-about__notes">
+                      <NoteText text={station.notes} />
+                    </p>
+                  ) : null}
+                  <p className="sources">
+                    <span className="sources__label">{sourceLabel}: </span>
+                    {sourceList}
+                  </p>
+                </section>
+              ) : (
+                // On narrow screens the station sources follow the tracklists instead of preceding them.
+                <p className="sources station-sources--narrow">
+                  <span className="sources__label">{sourceLabel}: </span>
+                  {sourceList}
+                </p>
+              )}
             </div>
 
             <nav aria-labelledby="game-stations-heading" className="split__stations station-nav">
@@ -387,6 +454,14 @@ export default async function StationPage({ params }: StationPageProps) {
             </nav>
           </div>
         </div>
+        {/*
+          Landing on a track (a link from search): when it is among the first six rows of its
+          playlist and the heading fits in two thirds of the screen, the playlist heading shows
+          above it; otherwise the top of the screen falls between two rows, with up to a quarter of
+          a screen of earlier rows in view (or the last row edge reachable near the page end).
+          Without JavaScript the stylesheet's scroll margin applies.
+        */}
+        <script dangerouslySetInnerHTML={{ __html: TRACK_LANDING }} />
       </main>
     </>
   );

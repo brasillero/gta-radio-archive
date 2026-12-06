@@ -8,11 +8,15 @@ export function SourceList({ urls, className }: { urls: readonly string[]; class
     <p className={className ? `sources ${className}` : "sources"}>
       <span className="sources__label">{links.length === 1 ? "Source: " : "Sources: "}</span>
       {links.map((link, index) => (
+        // The comma stays with its link, so a line never starts with one.
         <span key={link.href}>
-          <a href={link.href} rel="external noreferrer">
-            {link.label}
-          </a>
-          {index < links.length - 1 ? ", " : null}
+          <span className="nowrap">
+            <a href={link.href} rel="external noreferrer">
+              {link.label}
+            </a>
+            {index < links.length - 1 ? "," : null}
+          </span>
+          {index < links.length - 1 ? " " : null}
         </span>
       ))}
     </p>

@@ -6,7 +6,7 @@ import { Dial, yearLabels } from "@/components/broadcast-graphics";
 import { ReleaseHistory } from "@/components/release-history";
 import { defaultModes, modeAbbreviation, StationDirectory } from "@/components/station-directory";
 import { getArchive, getGame, type GameView } from "@/lib/catalog.server";
-import { formatList, plural } from "@/lib/format";
+import { formatDate, formatList, plural } from "@/lib/format";
 import { searchHref } from "@/lib/routes";
 
 export const dynamicParams = false;
@@ -45,6 +45,13 @@ function scaleLabel(game: GameView): string {
     .join("");
 }
 
+const KINDS: { kind: GameView["stations"][number]["station"]["kind"]; label: string }[] = [
+  { kind: "music", label: "Music" },
+  { kind: "talk", label: "Talk" },
+  { kind: "custom", label: "Your own music" },
+  { kind: "media-player", label: "Media player" },
+];
+
 export default async function GamePage({ params }: GamePageProps) {
   const game = getGame((await params).game);
   if (!game) notFound();
@@ -56,7 +63,16 @@ export default async function GamePage({ params }: GamePageProps) {
   const modeCounts = game.game.modes.map((mode) => ({
     ...mode,
     stations: game.stations.filter((station) => station.station.modeIds.includes(mode.id)).length,
+    // Stations that play in this mode and no other.
+    only: game.stations.filter(
+      (station) => station.station.modeIds.length === 1 && station.station.modeIds[0] === mode.id,
+    ).length,
   }));
+  const firstRelease = game.releases.find((release) => release.release.date === game.launchDate);
+  const kindCounts = KINDS.map((kind) => ({
+    ...kind,
+    count: game.stations.filter((station) => station.station.kind === kind.kind).length,
+  })).filter((kind) => kind.count > 0);
 
   return (
     <>
@@ -100,7 +116,7 @@ export default async function GamePage({ params }: GamePageProps) {
         </div>
 
         <div className="shell page">
-          <div className={game.game.modes.length > 1 ? "split split--game split--game-modes" : "split split--game"}>
+          <div className="split split--game">
             {/* Stations and Game modes share a first row, so the sticky modes card stops at its end. */}
             <div className="split__top">
               <section aria-labelledby="stations-heading" className="split__main">
@@ -128,21 +144,72 @@ export default async function GamePage({ params }: GamePageProps) {
                 <StationDirectory game={game} />
               </section>
 
-              {game.game.modes.length > 1 ? (
-                <section aria-labelledby="modes-heading" className="split__modes side-card">
-                  <h2 id="modes-heading" className="section-title">
-                    Game modes
-                  </h2>
-                  <ul className="mode-list">
-                    {modeCounts.map((mode) => (
-                      <li key={mode.id}>
-                        <span className="mode-list__name">{mode.name}</span>
-                        <span className="mode-list__count">{plural(mode.stations, "station")}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </section>
-              ) : null}
+              <section aria-labelledby="glance-heading" className="split__modes side-card glance">
+                <h2 id="glance-heading" className="section-title">
+                  At a glance
+                </h2>
+                <dl className="glance__facts">
+                  {firstRelease ? (
+                    <>
+                      <div>
+                        <dt>First release</dt>
+                        <dd>{formatDate(firstRelease.release.date)}</dd>
+                      </div>
+                      <div>
+                        <dt>Platform</dt>
+                        <dd>{firstRelease.release.scope}</dd>
+                      </div>
+                    </>
+                  ) : null}
+                  <div>
+                    <dt>Releases</dt>
+                    <dd>
+                      <a href="#releases">{plural(game.releases.length, "release")}</a>
+                    </dd>
+                  </div>
+                </dl>
+                <h3 className="glance__title">Stations by kind</h3>
+                <ul className="mode-list">
+                  {kindCounts.map((kind) => (
+                    <li key={kind.kind}>
+                      <span className="mode-list__name">{kind.label}</span>
+                      <span className="mode-list__count">{plural(kind.count, "station")}</span>
+                    </li>
+                  ))}
+                </ul>
+                {game.game.modes.length > 1 ? (
+                  <>
+                    <h3 id="modes-heading" className="glance__title">
+                      Game modes
+                    </h3>
+                    <ul className="mode-list">
+                      {modeCounts.map((mode) => (
+                        <li key={mode.id}>
+                          <Link
+                            prefetch={false}
+                            href={searchHref({ game: game.game.id, mode: mode.id })}
+                            className="mode-list__name"
+                          >
+                            <span className="visually-hidden">Search </span>
+                            {mode.name}
+                          </Link>
+                          <span className="mode-list__count">{plural(mode.stations, "station")}</span>
+                        </li>
+                      ))}
+                      {defaults
+                        ? modeCounts
+                            .filter((mode) => mode.only > 0)
+                            .map((mode) => (
+                              <li key={`${mode.id}-only`}>
+                                <span className="mode-list__name">{mode.name} only</span>
+                                <span className="mode-list__count">{plural(mode.only, "station")}</span>
+                              </li>
+                            ))
+                        : null}
+                    </ul>
+                  </>
+                ) : null}
+              </section>
             </div>
 
             <section id="releases" aria-labelledby="releases-heading" className="split__releases side-block">

@@ -115,6 +115,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
     };
   }, [attempt]);
 
+
   // Focus requests wait for the render that shows their target.
   useEffect(() => {
     const target = pendingFocus.current;
@@ -160,7 +161,13 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
   const hasQuery = filters.q.trim().length > 0;
   const hasFilters = filters.game !== "";
   const ready = indexState.status === "ready";
+  // Narrow screens: with no results, the five games show inside the panel and the Browse by game
+  // card (below the reserved space, off-screen) is hidden, so the games are listed only once.
   const noResults = hasQuery && ready && results.length === 0;
+  useEffect(() => {
+    document.documentElement.classList.toggle("search-no-results", noResults);
+  }, [noResults]);
+
 
   function onQueryChange(value: string) {
     setDraft(value);
@@ -332,7 +339,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
                 {hasFilters ? `, or search all games instead of ${selectedGame?.name ?? "one game"}` : ""}.
               </p>
             </div>
-            {/* Phones only: the Browse by game list sits beside the results on wide screens. */}
+            {/* Narrow screens only; wide screens keep the Browse by game card beside the results. */}
             <div className="game-chips">
               <p className="game-chips__label">Or browse by game:</p>
               <ul>

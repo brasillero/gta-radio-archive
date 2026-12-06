@@ -683,6 +683,22 @@ main:focus {
   display: none;
 }
 
+/* Just after the strip appears, the header tightens so wordmark, strip and search fit in one row. */
+@media (min-width: 1024px) and (max-width: 1139px) {
+  .site-header__inner {
+    column-gap: 16px;
+  }
+
+  .site-header .preset-strip__key {
+    gap: 6px;
+    padding: 0 10px;
+  }
+
+  .site-header__search {
+    padding: 0 14px;
+  }
+}
+
 @media (min-width: 1024px) {
   .preset-strip {
     display: block;
@@ -1707,16 +1723,10 @@ main:focus {
     grid-template-columns: minmax(0, 1fr) minmax(340px, 400px);
     grid-template-rows: auto 1fr;
     grid-template-areas:
-      "main releases"
+      "main modes"
       "main releases";
     column-gap: 56px;
     row-gap: 36px;
-  }
-
-  .split--game-modes {
-    grid-template-areas:
-      "main modes"
-      "main releases";
   }
 
   .split--game .split__main {
@@ -1820,6 +1830,28 @@ main:focus {
   }
 }
 
+/* Stations without a tracklist: the note and sources under the notice. */
+.station-about {
+  margin-top: 20px;
+  padding: 18px 22px 16px;
+  background: var(--white);
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  box-shadow: var(--lift);
+}
+
+.station-about__notes {
+  max-width: 62ch;
+  margin-top: 8px;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 23px;
+}
+
+.station-about .sources {
+  margin-top: 10px;
+}
+
 /* Side lists: balanced line breaks instead of one orphaned word. */
 .station-nav__name,
 .playlist-nav__release,
@@ -1838,22 +1870,17 @@ main:focus {
     row-gap: 56px;
   }
 
-  /* Stations and Game modes in their own row; the sticky card cannot leave it. */
+  /* Stations and the At a glance card in their own row; the sticky card cannot leave it. */
   .split__top {
     grid-area: top;
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "main";
-    align-items: start;
-  }
-
-  .split--game-modes .split__top {
     grid-template-columns: minmax(0, 1fr) minmax(390px, 470px);
     grid-template-areas: "main modes";
     column-gap: 76px;
+    align-items: start;
   }
 
-  .split--game-modes .split__modes {
+  .split--game .split__modes {
     position: sticky;
     top: 24px;
   }
@@ -1883,33 +1910,24 @@ main:focus {
     z-index: 1;
   }
 
+  /* Segments overlap by a pixel at each end so the rule reads as one continuous line. */
   .split--game .timeline__item::after {
     content: "";
     position: absolute;
     top: -20px;
-    left: 0;
-    right: -24px;
+    left: -1px;
+    right: -25px;
     height: 3px;
     background: var(--ink);
+  }
+
+  .split--game .timeline__item:nth-child(3n + 1)::after {
+    left: 0;
   }
 
   .split--game .timeline__item:nth-child(3n)::after,
   .split--game .timeline__item:last-child::after {
     right: 0;
-  }
-
-  /*
-   * Single-mode games: the full-width table keeps its columns together, catalog straight after
-   * the music style, so a row reads continuously and any spare width falls at its end.
-   */
-  .split--game:not(.split--game-modes) .directory__head,
-  .split--game:not(.split--game-modes) .directory__item {
-    grid-template-columns: minmax(300px, 26rem) minmax(0, 36rem) minmax(0, 1fr);
-  }
-
-  .split--game:not(.split--game-modes) .directory__head-count,
-  .split--game:not(.split--game-modes) .directory__count {
-    text-align: left;
   }
 }
 
@@ -2200,6 +2218,66 @@ main:focus {
 .mode-list li:last-child {
   border-bottom: 0;
   padding-bottom: 2px;
+}
+
+/* At a glance: launch facts, then station kinds and game modes as rows with counts. */
+.glance__facts {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.glance__facts div {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 12px;
+}
+
+.glance__facts dt {
+  color: var(--slate);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.glance__facts dd {
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 20px;
+  font-variant-numeric: tabular-nums;
+}
+
+.glance__title {
+  margin: 0 0 4px;
+  font-family: var(--font-head);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 24px;
+  color: var(--ink);
+}
+
+.glance .mode-list + .glance__title {
+  margin-top: 18px;
+}
+
+.glance a.mode-list__name {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--blue);
+}
+
+.glance .mode-list li:has(a) {
+  padding-block: 0;
+}
+
+/* 8. Game hero buttons share the row equally on narrow phones. */
+@media (max-width: 419px) {
+  .page-intro__jump .banner-action {
+    flex: 1 1 100%;
+  }
 }
 
 .mode-list__name {
@@ -2822,6 +2900,17 @@ main:focus {
     inset 0 0 0 1px rgb(184 134 42 / 0.35);
 }
 
+/* The linked row names its station and playlist, since the headings may be above the screen. */
+.track:target .track__main::before {
+  content: attr(data-context);
+  display: block;
+  margin-bottom: 2px;
+  color: #6b4a0c;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+}
+
 .track:target .track__position {
   display: flex;
   flex-direction: column;
@@ -3126,10 +3215,25 @@ main:focus {
   min-height: 100svh;
 }
 
+/*
+ * Below 1200px the browse list follows the results, so the results area reserves its room before
+ * the search script runs: the hint card's height on an empty search, and most of a screen when the
+ * address carries a query (`has-query`, set by an inline script on the search page). The reserve
+ * stays, since releasing it would pull the list below into view. With no results the games show
+ * inside the panel instead, and the Browse by game card, off-screen below the reserve, is hidden.
+ */
 @media (max-width: 1199px) {
   .search-results {
+    min-height: 196px;
+  }
+
+  html.has-query .search-results {
     min-height: max(330px, calc(100vh - 380px));
     min-height: max(330px, calc(100svh - 380px));
+  }
+
+  html.search-no-results .split--search > .browse {
+    display: none;
   }
 }
 
@@ -3137,7 +3241,15 @@ main:focus {
   scroll-margin-top: 24px;
 }
 
+/*
+ * Result rows follow the results panel's own width (a container), not the window's: hits stack
+ * in a narrow panel, spread into four columns from 840px, and from 1000px each result is one table
+ * row under a header row. Header and hits share one column template.
+ */
 .search-results {
+  --hit-columns: minmax(0, 1.15fr) minmax(0, 0.8fr) minmax(0, 1.25fr) 8.5rem;
+  --track-column: 220px;
+  container: results / inline-size;
   padding-top: 28px;
 }
 
@@ -3233,16 +3345,16 @@ main:focus {
   }
 }
 
-@media (min-width: 1200px) {
-  .game-chips {
-    display: none;
-  }
-}
-
 .game-chips {
   margin-top: 16px;
   padding-top: 14px;
   border-top: 1px solid var(--rule-soft);
+}
+
+@media (min-width: 1200px) {
+  .game-chips {
+    display: none;
+  }
 }
 
 .game-chips__label {
@@ -3307,10 +3419,26 @@ main:focus {
   display: none;
 }
 
-@media (min-width: 1200px) {
+/* From 840px the header names the four hit columns; from 1000px it adds the Track column. */
+@container results (min-width: 840px) and (max-width: 999px) {
+  .results__head {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .results__head > span:first-child {
+    display: none;
+  }
+}
+
+@container results (min-width: 1000px) {
+  .results__head {
+    grid-template-columns: var(--track-column) minmax(0, 1fr);
+  }
+}
+
+@container results (min-width: 840px) {
   .results__head {
     display: grid;
-    grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
     column-gap: 32px;
     padding: 10px 20px;
     color: var(--gold);
@@ -3326,7 +3454,7 @@ main:focus {
 
   .results__head-hits {
     display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.8fr) minmax(0, 1.25fr) 6.5rem;
+    grid-template-columns: var(--hit-columns);
     column-gap: 16px;
     padding-inline: 5px 2px;
   }
@@ -3458,9 +3586,9 @@ main:focus {
   display: none;
 }
 
-@media (min-width: 760px) {
+@container results (min-width: 840px) {
   .hit {
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.8fr) minmax(0, 1.25fr) 6.5rem;
+    grid-template-columns: var(--hit-columns);
     grid-template-areas: "station game playlist when";
     align-items: start;
   }
@@ -3482,9 +3610,9 @@ main:focus {
   }
 }
 
-@media (min-width: 1000px) {
+@container results (min-width: 1000px) {
   .result {
-    grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+    grid-template-columns: var(--track-column) minmax(0, 1fr);
   }
 }
 

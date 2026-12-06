@@ -65,6 +65,15 @@ export default function SearchPage() {
     <>
       <ArchiveHeader onSearchPage />
       <main id="main" tabIndex={-1} className="page-wrap page--search">
+        {/*
+          Runs before the results area renders: with a query in the address, room is reserved for
+          the results that will load, so nothing below them moves. An empty search reserves nothing.
+        */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: 'if(/[?&]q=[^&]/.test(location.search))document.documentElement.classList.add("has-query")',
+          }}
+        />
         <div className="page-banner page-banner--compact page-banner--search">
           <div className="shell page-intro page-intro--search">
             <h1 className="page-title">Find a track</h1>
