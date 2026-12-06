@@ -26,7 +26,14 @@ export function buildSearchIndex(): SearchIndex {
     });
 
     for (const stationView of gameView.stations) {
-      const stationPosition = index.stations.push([stationView.station.name, gamePosition, stationView.href]) - 1;
+      const stationPosition = index.stations.push([
+        stationView.station.name,
+        gamePosition,
+        stationView.href,
+        stationView.station.kind,
+        stationView.station.musicStyle,
+        stationView.slug,
+      ]) - 1;
       for (const playlistView of stationView.playlists) {
         const { playlist, release } = playlistView;
         const playlistPosition =

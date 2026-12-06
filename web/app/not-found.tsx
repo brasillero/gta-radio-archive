@@ -77,7 +77,10 @@ export default function NotFound() {
                         {index + 1}
                       </span>
                       <span className="browse__copy">
-                        <span className="browse__name">{game.game.name}</span>
+                        <span className="browse__name">
+                          {game.title.series ? <span className="browse__series">{game.title.series} </span> : null}
+                          <span className="browse__distinct">{game.title.distinct}</span>
+                        </span>
                         <span className="browse__meta">
                           {game.launchYear}, {plural(game.stations.length, "station")}
                         </span>

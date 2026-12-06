@@ -158,8 +158,8 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .console {
-    transition: --needle 420ms cubic-bezier(0.3, 0.7, 0.2, 1);
+  .needle {
+    transition: transform 420ms cubic-bezier(0.3, 0.7, 0.2, 1);
   }
 }
 
@@ -343,9 +343,17 @@
     border-radius: 2px;
   }
 
-  /* The needle hangs below the frequency numerals so it never strikes through one. */
+  /*
+   * The needle hangs below the frequency numerals so it never strikes through one. At rest it
+   * sits exactly on the 100 MHz tick (the ticks run 22px in from each side, majors every fifth of
+   * the width, each 2px wide); on a hovered or focused key it moves to that key's mark.
+   */
   .needle {
     inset: 22px 0 4px;
+    transform: translateX(calc(22px + (100% - 44px + 2px) * 0.6 + 1px));
+  }
+
+  .console:has(.key:is(:hover, :focus-visible)) .needle {
     transform: translateX(
       calc((100% - (var(--slots) - 1) * var(--bank-gap)) / var(--slots) * (var(--needle) + 0.5) + var(--needle) * var(--bank-gap))
     );
@@ -420,36 +428,25 @@
 
   /*
    * Same five columns, gap and inset as the keys above (the console's padding plus its 1px
-   * border), so each column hangs exactly under its key. Columns share the longest one's height;
-   * a short list ends on a quiet tinted tail instead of a blank block.
+   * border), so each column hangs exactly under its key. Each column ends at its last station
+   * on a closed foot: rounded corners and a gold rule, like the cap at its top.
    */
   .roll {
     display: grid;
     grid-template-columns: repeat(var(--slots), minmax(0, 1fr));
     column-gap: var(--bank-gap);
-    align-items: stretch;
+    align-items: start;
     margin-top: 28px;
     padding-inline: calc(var(--bank-pad) + 1px);
   }
 
   .column {
-    display: flex;
-    flex-direction: column;
     background: var(--white);
     border: 1px solid var(--edge);
+    border-bottom: 3px solid var(--gold);
     border-radius: 12px;
     overflow: hidden;
     box-shadow: var(--lift);
-  }
-
-  .column::after {
-    content: "";
-    flex: 1 1 auto;
-    min-height: 0;
-    background:
-      repeating-linear-gradient(-45deg, rgb(23 43 66 / 0.035) 0 1px, transparent 1px 10px),
-      linear-gradient(180deg, #f3f7fb, #f7fafc);
-    border-top: 1px solid var(--rule-soft);
   }
 
   .columnTop {

@@ -165,22 +165,41 @@ interface DialProps {
   className?: string;
 }
 
+/** Share of the scale an end numeral must keep from an emphasised one to stay visible on phones. */
+const NARROW_CLEARANCE = 0.16;
+
 /**
  * The tuning window shared by inner-page banners: a recessed glass strip with numerals, ticks,
  * marks sitting on the baseline and an optional vermilion needle. It always restates facts the
  * page gives in text, so it is hidden from assistive technology.
+ *
+ * On phones only the end numerals and the emphasised ones show; an end numeral that would sit too
+ * close to an emphasised one (Vice City's 2002 beside 2001) is dropped there.
  */
 export function Dial({ min, max, labels, steps, major, marks, needle, needleLabel, className }: DialProps) {
-  const at = (value: number) => `${((Math.min(max, Math.max(min, value)) - min) / Math.max(1e-9, max - min)) * 100}%`;
+  const span = Math.max(1e-9, max - min);
+  const fraction = (value: number) => (Math.min(max, Math.max(min, value)) - min) / span;
+  const at = (value: number) => `${fraction(value) * 100}%`;
+  // Without labels under the marks or needle, phones get a shorter window.
+  const hasSubRow = Boolean(needleLabel) || marks.some((mark) => mark.label);
+  const emphasised = labels.filter((label) => label.emphasis).map((label) => fraction(label.value));
+  const keepOnPhones = (label: DialLabel, index: number) => {
+    if (label.emphasis) return true;
+    if (index !== 0 && index !== labels.length - 1) return false;
+    return emphasised.every((other) => Math.abs(other - fraction(label.value)) >= NARROW_CLEARANCE);
+  };
   return (
-    <div className={className ? `dial ${className}` : "dial"} aria-hidden="true">
+    <div
+      className={["dial", className ?? "", hasSubRow ? "" : "dial--plain"].filter(Boolean).join(" ")}
+      aria-hidden="true"
+    >
       <div className="dial__scale">
         {labels.map((label, index) => (
           <span
             key={label.value}
             className={[
               "dial__label",
-              label.emphasis || index === 0 || index === labels.length - 1 ? "dial__label--keep" : "",
+              keepOnPhones(label, index) ? "dial__label--keep" : "",
               label.emphasis ? "dial__label--emphasis" : "",
             ]
               .filter(Boolean)
@@ -196,20 +215,26 @@ export function Dial({ min, max, labels, steps, major, marks, needle, needleLabe
             key={mark.value}
             className={mark.lit ? "dial__mark dial__mark--lit" : "dial__mark"}
             style={{ left: at(mark.value) }}
-          >
-            {mark.label ? (
-              <span className="dial__mark-label">
-                <span className={mark.narrow ? "dial__wide" : undefined}>{mark.label}</span>
-                {mark.narrow ? <span className="dial__narrow">{mark.narrow}</span> : null}
-              </span>
-            ) : null}
-          </span>
+          />
         ))}
-        {needle === undefined ? null : (
-          <span className="dial__needle" style={{ left: at(needle) }}>
-            {needleLabel ? <span className="dial__needle-label">{needleLabel}</span> : null}
-          </span>
+        {marks.map((mark) =>
+          mark.label ? (
+            <span
+              key={mark.value}
+              className={mark.lit ? "dial__mark-label dial__mark-label--lit" : "dial__mark-label"}
+              style={{ left: at(mark.value) }}
+            >
+              <span className={mark.narrow ? "dial__wide" : undefined}>{mark.label}</span>
+              {mark.narrow ? <span className="dial__narrow">{mark.narrow}</span> : null}
+            </span>
+          ) : null,
         )}
+        {needle === undefined ? null : <span className="dial__needle" style={{ left: at(needle) }} />}
+        {needle !== undefined && needleLabel ? (
+          <span className="dial__needle-label" style={{ left: at(needle) }}>
+            {needleLabel}
+          </span>
+        ) : null}
       </div>
     </div>
   );
@@ -278,6 +303,26 @@ export function TalkWaveArt() {
       <path d="M16 65 Q 52 106, 88 65 T 160 65 T 232 65" fill="none" stroke="#7CA9EB" strokeWidth="1.8" opacity="0.5" />
       <circle cx="290" cy="65" r="9" fill="#F3C76A" />
       <circle cx="290" cy="65" r="3.5" fill="#172B42" />
+    </svg>
+  );
+}
+
+/** A cassette outline for stations that play your own music, matching the talk wave's line style. */
+export function TapeArt() {
+  return (
+    <svg className="banner-art" viewBox="0 0 360 130" aria-hidden="true" focusable="false">
+      <g fill="none" strokeLinejoin="round">
+        <rect x="70" y="10" width="220" height="110" rx="12" stroke="#6E9EE3" strokeWidth="2" opacity="0.55" />
+        <rect x="92" y="28" width="176" height="56" rx="6" stroke="#7CA9EB" strokeWidth="1.6" opacity="0.5" />
+        <circle cx="134" cy="56" r="17" stroke="#F3C76A" strokeWidth="2.5" opacity="0.8" />
+        <circle cx="226" cy="56" r="17" stroke="#F3C76A" strokeWidth="2.5" opacity="0.8" />
+        <path d="M151 56h58" stroke="#F3C76A" strokeWidth="2" opacity="0.6" />
+        <path d="M110 120l14-22h112l14 22" stroke="#6E9EE3" strokeWidth="1.6" opacity="0.45" />
+      </g>
+      <g fill="#F3C76A" opacity="0.85">
+        <circle cx="134" cy="56" r="4" />
+        <circle cx="226" cy="56" r="4" />
+      </g>
     </svg>
   );
 }

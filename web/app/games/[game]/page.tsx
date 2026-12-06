@@ -68,7 +68,7 @@ export default async function GamePage({ params }: GamePageProps) {
               <div className="game-hero__copy">
                 <h1 className="page-title">{game.game.name}</h1>
                 <p className="lede">
-                  <span className="visually-hidden">Released in {game.launchYear}. </span>
+                  <span className="visually-hidden dial-fallback">Released in {game.launchYear}. </span>
                   {summary(game)} {game.playbackCaveat}
                 </p>
               </div>
@@ -105,6 +105,11 @@ export default async function GamePage({ params }: GamePageProps) {
               <h2 id="stations-heading" className="section-title">
                 Stations
               </h2>
+              {defaults ? (
+                <p className="mode-default">
+                  Unmarked stations play in {formatList(defaults.names)}. Stations that differ are tagged.
+                </p>
+              ) : null}
               <StationDirectory game={game} />
             </section>
 
@@ -114,12 +119,6 @@ export default async function GamePage({ params }: GamePageProps) {
                   <h2 id="modes-heading" className="section-title">
                     Game modes
                   </h2>
-                  {defaults ? (
-                    <p className="mode-default">
-                      {defaults.count} of {game.stations.length} stations play in {formatList(defaults.names)}; the
-                      others are marked in the list.
-                    </p>
-                  ) : null}
                   <ul className="mode-list">
                     {modeCounts.map((mode) => (
                       <li key={mode.id}>

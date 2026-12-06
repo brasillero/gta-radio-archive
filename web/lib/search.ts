@@ -1,11 +1,12 @@
+import type { Station } from "../../src/catalog";
 import { trackAnchor } from "./routes";
 
 /** Shape of /search-index.json. Arrays reference each other by position to keep the file small. */
 export interface SearchIndex {
   version: 1;
   games: { id: string; name: string; shortName: string; href: string; modes: { id: string; name: string }[] }[];
-  /** [name, game index, page href] */
-  stations: [string, number, string][];
+  /** [name, game index, page href, kind, music style, slug] */
+  stations: [string, number, string, Station["kind"], string, string][];
   /** [station index, label, subtitle (mix credit, or release name for a repeated label) or null, ISO date or null, mode IDs, playlist slug] */
   playlists: [number, string, string | null, string | null, string[], string][];
   /** [title, artist credit, [playlist index, position][]] */
@@ -22,6 +23,9 @@ export interface AppearanceHit {
   key: string;
   href: string;
   stationName: string;
+  stationKind: Station["kind"];
+  stationSlug: string;
+  musicStyle: string;
   gameName: string;
   gameShortName: string;
   playlistLabel: string;
@@ -124,7 +128,7 @@ export function search(prepared: PreparedIndex, filters: SearchFilters): SearchR
       const [stationIndex, label, subtitle, date, modeIds, slug] = playlist;
       const station = index.stations[stationIndex];
       if (!station) continue;
-      const [stationName, stationGame, stationHref] = station;
+      const [stationName, stationGame, stationHref, stationKind, musicStyle, stationSlug] = station;
       const game = index.games[stationGame];
       if (!game) continue;
       if (gameIndex >= 0 && stationGame !== gameIndex) continue;
@@ -134,6 +138,9 @@ export function search(prepared: PreparedIndex, filters: SearchFilters): SearchR
         key: `${playlistIndex}-${position}`,
         href: `${stationHref}#${trackAnchor(slug, position)}`,
         stationName,
+        stationKind,
+        stationSlug,
+        musicStyle,
         gameName: game.name,
         gameShortName: game.shortName,
         playlistLabel: label,

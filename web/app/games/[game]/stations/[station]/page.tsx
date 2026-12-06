@@ -8,6 +8,7 @@ import {
   FrequencyDial,
   FrequencyRule,
   TalkWaveArt,
+  TapeArt,
   yearLabels,
 } from "@/components/broadcast-graphics";
 import { PlaylistSection } from "@/components/playlist-section";
@@ -88,11 +89,10 @@ function yearSpan(years: number[]): string | null {
  */
 function StationAccent({ playlists, kind }: { playlists: PlaylistView[]; kind: StationView["station"]["kind"] }) {
   if (playlists.length === 0) {
-    return kind === "talk" ? (
-      <div className="station-banner__art">
-        <TalkWaveArt />
-      </div>
-    ) : null;
+    if (kind === "talk" || kind === "custom") {
+      return <div className="station-banner__art">{kind === "talk" ? <TalkWaveArt /> : <TapeArt />}</div>;
+    }
+    return null;
   }
   const trackCount = playlists.reduce((total, playlist) => total + playlist.tracks.length, 0);
   const years = yearSpan(playlistYears(playlists));
@@ -118,29 +118,26 @@ function StationAccent({ playlists, kind }: { playlists: PlaylistView[]; kind: S
 
 /**
  * The dial along the bottom of the banner: the station's frequency on the FM band when its name
- * has one, otherwise the game's release years with this station's playlist years lit.
+ * has one, otherwise the years its playlists were released, lit on a scale running one year
+ * either side of them. Only this station's years are marked, so the scale never suggests the
+ * station ran longer than its playlists did.
  */
 function stationDial(view: StationView) {
   const frequency = stationFrequency(view.station.name);
   if (frequency !== null) return <FrequencyDial frequency={frequency} />;
   const lit = playlistYears(view.playlists);
-  if (lit.length === 0) return null;
-  const releaseYears = view.game.releases
-    .map((release) => release.release.date?.slice(0, 4))
-    .filter((year): year is string => year !== undefined)
-    .map(Number);
-  const first = Math.min(view.game.launchYear, ...releaseYears, ...lit);
-  const last = Math.max(first + 1, ...releaseYears, ...lit);
-  const marks = [...new Set([...releaseYears, ...lit])].map((value) => ({ value, lit: lit.includes(value) }));
+  const first = lit[0];
+  const last = lit.at(-1);
+  if (first === undefined || last === undefined) return null;
   return (
     <Dial
       className="dial--years"
-      min={first}
-      max={last}
-      labels={yearLabels(first, last, lit)}
-      steps={(last - first) * 4}
+      min={first - 1}
+      max={last + 1}
+      labels={yearLabels(first - 1, last + 1, lit)}
+      steps={(last - first + 2) * 4}
       major={4}
-      marks={marks}
+      marks={lit.map((value) => ({ value, lit: true }))}
     />
   );
 }
@@ -177,7 +174,7 @@ export default async function StationPage({ params }: StationPageProps) {
     <>
       <ArchiveHeader currentGame={game.slug} />
       <main id="main" tabIndex={-1} className="page-wrap">
-        <div className="page-banner page-banner--station">
+        <div className={dial ? "page-banner page-banner--station page-banner--dial" : "page-banner page-banner--station"}>
           <div className="shell page-intro page-intro--station">
             <div className="station-banner__layout">
               <div className="station-banner__primary">
@@ -219,11 +216,13 @@ export default async function StationPage({ params }: StationPageProps) {
             {station.notes ? <p className="station-notes">{station.notes}</p> : null}
             {dial ? <div className="page-banner__dial">{dial}</div> : null}
           </div>
-          <div className={dial ? "page-banner__rule page-banner__rule--narrow" : "page-banner__rule"}>
-            <div className="shell">
-              <FrequencyRule />
+          {dial ? null : (
+            <div className="page-banner__rule">
+              <div className="shell">
+                <FrequencyRule />
+              </div>
             </div>
-          </div>
+          )}
         </div>
 
         <div className="shell page">

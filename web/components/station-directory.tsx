@@ -73,10 +73,13 @@ export function StationDirectory({ game }: { game: GameView }) {
                   size="md"
                 />
                 <span className="directory__title-text">{station.station.name}</span>
+                {defaults && modesKey(station) !== defaults.key ? (
+                  <span className="mode-tag">
+                    <span className="visually-hidden">, </span>
+                    {modesTag(station, defaults)}
+                  </span>
+                ) : null}
               </Link>
-              {defaults && modesKey(station) !== defaults.key ? (
-                <span className="mode-tag">{modesTag(station, defaults)}</span>
-              ) : null}
             </div>
             <p className="directory__style">{station.station.musicStyle}</p>
             <div className="directory__facts">

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
+import { StationMark } from "@/components/station-mark";
 import { formatDate, formatList, plural } from "@/lib/format";
 import { SEARCH_INDEX_PATH, searchHref } from "@/lib/routes";
 import { isSearchIndex, prepareIndex, search, type PreparedIndex, type SearchFilters } from "@/lib/search";
@@ -311,7 +312,8 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
                 Clear filters
               </button>
             ) : null}
-            <nav aria-label="Browse by game" className="game-chips">
+            {/* Phones only: the Browse by game list sits beside the results on wide screens. */}
+            <div className="game-chips">
               <p className="game-chips__label">Or browse by game:</p>
               <ul>
                 {games.map((game) => (
@@ -322,7 +324,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
                   </li>
                 ))}
               </ul>
-            </nav>
+            </div>
           </div>
         ) : null}
 
@@ -339,7 +341,16 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
                     <li key={hit.key}>
                       {/* A plain link so the station page loads with the track row marked as :target. */}
                       <a href={hit.href} className="hit">
-                        <span className="hit__station">{hit.stationName}</span>
+                        <span className="hit__station">
+                          <StationMark
+                            name={hit.stationName}
+                            slug={hit.stationSlug}
+                            kind={hit.stationKind}
+                            musicStyle={hit.musicStyle}
+                            size="sm"
+                          />
+                          <span className="hit__station-name">{hit.stationName}</span>
+                        </span>
                         <span className="visually-hidden">, </span>
                         <span className="hit__game">
                           <span className="visually-hidden">{hit.gameName}</span>

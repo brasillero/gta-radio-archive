@@ -106,6 +106,7 @@ body {
 .playlist-nav__groups a,
 .timeline__links,
 .hit__station,
+.hit__station-name,
 .browse__meta,
 .quick-search__hint,
 .search-hint,
@@ -1157,10 +1158,21 @@ main:focus {
  * vermilion needle (gold cap) stops above the mark labels so it never strikes through one.
  */
 
+/*
+ * Vertical metrics, all from the top of the scale: numerals 0 to --num, ticks ending on the
+ * baseline --base, marks centred on it, mark and needle labels from --sub to the scale's foot.
+ * The needle starts --gap below the numerals so its cap never touches one.
+ */
 .dial {
+  --num: 13px;
+  --base: 26px;
+  --sub: 33px;
+  --tick: 12px;
+  --mark: 10px;
+  --needle-top: 17px;
+  --needle-bottom: 31px;
   position: relative;
-  height: 66px;
-  padding: 9px 22px 0;
+  padding: 7px 18px 5px;
   overflow: hidden;
   background: linear-gradient(180deg, #08121f, #0f2035 70%, #0b1828);
   border: 1px solid rgb(210 226 242 / 0.14);
@@ -1172,21 +1184,26 @@ main:focus {
 
 .dial__scale {
   position: relative;
-  height: 100%;
+  height: calc(var(--sub) + 15px);
+}
+
+.dial__label,
+.dial__mark-label,
+.dial__needle-label {
+  position: absolute;
+  transform: translateX(-50%);
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .dial__label {
-  position: absolute;
   top: 0;
   display: none;
-  transform: translateX(-50%);
   color: var(--sky-on-ink);
-  font-family: var(--font-head);
   font-size: 12px;
-  font-weight: 700;
-  line-height: 13px;
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
+  line-height: var(--num);
 }
 
 .dial__label--keep {
@@ -1199,19 +1216,19 @@ main:focus {
 
 .dial .scale-ticks {
   position: absolute;
-  top: 16px;
+  top: calc(var(--base) - var(--tick));
   left: 0;
   width: 100%;
-  height: 14px;
+  height: var(--tick);
 }
 
 .dial__mark {
   position: absolute;
-  top: 29px;
+  top: var(--base);
   z-index: 1;
-  width: 10px;
-  height: 10px;
-  margin: -5px 0 0 -5px;
+  width: var(--mark);
+  height: var(--mark);
+  margin: calc(var(--mark) / -2) 0 0 calc(var(--mark) / -2);
   background: #2b4b70;
   border: 2px solid #8eb1d9;
   border-radius: 50%;
@@ -1223,20 +1240,19 @@ main:focus {
   box-shadow: 0 0 10px 2px rgb(243 199 106 / 0.7);
 }
 
-.dial__mark-label {
-  position: absolute;
-  top: 12px;
-  left: 50%;
-  transform: translateX(-50%);
-  color: #a9c3e0;
-  font-family: var(--font-head);
+.dial__mark-label,
+.dial__needle-label {
+  top: var(--sub);
   font-size: 12px;
-  font-weight: 700;
-  line-height: 13px;
-  white-space: nowrap;
+  line-height: 15px;
 }
 
-.dial__mark--lit .dial__mark-label {
+.dial__mark-label {
+  color: #a9c3e0;
+}
+
+.dial__mark-label--lit,
+.dial__needle-label {
   color: var(--gold);
 }
 
@@ -1246,10 +1262,10 @@ main:focus {
 
 .dial__needle {
   position: absolute;
-  top: 13px;
+  top: var(--needle-top);
   z-index: 2;
   width: 3px;
-  height: 25px;
+  height: calc(var(--needle-bottom) - var(--needle-top));
   margin-left: -1.5px;
   background: var(--vermilion);
   border-radius: 2px;
@@ -1266,62 +1282,48 @@ main:focus {
   border-top: 6px solid var(--gold);
 }
 
-.dial__needle-label {
-  position: absolute;
-  top: 29px;
-  left: 50%;
-  transform: translateX(-50%);
-  color: var(--gold);
-  font-family: var(--font-head);
-  font-size: 13px;
-  font-weight: 700;
-  line-height: 14px;
-  letter-spacing: 0.02em;
-  white-space: nowrap;
+/* Phones: a window with nothing under its marks drops the label row. */
+@media (max-width: 767px) {
+  .dial--plain {
+    --base: 21px;
+    --tick: 8px;
+    padding: 6px 16px 4px;
+  }
+
+  .dial--plain .dial__scale {
+    height: calc(var(--base) + 6px);
+  }
 }
 
 @media (min-width: 768px) {
   .dial {
-    height: 76px;
-    padding: 10px 28px 0;
+    --num: 14px;
+    --base: 34px;
+    --sub: 42px;
+    --tick: 16px;
+    --mark: 12px;
+    --needle-top: 21px;
+    --needle-bottom: 41px;
+    padding: 10px 28px 7px;
+  }
+
+  .dial__scale {
+    height: calc(var(--sub) + 17px);
+  }
+
+  .dial--plain .dial__scale {
+    height: calc(var(--base) + 9px);
   }
 
   .dial__label {
     display: block;
     font-size: 13px;
-    line-height: 14px;
   }
 
-  .dial .scale-ticks {
-    top: 19px;
-    height: 16px;
-  }
-
-  .dial__mark,
+  .dial__mark-label,
   .dial__needle-label {
-    top: 34px;
-  }
-
-  .dial__mark {
-    width: 12px;
-    height: 12px;
-    margin: -6px 0 0 -6px;
-  }
-
-  .dial__mark-label {
-    top: 15px;
     font-size: 14px;
-    line-height: 15px;
-  }
-
-  .dial__needle {
-    top: 15px;
-    height: 30px;
-  }
-
-  .dial__needle-label {
-    font-size: 15px;
-    line-height: 16px;
+    line-height: 17px;
   }
 
   .dial__wide {
@@ -1452,18 +1454,23 @@ main:focus {
   }
 }
 
-/* Station dials are a wide-screen accent; phones keep the compact banner and the plain rule. */
-.page-banner--station .page-banner__dial {
-  display: none;
-}
-
-@media (min-width: 760px) {
+/* Station banners keep a compact dial on phones too, just closer to the facts. */
+@media (max-width: 759px) {
   .page-banner--station .page-banner__dial {
-    display: block;
+    margin-top: 10px;
   }
 
-  .page-banner__rule--narrow {
-    display: none;
+  .page-banner--station .page-intro {
+    padding-top: 6px;
+    padding-bottom: 10px;
+  }
+
+  .page-banner--station + .page {
+    padding-top: 12px;
+  }
+
+  .split.split--station {
+    gap: 20px;
   }
 }
 
@@ -1667,6 +1674,13 @@ main:focus {
     grid-template-areas: "nav main stations";
     column-gap: 48px;
   }
+
+  /* Without a playlist list the tracklist starts at the left edge; stations stay on the right. */
+  .split--station.split--no-nav {
+    grid-template-columns: minmax(0, 1fr) 270px;
+    grid-template-areas: "main stations";
+    column-gap: 48px;
+  }
 }
 
 @media (min-width: 1600px) {
@@ -1738,7 +1752,13 @@ main:focus {
   min-width: 0;
 }
 
-/* Modes that differ from the game's default, tagged beside the name. */
+/* The badge centres on the name and, when there is one, the mode tag beneath it. */
+.directory__name:has(.mode-tag) .station-mark {
+  grid-row: 1 / span 2;
+  align-self: center;
+}
+
+/* Modes that differ from the game's default, tagged under the name. */
 .mode-tag {
   grid-column: 2;
   justify-self: start;
@@ -1754,7 +1774,7 @@ main:focus {
 }
 
 .mode-default {
-  margin: 0 0 12px;
+  margin: -8px 0 14px;
   color: var(--slate);
   font-size: 14px;
   line-height: 20px;
@@ -2389,21 +2409,22 @@ main:focus {
 
 @media (min-width: 1200px) {
   .empty-note--station {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 24px;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 32px;
     max-width: none;
     padding: 32px 36px 32px 40px;
   }
 
   .empty-note--station .notice-graphic {
-    width: 220px;
+    flex: none;
+    width: 180px;
     height: auto;
   }
 
   .empty-note--station .empty-note__text {
-    font-size: 24px;
-    line-height: 32px;
+    font-size: 22px;
+    line-height: 30px;
   }
 }
 
@@ -2586,7 +2607,8 @@ main:focus {
 
 @media (prefers-reduced-motion: no-preference) {
   .track:target .track__position::after {
-    animation: level-meter 900ms ease-in-out infinite alternate;
+    /* Two full cycles on arrival, then the meter rests. */
+    animation: level-meter 900ms ease-in-out 4 alternate;
   }
 }
 
@@ -2759,10 +2781,6 @@ main:focus {
     display: none;
   }
 
-  .playlist__release a {
-    margin-top: -12px;
-    margin-bottom: -10px;
-  }
 }
 
 @media (max-width: 1199px) {
@@ -2932,6 +2950,12 @@ main:focus {
   max-width: none;
 }
 
+@media (min-width: 1200px) {
+  .game-chips {
+    display: none;
+  }
+}
+
 .game-chips {
   margin-top: 16px;
   padding-top: 14px;
@@ -3045,16 +3069,24 @@ main:focus {
 
 .hit__station {
   grid-area: station;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
   color: var(--blue);
   font-size: 16px;
   font-weight: 600;
   line-height: 22px;
+}
+
+.hit__station-name {
+  min-width: 0;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
 }
 
-.hit:hover .hit__station {
+.hit:hover .hit__station-name {
   text-decoration-thickness: 2px;
 }
 
@@ -3378,6 +3410,35 @@ main:focus {
     height: 100%;
     padding: 14px;
   }
+
+  /* Series small, distinct name large, as on the home keys, so no name wraps mid-title. */
+  .recovery__browse .browse__name {
+    text-decoration: none;
+  }
+
+  .recovery__browse .browse__series {
+    display: block;
+    color: var(--slate);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 18px;
+  }
+
+  .recovery__browse .browse__distinct {
+    display: block;
+    font-family: var(--font-head);
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 30px;
+    text-decoration: underline;
+    text-decoration-color: var(--underline-quiet);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.12em;
+  }
+
+  .recovery__browse a:hover .browse__distinct {
+    text-decoration-color: currentColor;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -3423,6 +3484,17 @@ main:focus {
     border: 1px solid ButtonText;
   }
 
+  /* With the dial gone, the year it showed is printed in text. */
+  .dial-fallback {
+    position: static !important;
+    width: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    clip-path: none;
+    white-space: normal;
+  }
+
   /* Decorative drawings go; the words and controls stay. */
   .skyline,
   .home-hero::before,
@@ -3445,9 +3517,7 @@ main:focus {
     background: Canvas;
   }
 
-  .page-banner__rule--narrow {
-    display: block;
-  }
+
 
   /* Current state: border and underline only, so the outline stays free for focus. */
   .preset-strip__key[aria-current],
