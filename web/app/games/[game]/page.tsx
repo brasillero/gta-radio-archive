@@ -101,46 +101,49 @@ export default async function GamePage({ params }: GamePageProps) {
 
         <div className="shell page">
           <div className={game.game.modes.length > 1 ? "split split--game split--game-modes" : "split split--game"}>
-            <section aria-labelledby="stations-heading" className="split__main">
-              <h2 id="stations-heading" className="section-title">
-                Stations
-              </h2>
-              {defaults ? (
-                <p className="mode-default">
-                  Unmarked stations play in {formatList(defaults.names)}. Stations that differ are tagged.
-                </p>
-              ) : game.game.modes.length > 1 ? (
-                <p className="mode-default">
-                  Modes:{" "}
-                  {game.game.modes.map((mode, index) => (
-                    <span key={mode.id}>
-                      <abbr className="mode-key" title={mode.name}>
-                        {modeAbbreviation(mode.name)}
-                      </abbr>{" "}
-                      is {mode.name}
-                      {index < game.game.modes.length - 1 ? ", " : "."}
-                    </span>
-                  ))}
-                </p>
-              ) : null}
-              <StationDirectory game={game} />
-            </section>
-
-            {game.game.modes.length > 1 ? (
-              <section aria-labelledby="modes-heading" className="split__modes side-card">
-                <h2 id="modes-heading" className="section-title">
-                  Game modes
+            {/* Stations and Game modes share a first row, so the sticky modes card stops at its end. */}
+            <div className="split__top">
+              <section aria-labelledby="stations-heading" className="split__main">
+                <h2 id="stations-heading" className="section-title">
+                  Stations
                 </h2>
-                <ul className="mode-list">
-                  {modeCounts.map((mode) => (
-                    <li key={mode.id}>
-                      <span className="mode-list__name">{mode.name}</span>
-                      <span className="mode-list__count">{plural(mode.stations, "station")}</span>
-                    </li>
-                  ))}
-                </ul>
+                {defaults ? (
+                  <p className="mode-default">
+                    Unmarked stations play in {formatList(defaults.names)}. Stations that differ are tagged.
+                  </p>
+                ) : game.game.modes.length > 1 ? (
+                  <p className="mode-default">
+                    Modes:{" "}
+                    {game.game.modes.map((mode, index) => (
+                      <span key={mode.id}>
+                        <abbr className="mode-key" title={mode.name}>
+                          {modeAbbreviation(mode.name)}
+                        </abbr>{" "}
+                        is {mode.name}
+                        {index < game.game.modes.length - 1 ? ", " : "."}
+                      </span>
+                    ))}
+                  </p>
+                ) : null}
+                <StationDirectory game={game} />
               </section>
-            ) : null}
+
+              {game.game.modes.length > 1 ? (
+                <section aria-labelledby="modes-heading" className="split__modes side-card">
+                  <h2 id="modes-heading" className="section-title">
+                    Game modes
+                  </h2>
+                  <ul className="mode-list">
+                    {modeCounts.map((mode) => (
+                      <li key={mode.id}>
+                        <span className="mode-list__name">{mode.name}</span>
+                        <span className="mode-list__count">{plural(mode.stations, "station")}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              ) : null}
+            </div>
 
             <section id="releases" aria-labelledby="releases-heading" className="split__releases side-block">
               <h2 id="releases-heading" className="section-title">

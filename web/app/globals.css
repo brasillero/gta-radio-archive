@@ -160,6 +160,10 @@ main:focus {
   outline: none;
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
 .visually-hidden {
   position: absolute !important;
   width: 1px;
@@ -1206,9 +1210,10 @@ main:focus {
 }
 
 /*
- * Which labels show, and whether mark labels use their full or short text, is decided at build
- * time per layer (see Dial): data-phone below 768px, data-tablet to 1199px, data-desk to
- * 1599px, data-wide from 1600px.
+ * Which labels show, which text a mark label uses and where it is anchored are decided at build
+ * time per layer (see Dial). Numerals carry "show" or "none"; mark labels carry "none" or their
+ * text and anchor, such as "short start": data-phone below 768px, data-tablet to 1199px,
+ * data-desk to 1599px and data-wide from 1600px.
  */
 .dial__full,
 .dial__short {
@@ -1216,56 +1221,79 @@ main:focus {
 }
 
 @media (max-width: 767px) {
-  .dial [data-phone="none"] {
+  .dial [data-phone~="none"] {
     display: none;
   }
 
-  .dial [data-phone="full"] .dial__full,
-  .dial [data-phone="short"] .dial__short {
+  .dial [data-phone~="full"] .dial__full,
+  .dial [data-phone~="short"] .dial__short {
     display: inline;
+  }
+
+  .dial [data-phone~="start"] {
+    transform: translateX(-6px);
+  }
+
+  .dial [data-phone~="end"] {
+    transform: translateX(calc(-100% + 6px));
   }
 }
 
 @media (min-width: 768px) and (max-width: 1199px) {
-  .dial [data-tablet="none"] {
+  .dial [data-tablet~="none"] {
     display: none;
   }
 
-  .dial [data-tablet="full"] .dial__full,
-  .dial [data-tablet="short"] .dial__short {
+  .dial [data-tablet~="full"] .dial__full,
+  .dial [data-tablet~="short"] .dial__short {
     display: inline;
+  }
+
+  .dial [data-tablet~="start"] {
+    transform: translateX(-6px);
+  }
+
+  .dial [data-tablet~="end"] {
+    transform: translateX(calc(-100% + 6px));
   }
 }
 
 @media (min-width: 1200px) and (max-width: 1599px) {
-  .dial [data-desk="none"] {
+  .dial [data-desk~="none"] {
     display: none;
   }
 
-  .dial [data-desk="full"] .dial__full,
-  .dial [data-desk="short"] .dial__short {
+  .dial [data-desk~="full"] .dial__full,
+  .dial [data-desk~="short"] .dial__short {
     display: inline;
+  }
+
+  .dial [data-desk~="start"] {
+    transform: translateX(-6px);
+  }
+
+  .dial [data-desk~="end"] {
+    transform: translateX(calc(-100% + 6px));
   }
 }
 
 @media (min-width: 1600px) {
-  .dial [data-wide="none"] {
+  .dial [data-wide~="none"] {
     display: none;
   }
 
-  .dial [data-wide="full"] .dial__full,
-  .dial [data-wide="short"] .dial__short {
+  .dial [data-wide~="full"] .dial__full,
+  .dial [data-wide~="short"] .dial__short {
     display: inline;
   }
-}
 
-/* Mark labels near an end start or stop just past their mark, inside the dial's padding. */
-.dial .dial__mark-label--start {
-  transform: translateX(-6px);
-}
+  .dial [data-wide~="start"] {
+    transform: translateX(-6px);
+  }
 
-.dial .dial__mark-label--end {
-  transform: translateX(calc(-100% + 6px));
+  .dial [data-wide~="end"] {
+    transform: translateX(calc(-100% + 6px));
+  }
 }
 
 .dial__label--emphasis {
@@ -1502,20 +1530,33 @@ main:focus {
 /* Station banners keep a compact dial on phones too, just closer to the facts. */
 @media (max-width: 759px) {
   .page-banner--station .page-banner__dial {
-    margin-top: 10px;
+    margin-top: 8px;
   }
 
   .page-banner--station .page-intro {
     padding-top: 6px;
-    padding-bottom: 10px;
+    padding-bottom: 8px;
+  }
+
+  .page-banner--station .station-notes {
+    margin-top: 6px;
+  }
+
+  .page-banner--station .dial {
+    padding-top: 5px;
+    padding-bottom: 3px;
   }
 
   .page-banner--station + .page {
-    padding-top: 12px;
+    padding-top: 10px;
   }
 
   .split.split--station {
-    gap: 20px;
+    gap: 14px;
+  }
+
+  .split--station .playlist__header {
+    padding-top: 12px;
   }
 }
 
@@ -1656,6 +1697,11 @@ main:focus {
   scroll-margin-top: 24px;
 }
 
+/* Below 1600px the first-row wrapper takes no part in layout; its children sit in the split grid. */
+.split__top {
+  display: contents;
+}
+
 @media (min-width: 1200px) {
   .split--game {
     grid-template-columns: minmax(0, 1fr) minmax(340px, 400px);
@@ -1787,27 +1833,43 @@ main:focus {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto;
     grid-template-areas:
-      "main"
+      "top"
       "releases";
     row-gap: 56px;
   }
 
-  .split--game-modes {
+  /* Stations and Game modes in their own row; the sticky card cannot leave it. */
+  .split__top {
+    grid-area: top;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "main";
+    align-items: start;
+  }
+
+  .split--game-modes .split__top {
     grid-template-columns: minmax(0, 1fr) minmax(390px, 470px);
-    grid-template-areas:
-      "main modes"
-      "releases releases";
+    grid-template-areas: "main modes";
     column-gap: 76px;
   }
 
-  /* Release history as a row of cards hanging from one horizontal rule, in release order. */
+  .split--game-modes .split__modes {
+    position: sticky;
+    top: 24px;
+  }
+
+  /*
+   * Release history as a row of cards hanging from one ink rule, in release order. Each card
+   * draws the rule above itself and across the gap to its right (except the last in a row and the
+   * last card), and its dot sits on top of the rule.
+   */
   .split--game .timeline {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
     gap: 28px 24px;
     padding: 0;
     border-left: 0;
-    background: linear-gradient(var(--ink), var(--ink)) left 0 top 7px / 100% 3px no-repeat;
   }
 
   .split--game .timeline__item,
@@ -1818,29 +1880,39 @@ main:focus {
   .split--game .timeline__item::before {
     top: -26px;
     left: 18px;
+    z-index: 1;
   }
 
-  /* Rows after the first get their own rule above the dots, spanning the gaps between cards. */
-  .split--game .timeline__item:nth-child(n + 4)::after {
+  .split--game .timeline__item::after {
     content: "";
     position: absolute;
     top: -20px;
     left: 0;
     right: -24px;
     height: 3px;
-    background: var(--rule);
+    background: var(--ink);
   }
 
-  .split--game .timeline__item:nth-child(3n)::after {
+  .split--game .timeline__item:nth-child(3n)::after,
+  .split--game .timeline__item:last-child::after {
     right: 0;
   }
 
-  /* Game modes stays beside the station table while it scrolls past. */
-  .split--game-modes .split__modes {
-    position: sticky;
-    top: 24px;
+  /*
+   * Single-mode games: the full-width table keeps its columns together, catalog straight after
+   * the music style, so a row reads continuously and any spare width falls at its end.
+   */
+  .split--game:not(.split--game-modes) .directory__head,
+  .split--game:not(.split--game-modes) .directory__item {
+    grid-template-columns: minmax(300px, 26rem) minmax(0, 36rem) minmax(0, 1fr);
+  }
+
+  .split--game:not(.split--game-modes) .directory__head-count,
+  .split--game:not(.split--game-modes) .directory__count {
+    text-align: left;
   }
 }
+
 
 .side-block {
   scroll-margin-top: 24px;
@@ -1925,9 +1997,14 @@ main:focus {
   border-radius: 999px;
 }
 
+.directory__modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 6px;
+}
+
 .mode-chip {
   display: inline-block;
-  margin: 1px 6px 1px 0;
   padding: 0 8px;
   color: var(--ink);
   font-size: 12px;
@@ -1985,11 +2062,11 @@ main:focus {
   grid-column: 2;
 }
 
-/* Modes and counts share one line on narrow screens; each is its own table column from 1360px. */
+/* Below 1360px modes and the catalog count each take a line; from 1360px each is a column. */
 .directory__facts {
   display: flex;
-  flex-wrap: wrap;
-  column-gap: 14px;
+  flex-direction: column;
+  gap: 4px;
 }
 
 .directory__style {
@@ -2720,7 +2797,8 @@ main:focus {
   column-gap: 12px;
   padding: 12px 16px 10px;
   border-bottom: 1px solid var(--rule-soft);
-  scroll-margin-top: 24px;
+  /* Arriving at a track leaves its playlist heading and a row or two in view above it. */
+  scroll-margin-top: clamp(120px, 28vh, 220px);
   transition: background-color 90ms ease-out;
 }
 
@@ -3115,26 +3193,43 @@ main:focus {
   margin-top: 4px;
 }
 
-/*
- * From 1200px the panel is composed like the 404: the off-air dial tuned to the query, then the
- * advice beside the Clear filters button. The game chips are left to the sidebar.
- */
+/* The results heading, with Clear filters beside it when a filtered search finds nothing. */
+/* As tall as the button from the start, so the heading never moves when the button appears. */
+.search-heading-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  min-height: 48px;
+  margin-bottom: 10px;
+}
+
+.search-heading-row .search-heading {
+  margin: 0;
+}
+
+/* Phones: one short line of advice under the heading row. */
+@media (max-width: 1199px) {
+  .empty-note--search .empty-note__hint {
+    display: none;
+  }
+
+  .empty-note--search .empty-note__text {
+    font-size: 17px;
+    line-height: 25px;
+  }
+}
+
+/* From 1200px the panel is composed like the 404: the off-air dial tuned to the query, then advice. */
 @media (min-width: 1200px) {
   .empty-note--search {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: center;
-    gap: 20px 32px;
     padding: 24px 28px 26px 32px;
   }
 
   .no-signal {
     display: block;
-    grid-column: 1 / -1;
-  }
-
-  .empty-note--search .button {
-    margin-top: 0;
+    margin-bottom: 20px;
   }
 }
 
@@ -3205,6 +3300,48 @@ main:focus {
   gap: 10px 32px;
   padding: 16px 20px;
   border-bottom: 1px solid var(--rule-soft);
+}
+
+/* Column names over the results, in the directory's header style, where results are one row. */
+.results__head {
+  display: none;
+}
+
+@media (min-width: 1200px) {
+  .results__head {
+    display: grid;
+    grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+    column-gap: 32px;
+    padding: 10px 20px;
+    color: var(--gold);
+    font-family: var(--font-head);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 18px;
+    letter-spacing: 0.03em;
+    background: var(--ink);
+    border-bottom: 3px solid var(--gold);
+    border-radius: 12px 12px 0 0;
+  }
+
+  .results__head-hits {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.8fr) minmax(0, 1.25fr) 6.5rem;
+    column-gap: 16px;
+    padding-inline: 5px 2px;
+  }
+
+  /* Wider than its column; it extends left into the gap after Playlist, kept on one line. */
+  .results__head-when {
+    justify-self: end;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .results__head + .results {
+    border-top: 0;
+    border-radius: 0 0 12px 12px;
+  }
 }
 
 .result:last-child {
@@ -3681,6 +3818,10 @@ main:focus {
     overflow: visible;
     clip-path: none;
     white-space: normal;
+  }
+
+  .no-signal {
+    display: none;
   }
 
   /* Decorative drawings go; the words and controls stay. */

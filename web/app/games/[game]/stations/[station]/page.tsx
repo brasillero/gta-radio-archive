@@ -15,6 +15,7 @@ import { StationMark } from "@/components/station-mark";
 import { getArchive, getStation, type PlaylistView, type StationView } from "@/lib/catalog.server";
 import { formatDate, formatList, sourceLinks } from "@/lib/format";
 import { stationFrequency } from "@/lib/station-code";
+import { NoteText } from "@/components/note-text";
 
 export const dynamicParams = false;
 
@@ -148,8 +149,8 @@ function yearPosition(isoDate: string): number {
  * The dial along the bottom of the banner. A station whose name carries a frequency shows it on
  * the FM band. Otherwise, when its playlists come from two or more dated releases, the dial shows
  * those releases at their real dates on a scale of whole years (numerals centred on each year),
- * each labelled with its date and short release name. A station with a single release gets no
- * dial: the summary beside the title already gives its year.
+ * each labelled with its date and short release name. A station with a single release, or with
+ * all its releases in one year, gets no dial: the summary beside the title already gives the year.
  */
 function stationDial(view: StationView) {
   const frequency = stationFrequency(view.station.name);
@@ -165,6 +166,8 @@ function stationDial(view: StationView) {
   if (!first || !last || dated.length < 2) return null;
   const firstYear = Number(first.date.slice(0, 4));
   const lastYear = Number(last.date.slice(0, 4));
+  // Releases within one year would crowd a mostly empty one-year scale; the summary gives the year.
+  if (firstYear === lastYear) return null;
   const years = Array.from({ length: lastYear - firstYear + 1 }, (_, index) => firstYear + index);
   return (
     <Dial
@@ -255,7 +258,11 @@ export default async function StationPage({ params }: StationPageProps) {
                 <dd>{sourceList}</dd>
               </div>
             </dl>
-            {station.notes ? <p className="station-notes">{station.notes}</p> : null}
+            {station.notes ? (
+              <p className="station-notes">
+                <NoteText text={station.notes} />
+              </p>
+            ) : null}
             {dial ? <div className="page-banner__dial">{dial}</div> : null}
           </div>
           {dial ? null : (

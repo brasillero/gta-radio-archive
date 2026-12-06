@@ -160,6 +160,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
   const hasQuery = filters.q.trim().length > 0;
   const hasFilters = filters.game !== "";
   const ready = indexState.status === "ready";
+  const noResults = hasQuery && ready && results.length === 0;
 
   function onQueryChange(value: string) {
     setDraft(value);
@@ -263,9 +264,16 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
         </p>
 
         {summary ? (
-          <h2 ref={headingRef} tabIndex={-1} className="search-heading">
-            {summary}
-          </h2>
+          <div className="search-heading-row">
+            <h2 ref={headingRef} tabIndex={-1} className="search-heading">
+              {summary}
+            </h2>
+            {noResults && hasFilters ? (
+              <button type="button" className="button button--quiet" onClick={clearFilters}>
+                Clear filters
+              </button>
+            ) : null}
+          </div>
         ) : null}
 
         {indexState.status === "error" ? (
@@ -309,7 +317,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
           </div>
         ) : null}
 
-        {hasQuery && ready && results.length === 0 ? (
+        {noResults ? (
           <div className="empty-note empty-note--search">
             {/* Wide screens: the 404's off-air dial, tuned to the query. Decorative. */}
             <div className="no-signal">
@@ -324,11 +332,6 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
                 {hasFilters ? `, or search all games instead of ${selectedGame?.name ?? "one game"}` : ""}.
               </p>
             </div>
-            {hasFilters ? (
-              <button type="button" className="button button--quiet" onClick={clearFilters}>
-                Clear filters
-              </button>
-            ) : null}
             {/* Phones only: the Browse by game list sits beside the results on wide screens. */}
             <div className="game-chips">
               <p className="game-chips__label">Or browse by game:</p>
@@ -345,6 +348,18 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
           </div>
         ) : null}
 
+        {visible.length > 0 ? (
+          // Column names for wide screens, where each result is one row of values.
+          <div className="results__head" aria-hidden="true">
+            <span>Track</span>
+            <span className="results__head-hits">
+              <span>Station</span>
+              <span>Game and mode</span>
+              <span>Playlist</span>
+              <span className="results__head-when">Position and release</span>
+            </span>
+          </div>
+        ) : null}
         {visible.length > 0 ? (
           <ol ref={resultsRef} className="results">
             {visible.map((result) => (

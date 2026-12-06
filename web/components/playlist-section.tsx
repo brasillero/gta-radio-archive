@@ -1,6 +1,7 @@
 import type { PlaylistView } from "@/lib/catalog.server";
 import { formatDate, formatList, plural, UNDATED_LABEL } from "@/lib/format";
 import { SourceList } from "./source-list";
+import { NoteText } from "./note-text";
 
 /** `showModes` is false when the playlist plays in exactly the station's modes, which the banner states. */
 export function PlaylistSection({ view, showModes }: { view: PlaylistView; showModes: boolean }) {
@@ -55,7 +56,9 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
               </p>
               <p className="track__artist">{recording.artistCredit}</p>
             </div>
-            {appearance.notes ? <p className="track__notes">{appearance.notes}</p> : null}
+            {appearance.notes ? <p className="track__notes">
+                <NoteText text={appearance.notes} />
+              </p> : null}
             <p className="track__action">
               {appearance.spotifyUrl ? (
                 <a

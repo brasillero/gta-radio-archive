@@ -1,6 +1,7 @@
 import type { GameView, PlaylistView } from "@/lib/catalog.server";
 import { formatDate, UNDATED_LABEL } from "@/lib/format";
 import { SourceList } from "./source-list";
+import { NoteText } from "./note-text";
 
 /** One link per station, pointing at the first playlist this release added there. */
 function introducedStations(playlists: PlaylistView[]): PlaylistView[] {
@@ -24,7 +25,9 @@ export function ReleaseHistory({ game }: { game: GameView }) {
             </p>
             <h3 className="timeline__name">{release.name}</h3>
             <p className="timeline__scope">{release.scope}</p>
-            <p className="timeline__notes">{release.notes}</p>
+            <p className="timeline__notes">
+              <NoteText text={release.notes} />
+            </p>
             {stations.length > 0 ? (
               <div className="timeline__links">
                 <p className="timeline__label" id={`${anchor}-added`}>

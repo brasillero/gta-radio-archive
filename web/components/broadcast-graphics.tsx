@@ -170,10 +170,12 @@ interface DialProps {
  * wide desktops (1,400px at 1600px). Widths are estimated a little above the measured advance of
  * Barlow Condensed Bold (about 0.43em per character, 0.48em per digit).
  * In each layer, numerals are placed emphasised first, then the ends, then left to right, and any
- * that would touch a placed one is dropped. Mark labels are placed the same way, lit marks first,
- * with their full text when that keeps as many labels as the short text would, otherwise short.
- * Every mark keeps its dot either way. Labels near an end are anchored to the inside of their mark
- * so they keep the dial's padding.
+ * that would touch a placed one is dropped. Mark labels are placed one by one: a partly lit dial's
+ * lit marks first, then the first and last marks, then the rest left to right. Each tries its full
+ * text (phones go straight to the short text), then the short text, in its preferred position
+ * (centred, or starting or ending at its mark near an end) or else any other of those, and takes the first placement that touches no placed label and does
+ * not reach under any other mark, so every label sits clearly with its own dot. A mark with no
+ * such placement keeps its dot without a label. Labels near an end start or end at their mark.
  */
 
 type LayerName = "phone" | "tablet" | "desk" | "wide";
@@ -243,7 +245,11 @@ function thin(spans: Span[], order: number[], layer: Layer): Set<number> {
   return kept;
 }
 
-type MarkText = "full" | "short" | "none";
+/** How far either side of a mark's centre no other mark's label may reach, in pixels. */
+const MARK_CLEARANCE = 8;
+
+/** A mark label's placement in one layer: "none", or its text and anchor ("short start"). */
+type MarkPlacement = string;
 
 function layoutNumerals(labels: DialLabel[], fraction: (value: number) => number, layer: Layer): Set<number> {
   const spans = labels.map((label) => span(fraction(label.value), label.text, layer.numeral, layer, "center"));
@@ -257,26 +263,42 @@ function layoutNumerals(labels: DialLabel[], fraction: (value: number) => number
   return thin(spans, order, layer);
 }
 
-function layoutMarks(marks: DialMark[], fraction: (value: number) => number, layer: Layer): MarkText[] {
-  const labelled = marks.map((mark, index) => ({ mark, index })).filter(({ mark }) => mark.label);
-  const order = [
-    ...labelled.filter(({ mark }) => mark.lit).map(({ index }) => index),
-    ...labelled.filter(({ mark }) => !mark.lit).map(({ index }) => index),
+function layoutMarks(marks: DialMark[], fraction: (value: number) => number, layer: Layer): MarkPlacement[] {
+  const xs = marks.map((mark) => fraction(mark.value) * layer.width);
+  const indexes = marks.map((_, index) => index);
+  const partlyLit = marks.some((mark) => mark.lit) && marks.some((mark) => !mark.lit);
+  const ranked = [
+    ...(partlyLit ? indexes.filter((index) => marks[index]?.lit) : []),
+    0,
+    marks.length - 1,
+    ...indexes,
   ];
-  const place = (text: "full" | "short") =>
-    thin(
-      marks.map((mark) => {
-        const at = fraction(mark.value);
-        const words = text === "full" ? mark.label : (mark.short ?? mark.label);
-        return span(at, words ?? "", layer.sub, layer, dialAnchor(at));
-      }),
-      order,
-      layer,
-    );
-  const full = place("full");
-  const short = place("short");
-  const [text, kept] = full.size >= short.size ? (["full", full] as const) : (["short", short] as const);
-  return marks.map((mark, index) => (mark.label && kept.has(index) ? text : "none"));
+  const order = [...new Set(ranked)].filter((index) => marks[index]?.label);
+  const placed: Span[] = [];
+  const result: MarkPlacement[] = marks.map(() => "none");
+  for (const index of order) {
+    const mark = marks[index];
+    if (!mark?.label) continue;
+    const at = fraction(mark.value);
+    const texts = layer.name === "phone" ? (["short"] as const) : (["full", "short"] as const);
+    const preferred = dialAnchor(at);
+    const anchors = [...new Set<Anchor>([preferred, "center", "start", "end"])];
+    search: for (const text of texts) {
+      const words = text === "full" ? mark.label : (mark.short ?? mark.label);
+      for (const anchor of anchors) {
+        const candidate = span(at, words, layer.sub, layer, anchor);
+        const coversOther = xs.some(
+          (x, other) => other !== index && candidate[0] < x + MARK_CLEARANCE && x - MARK_CLEARANCE < candidate[1],
+        );
+        if (!coversOther && fits(candidate, placed, layer)) {
+          placed.push(candidate);
+          result[index] = `${text} ${anchor}`;
+          break search;
+        }
+      }
+    }
+  }
+  return result;
 }
 
 /**
@@ -322,13 +344,7 @@ export function Dial({ min, max, labels, steps, major, marks, needle, needleLabe
           mark.label ? (
             <span
               key={mark.value}
-              className={[
-                "dial__mark-label",
-                `dial__mark-label--${dialAnchor(fraction(mark.value))}`,
-                mark.lit ? "dial__mark-label--lit" : "",
-              ]
-                .filter(Boolean)
-                .join(" ")}
+              className={mark.lit ? "dial__mark-label dial__mark-label--lit" : "dial__mark-label"}
               data-phone={markTexts.phone?.[index] ?? "none"}
               data-tablet={markTexts.tablet?.[index] ?? "none"}
               data-desk={markTexts.desk?.[index] ?? "none"}
