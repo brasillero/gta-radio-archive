@@ -11,6 +11,18 @@ export function stationSummary(station: StationView): string {
   return "No tracklist documented";
 }
 
+/**
+ * A short name for a game mode in the directory: "GTA IV Story Mode" gives "Story Mode"; a name of
+ * three or more words gives its initials, with "of" kept lowercase ("The Ballad of Gay Tony" gives
+ * "TBoGT", "Episodes from Liberty City" gives "EFLC"); shorter names stay whole ("GTA Online").
+ */
+export function modeAbbreviation(name: string): string {
+  if (/Story Mode$/.test(name)) return "Story Mode";
+  const words = name.split(/\s+/);
+  if (words.length < 3) return name;
+  return words.map((word) => (word === "of" ? "o" : (word[0] ?? "").toUpperCase())).join("");
+}
+
 /** Share of a game's stations that must play in the same modes for those modes to count as the default. */
 const DEFAULT_MODES_SHARE = 0.6;
 
@@ -83,7 +95,16 @@ export function StationDirectory({ game }: { game: GameView }) {
             </div>
             <p className="directory__style">{station.station.musicStyle}</p>
             <div className="directory__facts">
-              {showModes ? <p className="directory__meta">{formatList(station.modeNames)}</p> : null}
+              {showModes ? (
+                <p className="directory__meta directory__modes">
+                  {station.modeNames.map((name) => (
+                    <span key={name} className="mode-chip" title={name}>
+                      <span aria-hidden="true">{modeAbbreviation(name)}</span>
+                      <span className="visually-hidden">{name}</span>
+                    </span>
+                  ))}
+                </p>
+              ) : null}
               <p className="directory__meta directory__count">{stationSummary(station)}</p>
             </div>
           </li>

@@ -1200,14 +1200,72 @@ main:focus {
 
 .dial__label {
   top: 0;
-  display: none;
   color: var(--sky-on-ink);
   font-size: 12px;
   line-height: var(--num);
 }
 
-.dial__label--keep {
-  display: block;
+/*
+ * Which labels show, and whether mark labels use their full or short text, is decided at build
+ * time per layer (see Dial): data-phone below 768px, data-tablet to 1199px, data-desk to
+ * 1599px, data-wide from 1600px.
+ */
+.dial__full,
+.dial__short {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .dial [data-phone="none"] {
+    display: none;
+  }
+
+  .dial [data-phone="full"] .dial__full,
+  .dial [data-phone="short"] .dial__short {
+    display: inline;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .dial [data-tablet="none"] {
+    display: none;
+  }
+
+  .dial [data-tablet="full"] .dial__full,
+  .dial [data-tablet="short"] .dial__short {
+    display: inline;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1599px) {
+  .dial [data-desk="none"] {
+    display: none;
+  }
+
+  .dial [data-desk="full"] .dial__full,
+  .dial [data-desk="short"] .dial__short {
+    display: inline;
+  }
+}
+
+@media (min-width: 1600px) {
+  .dial [data-wide="none"] {
+    display: none;
+  }
+
+  .dial [data-wide="full"] .dial__full,
+  .dial [data-wide="short"] .dial__short {
+    display: inline;
+  }
+}
+
+/* Mark labels near an end start or stop just past their mark, inside the dial's padding. */
+.dial .dial__mark-label--start {
+  transform: translateX(-6px);
+}
+
+.dial .dial__mark-label--end {
+  transform: translateX(calc(-100% + 6px));
 }
 
 .dial__label--emphasis {
@@ -1254,10 +1312,6 @@ main:focus {
 .dial__mark-label--lit,
 .dial__needle-label {
   color: var(--gold);
-}
-
-.dial__wide {
-  display: none;
 }
 
 .dial__needle {
@@ -1316,7 +1370,6 @@ main:focus {
   }
 
   .dial__label {
-    display: block;
     font-size: 13px;
   }
 
@@ -1324,14 +1377,6 @@ main:focus {
   .dial__needle-label {
     font-size: 14px;
     line-height: 17px;
-  }
-
-  .dial__wide {
-    display: inline;
-  }
-
-  .dial__narrow {
-    display: none;
   }
 }
 
@@ -1602,10 +1647,43 @@ main:focus {
   }
 }
 
+/*
+ * Game pages from 1200px: stations on the left; Game modes and Release history in the side
+ * column. From 1600px Release history moves below the stations at full width, so no column runs
+ * on long after the other has ended.
+ */
+.split--game .split__releases {
+  scroll-margin-top: 24px;
+}
+
 @media (min-width: 1200px) {
   .split--game {
     grid-template-columns: minmax(0, 1fr) minmax(340px, 400px);
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+      "main releases"
+      "main releases";
     column-gap: 56px;
+    row-gap: 36px;
+  }
+
+  .split--game-modes {
+    grid-template-areas:
+      "main modes"
+      "main releases";
+  }
+
+  .split--game .split__main {
+    grid-area: main;
+  }
+
+  .split--game .split__modes {
+    grid-area: modes;
+    align-self: start;
+  }
+
+  .split--game .split__releases {
+    grid-area: releases;
   }
 
   .split--station {
@@ -1669,24 +1747,98 @@ main:focus {
  */
 @media (min-width: 1600px) {
   .split--station:not(.split--no-nav) {
-    grid-template-columns: 270px minmax(0, 1fr) 270px;
+    grid-template-columns: 300px minmax(0, 1fr) 300px;
     grid-template-rows: auto;
     grid-template-areas: "nav main stations";
-    column-gap: 48px;
+    column-gap: 44px;
   }
 
   /* Without a playlist list the tracklist starts at the left edge; stations stay on the right. */
   .split--station.split--no-nav {
-    grid-template-columns: minmax(0, 1fr) 270px;
+    grid-template-columns: minmax(0, 1fr) 300px;
     grid-template-areas: "main stations";
-    column-gap: 48px;
+    column-gap: 44px;
   }
+
+  /*
+   * A single note-free tracklist keeps its 980px measure and the station list takes the rest of
+   * the row, in two columns, so the page is balanced edge to edge.
+   */
+  .split--station.split--no-nav.split--measure {
+    grid-template-columns: minmax(0, 980px) minmax(0, 1fr);
+  }
+
+  .split--no-nav.split--measure .station-nav ul {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+    column-gap: 16px;
+  }
+}
+
+/* Side lists: balanced line breaks instead of one orphaned word. */
+.station-nav__name,
+.playlist-nav__release,
+.playlist-nav__groups a,
+.browse__name {
+  text-wrap: balance;
 }
 
 @media (min-width: 1600px) {
   .split--game {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas:
+      "main"
+      "releases";
+    row-gap: 56px;
+  }
+
+  .split--game-modes {
     grid-template-columns: minmax(0, 1fr) minmax(390px, 470px);
+    grid-template-areas:
+      "main modes"
+      "releases releases";
     column-gap: 76px;
+  }
+
+  /* Release history as a row of cards hanging from one horizontal rule, in release order. */
+  .split--game .timeline {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px 24px;
+    padding: 0;
+    border-left: 0;
+    background: linear-gradient(var(--ink), var(--ink)) left 0 top 7px / 100% 3px no-repeat;
+  }
+
+  .split--game .timeline__item,
+  .split--game .timeline__item:last-child {
+    margin: 26px 0 0;
+  }
+
+  .split--game .timeline__item::before {
+    top: -26px;
+    left: 18px;
+  }
+
+  /* Rows after the first get their own rule above the dots, spanning the gaps between cards. */
+  .split--game .timeline__item:nth-child(n + 4)::after {
+    content: "";
+    position: absolute;
+    top: -20px;
+    left: 0;
+    right: -24px;
+    height: 3px;
+    background: var(--rule);
+  }
+
+  .split--game .timeline__item:nth-child(3n)::after {
+    right: 0;
+  }
+
+  /* Game modes stays beside the station table while it scrolls past. */
+  .split--game-modes .split__modes {
+    position: sticky;
+    top: 24px;
   }
 }
 
@@ -1773,6 +1925,26 @@ main:focus {
   border-radius: 999px;
 }
 
+.mode-chip {
+  display: inline-block;
+  margin: 1px 6px 1px 0;
+  padding: 0 8px;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+  background: var(--blue-tint);
+  border: 1px solid rgb(25 76 163 / 0.22);
+  border-radius: 999px;
+}
+
+.mode-key {
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
 .mode-default {
   margin: -8px 0 14px;
   color: var(--slate);
@@ -1856,7 +2028,7 @@ main:focus {
   }
 
   .directory-wrap--modes .directory__head {
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.95fr) minmax(0, 1.15fr) 10rem;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.1fr) minmax(0, 0.9fr) 10rem;
     column-gap: 20px;
   }
 
@@ -1914,7 +2086,7 @@ main:focus {
   }
 
   .directory--modes .directory__item {
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.95fr) minmax(0, 1.15fr) 10rem;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.1fr) minmax(0, 0.9fr) 10rem;
     column-gap: 20px;
   }
 
@@ -2394,10 +2566,7 @@ main:focus {
 }
 
 .empty-note--station {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 20px;
+  display: block;
 }
 
 .empty-note__hint {
@@ -2408,18 +2577,10 @@ main:focus {
 }
 
 @media (min-width: 1200px) {
+  /* Text only (the banner carries the illustration): a quiet statement beside the station list. */
   .empty-note--station {
-    flex-wrap: nowrap;
-    align-items: center;
-    gap: 32px;
     max-width: none;
-    padding: 32px 36px 32px 40px;
-  }
-
-  .empty-note--station .notice-graphic {
-    flex: none;
-    width: 180px;
-    height: auto;
+    padding: 36px 40px 36px 44px;
   }
 
   .empty-note--station .empty-note__text {
@@ -2428,10 +2589,6 @@ main:focus {
   }
 }
 
-.notice-graphic {
-  flex: none;
-  display: block;
-}
 
 .empty-note__text {
   font-size: 19px;
@@ -2920,7 +3077,7 @@ main:focus {
 }
 
 .search-hint {
-  max-width: 62ch;
+  max-width: none;
   padding: 18px 20px 18px 24px;
   background: var(--white);
   border: 1px solid var(--edge);
@@ -2948,6 +3105,37 @@ main:focus {
 /* No results: the five games inline, so there is always somewhere to go. */
 .empty-note--search {
   max-width: none;
+}
+
+.no-signal {
+  display: none;
+}
+
+.empty-note--search .empty-note__hint {
+  margin-top: 4px;
+}
+
+/*
+ * From 1200px the panel is composed like the 404: the off-air dial tuned to the query, then the
+ * advice beside the Clear filters button. The game chips are left to the sidebar.
+ */
+@media (min-width: 1200px) {
+  .empty-note--search {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 20px 32px;
+    padding: 24px 28px 26px 32px;
+  }
+
+  .no-signal {
+    display: block;
+    grid-column: 1 / -1;
+  }
+
+  .empty-note--search .button {
+    margin-top: 0;
+  }
 }
 
 @media (min-width: 1200px) {
@@ -3504,7 +3692,6 @@ main:focus {
   .dial,
   .page-banner__dial,
   .banner-art,
-  .notice-graphic,
   .frequency-rule,
   .site-footer__road,
   .track:target .track__position::after {

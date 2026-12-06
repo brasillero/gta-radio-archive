@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
+import { OffAirDial } from "@/components/broadcast-graphics";
 import { StationMark } from "@/components/station-mark";
 import { formatDate, formatList, plural } from "@/lib/format";
 import { SEARCH_INDEX_PATH, searchHref } from "@/lib/routes";
@@ -27,6 +28,12 @@ interface TrackSearchProps {
 type IndexState = { status: "loading" } | { status: "error" } | { status: "ready"; prepared: PreparedIndex };
 
 const PAGE_SIZE = 25;
+
+/** The query as quoted in the no-results dial, cut to fit the dial. */
+function shortQuery(query: string): string {
+  const text = query.trim();
+  return text.length > 28 ? `${text.slice(0, 27)}…` : text;
+}
 
 function filtersFrom(paramString: string, games: SearchGameOption[]): SearchFilters {
   const params = new URLSearchParams(paramString);
@@ -304,9 +311,19 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
 
         {hasQuery && ready && results.length === 0 ? (
           <div className="empty-note empty-note--search">
-            <p className="empty-note__text">
-              Try a different title or artist{hasFilters ? ", or clear the filters" : ""}.
-            </p>
+            {/* Wide screens: the 404's off-air dial, tuned to the query. Decorative. */}
+            <div className="no-signal">
+              <OffAirDial label={`No signal for “${shortQuery(filters.q)}”`} />
+            </div>
+            <div className="empty-note__body">
+              <p className="empty-note__text">
+                Try a different title or artist{hasFilters ? ", or clear the filters" : ""}.
+              </p>
+              <p className="empty-note__hint">
+                Search for just the artist, or one distinctive word from the title
+                {hasFilters ? `, or search all games instead of ${selectedGame?.name ?? "one game"}` : ""}.
+              </p>
+            </div>
             {hasFilters ? (
               <button type="button" className="button button--quiet" onClick={clearFilters}>
                 Clear filters

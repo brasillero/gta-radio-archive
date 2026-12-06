@@ -1,5 +1,3 @@
-import type { Station } from "../../src/catalog";
-
 /** Small geometric radio-tuner emblem paired with the wordmark. */
 export function BrandEmblem() {
   return (
@@ -139,15 +137,15 @@ function ScaleTicks({ count, major }: { count: number; major: number }) {
 export interface DialLabel {
   value: number;
   text: string;
-  /** Kept on narrow screens, where only the ends and emphasised numerals show. */
+  /** Emphasised numerals (the lit year) are placed first and drawn in gold. */
   emphasis?: boolean;
 }
 
 export interface DialMark {
   value: number;
-  /** Short name under the mark; `narrow` replaces it on small screens. */
+  /** Label under the mark; `short` is the fallback when the full labels do not fit. */
   label?: string;
-  narrow?: string;
+  short?: string;
   lit?: boolean;
 }
 
@@ -165,29 +163,134 @@ interface DialProps {
   className?: string;
 }
 
-/** Share of the scale an end numeral must keep from an emphasised one to stay visible on phones. */
-const NARROW_CLEARANCE = 0.16;
+/*
+ * Label layout. The dial is static HTML, so labels are placed at build time for four layers,
+ * each sized for the narrowest screen it covers: phones (scale at least 288px wide at a 360px
+ * viewport, 12px type), tablets (640px at 768px, 13–14px type), desktops (1,040px at 1200px) and
+ * wide desktops (1,400px at 1600px). Widths are estimated a little above the measured advance of
+ * Barlow Condensed Bold (about 0.43em per character, 0.48em per digit).
+ * In each layer, numerals are placed emphasised first, then the ends, then left to right, and any
+ * that would touch a placed one is dropped. Mark labels are placed the same way, lit marks first,
+ * with their full text when that keeps as many labels as the short text would, otherwise short.
+ * Every mark keeps its dot either way. Labels near an end are anchored to the inside of their mark
+ * so they keep the dial's padding.
+ */
+
+type LayerName = "phone" | "tablet" | "desk" | "wide";
+
+interface Layer {
+  name: LayerName;
+  width: number;
+  pad: number;
+  numeral: number;
+  sub: number;
+}
+
+const LAYERS: Layer[] = [
+  { name: "phone", width: 288, pad: 12, numeral: 12, sub: 12 },
+  { name: "tablet", width: 640, pad: 22, numeral: 13, sub: 14 },
+  { name: "desk", width: 1040, pad: 22, numeral: 13, sub: 14 },
+  { name: "wide", width: 1400, pad: 22, numeral: 13, sub: 14 },
+];
+
+/** Estimated advance of Barlow Condensed Bold, in em: digits, and every other character. */
+const DIGIT_ADVANCE = 0.5;
+const ADVANCE = 0.45;
+
+function textWidth(text: string, size: number): number {
+  let em = 0;
+  for (const character of text) em += /\d/.test(character) ? DIGIT_ADVANCE : ADVANCE;
+  return em * size;
+}
+/** Minimum space between two labels, in pixels. */
+const GAP = 6;
+/** How far an end-anchored label reaches past its mark, in pixels. */
+const OVERHANG = 6;
+
+type Anchor = "start" | "center" | "end";
+
+function dialAnchor(fraction: number): Anchor {
+  if (fraction < 0.12) return "start";
+  if (fraction > 0.88) return "end";
+  return "center";
+}
+
+type Span = [number, number];
+
+function span(fraction: number, text: string, size: number, layer: Layer, anchor: Anchor): Span {
+  const width = textWidth(text, size);
+  const x = fraction * layer.width;
+  const left = anchor === "start" ? x - OVERHANG : anchor === "end" ? x + OVERHANG - width : x - width / 2;
+  return [left, left + width];
+}
+
+function fits(candidate: Span, placed: Span[], layer: Layer): boolean {
+  if (candidate[0] < -layer.pad || candidate[1] > layer.width + layer.pad) return false;
+  return placed.every(([left, right]) => candidate[1] + GAP <= left || right + GAP <= candidate[0]);
+}
+
+/** Indexes of `items` that fit, trying them in `order`. */
+function thin(spans: Span[], order: number[], layer: Layer): Set<number> {
+  const placed: Span[] = [];
+  const kept = new Set<number>();
+  for (const index of order) {
+    const candidate = spans[index];
+    if (candidate && fits(candidate, placed, layer)) {
+      placed.push(candidate);
+      kept.add(index);
+    }
+  }
+  return kept;
+}
+
+type MarkText = "full" | "short" | "none";
+
+function layoutNumerals(labels: DialLabel[], fraction: (value: number) => number, layer: Layer): Set<number> {
+  const spans = labels.map((label) => span(fraction(label.value), label.text, layer.numeral, layer, "center"));
+  const indexes = labels.map((_, index) => index);
+  const ends = [0, labels.length - 1];
+  const order = [
+    ...indexes.filter((index) => labels[index]?.emphasis),
+    ...ends.filter((index) => !labels[index]?.emphasis),
+    ...indexes.filter((index) => !labels[index]?.emphasis && !ends.includes(index)),
+  ];
+  return thin(spans, order, layer);
+}
+
+function layoutMarks(marks: DialMark[], fraction: (value: number) => number, layer: Layer): MarkText[] {
+  const labelled = marks.map((mark, index) => ({ mark, index })).filter(({ mark }) => mark.label);
+  const order = [
+    ...labelled.filter(({ mark }) => mark.lit).map(({ index }) => index),
+    ...labelled.filter(({ mark }) => !mark.lit).map(({ index }) => index),
+  ];
+  const place = (text: "full" | "short") =>
+    thin(
+      marks.map((mark) => {
+        const at = fraction(mark.value);
+        const words = text === "full" ? mark.label : (mark.short ?? mark.label);
+        return span(at, words ?? "", layer.sub, layer, dialAnchor(at));
+      }),
+      order,
+      layer,
+    );
+  const full = place("full");
+  const short = place("short");
+  const [text, kept] = full.size >= short.size ? (["full", full] as const) : (["short", short] as const);
+  return marks.map((mark, index) => (mark.label && kept.has(index) ? text : "none"));
+}
 
 /**
  * The tuning window shared by inner-page banners: a recessed glass strip with numerals, ticks,
  * marks sitting on the baseline and an optional vermilion needle. It always restates facts the
  * page gives in text, so it is hidden from assistive technology.
- *
- * On phones only the end numerals and the emphasised ones show; an end numeral that would sit too
- * close to an emphasised one (Vice City's 2002 beside 2001) is dropped there.
  */
 export function Dial({ min, max, labels, steps, major, marks, needle, needleLabel, className }: DialProps) {
-  const span = Math.max(1e-9, max - min);
-  const fraction = (value: number) => (Math.min(max, Math.max(min, value)) - min) / span;
+  const range = Math.max(1e-9, max - min);
+  const fraction = (value: number) => (Math.min(max, Math.max(min, value)) - min) / range;
   const at = (value: number) => `${fraction(value) * 100}%`;
-  // Without labels under the marks or needle, phones get a shorter window.
+  const numerals = Object.fromEntries(LAYERS.map((layer) => [layer.name, layoutNumerals(labels, fraction, layer)]));
+  const markTexts = Object.fromEntries(LAYERS.map((layer) => [layer.name, layoutMarks(marks, fraction, layer)]));
   const hasSubRow = Boolean(needleLabel) || marks.some((mark) => mark.label);
-  const emphasised = labels.filter((label) => label.emphasis).map((label) => fraction(label.value));
-  const keepOnPhones = (label: DialLabel, index: number) => {
-    if (label.emphasis) return true;
-    if (index !== 0 && index !== labels.length - 1) return false;
-    return emphasised.every((other) => Math.abs(other - fraction(label.value)) >= NARROW_CLEARANCE);
-  };
   return (
     <div
       className={["dial", className ?? "", hasSubRow ? "" : "dial--plain"].filter(Boolean).join(" ")}
@@ -197,13 +300,11 @@ export function Dial({ min, max, labels, steps, major, marks, needle, needleLabe
         {labels.map((label, index) => (
           <span
             key={label.value}
-            className={[
-              "dial__label",
-              keepOnPhones(label, index) ? "dial__label--keep" : "",
-              label.emphasis ? "dial__label--emphasis" : "",
-            ]
-              .filter(Boolean)
-              .join(" ")}
+            className={label.emphasis ? "dial__label dial__label--emphasis" : "dial__label"}
+            data-phone={numerals.phone?.has(index) ? "show" : "none"}
+            data-tablet={numerals.tablet?.has(index) ? "show" : "none"}
+            data-desk={numerals.desk?.has(index) ? "show" : "none"}
+            data-wide={numerals.wide?.has(index) ? "show" : "none"}
             style={{ left: at(label.value) }}
           >
             {label.text}
@@ -217,15 +318,25 @@ export function Dial({ min, max, labels, steps, major, marks, needle, needleLabe
             style={{ left: at(mark.value) }}
           />
         ))}
-        {marks.map((mark) =>
+        {marks.map((mark, index) =>
           mark.label ? (
             <span
               key={mark.value}
-              className={mark.lit ? "dial__mark-label dial__mark-label--lit" : "dial__mark-label"}
+              className={[
+                "dial__mark-label",
+                `dial__mark-label--${dialAnchor(fraction(mark.value))}`,
+                mark.lit ? "dial__mark-label--lit" : "",
+              ]
+                .filter(Boolean)
+                .join(" ")}
+              data-phone={markTexts.phone?.[index] ?? "none"}
+              data-tablet={markTexts.tablet?.[index] ?? "none"}
+              data-desk={markTexts.desk?.[index] ?? "none"}
+              data-wide={markTexts.wide?.[index] ?? "none"}
               style={{ left: at(mark.value) }}
             >
-              <span className={mark.narrow ? "dial__wide" : undefined}>{mark.label}</span>
-              {mark.narrow ? <span className="dial__narrow">{mark.narrow}</span> : null}
+              <span className="dial__full">{mark.label}</span>
+              <span className="dial__short">{mark.short ?? mark.label}</span>
             </span>
           ) : null,
         )}
@@ -265,7 +376,7 @@ export function FrequencyDial({ frequency }: { frequency: number }) {
 }
 
 /** The 404's dial: the five preset marks of the home bank, the needle parked between two of them. */
-export function OffAirDial() {
+export function OffAirDial({ label = "No station on this frequency" }: { label?: string }) {
   return (
     <Dial
       className="dial--band dial--off-air"
@@ -276,7 +387,7 @@ export function OffAirDial() {
       major={8}
       marks={[90, 94, 98, 102, 106].map((value) => ({ value }))}
       needle={100}
-      needleLabel="No station on this frequency"
+      needleLabel={label}
     />
   );
 }
@@ -323,44 +434,6 @@ export function TapeArt() {
         <circle cx="134" cy="56" r="4" />
         <circle cx="226" cy="56" r="4" />
       </g>
-    </svg>
-  );
-}
-
-/**
- * Illustration for stations that have no tracklist: a tape for stations that play your own
- * music, a studio microphone for talk.
- */
-export function BroadcastNoticeGraphic({ kind }: { kind: Station["kind"] }) {
-  if (kind === "custom") {
-    return (
-      <svg className="notice-graphic" viewBox="0 0 120 76" width="120" height="76" aria-hidden="true" focusable="false">
-        <rect x="4" y="8" width="112" height="60" rx="8" fill="#172B42" />
-        <rect x="14" y="16" width="92" height="36" rx="4" fill="#EAF2FA" />
-        <circle cx="40" cy="34" r="11" fill="#194CA3" />
-        <circle cx="40" cy="34" r="4" fill="#F3C76A" />
-        <circle cx="80" cy="34" r="11" fill="#194CA3" />
-        <circle cx="80" cy="34" r="4" fill="#F3C76A" />
-        <rect x="48" y="30" width="24" height="8" rx="2" fill="#172B42" />
-        <rect x="34" y="56" width="52" height="6" rx="2" fill="#F3C76A" />
-      </svg>
-    );
-  }
-  return (
-    <svg className="notice-graphic" viewBox="0 0 120 76" width="120" height="76" aria-hidden="true" focusable="false">
-      <rect x="4" y="8" width="112" height="60" rx="8" fill="#172B42" />
-      <g stroke="#F3C76A" strokeWidth="2.5" fill="none" strokeLinecap="round">
-        <path d="M32 28c-4 6-4 14 0 20" />
-        <path d="M23 22c-6 10-6 22 0 32" opacity="0.6" />
-        <path d="M88 28c4 6 4 14 0 20" />
-        <path d="M97 22c6 10 6 22 0 32" opacity="0.6" />
-      </g>
-      <rect x="51" y="18" width="18" height="26" rx="9" fill="#F3C76A" />
-      <line x1="55" y1="26" x2="65" y2="26" stroke="#172B42" strokeWidth="2" />
-      <line x1="55" y1="32" x2="65" y2="32" stroke="#172B42" strokeWidth="2" />
-      <path d="M44 37a16 16 0 0 0 32 0" fill="none" stroke="#FFFFFF" strokeWidth="2.5" strokeLinecap="round" />
-      <line x1="60" y1="53" x2="60" y2="61" stroke="#FFFFFF" strokeWidth="2.5" />
-      <line x1="50" y1="61" x2="70" y2="61" stroke="#FFFFFF" strokeWidth="2.5" strokeLinecap="round" />
     </svg>
   );
 }

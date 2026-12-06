@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { ArchiveHeader } from "@/components/archive-header";
 import { Dial, yearLabels } from "@/components/broadcast-graphics";
 import { ReleaseHistory } from "@/components/release-history";
-import { defaultModes, StationDirectory } from "@/components/station-directory";
+import { defaultModes, modeAbbreviation, StationDirectory } from "@/components/station-directory";
 import { getArchive, getGame, type GameView } from "@/lib/catalog.server";
 import { formatList, plural } from "@/lib/format";
 import { searchHref } from "@/lib/routes";
@@ -91,7 +91,7 @@ export default async function GamePage({ params }: GamePageProps) {
               marks={games.map((other) => ({
                 value: other.launchYear,
                 label: other.shortName,
-                narrow: scaleLabel(other),
+                short: scaleLabel(other),
                 lit: other.slug === game.slug,
               }))}
               needle={game.launchYear}
@@ -100,7 +100,7 @@ export default async function GamePage({ params }: GamePageProps) {
         </div>
 
         <div className="shell page">
-          <div className="split split--game">
+          <div className={game.game.modes.length > 1 ? "split split--game split--game-modes" : "split split--game"}>
             <section aria-labelledby="stations-heading" className="split__main">
               <h2 id="stations-heading" className="section-title">
                 Stations
@@ -109,33 +109,45 @@ export default async function GamePage({ params }: GamePageProps) {
                 <p className="mode-default">
                   Unmarked stations play in {formatList(defaults.names)}. Stations that differ are tagged.
                 </p>
+              ) : game.game.modes.length > 1 ? (
+                <p className="mode-default">
+                  Modes:{" "}
+                  {game.game.modes.map((mode, index) => (
+                    <span key={mode.id}>
+                      <abbr className="mode-key" title={mode.name}>
+                        {modeAbbreviation(mode.name)}
+                      </abbr>{" "}
+                      is {mode.name}
+                      {index < game.game.modes.length - 1 ? ", " : "."}
+                    </span>
+                  ))}
+                </p>
               ) : null}
               <StationDirectory game={game} />
             </section>
 
-            <aside className="split__side" aria-label="Game details">
-              {game.game.modes.length > 1 ? (
-                <section aria-labelledby="modes-heading" className="side-block side-card">
-                  <h2 id="modes-heading" className="section-title">
-                    Game modes
-                  </h2>
-                  <ul className="mode-list">
-                    {modeCounts.map((mode) => (
-                      <li key={mode.id}>
-                        <span className="mode-list__name">{mode.name}</span>
-                        <span className="mode-list__count">{plural(mode.stations, "station")}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </section>
-              ) : null}
-              <section id="releases" aria-labelledby="releases-heading" className="side-block">
-                <h2 id="releases-heading" className="section-title">
-                  Release history
+            {game.game.modes.length > 1 ? (
+              <section aria-labelledby="modes-heading" className="split__modes side-card">
+                <h2 id="modes-heading" className="section-title">
+                  Game modes
                 </h2>
-                <ReleaseHistory game={game} />
+                <ul className="mode-list">
+                  {modeCounts.map((mode) => (
+                    <li key={mode.id}>
+                      <span className="mode-list__name">{mode.name}</span>
+                      <span className="mode-list__count">{plural(mode.stations, "station")}</span>
+                    </li>
+                  ))}
+                </ul>
               </section>
-            </aside>
+            ) : null}
+
+            <section id="releases" aria-labelledby="releases-heading" className="split__releases side-block">
+              <h2 id="releases-heading" className="section-title">
+                Release history
+              </h2>
+              <ReleaseHistory game={game} />
+            </section>
           </div>
         </div>
       </main>

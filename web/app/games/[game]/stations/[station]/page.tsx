@@ -3,13 +3,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArchiveHeader } from "@/components/archive-header";
 import {
-  BroadcastNoticeGraphic,
   Dial,
   FrequencyDial,
   FrequencyRule,
   TalkWaveArt,
   TapeArt,
-  yearLabels,
 } from "@/components/broadcast-graphics";
 import { PlaylistSection } from "@/components/playlist-section";
 import { stationSummary } from "@/components/station-directory";
@@ -116,28 +114,72 @@ function StationAccent({ playlists, kind }: { playlists: PlaylistView[]; kind: S
   );
 }
 
+const monthYear = new Intl.DateTimeFormat("en-US", { month: "short", timeZone: "UTC" });
+
+/** "Sep ’13" from "2013-09-17". */
+function shortDate(isoDate: string): string {
+  return `${monthYear.format(new Date(`${isoDate}T00:00:00Z`))} ’${isoDate.slice(2, 4)}`;
+}
+
 /**
- * The dial along the bottom of the banner: the station's frequency on the FM band when its name
- * has one, otherwise the years its playlists were released, lit on a scale running one year
- * either side of them. Only this station's years are marked, so the scale never suggests the
- * station ran longer than its playlists did.
+ * A release name without the game's name or a parenthesised platform list, capitalised:
+ * "GTA V launch (PS3 / Xbox 360)" gives "Launch", "Heists (PS4 / Xbox One)" gives "Heists".
+ * A leading month and year is dropped too, since the dial label already gives the date.
+ */
+function shortReleaseName(name: string, game: StationView["game"]): string {
+  let text = name.replace(/\s*\([^)]*\)/g, "").trim();
+  for (const prefix of [game.game.name, game.shortName]) {
+    if (text.startsWith(`${prefix} `)) text = text.slice(prefix.length + 1);
+  }
+  // The label already starts with the date: "April 2018 music licensing update" gives "Music licensing update".
+  text = text.replace(/^[A-Z][a-z]+ \d{4} /, "");
+  return text.charAt(0).toUpperCase() + text.slice(1);
+}
+
+/** Fractional year of an ISO date: 2013-09-17 gives about 2013.71. */
+function yearPosition(isoDate: string): number {
+  const date = new Date(`${isoDate}T00:00:00Z`);
+  const start = Date.UTC(date.getUTCFullYear(), 0, 1);
+  const end = Date.UTC(date.getUTCFullYear() + 1, 0, 1);
+  return date.getUTCFullYear() + (date.getTime() - start) / (end - start);
+}
+
+/**
+ * The dial along the bottom of the banner. A station whose name carries a frequency shows it on
+ * the FM band. Otherwise, when its playlists come from two or more dated releases, the dial shows
+ * those releases at their real dates on a scale of whole years (numerals centred on each year),
+ * each labelled with its date and short release name. A station with a single release gets no
+ * dial: the summary beside the title already gives its year.
  */
 function stationDial(view: StationView) {
   const frequency = stationFrequency(view.station.name);
   if (frequency !== null) return <FrequencyDial frequency={frequency} />;
-  const lit = playlistYears(view.playlists);
-  const first = lit[0];
-  const last = lit.at(-1);
-  if (first === undefined || last === undefined) return null;
+  const releases = new Map<string, { date: string; name: string }>();
+  for (const playlist of view.playlists) {
+    const { date, name } = playlist.release.release;
+    if (date && !releases.has(date)) releases.set(date, { date, name });
+  }
+  const dated = [...releases.values()].sort((a, b) => a.date.localeCompare(b.date));
+  const first = dated[0];
+  const last = dated.at(-1);
+  if (!first || !last || dated.length < 2) return null;
+  const firstYear = Number(first.date.slice(0, 4));
+  const lastYear = Number(last.date.slice(0, 4));
+  const years = Array.from({ length: lastYear - firstYear + 1 }, (_, index) => firstYear + index);
   return (
     <Dial
       className="dial--years"
-      min={first - 1}
-      max={last + 1}
-      labels={yearLabels(first - 1, last + 1, lit)}
-      steps={(last - first + 2) * 4}
-      major={4}
-      marks={lit.map((value) => ({ value, lit: true }))}
+      min={firstYear}
+      max={lastYear + 1}
+      labels={years.map((year) => ({ value: year + 0.5, text: String(year) }))}
+      steps={years.length * 12}
+      major={12}
+      marks={dated.map((release) => ({
+        value: yearPosition(release.date),
+        label: `${shortDate(release.date)} ${shortReleaseName(release.name, view.game)}`,
+        short: shortDate(release.date),
+        lit: true,
+      }))}
     />
   );
 }
@@ -282,22 +324,19 @@ export default async function StationPage({ params }: StationPageProps) {
             <div className="split__main">
               {playlists.length === 0 ? (
                 <div className="empty-note empty-note--station">
-                  <BroadcastNoticeGraphic kind={station.kind} />
-                  <div className="empty-note__body">
-                    <p className="empty-note__text">
-                      {station.kind === "custom"
-                        ? "This station plays music you add to the game."
-                        : "No tracklist is documented for this station."}
-                    </p>
-                    <p className="empty-note__hint">
-                      {station.kind === "custom"
-                        ? "There is no fixed tracklist to show. "
-                        : station.kind === "talk"
-                          ? "It is talk radio with no songs to list. "
-                          : ""}
-                      Pick another {game.shortName} station from the list.
-                    </p>
-                  </div>
+                  <p className="empty-note__text">
+                    {station.kind === "custom"
+                      ? "This station plays music you add to the game."
+                      : "No tracklist is documented for this station."}
+                  </p>
+                  <p className="empty-note__hint">
+                    {station.kind === "custom"
+                      ? "There is no fixed tracklist to show. "
+                      : station.kind === "talk"
+                        ? "It is talk radio with no songs to list. "
+                        : ""}
+                    Pick another {game.shortName} station from the list.
+                  </p>
                 </div>
               ) : (
                 <>
