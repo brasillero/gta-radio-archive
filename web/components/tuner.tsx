@@ -36,12 +36,13 @@ const TRACK_TIME = 6500;
 const SCAN_TIME = 220;
 const BAND_SCAN_TIME = 340;
 const LIVE_NOTE = "Shares this tab’s sound with the page only to draw the meter. Nothing is recorded, stored or sent.";
+// The switch's own state and tooltip explain the live visualizer; only a failed start says why.
 const LIVE_ENDINGS: Readonly<Record<LiveEnd, string>> = {
-  stopped: "Live visualizer off.",
+  stopped: "",
   denied: "Live visualizer not started: the tab wasn’t shared.",
   "no-audio": "No tab audio was shared. Tick “Also share tab audio” to use the live visualizer.",
-  ended: "Tab sharing stopped, so the live visualizer is off.",
-  hidden: "Live visualizer stopped while the tab was hidden.",
+  ended: "",
+  hidden: "",
   failed: "The live visualizer couldn’t read the tab’s sound.",
 };
 const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
@@ -141,7 +142,7 @@ export function Tuner({
     moveTrack(1, true, true, Boolean(unavailableUri));
   }, setPaused);
   const liveNoteId = useId();
-  const live = useLiveAudio((reason) => tell(LIVE_ENDINGS[reason]));
+  const live = useLiveAudio((reason) => { if (LIVE_ENDINGS[reason]) tell(LIVE_ENDINGS[reason]); });
   const hasSpotify = spotify.status === "ready" || spotify.status === "loading";
   const spotifyMode = hasSpotify && !streamBlocked && Boolean(selectedTrack?.spotifyUrl);
   const snapshot = spotifyMode && spotify.snapshot?.id === selectedTrack?.id ? spotify.snapshot : null;
@@ -393,9 +394,7 @@ export function Tuner({
     return () => observer.disconnect();
   }, [cueTitle, cueArtist, band.id]);
 
-  const notice = message || (live.status === "live"
-    ? "Live visualizer on: the meter reacts to this tab’s sound. Nothing is recorded, stored or sent."
-    : spotify.status === "failed"
+  const notice = message || (spotify.status === "failed"
     ? "Spotify didn’t load, so the setlist moves on without sound."
     : spotifyMode
       ? snapshot?.duration && snapshot.duration <= 31000
@@ -404,7 +403,7 @@ export function Tuner({
       : streamBlocked && canStartSpotify ? NO_SPOTIFY_HERE : "");
   const standby = canStartSpotify ? "Press play to listen on Spotify" : "No Spotify tracks on this station";
   const trackAt = tracks.findIndex((item) => item.id === track?.id);
-  const upNext = trackAt < 0 ? [] : [1, 2, 3, 4, 5, 6, 7, 8]
+  const upNext = trackAt < 0 ? [] : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     .map((offset) => tracks[wrap(trackAt + offset, tracks.length)])
     .filter((item, index, list): item is RadioTrack => Boolean(item) && item?.id !== track?.id && list.indexOf(item) === index);
 
@@ -518,19 +517,23 @@ export function Tuner({
                   data-extended={cueTitle.length > 50} title={cueTitle}>{cueTitle}</span>
                 <span className="tuner__artist" ref={artistText} title={cueArtist}>{cueArtist}</span>
               </div>
-              {upNext.length ? <div className="tuner__next" aria-hidden={seeking}>
+              {/* The meter fills what the title leaves of this column (a strip on a phone). */}
+              <ReceiverMeter source={meterSource} analyser={live.analyser} world={band.id} />
+            </div>
+            {upNext.length ? (
+              <div className="tuner__next" aria-hidden={seeking}>
                 <span className="tuner__next-label">Up next</span>
                 <ol>
                   {seeking ? null : upNext.map((item, index) => (
                     <li key={item.id}>
                       <span className="tuner__next-n">{String(index + 1).padStart(2, "0")}</span>
-                      <span>{item.title}</span> <span>{item.artist}</span>
+                      <span className="tuner__next-title">{item.title}</span>
+                      <span className="tuner__next-artist">{item.artist}</span>
                     </li>
                   ))}
                 </ol>
-              </div> : null}
-            </div>
-            <ReceiverMeter source={meterSource} analyser={live.analyser} world={band.id} />
+              </div>
+            ) : null}
             <div className="tuner__controls">
               <div className="tuner__transport js-only" role="group" aria-label="Playback">
                 <button type="button" aria-label="Previous track" disabled={tracks.length < 2} onClick={() => moveTrack(-1)}>

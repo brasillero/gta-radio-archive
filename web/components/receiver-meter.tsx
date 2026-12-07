@@ -181,7 +181,7 @@ export function ReceiverMeter({ source, analyser, world }: { source: MeterSource
       height = box.height;
       surface.width = Math.round(width * ratio);
       surface.height = Math.round(height * ratio);
-      const count = width > 0 ? Math.min(24, Math.max(5, Math.round(width / (width > 120 ? 11 : 8.5)))) : 0;
+      const count = width > 0 ? Math.min(56, Math.max(5, Math.round(width / (width > 120 ? 14 : 8.5)))) : 0;
       if (count !== bars) {
         bars = count;
         levels = new Float32Array(count);
