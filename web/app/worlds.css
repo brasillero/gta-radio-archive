@@ -11,7 +11,7 @@
   --face-bottom: #142821;
   --world-heading: var(--font-crt), var(--font-head);
   --readout-display: var(--world-heading);
-  --glass-texture: repeating-linear-gradient(0deg, #83efb014 0 1px, transparent 1px 4px);
+  --glass-texture: repeating-linear-gradient(0deg, #83efb00a 0 1px, transparent 1px 4px);
 }
 
 [data-game="gta-vice-city"] {
@@ -71,8 +71,8 @@
   --face-bottom: #122a43;
   --world-heading: var(--font-hud), var(--font-head);
   --readout-display: var(--world-heading);
-  --glass-texture: repeating-linear-gradient(90deg, #8bdaff12 0 1px, transparent 1px 19px),
-    repeating-linear-gradient(0deg, #8bdaff12 0 1px, transparent 1px 19px);
+  --glass-texture: repeating-linear-gradient(90deg, #8bdaff09 0 1px, transparent 1px 19px),
+    repeating-linear-gradient(0deg, #8bdaff09 0 1px, transparent 1px 19px);
 }
 
 .home-main {

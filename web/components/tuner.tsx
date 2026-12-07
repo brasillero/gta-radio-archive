@@ -115,6 +115,8 @@ export function Tuner({
   const [lockedIndex, setLockedIndex] = useState(initialBand.defaultStation);
   const [seeking, setSeeking] = useState(false);
   const [switched, setSwitched] = useState(false);
+  // Where the tuning static's cycle starts, picked afresh for every tune.
+  const [staticShift, setStaticShift] = useState(0);
   const [cueId, setCueId] = useState<string | null>(null);
   const [paused, setPaused] = useState(false);
   const [restored, setRestored] = useState(false);
@@ -282,6 +284,7 @@ export function Tuner({
     const scanId = ++scan.current;
     window.clearTimeout(lockTimer.current);
     const changeBand = nextBand !== bandIndex;
+    setStaticShift(Math.random());
     const setDial = () => {
       if (scan.current !== scanId) return;
       setBandIndex(nextBand);
@@ -436,6 +439,7 @@ export function Tuner({
   );
   // The dial sizes its station tiles from how many share it.
   const dialStyle: CSSProperties & Record<"--count", number> = { "--count": count };
+  const tunerStyle: CSSProperties & Record<"--static-shift", string> = { "--static-shift": `${-Math.round(staticShift * 420)}ms` };
   const shortWorld = (name: string) => name === "Vice City" ? "VC" : name === "San Andreas" ? "SA" : name;
 
   return (
@@ -447,6 +451,7 @@ export function Tuner({
       data-seeking={seeking}
       data-switched={switched}
       data-playing={playing}
+      style={tunerStyle}
       data-spotify={spotifyMode}
       aria-label="Radio tuner"
       role="region"
