@@ -187,7 +187,7 @@ export default async function StationPage({ params }: StationPageProps) {
       <ArchiveHeader currentGame={game.slug} />
       <main id="main" tabIndex={-1} className="page-wrap world-page world-page--station" data-game={game.slug}>
         <header className="world-banner world-banner--station">
-          <WorldScene world={game.slug} variant="station" />
+          <WorldScene world={game.slug} variant="station" eager />
           <div className="shell page-intro page-intro--station receiver-layout">
             <div>
               <nav aria-label="Breadcrumb" className="breadcrumb">

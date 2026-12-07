@@ -12,7 +12,9 @@ export default function HomePage() {
     <main id="main" tabIndex={-1} className="home-main">
       <header className="home-hero">
         <div className="home-horizon" aria-hidden="true">
-          {games.map((game) => <WorldScene key={game.slug} world={game.slug} />)}
+          {games.map((game) => (
+            <WorldScene key={game.slug} world={game.slug} variant="horizon" eager={game.slug === "gta-iv"} />
+          ))}
         </div>
         <div className="shell home-top">
           <div className="home-top__intro">

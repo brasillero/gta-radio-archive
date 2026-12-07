@@ -14,6 +14,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "serve": "node scripts/serve.mjs",
     "fetch:logos": "node scripts/fetch-logos.mjs",
+    "fetch:game-art": "node scripts/fetch-game-art.mjs",
     "test:logos": "node --test scripts/logo-pipeline/*.test.mjs"
   },
   "dependencies": {

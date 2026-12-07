@@ -38,6 +38,9 @@ const TYPES = {
   ".svg": "image/svg+xml",
   ".ico": "image/x-icon",
   ".png": "image/png",
+  ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
+  ".webp": "image/webp",
   ".woff2": "font/woff2",
   ".map": "application/json; charset=utf-8",
 };
