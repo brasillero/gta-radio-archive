@@ -15,6 +15,9 @@ const nextConfig = {
     root: repoRoot,
   },
   outputFileTracingRoot: repoRoot,
+  // `next dev` only: extra hosts (comma-separated) allowed to load dev resources and hot reload,
+  // e.g. when the dev server is opened through a tailnet name instead of localhost.
+  allowedDevOrigins: (process.env.DEV_ORIGINS ?? "").split(",").map((host) => host.trim()).filter(Boolean),
 };
 
 export default nextConfig;
