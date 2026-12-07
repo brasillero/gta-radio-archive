@@ -96,10 +96,11 @@
   height: 100%;
 }
 
+/* The art fills the whole first screen: the receiver's tinted glass shows it through a blur. */
 .home-horizon {
   z-index: -1;
   overflow: clip;
-  height: 58%;
+  height: 100%;
 }
 
 /*
@@ -196,7 +197,7 @@
 .home-horizon::after {
   z-index: 2;
   background:
-    linear-gradient(0deg, #171b24 0%, color-mix(in srgb, #171b24 45%, transparent) 38%, transparent 74%),
+    linear-gradient(0deg, color-mix(in srgb, #171b24 72%, transparent) 0%, color-mix(in srgb, #171b24 30%, transparent) 40%, transparent 70%),
     linear-gradient(90deg, color-mix(in srgb, var(--horizon-case, #0d131a) 86%, transparent) 0%, color-mix(in srgb, var(--horizon-case, #0d131a) 26%, transparent) 48%, color-mix(in srgb, var(--horizon-case, #0d131a) 74%, transparent) 100%);
 }
 

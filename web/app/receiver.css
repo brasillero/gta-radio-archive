@@ -219,7 +219,14 @@
   container: receiver / inline-size;
   min-width: 0;
   color: var(--tuner-text);
-  background: #0b0d12;
+  /*
+   * The case, faceplate and screen are tinted glass over a blur of what is behind the receiver,
+   * so the world's art glows through as colour and light while the text keeps its contrast.
+   */
+  --see-through: 0.62;
+  background: rgb(11 13 18 / 0.5);
+  -webkit-backdrop-filter: blur(16px) saturate(1.25);
+  backdrop-filter: blur(16px) saturate(1.25);
   padding: 4px;
   border: 1px solid color-mix(in srgb, var(--world) 40%, #45484c);
   border-radius: 14px;
@@ -237,7 +244,7 @@
   border: 1px solid #55535d;
   border-radius: 10px;
   background: repeating-linear-gradient(0deg, #fff06b0a 0 1px, transparent 1px 3px),
-    linear-gradient(var(--face-top), var(--face-bottom) 77%);
+    linear-gradient(color-mix(in srgb, var(--face-top) 52%, transparent), color-mix(in srgb, var(--face-bottom) 64%, transparent) 77%);
 }
 
 /* Plate: world keys on the left, the live visualizer switch on the right, one 44px row. */
@@ -380,7 +387,7 @@ html.tab-audio .tuner__live { display: inline-flex; }
   overflow: clip;
   min-width: 0;
   color: var(--world);
-  background: var(--glass-texture, none), var(--glass);
+  background: var(--glass-texture, none), color-mix(in srgb, var(--glass) calc(var(--see-through) * 100%), transparent);
   border: 1px solid #08090d;
   border-top: 2px solid #070a0e;
   border-bottom-color: #77747e;
@@ -1407,6 +1414,21 @@ a.tuner__identity:focus-visible .tuner__station {
 
   .track[data-on-air="playing"] .track__levels i:nth-child(2) { animation-delay: -150ms; }
   .track[data-on-air="playing"] .track__levels i:nth-child(3) { animation-delay: -280ms; }
+}
+
+/* Where the system asks for less transparency, the receiver is solid again. */
+@media (prefers-reduced-transparency: reduce) {
+  .tuner {
+    --see-through: 1;
+    background: #0b0d12;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .tuner__face {
+    background: repeating-linear-gradient(0deg, #fff06b0a 0 1px, transparent 1px 3px),
+      linear-gradient(var(--face-top), var(--face-bottom) 77%);
+  }
 }
 
 @keyframes marks-in { from { opacity: 0; } }
