@@ -109,12 +109,34 @@
   display: none;
 }
 
+.home-hero:has(.tuner[data-game="gta-iii"]) { --horizon-case: #131e1a; }
+.home-hero:has(.tuner[data-game="gta-vice-city"]) { --horizon-case: #29172b; }
+.home-hero:has(.tuner[data-game="gta-san-andreas"]) { --horizon-case: #2e1f13; }
+.home-hero:has(.tuner[data-game="gta-iv"]) { --horizon-case: #1c242a; }
+.home-hero:has(.tuner[data-game="gta-v"]) { --horizon-case: #0e283f; }
+
 .home-hero:has(.tuner[data-game="gta-iii"]) .world-scene--gta-iii,
 .home-hero:has(.tuner[data-game="gta-vice-city"]) .world-scene--gta-vice-city,
 .home-hero:has(.tuner[data-game="gta-san-andreas"]) .world-scene--gta-san-andreas,
 .home-hero:has(.tuner[data-game="gta-iv"]) .world-scene--gta-iv,
 .home-hero:has(.tuner[data-game="gta-v"]) .world-scene--gta-v {
   display: block;
+}
+
+.world-scene--photo {
+  overflow: clip;
+  background: var(--case);
+}
+
+.world-scene__picture,
+.world-scene__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.world-scene__img {
+  object-fit: cover;
 }
 
 .home-horizon::after,
@@ -127,14 +149,17 @@
 }
 
 .home-horizon::after {
-  background: linear-gradient(90deg, #080e15de, #080e1588 50%, #080e1533), linear-gradient(0deg, #171b24, transparent 65%);
+  background:
+    linear-gradient(0deg, #171b24 0%, color-mix(in srgb, #171b24 45%, transparent) 38%, transparent 74%),
+    linear-gradient(90deg, color-mix(in srgb, var(--horizon-case, #0d131a) 86%, transparent) 0%, color-mix(in srgb, var(--horizon-case, #0d131a) 26%, transparent) 48%, color-mix(in srgb, var(--horizon-case, #0d131a) 74%, transparent) 100%);
 }
 
 .world-banner > .world-scene { z-index: -2; }
 .world-banner::after {
   z-index: -1;
-  background: linear-gradient(90deg, color-mix(in srgb, var(--case), black 22%) 0%, color-mix(in srgb, var(--case) 87%, transparent) 36%, transparent 80%),
-    linear-gradient(0deg, var(--case), transparent 39%);
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--case) 92%, transparent) 0%, color-mix(in srgb, var(--case) 78%, transparent) 34%, color-mix(in srgb, var(--case) 24%, transparent) 62%, color-mix(in srgb, var(--case) 14%, transparent) 100%),
+    linear-gradient(0deg, var(--case) 0%, color-mix(in srgb, var(--case) 32%, transparent) 24%, transparent 52%);
 }
 
 .world-banner .receiver-layout {
@@ -160,18 +185,21 @@
   letter-spacing: -0.03em;
   text-wrap: balance;
   overflow-wrap: normal;
+  text-shadow: 0 2px 16px color-mix(in srgb, var(--case), black 58%);
 }
 
 .world-game-title .page-title { align-self: center; }
 .world-location {
   color: var(--world);
   font: 700 14px/22px var(--readout-font);
+  text-shadow: 0 1px 10px color-mix(in srgb, var(--case), black 65%);
 }
 
 .world-summary {
   color: #f2eee6;
   font-size: clamp(13px, 1.25vw, 18px);
   line-height: 22px;
+  text-shadow: 0 1px 10px color-mix(in srgb, var(--case), black 65%);
 }
 
 .world-actions,
@@ -196,7 +224,13 @@
 /* A minimum width keeps both buttons matched; nowrap stops wider world fonts from breaking a label,
    and the row wraps instead of overflowing on narrow phones. */
 .world-actions { flex-wrap: wrap; }
-.world-actions a { color: var(--world); min-inline-size: 142px; white-space: nowrap; justify-content: center; }
+.world-actions a {
+  color: var(--world);
+  background: color-mix(in srgb, var(--case) 72%, transparent);
+  min-inline-size: 142px;
+  white-space: nowrap;
+  justify-content: center;
+}
 .world-actions a:hover { background: var(--case); }
 .world-actions a:focus-visible,
 .station-credits a:focus-visible,
@@ -225,7 +259,8 @@
 
 @media (max-width: 969px) {
   .world-banner::after {
-    background: linear-gradient(90deg, color-mix(in srgb, var(--case) 96%, black) 0%, color-mix(in srgb, var(--case) 72%, transparent) 64%, color-mix(in srgb, var(--case) 40%, transparent));
+    background:
+      linear-gradient(180deg, color-mix(in srgb, var(--case) 76%, transparent) 0%, color-mix(in srgb, var(--case) 52%, transparent) 34%, color-mix(in srgb, var(--case) 86%, transparent) 78%, var(--case) 100%);
   }
 }
 
@@ -477,7 +512,7 @@ html:not(.fragment-js) .world-page .track:target {
   position: relative;
   display: flex;
   align-items: flex-end;
-  min-height: 148px;
+  min-height: 168px;
   overflow: clip;
   padding: 12px 15px;
   color: #fff;
@@ -486,7 +521,12 @@ html:not(.fragment-js) .world-page .track:target {
 }
 
 .world-preview__portal > .world-scene { z-index: -2; }
-.world-preview__portal::after { z-index: -1; background: linear-gradient(0deg, #090d12f5, #090d123d 80%); }
+.world-preview__portal::after {
+  z-index: -1;
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--case) 10%, transparent) 0%, color-mix(in srgb, var(--case) 26%, transparent) 44%, color-mix(in srgb, var(--case) 92%, transparent) 100%),
+    linear-gradient(90deg, color-mix(in srgb, var(--case) 56%, transparent) 0%, transparent 58%);
+}
 .world-preview__title {
   display: grid;
   gap: 3px;
@@ -498,6 +538,7 @@ html:not(.fragment-js) .world-page .track:target {
 .world-preview__title strong {
   font: 700 clamp(23px, 2.3vw, 39px)/1.06 var(--world-heading);
   color: #fff;
+  text-shadow: 0 2px 10px color-mix(in srgb, var(--case), black 55%);
 }
 .world-preview__title strong span {
   display: inline-block;
@@ -528,8 +569,9 @@ html:not(.fragment-js) .world-page .track:target {
 @media (min-width: 670px) {
   .world-previews { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .world-preview { grid-column: span 2; }
+  .world-preview .world-preview__portal { min-height: 176px; }
   .world-preview:nth-child(-n+2) { grid-column: span 3; }
-  .world-preview:nth-child(-n+2) .world-preview__portal { min-height: 190px; }
+  .world-preview:nth-child(-n+2) .world-preview__portal { min-height: 214px; }
 }
 
 @media (max-width: 1023px) {
@@ -756,6 +798,8 @@ html:not(.fragment-js) .world-page .track:target {
 @media (prefers-reduced-motion: no-preference) {
   .tuner__needle { transition: left 190ms cubic-bezier(.2, .72, .22, 1); }
   .home-horizon { view-transition-name: horizon; }
+  .world-preview__portal .world-scene__img { transition: filter 180ms ease; }
+  .world-preview__portal:hover .world-scene__img { filter: brightness(1.08); }
   @keyframes rain-fall { to { transform: translate(-20px, 42px); } }
   @keyframes drift { to { transform: translateX(45px); } }
   @keyframes palms { to { transform: rotate(1.8deg); } }
@@ -768,6 +812,7 @@ html:not(.fragment-js) .world-page .track:target {
 
 @media (prefers-reduced-motion: reduce) {
   .world-scene *, .track, .spotify-link__icon { animation: none; transition: none; }
+  .world-preview__portal:hover .world-scene__img { filter: none; }
   .spotify-link:hover .spotify-link__icon { transform: none; }
 }
 

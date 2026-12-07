@@ -44,7 +44,7 @@ export default async function GamePage({ params }: GamePageProps) {
       <ArchiveHeader currentGame={game.slug} onGamePage />
       <main id="main" tabIndex={-1} className="page-wrap world-page" data-game={game.slug}>
         <header className="world-banner world-banner--game">
-          <WorldScene world={game.slug} />
+          <WorldScene world={game.slug} variant="hero" eager />
           <div className="shell receiver-layout">
             <div className="world-game-title">
               <p className="world-location">{city} · {era}</p>

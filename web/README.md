@@ -36,3 +36,21 @@ pnpm test:logos    # tests for the PNG and SVG sanitizers
 ```
 
 `scripts/fetch-logos.mjs` treats every download as untrusted: it checks the Content-Type and magic bytes, re-encodes PNGs from their pixels (trimmed, at most 256 px), and rebuilds SVGs from an allowlist with no script, event handlers or external references. A logo that fails is left out and the page shows a generated badge instead. If a logo sits on the wrong plate, add its station ID to `PLATE_OVERRIDES` in the script. `scripts/serve.mjs` sends a script-blocking Content-Security-Policy with every SVG.
+
+## Game backgrounds
+
+The five full-bleed game world backgrounds are © Rockstar Games. They are official wide-landscape game screenshots sourced from GTA Wiki and self-hosted here for this private archive, so pages make no runtime requests to other hosts:
+
+- **Grand Theft Auto III** — `File:GTATrilogy-GTAIIIde-MicrosoftStore-Screenshot1.jpg`
+- **Grand Theft Auto: Vice City** — `File:GTATrilogy-GTAVCde-Playstation5-Screenshot2.jpg`
+- **Grand Theft Auto: San Andreas** — `File:GTATrilogy-GTASAde-November102021-Screenshot1.jpg`
+- **Grand Theft Auto IV** — `File:Algonquin-GTAIV-South.png`
+- **Grand Theft Auto V** — `File:LosSantos-GTAV-PC.jpg`
+
+Responsive 1920 px and 960 px copies live in `public/game-art/<game-slug>.<ext>` and `public/game-art/<game-slug>-960.<ext>`, with `lib/game-art.json` recording each one's paths, dimensions, focal point (`objectPosition`), SHA-256 hashes and GTA Wiki source URLs. To refresh them, run:
+
+```sh
+pnpm fetch:game-art   # download, validate and rewrite all five game backgrounds and the manifest
+```
+
+`scripts/fetch-game-art.mjs` uses Node built-ins only, fetches exclusively from `https://gta.wiki/`, and treats every download as untrusted: it verifies Content-Type and magic bytes (JPEG, PNG or WebP only), strips JPEG metadata segments (EXIF/XMP/COM) and trailing data after EOI, re-encodes PNGs from pixels via `scripts/logo-pipeline/png.mjs`, and validates WebP headers and dimensions. If an asset is missing or fails to load in the browser, `WorldScene` falls back to the original SVG world diorama.
