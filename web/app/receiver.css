@@ -533,7 +533,7 @@ a.tuner__identity:focus-visible .tuner__station {
 .tuner__program {
   grid-area: now;
   display: grid;
-  grid-template-rows: 16px calc(var(--song-size) * 1.06 * 2 + 30px) minmax(0, 1fr);
+  grid-template-rows: 16px calc(var(--song-size) * 2.52 + 30px) minmax(0, 1fr);
   row-gap: 10px;
   align-content: start;
   min-width: 0;
@@ -575,16 +575,23 @@ a.tuner__identity:focus-visible .tuner__station {
 }
 
 /* Up to two lines of title; longer titles step down a size, then to body text. */
+/*
+ * Every world's display face is drawn at the same cap height (font-size-adjust), so a title is
+ * the same size in all five. Its line box holds the face's full ascent and descent, and the
+ * padding keeps accents and descenders inside the box, which scrolls when a title is too long.
+ */
 .tuner__song {
-  max-height: calc(var(--song-size) * 1.06 * 2);
+  max-height: calc(var(--song-size) * 2.52);
+  padding-block: 0.14em;
   color: var(--world);
-  font: 700 var(--song-size)/1.06 var(--readout-display);
+  font: 700 var(--song-size)/1.12 var(--readout-display);
+  font-size-adjust: cap-height 0.7;
   letter-spacing: -0.02em;
   text-wrap: balance;
 }
 
 .tuner__song[data-long="true"] { font-size: calc(var(--song-size) * 0.78); }
-.tuner__song[data-extended="true"] { font: 700 max(13px, calc(var(--song-size) * 0.5))/1.15 var(--font-body); }
+.tuner__song[data-extended="true"] { font: 700 max(13px, calc(var(--song-size) * 0.5))/1.2 var(--font-body); font-size-adjust: none; }
 
 .tuner__artist {
   color: var(--tuner-text);
@@ -1121,7 +1128,7 @@ a.tuner__identity:focus-visible .tuner__station {
    */
   .tuner__program {
     container: program / size;
-    grid-template-rows: 16px calc(var(--song-size) * 1.06 * 2 + 30px) minmax(0, 1fr);
+    grid-template-rows: 16px calc(var(--song-size) * 2.52 + 30px) minmax(0, 1fr);
   }
 
   .tuner__program > * { --song-size: clamp(24px, 5.4cqw, 40px); }
