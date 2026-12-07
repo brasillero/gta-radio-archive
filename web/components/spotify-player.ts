@@ -30,7 +30,7 @@ interface EmbedController {
 interface IFrameAPI {
   createController(
     element: HTMLElement,
-    options: { uri: string; width: string; height: number },
+    options: { uri: string; width: string; height: number; theme?: "dark" },
     callback: (controller: EmbedController) => void,
   ): void;
 }
@@ -181,7 +181,8 @@ export function useSpotify(onAdvance: (id: string, unavailableUri?: string) => v
       slot.current.append(target);
       loaded.current = current.uri;
       waitForReady();
-      api.createController(target, { uri: current.uri, width: "100%", height: 80 }, (embed) => {
+      // The dark theme draws the player on black instead of a colour taken from the album art.
+      api.createController(target, { uri: current.uri, width: "100%", height: 80, theme: "dark" }, (embed) => {
         if (!mounted.current || token !== activation.current) {
           embed.destroy();
           return;

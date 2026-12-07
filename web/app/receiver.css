@@ -1416,18 +1416,19 @@ a.tuner__identity:focus-visible .tuner__station {
   .track[data-on-air="playing"] .track__levels i:nth-child(3) { animation-delay: -280ms; }
 }
 
-/* Where the system asks for less transparency, the receiver is solid again. */
+/*
+ * Where the system asks for less transparency (Windows does when "Transparency effects" is off),
+ * the glass is denser: the art still shows faintly, and the text gains contrast.
+ */
 @media (prefers-reduced-transparency: reduce) {
   .tuner {
-    --see-through: 1;
-    background: #0b0d12;
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
+    --see-through: 0.84;
+    background: rgb(11 13 18 / 0.72);
   }
 
   .tuner__face {
     background: repeating-linear-gradient(0deg, #fff06b0a 0 1px, transparent 1px 3px),
-      linear-gradient(var(--face-top), var(--face-bottom) 77%);
+      linear-gradient(color-mix(in srgb, var(--face-top) 78%, transparent), color-mix(in srgb, var(--face-bottom) 86%, transparent) 77%);
   }
 }
 
