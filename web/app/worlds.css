@@ -1,0 +1,765 @@
+/* Shared paper and console colors take their cues from each location. */
+[data-game="gta-iii"] {
+  --world: #82efb0;
+  --world-shade: #172b25;
+  --world-ink: #155335;
+  --world-paper: #d9e9da;
+  --world-canvas: #ecf0e6;
+  --case: #131e1a;
+  --glass: #071711;
+  --face-top: #314a40;
+  --face-bottom: #142821;
+  --world-heading: var(--font-crt), var(--font-head);
+  --readout-display: var(--world-heading);
+  --glass-texture: repeating-linear-gradient(0deg, #83efb014 0 1px, transparent 1px 4px);
+}
+
+[data-game="gta-vice-city"] {
+  --world: #ff9fdb;
+  --world-shade: #372138;
+  --world-ink: #83244f;
+  --world-paper: #f5dcea;
+  --world-canvas: #faf0f3;
+  --case: #29172b;
+  --glass: #210d23;
+  --face-top: #57314f;
+  --face-bottom: #2c1d37;
+  --world-heading: var(--font-cassette), var(--font-head);
+  --readout-display: var(--world-heading);
+  --glass-texture: linear-gradient(112deg, transparent 50%, #ff8fd01b 50%, transparent 85%);
+}
+
+[data-game="gta-san-andreas"] {
+  --world: #ffd17c;
+  --world-shade: #432912;
+  --world-ink: #7b3612;
+  --world-paper: #f3e0b5;
+  --world-canvas: #f6ecd4;
+  --case: #2e1f13;
+  --glass: #20160a;
+  --face-top: #60462e;
+  --face-bottom: #302212;
+  --world-heading: var(--font-analog), var(--font-head);
+  --readout-display: var(--font-display), var(--font-head);
+  --glass-texture: radial-gradient(ellipse at 50% 0, #ffbf5336, transparent 75%);
+}
+
+[data-game="gta-iv"] {
+  --world: #b8e4fc;
+  --world-shade: #28343e;
+  --world-ink: #2c4d64;
+  --world-paper: #dce7eb;
+  --world-canvas: #edf0ef;
+  --case: #1c242a;
+  --glass: #081920;
+  --face-top: #3b4b55;
+  --face-bottom: #26323c;
+  --world-heading: var(--font-display), var(--font-head);
+  --readout-display: var(--font-lcd), ui-monospace, monospace;
+  --glass-texture: linear-gradient(165deg, #78c9ed20 0%, transparent 47%);
+}
+
+[data-game="gta-v"] {
+  --world: #8bdaff;
+  --world-shade: #0c3459;
+  --world-ink: #075083;
+  --world-paper: #d6e9f5;
+  --world-canvas: #e9f3f8;
+  --case: #0e283f;
+  --glass: #07192e;
+  --face-top: #214965;
+  --face-bottom: #122a43;
+  --world-heading: var(--font-hud), var(--font-head);
+  --readout-display: var(--world-heading);
+  --glass-texture: repeating-linear-gradient(90deg, #8bdaff12 0 1px, transparent 1px 19px),
+    repeating-linear-gradient(0deg, #8bdaff12 0 1px, transparent 1px 19px);
+}
+
+.home-main {
+  background: #eee9df;
+}
+
+.home-hero,
+.world-banner {
+  position: relative;
+  isolation: isolate;
+  background: var(--case);
+  color: #fff9ee;
+}
+
+.home-horizon,
+.world-banner > .world-scene,
+.world-preview__portal > .world-scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.home-horizon {
+  z-index: -1;
+  overflow: clip;
+  height: 58%;
+}
+
+.home-horizon .world-scene {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+
+.home-hero:has(.tuner[data-game="gta-iii"]) .world-scene--gta-iii,
+.home-hero:has(.tuner[data-game="gta-vice-city"]) .world-scene--gta-vice-city,
+.home-hero:has(.tuner[data-game="gta-san-andreas"]) .world-scene--gta-san-andreas,
+.home-hero:has(.tuner[data-game="gta-iv"]) .world-scene--gta-iv,
+.home-hero:has(.tuner[data-game="gta-v"]) .world-scene--gta-v {
+  display: block;
+}
+
+.home-horizon::after,
+.world-banner::after,
+.world-preview__portal::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+}
+
+.home-horizon::after {
+  background: linear-gradient(90deg, #080e15de, #080e1588 50%, #080e1533), linear-gradient(0deg, #171b24, transparent 65%);
+}
+
+.world-banner > .world-scene { z-index: -2; }
+.world-banner::after {
+  z-index: -1;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--case), black 22%) 0%, color-mix(in srgb, var(--case) 87%, transparent) 36%, transparent 80%),
+    linear-gradient(0deg, var(--case), transparent 39%);
+}
+
+.world-banner .receiver-layout {
+  padding-block: clamp(20px, 3.2vw, 56px);
+}
+
+.world-banner--game .receiver-layout {
+  align-items: stretch;
+  grid-template-rows: 178px auto;
+}
+
+.world-game-title {
+  display: grid;
+  grid-template-rows: 22px minmax(0, 1fr) 22px 44px;
+  gap: 5px;
+  min-width: 0;
+}
+
+.world-banner .page-title {
+  font-family: var(--world-heading);
+  font-size: clamp(30px, 4.5vw, 73px);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  overflow-wrap: normal;
+}
+
+.world-game-title .page-title { align-self: center; }
+.world-location {
+  color: var(--world);
+  font: 700 14px/22px var(--readout-font);
+}
+
+.world-summary {
+  color: #f2eee6;
+  font-size: clamp(13px, 1.25vw, 18px);
+  line-height: 22px;
+}
+
+.world-actions,
+.world-modes {
+  display: flex;
+  gap: 8px;
+}
+
+.world-actions a,
+.world-modes a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 11px;
+  border: 1px solid currentColor;
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.world-actions a { color: var(--world); inline-size: 142px; justify-content: center; }
+.world-actions a:hover { background: var(--case); }
+.world-actions a:focus-visible,
+.station-credits a:focus-visible,
+.world-banner .breadcrumb a:focus-visible { outline-color: #fff; }
+
+.world-preview__portal:focus-visible {
+  outline-offset: -4px;
+  outline-color: #fff;
+}
+
+@media (min-width: 970px) {
+  .world-banner--game .receiver-layout {
+    grid-template-rows: 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(440px, .96fr);
+    min-height: 344px;
+    align-items: center;
+  }
+
+  .world-game-title {
+    block-size: clamp(230px, 19.3vw, 282px);
+    grid-template-rows: 22px minmax(0, 1fr) 22px 44px;
+    gap: 14px;
+  }
+  .world-game-title .page-title { min-height: 2.04em; align-content: center; }
+}
+
+@media (max-width: 969px) {
+  .world-banner::after {
+    background: linear-gradient(90deg, color-mix(in srgb, var(--case) 96%, black) 0%, color-mix(in srgb, var(--case) 72%, transparent) 64%, color-mix(in srgb, var(--case) 40%, transparent));
+  }
+}
+
+.world-page {
+  --blue: var(--world-ink);
+  --blue-deep: var(--world-ink);
+  --blue-tint: var(--world-paper);
+  --gold-wash: var(--world-paper);
+  --ink: #222621;
+  --slate: #454a42;
+  --edge: color-mix(in srgb, var(--world-ink) 36%, transparent);
+  --rule: color-mix(in srgb, var(--world-ink) 39%, var(--world-canvas));
+  --rule-soft: color-mix(in srgb, var(--world-ink) 23%, var(--world-canvas));
+  background: var(--world-canvas);
+}
+
+.world-content {
+  padding-block: clamp(24px, 4vw, 62px);
+}
+
+.world-content .section-title,
+.world-directory .section-title,
+.world-page .section-title,
+.world-page .side-title {
+  font-family: var(--world-heading, var(--font-head));
+}
+
+.world-section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin-bottom: 12px;
+}
+
+.world-modes { flex-wrap: wrap; }
+.world-modes a:hover { background: var(--world-paper); }
+
+.world-presets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 286px), 1fr));
+  gap: 8px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.world-preset {
+  display: grid;
+  align-content: space-between;
+  gap: 4px;
+  min-width: 0;
+  padding: 8px 10px 4px;
+  border: 1px solid var(--edge);
+  border-top: 3px solid var(--world-ink);
+  background: color-mix(in srgb, var(--world-paper) 58%, var(--world-canvas));
+}
+
+[data-game="gta-iii"] .world-preset {
+  border-radius: 5px;
+  background: linear-gradient(180deg, #fff3, transparent), var(--world-paper);
+}
+[data-game="gta-vice-city"] .world-preset { border-top-color: #a43373; }
+[data-game="gta-san-andreas"] .world-preset { border-block: 1px solid var(--world-ink); border-inline-start-width: 3px; }
+[data-game="gta-iv"] .world-preset { border-top-width: 1px; border-bottom: 3px solid var(--world-ink); }
+[data-game="gta-v"] .world-preset { border-radius: 0 12px 0 0; }
+.world-preset:has(button[aria-pressed="true"]) { background: var(--world-paper); box-shadow: inset 0 0 0 2px var(--world-ink); }
+
+.world-preset__station {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 11px;
+  min-height: 53px;
+  color: var(--ink);
+  text-decoration: none;
+  line-height: 1.15;
+}
+
+.world-preset__station strong,
+.world-preset__station > span > span {
+  display: block;
+}
+.world-preset__station strong {
+  font-family: var(--world-heading);
+  font-size: clamp(16px, 1.35vw, 22px);
+}
+.world-preset__station:hover strong,
+.world-preview__stations a:hover { text-decoration: underline; }
+.world-preset__station > span > span { margin-top: 4px; }
+
+.world-preset__meta {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  color: var(--world-ink);
+  font-size: 13px;
+  line-height: 17px;
+}
+
+.world-preset__tune {
+  flex: 0 0 60px;
+  min-height: 44px;
+  background: transparent;
+  border: 0;
+  text-decoration: underline;
+  color: var(--world-ink);
+  font: 700 14px var(--font-body);
+  cursor: pointer;
+}
+
+.world-preset__tune[aria-pressed="true"] {
+  text-decoration: none;
+  box-shadow: inset 0 -2px var(--world-ink);
+}
+
+.world-releases {
+  margin-top: clamp(36px, 6vw, 100px);
+  scroll-margin-top: 18px;
+}
+
+.world-releases .timeline {
+  display: block;
+  padding-inline-start: 16px;
+  margin-top: 16px;
+  border-inline-start: 2px solid var(--world-ink);
+}
+
+.world-releases .timeline__item {
+  max-width: none;
+  padding: 12px 12px 16px;
+  margin: 0 0 8px;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.world-releases .timeline__item::before {
+  inset: 20px auto auto -23px;
+  background: var(--world-ink);
+}
+
+.world-releases .timeline__date { color: var(--world-ink); }
+.world-releases .timeline__name { font-family: var(--world-heading); }
+.world-releases .timeline__item:is([data-target], :target) { background: var(--world-paper); }
+
+.station-console {
+  display: grid;
+  gap: 10px;
+}
+
+.station-console__timeline .dial {
+  margin-top: 0;
+  background: var(--glass);
+  color: var(--world);
+}
+
+.world-banner--station .receiver-layout { align-items: start; }
+
+.world-banner .breadcrumb a,
+.station-credits a {
+  color: var(--world);
+}
+
+.station-credits {
+  display: grid;
+  gap: 7px;
+  margin-top: 13px;
+  color: #f6eee6;
+  line-height: 1.35;
+  font-size: 14px;
+}
+
+.station-credits > div {
+  display: grid;
+  grid-template-columns: max(88px, 23%) minmax(0, 1fr);
+  gap: 10px;
+  align-items: baseline;
+  padding-top: 7px;
+  border-top: 1px solid #ffffff3b;
+}
+
+.station-credits dt {
+  color: var(--world);
+  font-weight: 700;
+}
+.station-credits dd { min-width: 0; }
+.station-credits a { display: inline-flex; align-items: center; min-height: 44px; margin-block: -12px; }
+.world-banner .station-notes { color: #f6eee6; margin-top: 14px; }
+.world-banner .station-hero .lede { color: #f6eee6; }
+
+.world-page .playlist,
+.world-page .playlist-nav,
+.world-page .station-nav,
+.world-page .station-about,
+.world-page .empty-note { background: color-mix(in srgb, white 46%, var(--world-canvas)); }
+
+.world-page .playlist__header {
+  background: var(--world-paper);
+  border-left-color: var(--world-ink);
+}
+
+.world-page .playlist__label { font-family: var(--world-heading); font-size: clamp(21px, 2.2vw, 32px); }
+.world-page .playlist__count { color: var(--world-canvas); background: var(--world-ink); }
+.world-page .playlist__sources { background: var(--world-paper); }
+.world-page .playlist-nav,
+.world-page .station-nav { border-top-color: var(--world-ink); }
+
+.world-page .track:nth-child(even) { background: var(--world-canvas); }
+.world-page .track:is(:hover, [data-on-air], [data-target]),
+html:not(.fragment-js) .world-page .track:target {
+  background: var(--world-paper);
+  box-shadow: inset 3px 0 var(--world-ink);
+}
+
+.track__on-air {
+  display: block;
+  visibility: hidden;
+  color: var(--world-ink);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+}
+.track[data-on-air] .track__on-air { visibility: visible; }
+
+.hit[data-game] {
+  box-shadow: inset 3px 0 var(--world-ink);
+}
+.hit[data-game] .hit__game { color: var(--world-ink); font-weight: 700; }
+
+.home-directory > .world-directory { margin-top: 20px; padding-top: 0; }
+.world-previews {
+  display: grid;
+  align-items: start;
+  gap: 14px;
+  padding: 0;
+  margin: 10px 0 0;
+  list-style: none;
+}
+
+.world-preview { background: var(--world-canvas); }
+.world-preview__portal {
+  isolation: isolate;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 148px;
+  overflow: clip;
+  padding: 12px 15px;
+  color: #fff;
+  background: var(--case);
+  text-decoration: none;
+}
+
+.world-preview__portal > .world-scene { z-index: -2; }
+.world-preview__portal::after { z-index: -1; background: linear-gradient(0deg, #090d12f5, #090d123d 80%); }
+.world-preview__title {
+  display: grid;
+  gap: 3px;
+  line-height: 18px;
+  font-size: 13px;
+  color: #f4eee3;
+}
+
+.world-preview__title strong {
+  font: 700 clamp(23px, 2.3vw, 39px)/1.06 var(--world-heading);
+  color: #fff;
+}
+.world-preview__title strong span {
+  display: inline-block;
+  color: var(--world);
+  font: 700 14px/1 var(--readout-font);
+}
+
+.world-preview__stations {
+  list-style: none;
+  padding: 4px 10px;
+  margin: 0;
+  border-inline: 1px solid var(--world-paper);
+  border-bottom: 3px solid var(--world-ink);
+}
+
+.world-preview__stations a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  color: var(--world-ink);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 16px;
+  text-decoration: none;
+}
+
+@media (min-width: 670px) {
+  .world-previews { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .world-preview { grid-column: span 2; }
+  .world-preview:nth-child(-n+2) { grid-column: span 3; }
+  .world-preview:nth-child(-n+2) .world-preview__portal { min-height: 190px; }
+}
+
+@media (max-width: 1023px) {
+  .site-header__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2px 10px;
+  }
+  .site-header .wordmark { grid-area: 1 / 1; }
+  .site-header__search { grid-area: 1 / 2; }
+  .preset-strip {
+    display: block;
+    grid-area: 2 / 1 / 3 / -1;
+  }
+  .preset-strip ul {
+    display: grid;
+    grid-template-columns: .65fr 1.14fr 1.3fr .65fr .65fr;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .preset-strip__key {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 44px;
+    min-width: 44px;
+    color: #ede9df;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    text-align: center;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+  }
+}
+
+.site-header .preset-strip__key[aria-current] {
+  color: var(--world);
+  background: #10171c;
+  border-bottom: 2px solid var(--world);
+  box-shadow: none;
+}
+.site-header .preset-strip__key:focus-visible { outline-color: #fff; }
+
+.tuner {
+  --readout-height: 137px;
+  --tuner-muted: #d4dad9;
+  border-color: color-mix(in srgb, var(--world) 43%, #45484c);
+}
+.tuner__face {
+  background: repeating-linear-gradient(0deg, #fff06b0a 0 1px, transparent 1px 3px),
+    linear-gradient(var(--face-top), var(--face-bottom) 77%);
+}
+.home-receiver .tuner { --readout-height: 138px; }
+.home-receiver .tuner__presets { grid-template-columns: repeat(5, minmax(44px, 1fr)); }
+
+.tuner__readout {
+  grid-template-columns: minmax(108px, .56fr) minmax(0, 1fr);
+  gap: 10px;
+  padding-inline: clamp(8px, 1.25vw, 23px);
+}
+.tuner__readout { padding-block: 10px; align-items: stretch; }
+.tuner__identity,
+.tuner__program { grid-template-rows: 16px 54px minmax(0, 1fr); align-content: start; }
+.tuner__program { padding-inline-start: clamp(8px, 1.4vw, 23px); grid-template-rows: 16px 74px minmax(0, 1fr); }
+.home-receiver .tuner__identity { grid-template-rows: 16px 65px minmax(0, 1fr); }
+.tuner__meter { align-self: center; }
+.tuner__code,
+.tuner__station,
+.tuner__song,
+.tuner__artist {
+  overflow: visible;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-overflow: clip;
+}
+.tuner__code,
+.home-receiver .tuner__code {
+  font: 700 clamp(26px, 3.4vw, 52px)/1.04 var(--readout-display);
+  letter-spacing: -.035em;
+}
+.tuner__code[data-frequency="true"] { white-space: nowrap; }
+.tuner__code { align-self: start; }
+.tuner__station { align-self: start; }
+.tuner__song,
+.home-receiver .tuner__song {
+  font: 700 clamp(19px, 2.15vw, 29px)/1.05 var(--readout-display);
+  letter-spacing: -.025em;
+}
+.tuner__song[data-long="true"] { font-size: clamp(15px, 1.7vw, 22px); }
+.tuner__song[data-extended="true"] { font: 700 clamp(12px, 1vw, 16px)/1.12 var(--font-body); }
+.tuner__song, .tuner__artist { overflow: auto; scrollbar-width: thin; scrollbar-color: var(--world) var(--glass); }
+.tuner__song:focus-visible, .tuner__artist:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+.tuner__station,
+.tuner__artist { color: #f2f1e9; font-size: 13px; line-height: 16px; margin-top: 2px; }
+.tuner__artist[data-long="true"] { font-size: 12px; line-height: 14px; }
+.tuner__needle { right: auto; width: 2px; }
+.tuner__dial-label {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 12px;
+  font: 600 11px/14px var(--readout-font);
+  color: var(--tuner-muted);
+}
+
+.tuner[data-game="gta-iii"] { border-radius: 15px; }
+.tuner[data-game="gta-iii"] .tuner__glass { border-radius: 18px / 12px; }
+.tuner[data-game="gta-iii"] .tuner__code { text-shadow: 0 0 8px #39ff8f55; }
+.tuner[data-game="gta-vice-city"] .tuner__glass { border-bottom-color: #48dbc4; }
+.tuner[data-game="gta-vice-city"] .tuner__ticks { color: #7cead9; }
+.tuner[data-game="gta-vice-city"] .tuner__transport button { box-shadow: inset 0 -3px #522743; border-color: #a4769a; }
+.tuner[data-game="gta-san-andreas"] .tuner__face { border-color: #aa825a; box-shadow: inset 0 0 0 1px #aa825a; }
+.tuner[data-game="gta-san-andreas"] .tuner__needle { color: #ff974e; }
+.tuner[data-game="gta-san-andreas"] .tuner__ticks { color: #ffeac1; }
+.tuner[data-game="gta-iv"] .tuner__face,
+.tuner[data-game="gta-iv"] .tuner__glass { border-radius: 2px; }
+.tuner[data-game="gta-iv"] .tuner__needle { color: #ffab6b; }
+.tuner[data-game="gta-v"] .tuner__glass { border-radius: 4px 13px 4px 13px; }
+.tuner[data-game="gta-v"] .tuner__needle { color: #ff9978; }
+.tuner[data-game="gta-v"] .tuner__open { border-radius: 0 8px 0 8px; }
+
+.tuner__stream { position: relative; min-width: 0; }
+.tuner__stream-id,
+.tuner__embed { min-height: 80px; }
+.tuner__embed[data-visible="false"] { display: none; }
+.tuner__embed iframe { display: block; width: 100%; max-width: 100%; height: 80px; border: 0; }
+.tuner__stream-id {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 0 10px;
+  padding: 6px 14px;
+  color: var(--world);
+  background: linear-gradient(93deg, var(--glass), transparent);
+  border-inline-start: 3px solid var(--world);
+  font: 700 clamp(20px, 2.3vw, 32px)/1.08 var(--world-heading);
+}
+
+.tuner__stream-id span:last-child { color: #f0eee5; font: 700 13px var(--readout-font); }
+
+.tuner[data-game="gta-iii"] .tuner__stream-id {
+  background: repeating-linear-gradient(0deg, #82efb00e 0 1px, transparent 1px 4px), var(--glass);
+}
+.tuner[data-game="gta-vice-city"] .tuner__stream-id {
+  background:
+    radial-gradient(circle, var(--glass) 10%, #61c8b8 12%, var(--glass) 18% 34%, #ff9fdb66 36% 38%, transparent 41%) 97% 50% / 85px 60px no-repeat,
+    linear-gradient(102deg, var(--glass) 45%, #593353 45%);
+}
+.tuner[data-game="gta-san-andreas"] .tuner__stream-id {
+  background: repeating-linear-gradient(104deg, #ffd17c13 0 1px, transparent 1px 5px), linear-gradient(95deg, var(--glass), #61452b);
+}
+.tuner[data-game="gta-iv"] .tuner__stream-id {
+  background: linear-gradient(0deg, #152535, var(--glass));
+}
+.tuner[data-game="gta-v"] .tuner__stream-id {
+  background: linear-gradient(102deg, var(--glass) 74%, #8bdaff66 74% 75%, #173855 75% 79%, #ff9978 79% 80%, var(--glass) 80%);
+}
+.tuner__message {
+  padding-top: 5px;
+  min-height: 37px;
+  color: #f4efe7;
+  font-size: 12px;
+  line-height: 15px;
+}
+
+@media (min-width: 970px) {
+  .tuner__face { grid-template-columns: 138px minmax(0, 1fr); }
+  .tuner__plate, .tuner__glass { grid-column: 1 / -1; }
+  .tuner__deck {
+    align-items: start;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 4px;
+  }
+  .receiver-layout .tuner__signal { display: none; }
+  .tuner__stream { border-inline-start: 1px solid #c2c5c34d; padding-inline-start: 8px; }
+  .tuner__stream-id { padding-inline: 10px; }
+  .home-receiver .tuner__face { grid-template-columns: minmax(275px, .65fr) minmax(0, 1fr); }
+  .home-receiver .tuner__deck { justify-content: center; }
+  .home-receiver .tuner__signal {
+    display: flex;
+    position: static;
+    transform: none;
+  }
+}
+
+@media (min-width: 1250px) {
+  .home-receiver .tuner__deck { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+  .home-receiver .tuner__signal { display: none; }
+}
+
+@media (min-width: 680px) {
+  .home-receiver .tuner__readout { grid-template-columns: minmax(142px, .46fr) minmax(0, 1fr) auto; }
+}
+@media (min-width: 1260px) {
+  .receiver-layout .tuner__readout { grid-template-columns: minmax(137px, .55fr) minmax(0, 1fr) 34px; }
+}
+@media (min-width: 970px) and (max-width: 1480px) {
+  .receiver-layout .tuner__code[data-frequency="true"] { font-size: 37px; }
+}
+@media (max-width: 679px) {
+  .home-receiver .tuner__readout { padding-inline: 8px; }
+  .tuner__code[data-frequency="true"],
+  .home-receiver .tuner__code[data-frequency="true"] { font-size: 29px; }
+  .tuner__station, .tuner__artist { font-size: 12px; }
+  .tuner__identity, .home-receiver .tuner__identity { grid-template-rows: 16px 39px minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tuner__needle { transition: left 190ms cubic-bezier(.2, .72, .22, 1); }
+  .home-horizon { view-transition-name: horizon; }
+  @keyframes rain-fall { to { transform: translate(-20px, 42px); } }
+  @keyframes drift { to { transform: translateX(45px); } }
+  @keyframes palms { to { transform: rotate(1.8deg); } }
+  .scene-rain--far { animation: rain-fall 1.6s linear infinite; }
+  .scene-rain--near { animation: rain-fall .85s linear infinite; }
+  .scene-fog--a, .scene-fog--b, .scene-cloud--a, .scene-cloud--b { animation: drift 9s ease-in-out infinite alternate; }
+  .scene-palm { animation: palms 3s ease-in-out infinite alternate; }
+  .scene-palm--alt { animation-direction: alternate-reverse; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .world-scene *, .track, .spotify-link__icon { animation: none; transition: none; }
+  .spotify-link:hover .spotify-link__icon { transform: none; }
+}
+
+@media (forced-colors: active) {
+  .home-horizon, .world-scene, .world-banner::after, .world-preview__portal::after { display: none; }
+  .world-actions a, .world-modes a, .world-preset, .world-preview__portal { border-color: CanvasText; }
+  .world-preset:has(button[aria-pressed="true"]),
+  .world-page .track:is([data-on-air], [data-target]),
+  .site-header .preset-strip__key[aria-current] { outline: 2px solid Highlight; outline-offset: -2px; }
+  .world-actions a:focus-visible, .station-credits a:focus-visible,
+  .world-preview__portal:focus-visible, .site-header .preset-strip__key:focus-visible { outline-color: Highlight; }
+}

@@ -8,7 +8,6 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
   const { playlist, release, tracks } = view;
   const date = release.release.date;
   const hasNotes = tracks.some((track) => track.appearance.notes);
-  const context = `On ${view.station.station.name}, ${playlist.label}${view.subtitle ? `, ${view.subtitle}` : ""}`;
   return (
     <section id={view.anchor} className="playlist" aria-labelledby={`${view.anchor}-heading`}>
       <header className="playlist__header">
@@ -46,7 +45,7 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
 
       <ol className={hasNotes ? "tracklist" : "tracklist tracklist--no-notes"}>
         {tracks.map(({ appearance, recording, anchor }) => (
-          <li key={anchor} id={anchor} className="track" data-title={recording.title}>
+          <li key={anchor} id={anchor} className="track" data-title={recording.title} data-spotify={appearance.spotifyUrl ?? undefined}>
             <div className="track__position">
               <button type="button" className="track__cue js-only" aria-label={`Cue ${recording.title} by ${recording.artistCredit}`}>
                 <span aria-hidden="true">{appearance.position}</span>
@@ -54,8 +53,8 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
               </button>
               <noscript><span aria-hidden="true">{appearance.position}</span></noscript>
             </div>
-            {/* Shown only on the row a link points at (see .track:target), naming where it plays. */}
-            <div className="track__main" data-context={context}>
+            <div className="track__main">
+              <span className="track__on-air" aria-hidden="true">Current track</span>
               <p className="track__title">
                 <span className="visually-hidden">{appearance.position}. </span>
                 {recording.title}

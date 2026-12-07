@@ -428,7 +428,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
                   {result.appearances.map((hit) => (
                     <li key={hit.key}>
                       {/* A plain link so the station page loads with the track row marked as :target. */}
-                      <a href={hit.href} className="hit">
+                      <a href={hit.href} className="hit" data-game={hit.gameId}>
                         <span className="hit__station">
                           <StationMark
                             name={hit.stationName}

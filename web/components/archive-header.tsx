@@ -23,7 +23,7 @@ export function ArchiveHeader({ currentGame, onGamePage = false, onSearchPage = 
         </a>
         <nav aria-label="Games" className="preset-strip">
           <ul>
-            {games.map((game, index) => {
+            {games.map((game) => {
               const current = game.slug === currentGame;
               return (
                 <li key={game.slug}>
@@ -34,9 +34,6 @@ export function ArchiveHeader({ currentGame, onGamePage = false, onSearchPage = 
                     aria-current={current ? (onGamePage ? "page" : "true") : undefined}
                     title={game.game.name}
                   >
-                    <span className="preset-strip__num" aria-hidden="true">
-                      {index + 1}
-                    </span>
                     {game.shortName}
                   </a>
                 </li>

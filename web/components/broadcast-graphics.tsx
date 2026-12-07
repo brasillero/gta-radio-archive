@@ -317,11 +317,3 @@ export function OffAirDial({ label = "No station on this frequency" }: { label?:
     />
   );
 }
-
-/** Every year from `first` to `last` as dial numerals, with the given years kept on narrow screens. */
-export function yearLabels(first: number, last: number, emphasised: number[] = []): DialLabel[] {
-  return Array.from({ length: last - first + 1 }, (_, index) => {
-    const value = first + index;
-    return { value, text: String(value), emphasis: emphasised.includes(value) };
-  });
-}

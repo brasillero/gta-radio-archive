@@ -1,11 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Barlow_Condensed, Instrument_Sans } from "next/font/google";
+import { Alfa_Slab_One, Barlow_Condensed, Bricolage_Grotesque, Chakra_Petch, Instrument_Sans, JetBrains_Mono, Righteous } from "next/font/google";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { getArchive } from "@/lib/catalog.server";
+import { FragmentLinks } from "@/components/fragment-links";
 import { searchHref } from "@/lib/routes";
 import "./globals.css";
 import "./receiver.css";
+import "./worlds.css";
 
 // Hold the size-adjusted fallback for the page view if a preloaded face misses first paint.
 const display = Barlow_Condensed({
@@ -21,6 +23,12 @@ const text = Instrument_Sans({
   variable: "--font-text",
 });
 
+const crt = Chakra_Petch({ weight: "700", subsets: ["latin"], display: "optional", variable: "--font-crt" });
+const cassette = Righteous({ weight: "400", subsets: ["latin"], display: "optional", variable: "--font-cassette" });
+const analog = Alfa_Slab_One({ weight: "400", subsets: ["latin"], display: "optional", variable: "--font-analog" });
+const lcd = JetBrains_Mono({ weight: "700", subsets: ["latin"], display: "optional", variable: "--font-lcd" });
+const hud = Bricolage_Grotesque({ subsets: ["latin"], display: "optional", variable: "--font-hud" });
+
 export const metadata: Metadata = {
   title: { default: "GTA Radio Archive", template: "%s – GTA Radio Archive" },
   description:
@@ -34,8 +42,9 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   const { games } = getArchive();
+  const fonts = [display, text, crt, cassette, analog, lcd, hud].map((font) => font.variable).join(" ");
   return (
-    <html lang="en" className={`${display.variable} ${text.variable}`}>
+    <html lang="en" className={fonts}>
       <head>
         {/*
           Without JavaScript, controls that only work with it (track search) are hidden, and
@@ -49,6 +58,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         </noscript>
       </head>
       <body>
+        <FragmentLinks />
         <a className="skip-link" href="#main">
           Skip to content
         </a>

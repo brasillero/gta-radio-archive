@@ -56,12 +56,6 @@ html {
   text-size-adjust: 100%;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
-  }
-}
-
 body {
   margin: 0;
   min-height: 100vh;
@@ -2131,7 +2125,7 @@ main:focus {
   border-radius: 50%;
 }
 
-.timeline__item:target {
+:is(html:not(.fragment-js) .timeline__item:target, .timeline__item[data-target]) {
   background: linear-gradient(90deg, #ffefc6, var(--paper-warm) 60%, var(--white));
   border-color: rgb(184 134 42 / 0.45);
   box-shadow:
@@ -2139,7 +2133,7 @@ main:focus {
     0 10px 28px -14px rgb(184 134 42 / 0.55);
 }
 
-.timeline__item:target::before {
+:is(html:not(.fragment-js) .timeline__item:target, .timeline__item[data-target])::before {
   background: var(--gold-lip);
 }
 
@@ -2587,11 +2581,11 @@ main:focus {
   border-left: 5px solid var(--blue);
 }
 
-.playlist:target {
+:is(html:not(.fragment-js) .playlist:target, .playlist[data-target]) {
   border-color: rgb(184 134 42 / 0.5);
 }
 
-.playlist:target .playlist__header {
+:is(html:not(.fragment-js) .playlist:target, .playlist[data-target]) .playlist__header {
   border-left-color: var(--gold-lip);
   background: linear-gradient(90deg, #ffefc6, var(--paper-warm) 60%, var(--blue-tint));
 }
@@ -2702,22 +2696,11 @@ main:focus {
 }
 
 /* The track a link points at is "tuned in": warm light, a gold bar and a small level meter. */
-.track:target {
+:is(html:not(.fragment-js) .track:target, .track[data-target]) {
   background: linear-gradient(90deg, #ffefc6, var(--paper-warm) 55%, #fffaf0);
   box-shadow:
     inset 5px 0 0 var(--gold-lip),
     inset 0 0 0 1px rgb(184 134 42 / 0.35);
-}
-
-/* The linked row names its station and playlist, since the headings may be above the screen. */
-.track:target .track__main::before {
-  content: attr(data-context);
-  display: block;
-  margin-bottom: 2px;
-  color: #6b4a0c;
-  font-size: 13px;
-  font-weight: 600;
-  line-height: 18px;
 }
 
 .track__position {
@@ -2969,14 +2952,14 @@ html.has-mode .field--mode-reserve {
 
 /* Two rows: query above; Game (and Mode) with Search below, each select as wide as its options. */
 @container search-panel (min-width: 520px) {
-  .search-form:not(:has(.field--mode)),
+  .search-form:not(.search-form--placeholder, :has(.field--mode)),
   html:not(.has-mode) .search-form--placeholder {
     grid-template-columns: max-content max-content minmax(0, 1fr);
   }
 }
 
 @container search-panel (min-width: 800px) {
-  .search-form:has(.field--mode),
+  .search-form:not(.search-form--placeholder):has(.field--mode),
   html.has-mode .search-form--placeholder {
     grid-template-columns: max-content max-content max-content minmax(0, 1fr);
   }
@@ -3009,14 +2992,14 @@ html.has-mode .field--mode-reserve {
 
 /* Below the two-row width with Mode, everything stays stacked and full width. */
 @container search-panel (max-width: 799px) {
-  .search-form:has(.field--mode) .field--game .select,
-  .search-form:has(.field--mode) .field--mode .select,
+  .search-form:not(.search-form--placeholder):has(.field--mode) .field--game .select,
+  .search-form:not(.search-form--placeholder):has(.field--mode) .field--mode .select,
   html.has-mode .search-form--placeholder .field--game .select,
   html.has-mode .search-form--placeholder .field--mode-reserve .select {
     width: 100%;
   }
 
-  .search-form:has(.field--mode) .field--submit .button,
+  .search-form:not(.search-form--placeholder):has(.field--mode) .field--submit .button,
   html.has-mode .search-form--placeholder .field--submit .button {
     width: 100%;
   }
@@ -3024,24 +3007,24 @@ html.has-mode .field--mode-reserve {
 
 /* One row. */
 @container search-panel (min-width: 720px) {
-  .search-form:not(:has(.field--mode)),
+  .search-form:not(.search-form--placeholder, :has(.field--mode)),
   html:not(.has-mode) .search-form--placeholder {
     grid-template-columns: minmax(0, 1fr) max-content max-content;
   }
 
-  .search-form:not(:has(.field--mode)) .field--query,
+  .search-form:not(.search-form--placeholder, :has(.field--mode)) .field--query,
   html:not(.has-mode) .search-form--placeholder .field--query {
     grid-column: auto;
   }
 }
 
 @container search-panel (min-width: 1080px) {
-  .search-form:has(.field--mode),
+  .search-form:not(.search-form--placeholder):has(.field--mode),
   html.has-mode .search-form--placeholder {
     grid-template-columns: minmax(0, 1fr) max-content max-content max-content;
   }
 
-  .search-form:has(.field--mode) .field--query,
+  .search-form:not(.search-form--placeholder):has(.field--mode) .field--query,
   html.has-mode .search-form--placeholder .field--query {
     grid-column: auto;
   }
@@ -3051,10 +3034,6 @@ html.has-mode .field--mode-reserve {
 
 .search--fallback {
   position: relative;
-}
-
-.search-form--placeholder {
-  visibility: hidden;
 }
 
 .search-form--placeholder .field__label {
@@ -4007,9 +3986,9 @@ html.has-mode .field--mode-reserve {
     border-left-color: Canvas;
   }
 
-  .track:target,
-  .timeline__item:target,
-  .playlist:target {
+  :is(html:not(.fragment-js) .track:target, .track[data-target]),
+  :is(html:not(.fragment-js) .timeline__item:target, .timeline__item[data-target]),
+  :is(html:not(.fragment-js) .playlist:target, .playlist[data-target]) {
     outline: 2px solid Highlight;
   }
 }

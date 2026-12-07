@@ -1,5 +1,6 @@
 import "server-only";
 import type { GameView, StationView } from "@/lib/catalog.server";
+import { initialRadioTracks } from "@/lib/radio.server";
 import { stationCode, stationFrequency } from "@/lib/station-code";
 import { Tuner, type TunerBand } from "./tuner";
 
@@ -22,7 +23,6 @@ function bandFor(game: GameView, current?: StationView): TunerBand {
     name: game.game.name,
     shortName: game.shortName.replace(/^GTA /, ""),
     href: game.href,
-    year: game.launchYear,
     defaultStation: Math.max(0, stations.findIndex((station) => station.slug === favorite)),
     stations: stations.map((view) => {
       const { station } = view;
@@ -34,11 +34,7 @@ function bandFor(game: GameView, current?: StationView): TunerBand {
         kind: station.kind,
         code: mark.code,
         isFrequency: mark.isFrequency,
-        tracks: view.playlists.flatMap((list) => list.tracks).slice(0, 5).map(({ anchor, recording }) => ({
-          id: anchor,
-          title: recording.title,
-          artist: recording.artistCredit,
-        })),
+        tracks: initialRadioTracks(view),
       };
     }),
   };

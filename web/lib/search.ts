@@ -26,6 +26,7 @@ export interface AppearanceHit {
   stationKind: Station["kind"];
   stationSlug: string;
   musicStyle: string;
+  gameId: string;
   gameName: string;
   gameShortName: string;
   playlistLabel: string;
@@ -141,6 +142,7 @@ export function search(prepared: PreparedIndex, filters: SearchFilters): SearchR
         stationKind,
         stationSlug,
         musicStyle,
+        gameId: game.id,
         gameName: game.name,
         gameShortName: game.shortName,
         playlistLabel: label,

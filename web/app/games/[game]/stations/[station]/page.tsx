@@ -5,11 +5,11 @@ import { Dial } from "@/components/broadcast-graphics";
 import { RadioReceiver } from "@/components/radio-receiver";
 import { PlaylistSection } from "@/components/playlist-section";
 import { StationPageEffects } from "@/components/station-page-effects";
-import { stationSummary } from "@/components/station-directory";
 import { StationMark } from "@/components/station-mark";
 import { getArchive, getStation, type PlaylistView, type StationView } from "@/lib/catalog.server";
 import { formatDate, formatList, keepPlatformsTogether, plural, sourceLinks } from "@/lib/format";
 import { NoteText } from "@/components/note-text";
+import { WorldScene } from "@/components/world-scenes";
 
 export const dynamicParams = false;
 
@@ -21,6 +21,14 @@ export function generateStaticParams() {
   return getArchive().games.flatMap((game) =>
     game.stations.map((station) => ({ game: game.slug, station: station.slug })),
   );
+}
+
+function stationSummary(station: StationView): string {
+  if (station.playlists.length > 0) {
+    return `${plural(station.playlists.length, "playlist")}, ${plural(station.trackCount, "track")}`;
+  }
+  if (station.station.kind === "custom") return "Plays music you add to the game";
+  return "No tracklist documented";
 }
 
 export async function generateMetadata({ params }: StationPageProps): Promise<Metadata> {
@@ -177,8 +185,9 @@ export default async function StationPage({ params }: StationPageProps) {
   return (
     <>
       <ArchiveHeader currentGame={game.slug} />
-      <main id="main" tabIndex={-1} className="page-wrap" data-game={game.slug}>
-        <div className="page-banner page-banner--station page-banner--receiver">
+      <main id="main" tabIndex={-1} className="page-wrap world-page world-page--station" data-game={game.slug}>
+        <header className="world-banner world-banner--station">
+          <WorldScene world={game.slug} variant="station" />
           <div className="shell page-intro page-intro--station receiver-layout">
             <div>
               <nav aria-label="Breadcrumb" className="breadcrumb">
@@ -197,7 +206,7 @@ export default async function StationPage({ params }: StationPageProps) {
                   <p className="lede">{station.musicStyle}</p>
                 </div>
               </div>
-              <dl className="facts">
+              <dl className="station-credits">
                 {playlists.length ? (
                   <div>
                     <dt>Tracklists</dt>
@@ -207,7 +216,7 @@ export default async function StationPage({ params }: StationPageProps) {
                 {station.hostOrDj ? (
                   <div>
                     <dt>Hosted by</dt>
-                    <dd className="facts__multiline">{station.hostOrDj}</dd>
+                    <dd>{station.hostOrDj}</dd>
                   </div>
                 ) : null}
                 <div>
@@ -215,7 +224,7 @@ export default async function StationPage({ params }: StationPageProps) {
                   <dd>{formatList(view.modeNames)}</dd>
                 </div>
                 {untracked ? null : (
-                  <div className="facts__sources">
+                  <div className="station-credits__sources">
                     <dt>{sourceLabel}</dt>
                     <dd>{sourceList}</dd>
                   </div>
@@ -226,11 +235,13 @@ export default async function StationPage({ params }: StationPageProps) {
                   <NoteText text={station.notes} />
                 </p>
               ) : null}
-              {dial ? <div className="page-banner__dial">{dial}</div> : null}
             </div>
-            <RadioReceiver games={[game]} current={view} />
+            <div className="station-console">
+              <RadioReceiver games={[game]} current={view} />
+              {dial ? <div className="station-console__timeline">{dial}</div> : null}
+            </div>
           </div>
-        </div>
+        </header>
 
         <div className="shell page">
           <div
@@ -250,11 +261,11 @@ export default async function StationPage({ params }: StationPageProps) {
               <nav aria-labelledby="playlists-heading" className="split__nav playlist-nav">
                 <div className="playlist-nav__head">
                   <h2 id="playlists-heading" className="side-title">
-                    Playlists
+                    Editions
                   </h2>
                   {firstPlaylist ? (
                     <a href={`#${firstPlaylist.anchor}`} className="skip-to-tracks">
-                      Skip to the first tracklist
+                      Go to the first setlist
                     </a>
                   ) : null}
                 </div>
@@ -290,6 +301,7 @@ export default async function StationPage({ params }: StationPageProps) {
             ) : null}
 
             <div className="split__main">
+              {playlists.length ? <h2 className="section-title setlist-title">Live setlist</h2> : null}
               {playlists.length === 0 ? (
                 <div className="empty-note empty-note--station">
                   <p className="empty-note__text">

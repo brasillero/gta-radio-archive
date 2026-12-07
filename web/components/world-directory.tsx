@@ -1,0 +1,63 @@
+import type { GameView } from "@/lib/catalog.server";
+import { plural } from "@/lib/format";
+import { getWorld } from "@/lib/worlds";
+import { StationMark } from "./station-mark";
+import { WorldScene } from "./world-scenes";
+import { TunePreset } from "./tune-preset";
+
+export function WorldDirectory({ games }: { games: GameView[] }) {
+  return (
+    <section className="world-directory" aria-labelledby="preset-heading">
+      <h2 id="preset-heading" className="section-title">Explore the worlds</h2>
+      <ul className="world-previews">
+        {games.map((game) => {
+          const { city, era } = getWorld(game.slug);
+          const stations = game.stations.filter((view) => view.trackCount > 0).slice(0, 3);
+          return (
+            <li key={game.slug} className="world-preview" data-game={game.slug}>
+              <a href={game.href} className="world-preview__portal">
+                <WorldScene world={game.slug} variant="card" />
+                <span className="world-preview__title">
+                  <strong>{city} <span>{era}</span></strong>
+                  <span>{game.shortName} · {plural(game.stations.length, "station")}</span>
+                </span>
+              </a>
+              <ul className="world-preview__stations" aria-label={`Stations in ${game.shortName}`}>
+                {stations.map(({ station, href, slug }) => (
+                  <li key={href}>
+                    <a href={href}>
+                      <StationMark name={station.name} slug={slug} kind={station.kind} musicStyle={station.musicStyle} size="sm" />
+                      {station.name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
+export function WorldPresets({ game }: { game: GameView }) {
+  return (
+    <ul className="world-presets">
+      {game.stations.map(({ station, slug, href, trackCount, playlists, modeNames }) => (
+        <li className="world-preset" key={href}>
+          <a href={href} className="world-preset__station">
+            <StationMark name={station.name} slug={slug} kind={station.kind} musicStyle={station.musicStyle} size="sm" />
+            <span>
+              <strong>{station.name}</strong>
+              <span>{station.musicStyle}</span>
+            </span>
+          </a>
+          <div className="world-preset__meta">
+            <span>{trackCount ? `${plural(trackCount, "track")} · ${plural(playlists.length, "setlist")}` : "No documented tracks"}{modeNames.length < game.game.modes.length ? ` · ${modeNames.join(" / ")}` : ""}</span>
+            <TunePreset href={href} name={station.name} />
+          </div>
+        </li>
+      ))}
+    </ul>
+  );
+}

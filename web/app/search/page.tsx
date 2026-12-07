@@ -16,9 +16,9 @@ export const metadata: Metadata = {
 /**
  * Rendered into the static HTML and replaced once the search script runs.
  *
- * An invisible, inert copy of the form built from the same classes reserves the form's real size
+ * An inert copy of the form built from the same classes reserves the form's real size
  * at every width, and the results area keeps its minimum height, so nothing below moves when the
- * live form replaces it. Without JavaScript the copy stays hidden and a message covers its space,
+ * live form replaces it. Without JavaScript the copy is hidden and a message takes its place,
  * pointing readers to the game list instead of a form that cannot search.
  */
 function SearchFallback() {
@@ -34,7 +34,7 @@ function SearchFallback() {
           <span className="select" />
         </div>
         {/* Shown before hydration only when the address selects a game that has modes. */}
-        <div className="field field--mode-reserve">
+        <div className="field field--mode field--mode-reserve">
           <span className="field__label">Mode</span>
           <span className="select" />
         </div>
