@@ -1,0 +1,827 @@
+{
+  "version": 1,
+  "source": "https://gta.wiki/",
+  "logos": {
+    "gta-iii/head-radio": {
+      "src": "/station-logos/gta-iii/head-radio.png",
+      "format": "png",
+      "width": 128,
+      "height": 128,
+      "plate": "light",
+      "bytes": 2211,
+      "sha256": "9923e09624f8dc8ef7a1c8101f54e51114049e0c4a6ef2416aeb3f3f21944ac4",
+      "sourceUrl": "https://gta.wiki/images/HeadRadio-GTAIII-BuildingLogoTexture.png"
+    },
+    "gta-iii/double-clef-fm": {
+      "src": "/station-logos/gta-iii/double-clef-fm.svg",
+      "format": "svg",
+      "width": 510,
+      "height": 390.27,
+      "plate": "light",
+      "bytes": 16954,
+      "sha256": "dbb8838d87cf47f97b4a9ea3c347cecece13b26de2024697d75b2f7e5cde67af",
+      "sourceUrl": "https://gta.wiki/images/DoubleClefFM-GTAIII-Logo.svg"
+    },
+    "gta-iii/k-jah": {
+      "src": "/station-logos/gta-iii/k-jah.svg",
+      "format": "svg",
+      "width": 500,
+      "height": 495.08,
+      "plate": "light",
+      "bytes": 5926,
+      "sha256": "0e2328e07fe8bbf4671cbb4d3933416c7eaf122f798170994fb84c39fc845619",
+      "sourceUrl": "https://gta.wiki/images/K-JahRadio-GTAIII-Logo.svg"
+    },
+    "gta-iii/rise-fm": {
+      "src": "/station-logos/gta-iii/rise-fm.png",
+      "format": "png",
+      "width": 256,
+      "height": 89,
+      "plate": "light",
+      "bytes": 13893,
+      "sha256": "d2bcc04cbfa89fd4119c2a59ae44b8a5508320520930e84ea94c31a4cb2f4d64",
+      "sourceUrl": "https://gta.wiki/images/RiseFM-GTAIII-Logo.png"
+    },
+    "gta-iii/lips-106": {
+      "src": "/station-logos/gta-iii/lips-106.png",
+      "format": "png",
+      "width": 256,
+      "height": 214,
+      "plate": "light",
+      "bytes": 18002,
+      "sha256": "c5b02a2f4e7c5287c8788face0271268e6b382d602600eae0117a46459ce1d32",
+      "sourceUrl": "https://gta.wiki/images/Lips106.png"
+    },
+    "gta-iii/game-radio": {
+      "src": "/station-logos/gta-iii/game-radio.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "plate": "light",
+      "bytes": 32060,
+      "sha256": "313610208c7f06acfed594c0213ad9b026fe38561f92a8c5450c25d5b10be85e",
+      "sourceUrl": "https://gta.wiki/images/GameRadio.png"
+    },
+    "gta-iii/msx-fm": {
+      "src": "/station-logos/gta-iii/msx-fm.svg",
+      "format": "svg",
+      "width": 500,
+      "height": 429.48,
+      "plate": "light",
+      "bytes": 2083,
+      "sha256": "c873588da145fe4ef3e119f060c633e66c9942cb47fd485cc2aacaa53540136a",
+      "sourceUrl": "https://gta.wiki/images/MSXFM-GTAIII-Logo.svg"
+    },
+    "gta-iii/flashback-95-6": {
+      "src": "/station-logos/gta-iii/flashback-95-6.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "plate": "dark",
+      "bytes": 56711,
+      "sha256": "9a3ab07416b32f8b68b31c398c3fed09f6f614bbef1e9ea754a5957d0bfdfdab",
+      "sourceUrl": "https://gta.wiki/images/FlashbackFM-GTA3-logo.png"
+    },
+    "gta-iii/chatterbox-fm": {
+      "src": "/station-logos/gta-iii/chatterbox-fm.svg",
+      "format": "svg",
+      "width": 496.71,
+      "height": 483.16,
+      "plate": "dark",
+      "bytes": 15784,
+      "sha256": "ad22725c5ab62f9ca1b935cd09b1500ee2a527b689a2b1241e8a24be3585cae3",
+      "sourceUrl": "https://gta.wiki/images/ChatterboxFM-GTAIII-Logo.svg"
+    },
+    "gta-iii/mp3-player": {
+      "src": "/station-logos/gta-iii/mp3-player.png",
+      "format": "png",
+      "width": 119,
+      "height": 106,
+      "plate": "dark",
+      "bytes": 9168,
+      "sha256": "db58d3cf63eebf4121ba2da7b5f5d83e796de695cc3abd288a84aadb62b49509",
+      "sourceUrl": "https://gta.wiki/images/CustomRadioStations-GTAIII-MP3PlayerLogo.png"
+    },
+    "gta-vice-city/wildstyle": {
+      "src": "/station-logos/gta-vice-city/wildstyle.png",
+      "format": "png",
+      "width": 250,
+      "height": 187,
+      "plate": "light",
+      "bytes": 46941,
+      "sha256": "35d78a52527e996f472b0836e813b62560d33dc46b1766b779e262f6735d0363",
+      "sourceUrl": "https://gta.wiki/images/WildstylePirateRadio-GTAVC-Logo.png"
+    },
+    "gta-vice-city/flash-fm": {
+      "src": "/station-logos/gta-vice-city/flash-fm.png",
+      "format": "png",
+      "width": 256,
+      "height": 161,
+      "plate": "light",
+      "bytes": 20071,
+      "sha256": "4c4bbc47d1a6f4c3c643a060b717e3b31655647e1b6141c9af6f408533de5c36",
+      "sourceUrl": "https://gta.wiki/images/FlashFM-GTAVC-Logo.png"
+    },
+    "gta-vice-city/k-chat": {
+      "src": "/station-logos/gta-vice-city/k-chat.svg",
+      "format": "svg",
+      "width": 2288.98,
+      "height": 500,
+      "plate": "light",
+      "bytes": 12172,
+      "sha256": "8fd625d8c2a311bafb7702fda9af796f6c4b5074ceaf99a6290b83bb4a98ddbf",
+      "sourceUrl": "https://gta.wiki/images/KChat-GTAVC-Logo.svg"
+    },
+    "gta-vice-city/fever-105": {
+      "src": "/station-logos/gta-vice-city/fever-105.png",
+      "format": "png",
+      "width": 256,
+      "height": 193,
+      "plate": "light",
+      "bytes": 53734,
+      "sha256": "b874677ac6867c4d8de2fa6d8053f9d2d65ee550876181302fd63a30fce1aeaf",
+      "sourceUrl": "https://gta.wiki/images/Fever105-GTAVC-Logo.png"
+    },
+    "gta-vice-city/v-rock": {
+      "src": "/station-logos/gta-vice-city/v-rock.svg",
+      "format": "svg",
+      "width": 507.44,
+      "height": 476.06,
+      "plate": "light",
+      "bytes": 30286,
+      "sha256": "939fc30b68b3c38b9ed34e2bfc96b4917dc7d25c0418f9791d71c39952b6ae44",
+      "sourceUrl": "https://gta.wiki/images/V-Rock-GTAVC-Logo.svg"
+    },
+    "gta-vice-city/vcpr": {
+      "src": "/station-logos/gta-vice-city/vcpr.svg",
+      "format": "svg",
+      "width": 750.4,
+      "height": 226.69,
+      "plate": "light",
+      "bytes": 8899,
+      "sha256": "abd3ab2c9f72f8037c8f5dc7be15ef027d3601a1317d56d386f53a7776cd58fb",
+      "sourceUrl": "https://gta.wiki/images/ViceCityPublicRadio-GTAVC-Logo.svg"
+    },
+    "gta-vice-city/radio-espantoso": {
+      "src": "/station-logos/gta-vice-city/radio-espantoso.svg",
+      "format": "svg",
+      "width": 1033.22,
+      "height": 510.4,
+      "plate": "light",
+      "bytes": 11685,
+      "sha256": "904f61f786df832ccae0f593d81e3661e2b2eec1aa1cda91996ebc67ae268def",
+      "sourceUrl": "https://gta.wiki/images/RadioEspantoso-GTAVC-Logo.svg"
+    },
+    "gta-vice-city/emotion-98-3": {
+      "src": "/station-logos/gta-vice-city/emotion-98-3.svg",
+      "format": "svg",
+      "width": 1500.64,
+      "height": 510.78,
+      "plate": "light",
+      "bytes": 13443,
+      "sha256": "0032bb474e5257c8bb2de60b7a172bade12acc3d0177488d937eeac2519440c1",
+      "sourceUrl": "https://gta.wiki/images/Emotion98.3-GTAVC-Logo.svg"
+    },
+    "gta-vice-city/wave-103": {
+      "src": "/station-logos/gta-vice-city/wave-103.svg",
+      "format": "svg",
+      "width": 500,
+      "height": 269.08,
+      "plate": "dark",
+      "bytes": 30563,
+      "sha256": "342f891d59ec39a4a4eeab73cb15103a1242d35f19113297ee4b2156f084e265",
+      "sourceUrl": "https://gta.wiki/images/Wave103-GTAVC-Logo.svg"
+    },
+    "gta-vice-city/mp3-player": {
+      "src": "/station-logos/gta-vice-city/mp3-player.png",
+      "format": "png",
+      "width": 125,
+      "height": 125,
+      "plate": "light",
+      "bytes": 9121,
+      "sha256": "314b21a322c39d32ec3af26ac6ae2ea37ea9f7a9fad9ed80f0da4fef8de5a965",
+      "sourceUrl": "https://gta.wiki/images/CustomRadioStations-GTAVC-MP3PlayerLogo.png"
+    },
+    "gta-san-andreas/playback-fm": {
+      "src": "/station-logos/gta-san-andreas/playback-fm.svg",
+      "format": "svg",
+      "width": 539.04,
+      "height": 510,
+      "plate": "light",
+      "bytes": 65164,
+      "sha256": "8b662c68a231e17ddf37a85c570568ab97e430175db1dbf5a92ab934e22fb54b",
+      "sourceUrl": "https://gta.wiki/images/PlaybackFM-GTASA-Logo.svg"
+    },
+    "gta-san-andreas/k-rose": {
+      "src": "/station-logos/gta-san-andreas/k-rose.svg",
+      "format": "svg",
+      "width": 507.06,
+      "height": 510,
+      "plate": "dark",
+      "bytes": 56677,
+      "sha256": "cc1fd93ded77359b4ad9b89f0242afde2b8270708ce013c969d32d00e1b2ddd2",
+      "sourceUrl": "https://gta.wiki/images/K-Rose-GTASA-Logo.svg"
+    },
+    "gta-san-andreas/k-dst": {
+      "src": "/station-logos/gta-san-andreas/k-dst.png",
+      "format": "png",
+      "width": 231,
+      "height": 256,
+      "plate": "light",
+      "bytes": 40268,
+      "sha256": "435fab135f96107d2b6ed94ac4f6a7fc3fd46824e866159642edc927555264d0",
+      "sourceUrl": "https://gta.wiki/images/K-DST_Icon.png"
+    },
+    "gta-san-andreas/bounce-fm": {
+      "src": "/station-logos/gta-san-andreas/bounce-fm.png",
+      "format": "png",
+      "width": 256,
+      "height": 219,
+      "plate": "light",
+      "bytes": 59634,
+      "sha256": "f2a63d67124c172ffa02f6dd0745faf4bd8731e2998539aacebd528a408be5dc",
+      "sourceUrl": "https://gta.wiki/images/BounceFM-GTASA-Logo.png"
+    },
+    "gta-san-andreas/sf-ur": {
+      "src": "/station-logos/gta-san-andreas/sf-ur.png",
+      "format": "png",
+      "width": 256,
+      "height": 223,
+      "plate": "light",
+      "bytes": 51546,
+      "sha256": "64bfd87897cc6fc955ffbbbd4eabc16b892b85e601b55dabb99febce15084907",
+      "sourceUrl": "https://gta.wiki/images/SFUR-GTASA-Logo.png"
+    },
+    "gta-san-andreas/radio-los-santos": {
+      "src": "/station-logos/gta-san-andreas/radio-los-santos.png",
+      "format": "png",
+      "width": 256,
+      "height": 246,
+      "plate": "light",
+      "bytes": 62802,
+      "sha256": "b616d79c80bfdc1722d52b3e52f2bd8b421c2a4dab3b191e095d3794dda24af8",
+      "sourceUrl": "https://gta.wiki/images/RadioLosSantos-GTASA-Logo.png"
+    },
+    "gta-san-andreas/radio-x": {
+      "src": "/station-logos/gta-san-andreas/radio-x.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "plate": "dark",
+      "bytes": 25540,
+      "sha256": "9cc0216359fa20fbb71d58ae020b593cdd08635e4f04446ecc0c96335c5f9f54",
+      "sourceUrl": "https://gta.wiki/images/RadioX-GTASA-Logo.png"
+    },
+    "gta-san-andreas/csr-103-9": {
+      "src": "/station-logos/gta-san-andreas/csr-103-9.png",
+      "format": "png",
+      "width": 219,
+      "height": 256,
+      "plate": "dark",
+      "bytes": 43615,
+      "sha256": "f94a4a2163cce7da542b588383074474ef46a22ebfee1bc1efc0652d6aac17dc",
+      "sourceUrl": "https://gta.wiki/images/CSR1039-GTASA-Logo.png"
+    },
+    "gta-san-andreas/k-jah-west": {
+      "src": "/station-logos/gta-san-andreas/k-jah-west.png",
+      "format": "png",
+      "width": 256,
+      "height": 236,
+      "plate": "dark",
+      "bytes": 50848,
+      "sha256": "83b0a0139f1a227083baa83ea48aae1351992b3e9e66013de444328a54b3d0cf",
+      "sourceUrl": "https://gta.wiki/images/KJAHWest-GTASA-Logo.png"
+    },
+    "gta-san-andreas/master-sounds-98-3": {
+      "src": "/station-logos/gta-san-andreas/master-sounds-98-3.png",
+      "format": "png",
+      "width": 256,
+      "height": 255,
+      "plate": "dark",
+      "bytes": 48017,
+      "sha256": "3b84a693fe84e2f8066a8a1a253ef2e221355924d4a47d8218b0f93682697da9",
+      "sourceUrl": "https://gta.wiki/images/MasterSounds983-GTASA-Logo.png"
+    },
+    "gta-san-andreas/wctr": {
+      "src": "/station-logos/gta-san-andreas/wctr.png",
+      "format": "png",
+      "width": 256,
+      "height": 245,
+      "plate": "dark",
+      "bytes": 28600,
+      "sha256": "459293f8295cd3b64eebe5c4add978b4fe39455b87c28835fa0b78ec9c7476f1",
+      "sourceUrl": "https://gta.wiki/images/WCTR-GTASA-Logo.png"
+    },
+    "gta-san-andreas/user-track-player": {
+      "src": "/station-logos/gta-san-andreas/user-track-player.png",
+      "format": "png",
+      "width": 128,
+      "height": 128,
+      "plate": "light",
+      "bytes": 3036,
+      "sha256": "2c5c004e9361084fee3c5fbf6a2fd6101769d620ff4eca1910ddad3a85566718",
+      "sourceUrl": "https://gta.wiki/images/CustomRadioStations-GTASA-UserTrackPlayerLogo.png"
+    },
+    "gta-iv/the-beat-102-7": {
+      "src": "/station-logos/gta-iv/the-beat-102-7.png",
+      "format": "png",
+      "width": 256,
+      "height": 189,
+      "plate": "light",
+      "bytes": 25218,
+      "sha256": "48ebf7c034b8c865e9d1090fc5a51e7b5cfd454cdd467b869193f8b57cb133c4",
+      "sourceUrl": "https://gta.wiki/images/TheBeat-GTAIV-Logo.png"
+    },
+    "gta-iv/the-classics-104-1": {
+      "src": "/station-logos/gta-iv/the-classics-104-1.svg",
+      "format": "svg",
+      "width": 500,
+      "height": 146.21,
+      "plate": "dark",
+      "bytes": 16513,
+      "sha256": "4020e503358639d96122e320e30995fa40b5c293bb87f0d1fa0eed00b2c25b33",
+      "sourceUrl": "https://gta.wiki/images/TheClassics.svg"
+    },
+    "gta-iv/electro-choc": {
+      "src": "/station-logos/gta-iv/electro-choc.png",
+      "format": "png",
+      "width": 256,
+      "height": 82,
+      "plate": "light",
+      "bytes": 19672,
+      "sha256": "3549bf2b7fc1bcbe676cacfd1416110a753d261d87836e6181ec328682264955",
+      "sourceUrl": "https://gta.wiki/images/ElectroChoc-GTAIV-Logo.png"
+    },
+    "gta-iv/fusion-fm": {
+      "src": "/station-logos/gta-iv/fusion-fm.png",
+      "format": "png",
+      "width": 256,
+      "height": 135,
+      "plate": "dark",
+      "bytes": 28432,
+      "sha256": "b95de934807fab311716c124cca94d5565e9955866155d57b07b03184d7214c8",
+      "sourceUrl": "https://gta.wiki/images/FusionFM-GTAIV-Logo.png"
+    },
+    "gta-iv/international-funk-99": {
+      "src": "/station-logos/gta-iv/international-funk-99.png",
+      "format": "png",
+      "width": 256,
+      "height": 235,
+      "plate": "light",
+      "bytes": 24040,
+      "sha256": "cc909aff3e129882349721f2730eff78432185b1651b761a4edcd0cab6369a3e",
+      "sourceUrl": "https://gta.wiki/images/InternationalFunk99-GTAIV-Logo.png"
+    },
+    "gta-iv/independence-fm": {
+      "src": "/station-logos/gta-iv/independence-fm.svg",
+      "format": "svg",
+      "width": 500,
+      "height": 328.09,
+      "plate": "dark",
+      "bytes": 12840,
+      "sha256": "86b58665d654a7b5f950c045e8f20f761d6e34fe141b25861b37dad936425fb3",
+      "sourceUrl": "https://gta.wiki/images/IndependenceFM-GTAIV-Logo.svg"
+    },
+    "gta-iv/integrity-2-0": {
+      "src": "/station-logos/gta-iv/integrity-2-0.png",
+      "format": "png",
+      "width": 256,
+      "height": 121,
+      "plate": "light",
+      "bytes": 14015,
+      "sha256": "43459a9168b545132d246ffcff4bae6a11b6fdfac5918b8e764301c6566e99c9",
+      "sourceUrl": "https://gta.wiki/images/Integrity-GTAIV-Logo.png"
+    },
+    "gta-iv/jazz-nation-radio-108-5": {
+      "src": "/station-logos/gta-iv/jazz-nation-radio-108-5.png",
+      "format": "png",
+      "width": 256,
+      "height": 174,
+      "plate": "dark",
+      "bytes": 22775,
+      "sha256": "4e0510028c6372580cc14b9529214a04908bf2bc5101987ad2f1610816deb2d4",
+      "sourceUrl": "https://gta.wiki/images/JazzNationRadio-GTAIV-Logo.png"
+    },
+    "gta-iv/the-journey": {
+      "src": "/station-logos/gta-iv/the-journey.png",
+      "format": "png",
+      "width": 256,
+      "height": 128,
+      "plate": "light",
+      "bytes": 7774,
+      "sha256": "e777f7ea9d71dfc0c4a3f69e151598f814a5c8408fb51415cc6756876875199a",
+      "sourceUrl": "https://gta.wiki/images/TheJourney-GTAIV-Logo.png"
+    },
+    "gta-iv/k109-the-studio": {
+      "src": "/station-logos/gta-iv/k109-the-studio.png",
+      "format": "png",
+      "width": 256,
+      "height": 139,
+      "plate": "dark",
+      "bytes": 31500,
+      "sha256": "01a9cd2399982a4fa9126fb404369ed51a5d5e7cf4dc0408cd74abbb6486b21c",
+      "sourceUrl": "https://gta.wiki/images/K109TheStudio-GTAIV-Logo.png"
+    },
+    "gta-iv/liberty-city-hardcore": {
+      "src": "/station-logos/gta-iv/liberty-city-hardcore.png",
+      "format": "png",
+      "width": 256,
+      "height": 126,
+      "plate": "light",
+      "bytes": 17150,
+      "sha256": "f4c74962fa6cd342a9f2d8a4d97d68a143f115af04fb12bcf0d4f714e20e0f94",
+      "sourceUrl": "https://gta.wiki/images/LibertyCityHardcore-GTAIV-Logo.png"
+    },
+    "gta-iv/liberty-rock-radio": {
+      "src": "/station-logos/gta-iv/liberty-rock-radio.png",
+      "format": "png",
+      "width": 256,
+      "height": 199,
+      "plate": "light",
+      "bytes": 32173,
+      "sha256": "ba6bc6d53cc236ded18a78227425416eb8a5bbead085a47b2ef6495d7cf759cb",
+      "sourceUrl": "https://gta.wiki/images/LibertyRockRadio-GTAIV-Logo.png"
+    },
+    "gta-iv/massive-b-soundsystem-96-9": {
+      "src": "/station-logos/gta-iv/massive-b-soundsystem-96-9.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "plate": "light",
+      "bytes": 45297,
+      "sha256": "03f430b3bd667cd4dafb73d43445b03d3750fb05a5567ef1da5430d5eee23e6d",
+      "sourceUrl": "https://gta.wiki/images/MassiveBSoundsystem.png"
+    },
+    "gta-iv/public-liberty-radio": {
+      "src": "/station-logos/gta-iv/public-liberty-radio.png",
+      "format": "png",
+      "width": 256,
+      "height": 211,
+      "plate": "light",
+      "bytes": 20619,
+      "sha256": "6e8b4f5eb2f3464731fa97a1e30cee8d590d1144cdc96e2d7818f7dc7d19da4e",
+      "sourceUrl": "https://gta.wiki/images/PublicLibertyRadio-GTAIV-Logo.png"
+    },
+    "gta-iv/radio-broker": {
+      "src": "/station-logos/gta-iv/radio-broker.png",
+      "format": "png",
+      "width": 256,
+      "height": 59,
+      "plate": "light",
+      "bytes": 10028,
+      "sha256": "017fb0087d75867ac6e5a9d66c4e389424a4fb7ad006244b596f8cf441bac795",
+      "sourceUrl": "https://gta.wiki/images/RadioBroker-GTAIV-Logo.png"
+    },
+    "gta-iv/ramjam-fm": {
+      "src": "/station-logos/gta-iv/ramjam-fm.png",
+      "format": "png",
+      "width": 256,
+      "height": 118,
+      "plate": "light",
+      "bytes": 23867,
+      "sha256": "e4dd7bda3b39cf75a90469a4aff4f147e50d3456f62a558f892c1d9e06407e28",
+      "sourceUrl": "https://gta.wiki/images/RamJam_FM.png"
+    },
+    "gta-iv/san-juan-sounds": {
+      "src": "/station-logos/gta-iv/san-juan-sounds.png",
+      "format": "png",
+      "width": 256,
+      "height": 175,
+      "plate": "light",
+      "bytes": 14394,
+      "sha256": "30688172c1615b7131ddfdb2ff048eb90611db439c1789a5e4c7799d280c0c06",
+      "sourceUrl": "https://gta.wiki/images/SanJuanSounds-GTAIV-Logo.png"
+    },
+    "gta-iv/self-actualization-fm": {
+      "src": "/station-logos/gta-iv/self-actualization-fm.png",
+      "format": "png",
+      "width": 252,
+      "height": 256,
+      "plate": "light",
+      "bytes": 32113,
+      "sha256": "e528226f06ddb2d507a06c54f7d67d2777c270dad089e0751db452bedc7991c4",
+      "sourceUrl": "https://gta.wiki/images/Self-Actualization_FM.png"
+    },
+    "gta-iv/tuff-gong-radio": {
+      "src": "/station-logos/gta-iv/tuff-gong-radio.png",
+      "format": "png",
+      "width": 256,
+      "height": 77,
+      "plate": "light",
+      "bytes": 9372,
+      "sha256": "2243728069c628bdfc71dd6b710c39042eb832fea50a6ffc594297d3f2430f21",
+      "sourceUrl": "https://gta.wiki/images/TuffGong-GTAIV-Logo.png"
+    },
+    "gta-iv/the-vibe-98-8": {
+      "src": "/station-logos/gta-iv/the-vibe-98-8.png",
+      "format": "png",
+      "width": 256,
+      "height": 131,
+      "plate": "dark",
+      "bytes": 17454,
+      "sha256": "3e8a76efb14213be6f0c848b3cc54d8d1935a8a21ad70987c6e4959e25f9f46d",
+      "sourceUrl": "https://gta.wiki/images/TheVibe98.8.png"
+    },
+    "gta-iv/vice-city-fm": {
+      "src": "/station-logos/gta-iv/vice-city-fm.png",
+      "format": "png",
+      "width": 256,
+      "height": 226,
+      "plate": "light",
+      "bytes": 63479,
+      "sha256": "cbb20e0e63cc5ca62e306ef0c364dcbac07e3f0f3fdbc60e6ba1da6f0a591ef8",
+      "sourceUrl": "https://gta.wiki/images/ViceCityFM.png"
+    },
+    "gta-iv/vladivostok-fm": {
+      "src": "/station-logos/gta-iv/vladivostok-fm.png",
+      "format": "png",
+      "width": 256,
+      "height": 146,
+      "plate": "light",
+      "bytes": 16967,
+      "sha256": "d8da649a1ce39ba0a4a8b3fea16f8091cdbf8ac98be29874ac58f2a3e39def7d",
+      "sourceUrl": "https://gta.wiki/images/VladivostokFM-GTAIV-Logo.png"
+    },
+    "gta-iv/wktt-radio": {
+      "src": "/station-logos/gta-iv/wktt-radio.png",
+      "format": "png",
+      "width": 256,
+      "height": 213,
+      "plate": "light",
+      "bytes": 36954,
+      "sha256": "f99876b7fa1ab9ad5823e25460a7eda091df2858a7054398a78ee25d6a36ca44",
+      "sourceUrl": "https://gta.wiki/images/WKTTRadio-GTAIV-Logo.png"
+    },
+    "gta-v/blaine-county-radio": {
+      "src": "/station-logos/gta-v/blaine-county-radio.svg",
+      "format": "svg",
+      "width": 360,
+      "height": 136.09,
+      "plate": "light",
+      "bytes": 16269,
+      "sha256": "c9fb02b029a69055503f51eb0bee8e56592e15c4377b906ea80c31bfb8c539ac",
+      "sourceUrl": "https://gta.wiki/images/BlaineCountyTalkRadio-GTAV-Logo.svg"
+    },
+    "gta-v/blonded-los-santos-97-8-fm": {
+      "src": "/station-logos/gta-v/blonded-los-santos-97-8-fm.svg",
+      "format": "svg",
+      "width": 716,
+      "height": 716,
+      "plate": "light",
+      "bytes": 10608,
+      "sha256": "e9815b2901118cae2fc511ed8c67fb7dfd77302f26ea0903bbf5b7c4fa78eea0",
+      "sourceUrl": "https://gta.wiki/images/BlondedLosSantos97.8FM-GTAV-Logo.svg"
+    },
+    "gta-v/blue-ark": {
+      "src": "/station-logos/gta-v/blue-ark.svg",
+      "format": "svg",
+      "width": 162.26,
+      "height": 162.26,
+      "plate": "light",
+      "bytes": 198831,
+      "sha256": "265281e41bf932c29652e80e16f409f2eb0760f67679bc2e6f5f062a86941d60",
+      "sourceUrl": "https://gta.wiki/images/TheBlueArk-GTAV-Logo.svg"
+    },
+    "gta-v/channel-x": {
+      "src": "/station-logos/gta-v/channel-x.svg",
+      "format": "svg",
+      "width": 210.68,
+      "height": 152.37,
+      "plate": "light",
+      "bytes": 4525,
+      "sha256": "d20d8f55d8af9cb08bc08d0d74b9ca65314ffcfc67944c33dca125c95ec44e1a",
+      "sourceUrl": "https://gta.wiki/images/ChannelX-GTAV-Logo.svg"
+    },
+    "gta-v/east-los-fm": {
+      "src": "/station-logos/gta-v/east-los-fm.svg",
+      "format": "svg",
+      "width": 180,
+      "height": 180,
+      "plate": "light",
+      "bytes": 4927,
+      "sha256": "99bcd1e0b064156a936b3a98552fa58047c78891d99b770b15cc206f10b78463",
+      "sourceUrl": "https://gta.wiki/images/EastLosFM-GTAV-Logo.svg"
+    },
+    "gta-v/flylo-fm": {
+      "src": "/station-logos/gta-v/flylo-fm.svg",
+      "format": "svg",
+      "width": 171.61,
+      "height": 159.29,
+      "plate": "dark",
+      "bytes": 784,
+      "sha256": "1bdf488d1c7fa699aed78f08a61f8dee27e0a02bbef1609c8cb2468079fec12d",
+      "sourceUrl": "https://gta.wiki/images/FlyLoFM-GTAV-Logo.svg"
+    },
+    "gta-v/ifruit-radio": {
+      "src": "/station-logos/gta-v/ifruit-radio.svg",
+      "format": "svg",
+      "width": 681,
+      "height": 265.27,
+      "plate": "dark",
+      "bytes": 3832,
+      "sha256": "c5fc7ce81e6b9b96273f74b1d672ba1c57bde77d8c146a9689c33fc5ea9b59f8",
+      "sourceUrl": "https://gta.wiki/images/IFruitRadio-GTAO-Logo.svg"
+    },
+    "gta-v/los-santos-rock-radio": {
+      "src": "/station-logos/gta-v/los-santos-rock-radio.svg",
+      "format": "svg",
+      "width": 193.06,
+      "height": 123.32,
+      "plate": "dark",
+      "bytes": 34172,
+      "sha256": "a1fbb148698a0f25a136db4bda536346f4b1113d58c6bf961616b735ac558fa9",
+      "sourceUrl": "https://gta.wiki/images/LosSantosRockRadio-GTAV-Logo.svg"
+    },
+    "gta-v/los-santos-underground-radio": {
+      "src": "/station-logos/gta-v/los-santos-underground-radio.svg",
+      "format": "svg",
+      "width": 443.93,
+      "height": 443.93,
+      "plate": "light",
+      "bytes": 5433,
+      "sha256": "8bc922b6fb17ad3fa4d2a799a99eae3363c3db002b7d4acde66fd7a5bc21fe49",
+      "sourceUrl": "https://gta.wiki/images/LSUR-GTAO-Logo.svg"
+    },
+    "gta-v/non-stop-pop-fm": {
+      "src": "/station-logos/gta-v/non-stop-pop-fm.svg",
+      "format": "svg",
+      "width": 164.26,
+      "height": 142.96,
+      "plate": "dark",
+      "bytes": 7031,
+      "sha256": "c96f1e64ddf9ad0f7cfd54756699b006ce45376d2237e67f82a5603da2b18699",
+      "sourceUrl": "https://gta.wiki/images/NonStopPopFM-GTAV-Logo.svg"
+    },
+    "gta-v/radio-los-santos": {
+      "src": "/station-logos/gta-v/radio-los-santos.svg",
+      "format": "svg",
+      "width": 277.32,
+      "height": 277.32,
+      "plate": "light",
+      "bytes": 7904,
+      "sha256": "924de5586dca8816078ae5a8d2d6d3da17528efc81969b6e8beac239698862e3",
+      "sourceUrl": "https://gta.wiki/images/RadioLosSantos-GTAV-Logo.svg"
+    },
+    "gta-v/radio-mirror-park": {
+      "src": "/station-logos/gta-v/radio-mirror-park.svg",
+      "format": "svg",
+      "width": 140.67,
+      "height": 169.09,
+      "plate": "dark",
+      "bytes": 6849,
+      "sha256": "a81995d08479d403285f3dab3251afc4dd54205ed08569f434748f7dd21d2b4a",
+      "sourceUrl": "https://gta.wiki/images/RadioMirrorPark-GTAV-Logo.svg"
+    },
+    "gta-v/rebel-radio": {
+      "src": "/station-logos/gta-v/rebel-radio.svg",
+      "format": "svg",
+      "width": 208.3,
+      "height": 176.83,
+      "plate": "light",
+      "bytes": 23887,
+      "sha256": "98597c025bcd291c51f05967d74c589b48ebecd8cebf60fcafa85442c0d98885",
+      "sourceUrl": "https://gta.wiki/images/RebelRadio-GTAV-Logo.svg"
+    },
+    "gta-v/self-radio": {
+      "src": "/station-logos/gta-v/self-radio.svg",
+      "format": "svg",
+      "width": 915.29,
+      "height": 915.73,
+      "plate": "dark",
+      "bytes": 11610,
+      "sha256": "cb3a52b2373b7a9c31391624dabe0434edd472d9231a1260c5987cddf060ff1c",
+      "sourceUrl": "https://gta.wiki/images/SelfRadio-GTAV-Logo.svg"
+    },
+    "gta-v/soulwax-fm": {
+      "src": "/station-logos/gta-v/soulwax-fm.svg",
+      "format": "svg",
+      "width": 154.03,
+      "height": 60.96,
+      "plate": "light",
+      "bytes": 13793,
+      "sha256": "b5862e1278104be91d13355a0ad1343b365d6df2963da799be8d607558b5a8dd",
+      "sourceUrl": "https://gta.wiki/images/SoulwaxFM-GTAV-Logo.svg"
+    },
+    "gta-v/space-103-2": {
+      "src": "/station-logos/gta-v/space-103-2.svg",
+      "format": "svg",
+      "width": 160,
+      "height": 160,
+      "plate": "dark",
+      "bytes": 6134,
+      "sha256": "f5acbd793a51ee350db91de9b9a9efa2a2152aaea9aa64c19ce07cf6ac135442",
+      "sourceUrl": "https://gta.wiki/images/Space103.2-GTAV-Logo.svg"
+    },
+    "gta-v/the-lab": {
+      "src": "/station-logos/gta-v/the-lab.svg",
+      "format": "svg",
+      "width": 640,
+      "height": 640,
+      "plate": "light",
+      "bytes": 6216,
+      "sha256": "d4a92e51a81d7015a7e93d0a2ad4e75e47fbb9188a53d16f06aaad44b231c7c0",
+      "sourceUrl": "https://gta.wiki/images/TheLab-GTAV-Logo.svg"
+    },
+    "gta-v/the-lowdown-91-1": {
+      "src": "/station-logos/gta-v/the-lowdown-91-1.svg",
+      "format": "svg",
+      "width": 172.16,
+      "height": 171.71,
+      "plate": "dark",
+      "bytes": 11638,
+      "sha256": "8b279253b1dd65bf71ea88f9b7e6b47b927bf6b75f44588e74f28cba51b72ecb",
+      "sourceUrl": "https://gta.wiki/images/TheLowdown91.1-GTAV-Logo.svg"
+    },
+    "gta-v/vinewood-boulevard-radio": {
+      "src": "/station-logos/gta-v/vinewood-boulevard-radio.svg",
+      "format": "svg",
+      "width": 200,
+      "height": 200,
+      "plate": "light",
+      "bytes": 35386,
+      "sha256": "16498445292ded65223140cc9a70f3483d7d23042bb1ffb475254b2862db700d",
+      "sourceUrl": "https://gta.wiki/images/VinewoodBoulevardRadio-GTAV-Logo.svg"
+    },
+    "gta-v/west-coast-classics": {
+      "src": "/station-logos/gta-v/west-coast-classics.svg",
+      "format": "svg",
+      "width": 370.54,
+      "height": 303.74,
+      "plate": "light",
+      "bytes": 31464,
+      "sha256": "b98dd8b25e3edc77b2b8dde7491a504ae2e1ad41fdae10c9a819d6d55cb9ea14",
+      "sourceUrl": "https://gta.wiki/images/WestCoastClassics-GTAV-Logo.svg"
+    },
+    "gta-v/west-coast-talk-radio-wctr": {
+      "src": "/station-logos/gta-v/west-coast-talk-radio-wctr.svg",
+      "format": "svg",
+      "width": 329.72,
+      "height": 174.79,
+      "plate": "dark",
+      "bytes": 114258,
+      "sha256": "e9fd88bf9a5b742867e9fa0cceafecea5c35e03a4b592f8a7d48ed0443660d7f",
+      "sourceUrl": "https://gta.wiki/images/WCTR-GTAV-Logo.svg"
+    },
+    "gta-v/worldwide-fm": {
+      "src": "/station-logos/gta-v/worldwide-fm.svg",
+      "format": "svg",
+      "width": 179.78,
+      "height": 186.78,
+      "plate": "light",
+      "bytes": 11340,
+      "sha256": "73bfe54af3ad9bb393a344542e7fb57b8171614d2fe571d36189c8ad1bfcd4a4",
+      "sourceUrl": "https://gta.wiki/images/WorldwideFM-GTAV-Logo.svg"
+    },
+    "gta-v/k-u-l-t-99-1-fm": {
+      "src": "/station-logos/gta-v/k-u-l-t-99-1-fm.svg",
+      "format": "svg",
+      "width": 1080,
+      "height": 1080,
+      "plate": "light",
+      "bytes": 131664,
+      "sha256": "aea9660e53c95b1968ab0bae00c91709fab777898c3dd10ec86bc4be1ed63bdf",
+      "sourceUrl": "https://gta.wiki/images/KultFM-GTAO-Logo.svg"
+    },
+    "gta-v/still-slipping-los-santos": {
+      "src": "/station-logos/gta-v/still-slipping-los-santos.svg",
+      "format": "svg",
+      "width": 566.3,
+      "height": 566.3,
+      "plate": "light",
+      "bytes": 3039,
+      "sha256": "1fdae401f2cb1bdd74d0dbcb3d2f181ba1d502b69e215dc504dcaca3d45008c9",
+      "sourceUrl": "https://gta.wiki/images/StillSlippingLS-GTAO-Logo.svg"
+    },
+    "gta-v/music-locker-radio": {
+      "src": "/station-logos/gta-v/music-locker-radio.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "plate": "light",
+      "bytes": 34345,
+      "sha256": "a53e22cbec23f7c2dea542cf7cc133caea4f1e703a5306e7a11e5a9ae0433887",
+      "sourceUrl": "https://gta.wiki/images/MusicLockerRadio-GTAO-Logo.png"
+    },
+    "gta-v/motomami-los-santos": {
+      "src": "/station-logos/gta-v/motomami-los-santos.svg",
+      "format": "svg",
+      "width": 1080,
+      "height": 1080,
+      "plate": "dark",
+      "bytes": 196008,
+      "sha256": "c9252e18441c8c98dc254be841256537a549e5475d3b09eee1624a29868695bb",
+      "sourceUrl": "https://gta.wiki/images/MOTOMAMILosSantos-GTAOe-Logo.svg"
+    },
+    "gta-v/media-player": {
+      "src": "/station-logos/gta-v/media-player.png",
+      "format": "png",
+      "width": 128,
+      "height": 128,
+      "plate": "light",
+      "bytes": 3186,
+      "sha256": "6234f968d07c431909ae55ffd5901a7651c32e83ccaf905a0d913a6e792688b8",
+      "sourceUrl": "https://gta.wiki/images/MediaPlayer-GTAO-HUDIcon.png"
+    }
+  },
+  "rejected": {}
+}

@@ -72,6 +72,7 @@ export default function SearchPage() {
         .map((station) => ({
           name: station.station.name,
           slug: station.slug,
+          logo: station.logo,
           kind: station.station.kind,
           musicStyle: station.station.musicStyle,
           href: station.href,

@@ -1,7 +1,7 @@
 import type { GameView } from "@/lib/catalog.server";
 import { plural } from "@/lib/format";
 import { getWorld } from "@/lib/worlds";
-import { StationMark } from "./station-mark";
+import { StationLogo } from "./station-logo";
 import { WorldScene } from "./world-scenes";
 import { TunePreset } from "./tune-preset";
 
@@ -23,10 +23,10 @@ export function WorldDirectory({ games }: { games: GameView[] }) {
                 </span>
               </a>
               <ul className="world-preview__stations" aria-label={`Stations in ${game.shortName}`}>
-                {stations.map(({ station, href, slug }) => (
+                {stations.map(({ station, href, slug, logo }) => (
                   <li key={href}>
                     <a href={href}>
-                      <StationMark name={station.name} slug={slug} kind={station.kind} musicStyle={station.musicStyle} size="sm" />
+                      <StationLogo logo={logo} name={station.name} slug={slug} kind={station.kind} musicStyle={station.musicStyle} size="sm" />
                       {station.name}
                     </a>
                   </li>
@@ -43,10 +43,10 @@ export function WorldDirectory({ games }: { games: GameView[] }) {
 export function WorldPresets({ game }: { game: GameView }) {
   return (
     <ul className="world-presets">
-      {game.stations.map(({ station, slug, href, trackCount, playlists, modeNames }) => (
+      {game.stations.map(({ station, slug, href, logo, trackCount, playlists, modeNames }) => (
         <li className="world-preset" key={href}>
           <a href={href} className="world-preset__station">
-            <StationMark name={station.name} slug={slug} kind={station.kind} musicStyle={station.musicStyle} size="sm" />
+            <StationLogo logo={logo} name={station.name} slug={slug} kind={station.kind} musicStyle={station.musicStyle} size="md" />
             <span>
               <strong>{station.name}</strong>
               <span>{station.musicStyle}</span>

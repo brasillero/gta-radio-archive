@@ -9,6 +9,8 @@
 //   with Vary: Accept-Encoding. Compressed bodies are cached in memory per file version.
 // - /_next/static/ is cached for a year as immutable; everything else is revalidated.
 // - Missing paths get the exported 404.html with status 404.
+// - Every response is nosniff; SVG files also get a Content-Security-Policy that blocks script
+//   and external loads when one is opened directly.
 // - Binds to 127.0.0.1 only.
 
 import { createServer } from "node:http";
@@ -39,6 +41,8 @@ const TYPES = {
   ".woff2": "font/woff2",
   ".map": "application/json; charset=utf-8",
 };
+
+const SVG_POLICY = "default-src 'none'; style-src 'unsafe-inline'; img-src data:";
 
 const COMPRESSIBLE = new Set([".html", ".js", ".mjs", ".css", ".json", ".txt", ".svg", ".ico", ".map"]);
 const MIN_COMPRESS_BYTES = 512;
@@ -113,6 +117,9 @@ async function send(req, res, filePath, info, status, pathname) {
     "Last-Modified": info.mtime.toUTCString(),
     "X-Content-Type-Options": "nosniff",
   };
+  // An SVG opened on its own is a document; this policy keeps it from running script or loading
+  // anything except its own embedded rasters, whatever the file contains.
+  if (ext === ".svg") headers["Content-Security-Policy"] = SVG_POLICY;
   const etag = `W/"${info.size.toString(16)}-${Math.floor(info.mtimeMs).toString(16)}"`;
   if (status === 200) headers.ETag = etag;
   // Set before the 304 branch so revalidation responses carry the same Vary as the 200.

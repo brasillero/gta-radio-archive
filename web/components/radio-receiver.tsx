@@ -30,6 +30,7 @@ function bandFor(game: GameView, current?: StationView): TunerBand {
       return {
         href: view.href,
         name: station.name,
+        logo: view.logo,
         musicStyle: station.musicStyle,
         kind: station.kind,
         code: mark.code,

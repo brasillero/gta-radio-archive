@@ -556,6 +556,94 @@ main:focus {
   }
 }
 
+/*
+ * Station logos: each station's own artwork on a fixed-size plate per context, scaled to fit
+ * (never cropped or stretched). The plate is pale behind dark artwork and dark behind light
+ * artwork, so every logo reads the same on any world's background. The generated badge above
+ * stands in, in the same box, for a station without a validated logo.
+ */
+
+.station-logo {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  overflow: hidden;
+  border-radius: 6px;
+  user-select: none;
+  /* The plate is what keeps the artwork visible; system colours must not replace it. */
+  forced-color-adjust: none;
+}
+
+.station-logo[data-plate="light"] {
+  background: #f7f5f0;
+  box-shadow: inset 0 0 0 1px rgb(20 24 31 / 0.18);
+}
+
+.station-logo[data-plate="dark"] {
+  background: #15181e;
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.16);
+}
+
+.station-logo__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.station-logo--sm {
+  width: 52px;
+  height: 36px;
+  padding: 4px;
+  border-radius: 5px;
+}
+
+.station-logo--md {
+  width: 72px;
+  height: 50px;
+  padding: 5px;
+}
+
+.station-logo--lg {
+  width: 96px;
+  height: 66px;
+  padding: 7px;
+  border-radius: 9px;
+}
+
+.station-logo--lg[data-plate] {
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.22),
+    0 10px 24px -8px rgb(5 12 22 / 0.7);
+}
+
+.station-logo--lg[data-plate="light"] {
+  box-shadow:
+    inset 0 0 0 1px rgb(20 24 31 / 0.18),
+    0 10px 24px -8px rgb(5 12 22 / 0.7);
+}
+
+@media (min-width: 768px) {
+  .station-logo--lg {
+    width: 148px;
+    height: 100px;
+    padding: 10px;
+    border-radius: 12px;
+  }
+}
+
+.station-logo--fallback {
+  padding: 0;
+}
+
+.setlist-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
 /* Header */
 
 .site-header {

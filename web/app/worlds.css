@@ -610,6 +610,15 @@ html:not(.fragment-js) .world-page .track:target {
   letter-spacing: -.035em;
 }
 .tuner__code[data-frequency="true"] { white-space: nowrap; }
+/* The logo fills the readout row the code would use, at twice its height or the column's width. */
+.station-logo--tuner {
+  justify-self: start;
+  height: 100%;
+  aspect-ratio: 2;
+  max-width: 100%;
+  padding: 4px;
+  border-radius: 4px;
+}
 .tuner__code { align-self: start; }
 .tuner__station { align-self: start; }
 .tuner__song,

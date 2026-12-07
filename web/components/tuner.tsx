@@ -3,15 +3,18 @@
 import { flushSync } from "react-dom";
 import { useEffect, useRef, useState } from "react";
 import type { RadioSetlists, RadioTrack } from "@/lib/radio";
+import type { StationLogo } from "@/lib/station-logo";
 import { getWorld } from "@/lib/worlds";
 import { FRAGMENT_JUMP } from "./fragment-links";
 import { recallPause, recallRadio, rememberRadio } from "./radio-memory";
+import { LogoPlate } from "./station-logo";
 import { spotifyUri, useSpotify } from "./spotify-player";
 import { TUNED_STATION, TUNE_STATION } from "./tune-preset";
 
 interface Channel {
   href: string;
   name: string;
+  logo: StationLogo | null;
   musicStyle: string;
   kind: string;
   code: string;
@@ -420,8 +423,17 @@ export function Tuner({
         <div className="tuner__glass">
           <div className="tuner__readout">
             <div className="tuner__identity">
-              <span className="tuner__caption">{candidate.isFrequency ? "FM / MHz" : "Station"}</span>
-              <span className="tuner__code" data-frequency={candidate.isFrequency}>{candidate.code}</span>
+              {candidate.logo ? (
+                <>
+                  <span className="tuner__caption">{candidate.isFrequency ? `FM ${candidate.code}` : "Station"}</span>
+                  <LogoPlate key={candidate.href} logo={candidate.logo} size="tuner" eager />
+                </>
+              ) : (
+                <>
+                  <span className="tuner__caption">{candidate.isFrequency ? "FM / MHz" : "Station"}</span>
+                  <span className="tuner__code" data-frequency={candidate.isFrequency}>{candidate.code}</span>
+                </>
+              )}
               <span className="tuner__station" title={candidate.name}>{candidate.name}</span>
             </div>
             <div className="tuner__program">

@@ -5,9 +5,10 @@ import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import type { Station } from "../../src/catalog";
 import { OffAirDial } from "@/components/broadcast-graphics";
-import { StationMark } from "@/components/station-mark";
+import { StationLogo } from "@/components/station-logo";
 import { formatDate, formatList, plural } from "@/lib/format";
 import { SEARCH_INDEX_PATH, searchHref } from "@/lib/routes";
+import type { StationLogo as Logo } from "@/lib/station-logo";
 import { isSearchIndex, prepareIndex, search, type PreparedIndex, type SearchFilters } from "@/lib/search";
 
 export interface SearchGameOption {
@@ -20,7 +21,7 @@ export interface SearchGameOption {
     name: string;
     songCount: number;
     /** The stations that play in this mode, listed when the mode is chosen without a query. */
-    stations: { name: string; slug: string; kind: Station["kind"]; musicStyle: string; href: string }[];
+    stations: { name: string; slug: string; logo: Logo | null; kind: Station["kind"]; musicStyle: string; href: string }[];
   }[];
   songCount: number;
 }
@@ -351,7 +352,8 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
               {selectedMode.stations.map((station) => (
                 <li key={station.slug}>
                   <Link prefetch={false} href={station.href} className="mode-stations__link">
-                    <StationMark
+                    <StationLogo
+                      logo={station.logo}
                       name={station.name}
                       slug={station.slug}
                       kind={station.kind}
@@ -430,7 +432,8 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
                       {/* A plain link so the station page loads with the track row marked as :target. */}
                       <a href={hit.href} className="hit" data-game={hit.gameId}>
                         <span className="hit__station">
-                          <StationMark
+                          <StationLogo
+                            logo={hit.stationLogo}
                             name={hit.stationName}
                             slug={hit.stationSlug}
                             kind={hit.stationKind}

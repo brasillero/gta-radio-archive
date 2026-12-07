@@ -1,12 +1,13 @@
 import type { Station } from "../../src/catalog";
+import { isStationLogo, type StationLogo } from "./station-logo";
 import { trackAnchor } from "./routes";
 
 /** Shape of /search-index.json. Arrays reference each other by position to keep the file small. */
 export interface SearchIndex {
   version: 1;
   games: { id: string; name: string; shortName: string; href: string; modes: { id: string; name: string }[] }[];
-  /** [name, game index, page href, kind, music style, slug] */
-  stations: [string, number, string, Station["kind"], string, string][];
+  /** [name, game index, page href, kind, music style, slug, logo or null] */
+  stations: [string, number, string, Station["kind"], string, string, StationLogo | null][];
   /** [station index, label, subtitle (mix credit, or release name for a repeated label) or null, ISO date or null, mode IDs, playlist slug] */
   playlists: [number, string, string | null, string | null, string[], string][];
   /** [title, artist credit, [playlist index, position][]] */
@@ -25,6 +26,7 @@ export interface AppearanceHit {
   stationName: string;
   stationKind: Station["kind"];
   stationSlug: string;
+  stationLogo: StationLogo | null;
   musicStyle: string;
   gameId: string;
   gameName: string;
@@ -129,7 +131,7 @@ export function search(prepared: PreparedIndex, filters: SearchFilters): SearchR
       const [stationIndex, label, subtitle, date, modeIds, slug] = playlist;
       const station = index.stations[stationIndex];
       if (!station) continue;
-      const [stationName, stationGame, stationHref, stationKind, musicStyle, stationSlug] = station;
+      const [stationName, stationGame, stationHref, stationKind, musicStyle, stationSlug, logo] = station;
       const game = index.games[stationGame];
       if (!game) continue;
       if (gameIndex >= 0 && stationGame !== gameIndex) continue;
@@ -141,6 +143,8 @@ export function search(prepared: PreparedIndex, filters: SearchFilters): SearchR
         stationName,
         stationKind,
         stationSlug,
+        // The index is fetched at runtime; a malformed logo falls back to the generated mark.
+        stationLogo: isStationLogo(logo) ? logo : null,
         musicStyle,
         gameId: game.id,
         gameName: game.name,

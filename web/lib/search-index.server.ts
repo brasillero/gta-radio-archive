@@ -33,6 +33,7 @@ export function buildSearchIndex(): SearchIndex {
         stationView.station.kind,
         stationView.station.musicStyle,
         stationView.slug,
+        stationView.logo,
       ]) - 1;
       for (const playlistView of stationView.playlists) {
         const { playlist, release } = playlistView;

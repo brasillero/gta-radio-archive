@@ -16,6 +16,8 @@ import gtaSanAndreasData from "../../data/gta-san-andreas.json";
 import gtaIvData from "../../data/gta-iv.json";
 import gtaVData from "../../data/catalog.json";
 import { gameShortName, gameTitleParts } from "./format";
+import type { StationLogo } from "./station-logo";
+import { stationLogo } from "./station-logos.server";
 import {
   gameHref,
   playlistAnchor,
@@ -81,6 +83,8 @@ export interface StationView {
   station: Station;
   slug: string;
   href: string;
+  /** The station's own logo, self-hosted, or null to show the generated mark. */
+  logo: StationLogo | null;
   game: GameView;
   modeNames: string[];
   playlists: PlaylistView[];
@@ -194,6 +198,7 @@ function buildGame(catalog: Catalog, file: string): GameView {
       station,
       slug,
       href: stationHref(view.slug, slug),
+      logo: stationLogo(station),
       game: view,
       modeNames: namesFor(station.modeIds),
       playlists: [],

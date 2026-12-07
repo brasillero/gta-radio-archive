@@ -5,7 +5,7 @@ import { Dial } from "@/components/broadcast-graphics";
 import { RadioReceiver } from "@/components/radio-receiver";
 import { PlaylistSection } from "@/components/playlist-section";
 import { StationPageEffects } from "@/components/station-page-effects";
-import { StationMark } from "@/components/station-mark";
+import { StationLogo } from "@/components/station-logo";
 import { getArchive, getStation, type PlaylistView, type StationView } from "@/lib/catalog.server";
 import { formatDate, formatList, keepPlatformsTogether, plural, sourceLinks } from "@/lib/format";
 import { NoteText } from "@/components/note-text";
@@ -194,12 +194,14 @@ export default async function StationPage({ params }: StationPageProps) {
                 <a href={game.href}>{game.game.name}</a>
               </nav>
               <div className="station-hero">
-                <StationMark
+                <StationLogo
+                  logo={view.logo}
                   name={station.name}
                   slug={view.slug}
                   kind={station.kind}
                   musicStyle={station.musicStyle}
                   size="lg"
+                  eager
                 />
                 <div className="station-hero__copy">
                   <h1 className="page-title">{station.name}</h1>
@@ -301,7 +303,20 @@ export default async function StationPage({ params }: StationPageProps) {
             ) : null}
 
             <div className="split__main">
-              {playlists.length ? <h2 className="section-title setlist-title">Live setlist</h2> : null}
+              {playlists.length ? (
+                <h2 className="section-title setlist-title">
+                  <StationLogo
+                    logo={view.logo}
+                    name={station.name}
+                    slug={view.slug}
+                    kind={station.kind}
+                    musicStyle={station.musicStyle}
+                    size="sm"
+                    alt={station.name}
+                  />
+                  Live setlist
+                </h2>
+              ) : null}
               {playlists.length === 0 ? (
                 <div className="empty-note empty-note--station">
                   <p className="empty-note__text">
@@ -363,7 +378,8 @@ export default async function StationPage({ params }: StationPageProps) {
                 {game.stations.map((other) => (
                   <li key={other.slug}>
                     <a href={other.href} aria-current={other.slug === view.slug ? "page" : undefined}>
-                      <StationMark
+                      <StationLogo
+                        logo={other.logo}
                         name={other.station.name}
                         slug={other.slug}
                         kind={other.station.kind}

@@ -12,7 +12,9 @@
     "build": "next build && node scripts/preload-404.mjs",
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
-    "serve": "node scripts/serve.mjs"
+    "serve": "node scripts/serve.mjs",
+    "fetch:logos": "node scripts/fetch-logos.mjs",
+    "test:logos": "node --test scripts/logo-pipeline/*.test.mjs"
   },
   "dependencies": {
     "next": "16.5.0",
