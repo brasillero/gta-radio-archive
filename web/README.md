@@ -24,6 +24,10 @@ pnpm build
 - `/search/` searches titles and artists, using `/search-index.json`.
 - `/404.html` is the not-found page.
 
+## Deploy
+
+The site is live at <https://gta-fm.vercel.app>. `pnpm deploy:vercel` builds it and uploads `out/` to the Vercel project `gta-fm` as a production deployment of static files, with `deploy/vercel.json` adding the same trailing-slash redirects and headers as `scripts/serve.mjs`. It needs the Vercel CLI, logged in to the account that owns the project.
+
 ## Station logos
 
 Station logos are © Rockstar Games. They come from GTA Wiki (each station's `logoUrl` in `../data`) and are self-hosted here for this private archive, so pages make no requests to other hosts.
