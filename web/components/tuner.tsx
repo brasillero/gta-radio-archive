@@ -550,7 +550,8 @@ export function Tuner({
 
         <div className="tuner__glass">
           <div className="tuner__screen">
-            <div className="tuner__identity">{identity}</div>
+            {/* "here": the station this page is about, whose logo and name the page header already shows. */}
+            <div className="tuner__identity" data-here={!linkStation} data-on-page={currentHref ? true : undefined}>{identity}</div>
             <div className="tuner__program">
               <span className="tuner__status">
                 <span className="tuner__status-led" aria-hidden="true" />

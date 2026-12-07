@@ -47,7 +47,7 @@ export function ArchiveHeader({ currentGame, onGamePage = false, onSearchPage = 
           className="site-header__search"
           aria-current={onSearchPage ? "page" : undefined}
         >
-          Find a track
+          <span className="site-header__search-text">Find a track</span>
         </Link>
       </div>
     </header>

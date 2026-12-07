@@ -172,6 +172,11 @@
     padding-block: 14px 10px;
   }
 
+  /* On a short phone the intro sentence gives its room to the receiver, so the first screen holds it. */
+  @media (max-height: 799px) {
+    .home-top__intro .lede { display: none; }
+  }
+
   /* On a phone the field's placeholder says what the hint says; the first screen needs the room. */
   .home-hero { padding-bottom: 12px; }
   .quick-search__hint { display: none; }
@@ -1513,6 +1518,18 @@ a.tuner__station:focus-visible { outline: 2px solid currentColor; outline-offset
     white-space: normal;
   }
 
+  /*
+   * On a station page the header just above shows this station's logo, name and style, so the
+   * receiver shows only the name and "Show in setlist" for it. The row keeps the tile's height
+   * whichever station is tuned, so the dial never moves under a finger while tuning.
+   */
+  .tuner__identity[data-on-page] { block-size: calc(var(--tile-w) * 2 / 3); }
+  .tuner__identity[data-here="true"] { grid-template-columns: minmax(0, 1fr); align-content: center; }
+  .tuner__identity[data-here="true"] > * { grid-column: 1; }
+  .tuner__identity[data-here="true"] > .tuner__tile,
+  .tuner__identity[data-here="true"] .tuner__style { display: none; }
+  .tuner__identity[data-here="true"] .tuner__meta { block-size: auto; }
+
   .tuner__controls { padding-top: 12px; gap: 12px; }
   .tuner__transport { justify-content: center; }
   .tuner__dial { padding: 8px var(--gutter) 4px; }
@@ -1801,27 +1818,106 @@ a.tuner__station:focus-visible { outline: 2px solid currentColor; outline-offset
   }
 }
 
-.site-header .preset-strip {
-  border-color: #656270;
-  background: #11141b;
+/*
+ * The header's game keys are the receiver's world keys: a glass capsule, each key a lamp in its
+ * game's colour and its name, the current game lit. Keys are 28px tall in a 34px capsule and take
+ * presses over 44px.
+ */
+.site-header .preset-strip { border: 0; background: none; }
+
+.site-header .preset-strip ul {
+  display: flex;
+  gap: 0;
+  margin: 0;
+  padding: 3px;
+  list-style: none;
+  border: 0;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.06);
+  box-shadow:
+    inset 1px 1px 0 -0.5px rgb(255 255 255 / 0.4),
+    inset -1px -1px 0 -0.5px rgb(255 255 255 / 0.18),
+    inset 0 0 0 1px rgb(255 255 255 / 0.08);
 }
 
-.site-header .preset-strip__key {
-  border-color: #777783;
-  background: linear-gradient(#43454e, #25282f);
-  box-shadow: inset 0 -3px #101219;
+.site-header .preset-strip li { display: flex; flex: 1 1 auto; min-width: 0; }
+
+.site-header .preset-strip ul .preset-strip__key {
+  position: relative;
+  display: inline-flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 44px;
+  min-height: 0;
+  block-size: 28px;
+  padding: 0 12px;
+  color: #cfd1d6;
+  font: 700 13px/16px var(--font-body);
+  text-decoration: none;
+  white-space: nowrap;
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  box-shadow: none;
 }
 
-.site-header .preset-strip__key:hover {
-  color: #ffdfaa;
-  background: #20232e;
+.site-header .preset-strip ul .preset-strip__key::before {
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--world);
+  content: "";
+  opacity: 0.4;
 }
 
-.site-header .preset-strip__key[aria-current] {
-  color: var(--world);
-  border-color: #777783;
-  background: #191c24;
-  box-shadow: inset 0 -3px var(--world);
+.site-header .preset-strip ul .preset-strip__key::after {
+  position: absolute;
+  inset: -8px 0;
+  content: "";
+}
+
+.site-header .preset-strip ul .preset-strip__key:hover { color: #fff; background: rgb(255 255 255 / 0.08); }
+.site-header .preset-strip ul .preset-strip__key:hover::before { opacity: 0.8; }
+
+.site-header .preset-strip ul .preset-strip__key[aria-current] {
+  color: #fff;
+  background: color-mix(in srgb, var(--world) 22%, rgb(255 255 255 / 0.1));
+  box-shadow:
+    inset 1px 1px 0 -0.5px rgb(255 255 255 / 0.5),
+    inset 0 0 0 1px color-mix(in srgb, var(--world) 35%, transparent);
+}
+
+.site-header .preset-strip ul .preset-strip__key[aria-current]::before { opacity: 1; box-shadow: 0 0 6px var(--world); }
+.site-header .preset-strip ul .preset-strip__key:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+@media (max-width: 1023px) {
+  .site-header .preset-strip { margin-top: 6px; }
+}
+
+@media (max-width: 479px) {
+  .site-header .preset-strip ul .preset-strip__key { gap: 6px; padding-inline: 6px; font-size: 12px; }
+}
+
+/* On a small phone only the current game keeps its lamp, and the search link is its magnifier. */
+@media (max-width: 419px) {
+  .site-header .preset-strip ul .preset-strip__key { padding-inline: 4px; }
+  .site-header .preset-strip ul .preset-strip__key:not([aria-current])::before { display: none; }
+  .site-header .site-header__search { justify-content: center; min-width: 44px; padding: 0 13px; }
+  .site-header .site-header__search-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .site-header .preset-strip ul .preset-strip__key { transition: color 160ms ease, background-color 160ms ease; }
 }
 
 @media (min-width: 1060px) {
