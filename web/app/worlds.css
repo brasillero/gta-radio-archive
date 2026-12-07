@@ -193,7 +193,10 @@
   text-decoration: none;
 }
 
-.world-actions a { color: var(--world); inline-size: 142px; justify-content: center; }
+/* A minimum width keeps both buttons matched; nowrap stops wider world fonts from breaking a label,
+   and the row wraps instead of overflowing on narrow phones. */
+.world-actions { flex-wrap: wrap; }
+.world-actions a { color: var(--world); min-inline-size: 142px; white-space: nowrap; justify-content: center; }
 .world-actions a:hover { background: var(--case); }
 .world-actions a:focus-visible,
 .station-credits a:focus-visible,
