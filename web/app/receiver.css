@@ -366,8 +366,8 @@ html.tab-audio .tuner__live { display: inline-flex; }
 }
 
 .tuner__live-led {
-  width: 7px;
-  height: 7px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
   background: #6b6a72;
 }
@@ -559,9 +559,17 @@ a.tuner__identity:focus-visible .tuner__station {
   text-transform: uppercase;
 }
 
+/*
+ * Status lamps sit on the middle of their label's capitals, which is half a pixel above the
+ * middle of its line box: flex centres the lamp on the line, and -1px of top margin lifts it 0.5px.
+ */
+.tuner__status-led,
+.tuner__preset-led,
+.tuner__live-led { margin-top: -1px; }
+
 .tuner__status-led {
-  width: 7px;
-  height: 7px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
   background: currentColor;
   opacity: 0.45;
