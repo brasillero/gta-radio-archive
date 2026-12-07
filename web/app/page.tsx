@@ -22,18 +22,16 @@ export default function HomePage() {
             <p className="lede">Tune into five games and explore their radio stations and setlists.</p>
           </div>
           <form className="quick-search js-only" role="search" action={searchHref()} method="get">
-            <label htmlFor="home-search" className="quick-search__label">Find a track</label>
+            {/* The placeholder says what the field finds; the label stays for screen readers. */}
+            <label htmlFor="home-search" className="visually-hidden">Find a track</label>
             <div className="quick-search__row">
               <input
                 id="home-search" name="q" type="search" className="input"
-                placeholder="Song title or artist" autoComplete="off" spellCheck={false}
-                aria-describedby="home-search-hint"
+                placeholder={`Search ${plural(searchableSongCount(), "song")} or artists`}
+                autoComplete="off" spellCheck={false}
               />
               <button type="submit" className="button">Search</button>
             </div>
-            <p id="home-search-hint" className="quick-search__hint">
-              Search {plural(searchableSongCount(), "song")} by title or artist.
-            </p>
           </form>
         </div>
         <div className="shell home-receiver"><RadioReceiver games={games} /></div>

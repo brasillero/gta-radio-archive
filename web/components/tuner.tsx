@@ -129,6 +129,9 @@ export function Tuner({
   const lockTimer = useRef<number | undefined>(undefined);
   const scan = useRef(0);
   const songText = useRef<HTMLSpanElement>(null);
+  const songRun = useRef<HTMLSpanElement>(null);
+  // A title wider than its line scrolls by as a marquee (seconds for one pass), instead of wrapping.
+  const [marquee, setMarquee] = useState(0);
   const artistText = useRef<HTMLSpanElement>(null);
   const messageTimer = useRef<number | undefined>(undefined);
   const band = presetAt(bands, bandIndex);
@@ -198,6 +201,14 @@ export function Tuner({
       window.clearTimeout(messageTimer.current);
     };
   }, [bands, currentHref, initialBand.id, multi]);
+
+  // Chrome's "sharing this tab" bar shortens the viewport; pin the home hero meanwhile.
+  useEffect(() => {
+    if (live.status !== "live" && live.status !== "starting") return;
+    const root = document.documentElement;
+    root.style.setProperty("--hero-pinned", `${window.innerHeight}px`);
+    return () => { root.style.removeProperty("--hero-pinned"); };
+  }, [live.status]);
 
   useEffect(() => {
     let canceled = false;
@@ -380,14 +391,18 @@ export function Tuner({
   const cueTitle = seeking ? "Tuning…" : track?.title ?? emptyTitle;
   const cueArtist = seeking ? candidate.name : track?.artist ?? emptyDetail;
   useEffect(() => {
-    const text = [songText.current, artistText.current];
+    const text = [artistText.current];
     const update = () => {
       for (const item of text) {
         if (item) item.tabIndex = item.scrollHeight > item.clientHeight || item.scrollWidth > item.clientWidth ? 0 : -1;
       }
+      const line = songText.current;
+      const run = songRun.current;
+      // About 55px a second, so a long title reads comfortably.
+      setMarquee(line && run && run.offsetWidth > line.clientWidth + 1 ? Math.max(6, run.offsetWidth / 55) : 0);
     };
     const observer = new ResizeObserver(update);
-    for (const item of text) {
+    for (const item of [...text, songText.current, songRun.current]) {
       if (!item) continue;
       item.scrollTop = 0;
       item.scrollLeft = 0;
@@ -416,9 +431,6 @@ export function Tuner({
   const linkStation = candidate.href !== currentHref;
   const identity = (
     <>
-      <span className="tuner__caption">
-        {candidate.isFrequency ? (candidate.logo ? `FM ${candidate.code}` : "FM / MHz") : candidate.kind === "talk" ? "Talk station" : "Station"}
-      </span>
       <span className="tuner__tile">
         {candidate.logo ? (
           <LogoPlate key={candidate.href} logo={candidate.logo} size="tuner" eager />
@@ -426,11 +438,20 @@ export function Tuner({
           <span key={candidate.href} className="tuner__code" data-frequency={candidate.isFrequency}>{candidate.code}</span>
         )}
       </span>
-      {/* A fixed-height block: name, style and the way on stack from its top; keyed, so tuning replaces it. */}
+      {/*
+        A fixed-height block: name (the link to the station's page), then frequency and style; keyed,
+        so tuning replaces it. A station without a logo shows its frequency on the tile instead.
+      */}
       <span key={candidate.href} className="tuner__meta">
-        <span className="tuner__station" title={candidate.name}>{candidate.name}</span>
-        <span className="tuner__style">{candidate.kind === "talk" ? "Talk radio" : candidate.musicStyle}</span>
-        {linkStation ? <span className="tuner__station-go" aria-hidden="true">Station page <span>→</span></span> : null}
+        {linkStation ? (
+          <a className="tuner__station" href={candidate.href} title={`Open ${candidate.name} station page`}>{candidate.name}</a>
+        ) : (
+          <span className="tuner__station" title={candidate.name}>{candidate.name}</span>
+        )}
+        <span className="tuner__style" title={candidate.kind === "talk" ? "Talk radio" : candidate.musicStyle}>
+          {candidate.isFrequency && candidate.logo ? <span className="tuner__frequency">FM {candidate.code}</span> : null}
+          {candidate.kind === "talk" ? "Talk radio" : candidate.musicStyle}
+        </span>
         {!linkStation && onStation && track ? (
           <a href={`#${track.id}`} className="tuner__jump">Show in setlist <span aria-hidden="true">↓</span></a>
         ) : null}
@@ -439,6 +460,7 @@ export function Tuner({
   );
   // The dial sizes its station tiles from how many share it.
   const dialStyle: CSSProperties & Record<"--count", number> = { "--count": count };
+  const marqueeStyle: CSSProperties & Record<"--marquee-time", string> = { "--marquee-time": `${marquee.toFixed(1)}s` };
   const tunerStyle: CSSProperties & Record<"--static-shift", string> = { "--static-shift": `${-Math.round(staticShift * 420)}ms` };
   const shortWorld = (name: string) => name === "Vice City" ? "VC" : name === "San Andreas" ? "SA" : name;
 
@@ -460,7 +482,23 @@ export function Tuner({
       <div className="tuner__face">
         <div className="tuner__plate">
           {multi ? (
-            <div className="tuner__presets js-only" role="group" aria-label="Game presets">
+            <div
+              className="tuner__presets js-only"
+              role="group"
+              aria-label="Game presets"
+              // The hover pill slides to the key under the pointer (CSS, from these properties).
+              onPointerMove={(event) => {
+                const box = event.currentTarget.getBoundingClientRect();
+                const key = event.target instanceof Element ? event.target.closest("button") : null;
+                if (key) {
+                  const rect = key.getBoundingClientRect();
+                  event.currentTarget.style.setProperty("--hx", `${rect.left - box.left}px`);
+                  event.currentTarget.style.setProperty("--hw", `${rect.width}px`);
+                  event.currentTarget.dataset.hover = "true";
+                }
+              }}
+              onPointerLeave={(event) => { event.currentTarget.dataset.hover = "false"; }}
+            >
               {bands.map((preset, index) => (
                 <button
                   key={preset.id}
@@ -494,8 +532,17 @@ export function Tuner({
           >
             <span className="tuner__live-chip">
               <span className="tuner__live-led" aria-hidden="true" />
-              Live visualizer
-              {live.status === "live" ? <span className="tuner__live-on" aria-hidden="true">On</span> : null}
+              {/* On a narrow receiver the switch is just its lamp and this level icon. */}
+              <svg className="tuner__live-icon" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M3 10v3M6.5 6v7M10 3v10M13.5 8v5" />
+              </svg>
+              {/* One line of text, so the label and its state share a baseline. */}
+              <span className="tuner__live-text">
+                Visualizer{" "}
+                <span className="tuner__live-state">
+                  {live.status === "live" ? "live from this tab" : live.status === "starting" ? "connecting…" : "simulated"}
+                </span>
+              </span>
             </span>
           </button>
           <span id={liveNoteId} className="visually-hidden">{LIVE_NOTE}</span>
@@ -503,23 +550,29 @@ export function Tuner({
 
         <div className="tuner__glass">
           <div className="tuner__screen">
-            {linkStation ? (
-              <a className="tuner__identity" href={candidate.href} aria-label={`Open ${candidate.name} station page`}>{identity}</a>
-            ) : (
-              <div className="tuner__identity">{identity}</div>
-            )}
+            <div className="tuner__identity">{identity}</div>
             <div className="tuner__program">
               <span className="tuner__status">
                 <span className="tuner__status-led" aria-hidden="true" />
                 {seeking ? "Tuning" : connecting ? "Cueing track" : track ? (playing ? "Now playing" : "Paused") : "On this station"}
               </span>
               {/*
-                Title and artist share a box of fixed height, the artist right under however many lines
-                the title takes. Keyed by what they show, so a new track replaces them rather than moving them.
+                Title and artist, one line each. Keyed by what they show, so a new track replaces them
+                rather than moving them.
               */}
               <div key={`${band.id}|${cueTitle}|${cueArtist}`} className="tuner__now">
-                <span className="tuner__song" ref={songText} data-long={cueTitle.length > 22}
-                  data-extended={cueTitle.length > 50} title={cueTitle}>{cueTitle}</span>
+                <span
+                  className="tuner__song"
+                  ref={songText}
+                  title={cueTitle}
+                  data-marquee={marquee > 0}
+                  style={marqueeStyle}
+                >
+                  <span className="tuner__song-track">
+                    <span className="tuner__song-run" ref={songRun}>{cueTitle}</span>
+                    {marquee > 0 ? <span className="tuner__song-run" aria-hidden="true">{cueTitle}</span> : null}
+                  </span>
+                </span>
                 <span className="tuner__artist" ref={artistText} title={cueArtist}>{cueArtist}</span>
               </div>
               {/* The meter fills what the title leaves of this column (a strip on a phone). */}

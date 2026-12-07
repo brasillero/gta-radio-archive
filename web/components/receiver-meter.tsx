@@ -159,6 +159,7 @@ export function ReceiverMeter({ source, analyser, world }: { source: MeterSource
     let width = 0;
     let height = 0;
     let ratio = 1;
+    let mirror = 0;
     let bars = 0;
     let levels = new Float32Array(0);
     let targets = new Float32Array(0);
@@ -179,6 +180,9 @@ export function ReceiverMeter({ source, analyser, world }: { source: MeterSource
       ratio = Math.max(1, Math.min(3, window.devicePixelRatio || 1));
       width = box.width;
       height = box.height;
+      // The layout may set the reflection's height (--meter-reflection) so the bars meet a line beside them.
+      const set = parseFloat(getComputedStyle(surface).getPropertyValue("--meter-reflection"));
+      mirror = Number.isFinite(set) ? Math.min(set, Math.round(height * 0.3)) : Math.min(32, Math.round(height * 0.2));
       surface.width = Math.round(width * ratio);
       surface.height = Math.round(height * ratio);
       const count = width > 0 ? Math.min(56, Math.max(5, Math.round(width / (width > 120 ? 14 : 8.5)))) : 0;
@@ -249,7 +253,8 @@ export function ReceiverMeter({ source, analyser, world }: { source: MeterSource
       draw2d.setTransform(ratio, 0, 0, ratio, 0, 0);
       const small = height < 30;
       const reflect = !small && !palette.forced;
-      const meterHeight = reflect ? height * 0.8 : height;
+      // The reflection is a short strip under the ladder, so the bars stand near the foot of their area.
+      const meterHeight = reflect ? height - mirror : height;
       const segment = small ? 2 : meterHeight > 64 ? 4 : 3;
       const gap = 1;
       const rows = Math.max(3, Math.floor((meterHeight + gap) / (segment + gap)));
@@ -293,20 +298,19 @@ export function ReceiverMeter({ source, analyser, world }: { source: MeterSource
 
       if (reflect) {
         // A soft reflection on the glass below the ladder, fading out.
-        const mirror = height - meterHeight;
         draw2d.save();
         draw2d.setTransform(1, 0, 0, 1, 0, 0);
-        draw2d.globalAlpha = 0.3;
+        draw2d.globalAlpha = 0.45;
         draw2d.translate(0, Math.round(meterHeight * ratio) * 2);
         draw2d.scale(1, -1);
         draw2d.drawImage(surface, 0, 0, surface.width, Math.round(meterHeight * ratio), 0, 0, surface.width, Math.round(meterHeight * ratio));
         draw2d.restore();
         draw2d.globalCompositeOperation = "destination-out";
         const fade = draw2d.createLinearGradient(0, meterHeight, 0, height);
-        fade.addColorStop(0, "rgb(0 0 0 / 0.35)");
+        fade.addColorStop(0, "rgb(0 0 0 / 0.1)");
         fade.addColorStop(1, "rgb(0 0 0)");
         draw2d.fillStyle = fade;
-        draw2d.fillRect(0, meterHeight, width, mirror);
+        draw2d.fillRect(0, meterHeight, width, height - meterHeight);
         draw2d.globalCompositeOperation = "source-over";
       }
     }
