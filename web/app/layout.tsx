@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { getArchive } from "@/lib/catalog.server";
 import { FragmentLinks } from "@/components/fragment-links";
 import { searchHref } from "@/lib/routes";
+import { TAB_AUDIO_TEST } from "@/lib/tab-audio";
 import "./globals.css";
 import "./receiver.css";
 import "./worlds.css";
@@ -44,8 +45,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   const { games } = getArchive();
   const fonts = [display, text, crt, cassette, analog, lcd, hud].map((font) => font.variable).join(" ");
   return (
-    <html lang="en" className={fonts}>
+    <html lang="en" className={fonts} suppressHydrationWarning>
       <head>
+        {/* Before first paint: show the receiver's live visualizer toggle only where it can work. */}
+        <script dangerouslySetInnerHTML={{ __html: TAB_AUDIO_TEST }} />
         {/*
           Without JavaScript, controls that only work with it (track search) are hidden, and
           space reserved for them before hydration is released.

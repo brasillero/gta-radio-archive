@@ -236,6 +236,76 @@
   color: var(--world);
 }
 
+.tuner__plate { flex-wrap: wrap; row-gap: 12px; }
+
+.tuner__plate-end {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px 10px;
+  min-width: 0;
+  margin-inline-start: auto;
+}
+
+/*
+ * The live visualizer toggle. It only appears where the browser can share a tab's sound (the
+ * root layout marks <html> with .tab-audio before first paint), so it never shifts the plate.
+ * The target is 44px tall; negative margins keep the plate at its usual height.
+ */
+.tuner__live {
+  display: none;
+  align-items: center;
+  min-block-size: 44px;
+  margin-block: -12px;
+  padding: 0;
+  color: var(--engraving);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font: 600 12px/16px var(--readout-font);
+}
+
+html.tab-audio .tuner__live { display: inline-flex; }
+
+.tuner__live-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  white-space: nowrap;
+  border: 1px solid color-mix(in srgb, var(--world) 40%, #67666f);
+  border-radius: 999px;
+  background: rgb(10 12 16 / 0.7);
+}
+
+.tuner__live-led {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #5d5c63;
+  box-shadow: inset 0 1px 1px rgb(0 0 0 / 0.6);
+}
+
+.tuner__live:hover .tuner__live-chip { color: var(--world); border-color: var(--world); }
+.tuner__live:disabled { cursor: progress; }
+.tuner__live[data-state="starting"] .tuner__live-led { background: #ffb347; }
+
+.tuner__live[aria-pressed="true"] { color: var(--world); }
+.tuner__live[aria-pressed="true"] .tuner__live-chip {
+  border-color: var(--world);
+  background: color-mix(in srgb, var(--world) 14%, #0a0c10);
+}
+.tuner__live[aria-pressed="true"] .tuner__live-led {
+  background: #ff5a4f;
+  box-shadow: 0 0 6px #ff5a4f, 0 0 1px #fff inset;
+}
+
+.tuner__live-on {
+  color: #fffaf0;
+  font-weight: 800;
+}
+
 .tuner__presets {
   display: flex;
   gap: 4px;
@@ -384,25 +454,22 @@
   font: 500 13px/18px var(--font-body);
 }
 
+/*
+ * The level meter is a canvas (drawn by receiver-meter.tsx) in a fixed box, so nothing moves
+ * when it starts drawing. Its colours come from the world: --meter-low at the foot of each bar,
+ * --meter-high at the top, --meter-peak for the falling caps and --meter-glow around lit
+ * segments.
+ */
 .tuner__meter {
   display: none;
-  align-items: end;
-  justify-content: flex-end;
-  gap: 3px;
-  height: 55%;
+  width: calc(16 * clamp(3px, 0.42vw, 8px) + 45px);
+  height: 62%;
   min-width: 0;
-}
-
-.tuner__meter i {
-  height: 100%;
-  width: clamp(3px, 0.42vw, 8px);
-  background: repeating-linear-gradient(to top, currentColor 0 3px, transparent 3px 6px);
-  transform-origin: bottom;
-  opacity: 0.78;
-}
-
-.tuner[data-playing="false"] .tuner__meter i {
-  opacity: 0.4;
+  color: var(--world);
+  --meter-low: var(--world);
+  --meter-high: #fff6e4;
+  --meter-peak: #ffffff;
+  --meter-glow: color-mix(in srgb, var(--world) 70%, transparent);
 }
 
 .tuner__dial {
@@ -584,6 +651,8 @@
     gap: 4px;
   }
 
+  .tuner[data-multi="true"] .tuner__live { margin-block: 0; }
+
   .tuner__presets {
     display: grid;
     grid-template-columns: minmax(44px, 1fr) minmax(64px, 1.5fr) minmax(86px, 1.7fr) minmax(44px, 1fr) minmax(44px, 1fr);
@@ -640,7 +709,9 @@
   }
 
   .home-receiver .tuner__meter {
-    display: flex;
+    display: block;
+    width: clamp(120px, 15vw, 290px);
+    height: 80%;
   }
 
   .tuner__presets button {
@@ -701,11 +772,8 @@
   }
 
   .receiver-layout .tuner__meter {
-    display: flex;
-  }
-
-  .receiver-layout .tuner__meter i:nth-child(n + 10) {
-    display: none;
+    display: block;
+    width: 100%;
   }
 }
 
@@ -812,10 +880,6 @@
     transition: transform 190ms cubic-bezier(0.2, 0.72, 0.22, 1);
   }
 
-  .tuner[data-playing="true"] .tuner__meter i {
-    animation: meter ease-in-out infinite alternate;
-  }
-
   .track[data-on-air="playing"] .track__levels i {
     animation: meter 420ms ease-in-out infinite alternate;
   }
@@ -843,7 +907,11 @@
     border: 1px solid CanvasText;
   }
 
-  .tuner button[aria-pressed="true"],
+  .tuner__live-chip { border-color: ButtonText; }
+  .tuner__live-led { forced-color-adjust: none; background: ButtonText; }
+
+  .tuner button[aria-pressed="true"]:not(.tuner__live),
+  .tuner__live[aria-pressed="true"] .tuner__live-chip,
   .track__cue[aria-current] {
     forced-color-adjust: none;
     color: HighlightText;
@@ -854,7 +922,6 @@
   .tuner__ticks,
   .tuner__needle::after,
   .tuner__needle::before,
-  .tuner__meter i,
   .track__levels i {
     forced-color-adjust: none;
     color: CanvasText;
@@ -921,14 +988,12 @@
 
   .tuner__meter {
     position: absolute;
-    display: flex;
+    display: block;
     right: 12px;
     top: 11px;
+    width: 44px;
     height: 14px;
-    gap: 2px;
   }
-
-  .tuner__meter i:nth-child(n + 7) { display: none; }
 }
 
 @media (min-width: 520px) {

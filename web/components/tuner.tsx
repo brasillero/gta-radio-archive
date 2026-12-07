@@ -1,12 +1,14 @@
 "use client";
 
 import { flushSync } from "react-dom";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import type { RadioSetlists, RadioTrack } from "@/lib/radio";
 import type { StationLogo } from "@/lib/station-logo";
 import { getWorld } from "@/lib/worlds";
 import { FRAGMENT_JUMP } from "./fragment-links";
+import { useLiveAudio, type LiveEnd } from "./live-audio";
 import { recallPause, recallRadio, rememberRadio } from "./radio-memory";
+import { ReceiverMeter, type MeterSource } from "./receiver-meter";
 import { LogoPlate } from "./station-logo";
 import { spotifyUri, useSpotify } from "./spotify-player";
 import { TUNED_STATION, TUNE_STATION } from "./tune-preset";
@@ -33,7 +35,15 @@ export interface TunerBand {
 
 const TRACK_TIME = 6500;
 const SCAN_TIME = 220;
-const LEVELS = [27, 64, 41, 81, 54, 96, 53, 72, 45, 64, 32, 47, 26, 56, 40, 22];
+const LIVE_NOTE = "Shares this tab’s sound with the page only to draw the meter. Nothing is recorded, stored or sent.";
+const LIVE_ENDINGS: Readonly<Record<LiveEnd, string>> = {
+  stopped: "Live visualizer off.",
+  denied: "Live visualizer not started: the tab wasn’t shared.",
+  "no-audio": "No tab audio was shared. Tick “Also share tab audio” to use the live visualizer.",
+  ended: "Tab sharing stopped, so the live visualizer is off.",
+  hidden: "Live visualizer stopped while the tab was hidden.",
+  failed: "The live visualizer couldn’t read the tab’s sound.",
+};
 const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
 const EMPTY_TRACKS: RadioTrack[] = [];
 const setlistRequests = new Map<string, Promise<RadioSetlists>>();
@@ -128,6 +138,8 @@ export function Tuner({
     if (unavailableUri) unavailable.current.add(unavailableUri);
     moveTrack(1, true, true, Boolean(unavailableUri));
   }, setPaused);
+  const liveNoteId = useId();
+  const live = useLiveAudio((reason) => tell(LIVE_ENDINGS[reason]));
   const hasSpotify = spotify.status === "ready" || spotify.status === "loading";
   const spotifyMode = hasSpotify && !streamBlocked && Boolean(selectedTrack?.spotifyUrl);
   const snapshot = spotifyMode && spotify.snapshot?.id === selectedTrack?.id ? spotify.snapshot : null;
@@ -137,6 +149,11 @@ export function Tuner({
   const track = snapshot ? tracks.find((item) => item.id === snapshot.id) : selectedTrack;
   const connecting = spotifyMode && (!snapshot || snapshot.buffering);
   const playing = !seeking && Boolean(track) && (spotifyMode ? Boolean(snapshot?.playing && !snapshot.buffering) : !paused);
+  const meterSource: MeterSource = live.status === "live"
+    ? { kind: "live" }
+    : snapshot && track?.spotifyUrl
+      ? { kind: "track", seed: spotifyUri(track.spotifyUrl) ?? track.spotifyUrl, playing, position: snapshot.position, duration: snapshot.duration }
+      : { kind: "standby" };
   const needle = channelIndex / Math.max(1, band.stations.length - 1) * 100;
   const marks = [...new Set(Array.from({ length: 5 }, (_, i) => Math.round((band.stations.length - 1) * i / 4)))];
   const world = getWorld(band.id);
@@ -376,7 +393,9 @@ export function Tuner({
     return () => observer.disconnect();
   }, [cueTitle, cueArtist]);
 
-  const notice = message || (spotify.status === "failed"
+  const notice = message || (live.status === "live"
+    ? "Live visualizer on: the meter reacts to this tab’s sound. Nothing is recorded, stored or sent."
+    : spotify.status === "failed"
     ? "Spotify unavailable. Using simulated radio."
     : spotifyMode
       ? snapshot?.duration && snapshot.duration <= 31000
@@ -415,8 +434,30 @@ export function Tuner({
               ))}
             </div>
           ) : <span className="tuner__band">{world.deck}</span>}
-          <span className="tuner__mode">
-            {spotifyMode ? `Spotify · ${Math.floor(elapsed / 60)}:${String(elapsed % 60).padStart(2, "0")}` : "Simulated radio"}
+          <span className="tuner__plate-end">
+            <button
+              type="button"
+              className="tuner__live js-only"
+              aria-pressed={live.status === "live"}
+              aria-describedby={liveNoteId}
+              data-state={live.status}
+              disabled={live.status === "starting"}
+              title={LIVE_NOTE}
+              onClick={() => {
+                if (live.status === "live") live.stop();
+                else void live.start();
+              }}
+            >
+              <span className="tuner__live-chip">
+                <span className="tuner__live-led" aria-hidden="true" />
+                Live visualizer
+                {live.status === "live" ? <span className="tuner__live-on" aria-hidden="true">On</span> : null}
+              </span>
+            </button>
+            <span id={liveNoteId} className="visually-hidden">{LIVE_NOTE}</span>
+            <span className="tuner__mode">
+              {spotifyMode ? `Spotify · ${Math.floor(elapsed / 60)}:${String(elapsed % 60).padStart(2, "0")}` : "Simulated radio"}
+            </span>
           </span>
         </div>
 
@@ -445,15 +486,7 @@ export function Tuner({
               <span className="tuner__artist" ref={artistText} data-long={cueArtist.length > 42}
                 title={cueArtist}>{cueArtist}</span>
             </div>
-            <div className="tuner__meter" aria-hidden="true">
-              {LEVELS.map((level, index) => (
-                <i key={index} style={{
-                  transform: `scaleY(${level / 100})`,
-                  animationDuration: `${(index % 7 + 4) * 121}ms`,
-                  animationDelay: `-${index * 61}ms`,
-                }} />
-              ))}
-            </div>
+            <ReceiverMeter source={meterSource} analyser={live.analyser} world={band.id} />
           </div>
           <div className="tuner__dial-label" aria-hidden="true">Station presets <span className="js-only">Drag to tune</span></div>
           <div className="tuner__dial">

@@ -598,6 +598,11 @@ html:not(.fragment-js) .world-page .track:target {
 .tuner__program { padding-inline-start: clamp(8px, 1.4vw, 23px); grid-template-rows: 16px 74px minmax(0, 1fr); }
 .home-receiver .tuner__identity { grid-template-rows: 16px 65px minmax(0, 1fr); }
 .tuner__meter { align-self: center; }
+.tuner[data-game="gta-iii"] .tuner__meter { --meter-low: #1fc46a; --meter-high: #c6ffd8; --meter-peak: #effff4; --meter-glow: #39ff8f99; }
+.tuner[data-game="gta-vice-city"] .tuner__meter { --meter-low: #3fd9c4; --meter-high: #ff8fd0; --meter-peak: #fff0fa; --meter-glow: #ff6fc890; }
+.tuner[data-game="gta-san-andreas"] .tuner__meter { --meter-low: #e8862e; --meter-high: #ffd98f; --meter-peak: #fff2d4; --meter-glow: #ffb3478f; }
+.tuner[data-game="gta-iv"] .tuner__meter { --meter-low: #5fb8e3; --meter-high: #e8f7ff; --meter-peak: #ffffff; --meter-glow: #8fd3ff80; }
+.tuner[data-game="gta-v"] .tuner__meter { --meter-low: #2f8cff; --meter-high: #b8ecff; --meter-peak: #ffffff; --meter-glow: #45b4ff8f; }
 .tuner__code,
 .tuner__station,
 .tuner__song,
@@ -736,7 +741,7 @@ html:not(.fragment-js) .world-page .track:target {
   .home-receiver .tuner__readout { grid-template-columns: minmax(142px, .46fr) minmax(0, 1fr) auto; }
 }
 @media (min-width: 1260px) {
-  .receiver-layout .tuner__readout { grid-template-columns: minmax(137px, .55fr) minmax(0, 1fr) 34px; }
+  .receiver-layout .tuner__readout { grid-template-columns: minmax(137px, .55fr) minmax(0, 1fr) 52px; }
 }
 @media (min-width: 970px) and (max-width: 1480px) {
   .receiver-layout .tuner__code[data-frequency="true"] { font-size: 37px; }
