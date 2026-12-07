@@ -1,6 +1,5 @@
 "use client";
 
-import { flushSync } from "react-dom";
 import { useEffect, useId, useRef, useState } from "react";
 import type { RadioSetlists, RadioTrack } from "@/lib/radio";
 import type { StationLogo } from "@/lib/station-logo";
@@ -35,6 +34,7 @@ export interface TunerBand {
 
 const TRACK_TIME = 6500;
 const SCAN_TIME = 220;
+const BAND_SCAN_TIME = 340;
 const LIVE_NOTE = "Shares this tab’s sound with the page only to draw the meter. Nothing is recorded, stored or sent.";
 const LIVE_ENDINGS: Readonly<Record<LiveEnd, string>> = {
   stopped: "Live visualizer off.",
@@ -45,6 +45,7 @@ const LIVE_ENDINGS: Readonly<Record<LiveEnd, string>> = {
   failed: "The live visualizer couldn’t read the tab’s sound.",
 };
 const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
+const NO_SPOTIFY_HERE = "Spotify can’t play this station’s tracks, so the setlist moves on without sound.";
 const EMPTY_TRACKS: RadioTrack[] = [];
 const setlistRequests = new Map<string, Promise<RadioSetlists>>();
 
@@ -112,6 +113,7 @@ export function Tuner({
   const [channelIndex, setChannelIndex] = useState(initialBand.defaultStation);
   const [lockedIndex, setLockedIndex] = useState(initialBand.defaultStation);
   const [seeking, setSeeking] = useState(false);
+  const [switched, setSwitched] = useState(false);
   const [cueId, setCueId] = useState<string | null>(null);
   const [paused, setPaused] = useState(false);
   const [restored, setRestored] = useState(false);
@@ -144,7 +146,6 @@ export function Tuner({
   const spotifyMode = hasSpotify && !streamBlocked && Boolean(selectedTrack?.spotifyUrl);
   const snapshot = spotifyMode && spotify.snapshot?.id === selectedTrack?.id ? spotify.snapshot : null;
   const confirmedPlaying = snapshot?.playing;
-  const elapsed = Math.floor((snapshot?.position ?? 0) / 1000);
   const confirmedId = snapshot?.id;
   const track = snapshot ? tracks.find((item) => item.id === snapshot.id) : selectedTrack;
   const connecting = spotifyMode && (!snapshot || snapshot.buffering);
@@ -154,8 +155,10 @@ export function Tuner({
     : snapshot && track?.spotifyUrl
       ? { kind: "track", seed: spotifyUri(track.spotifyUrl) ?? track.spotifyUrl, playing, position: snapshot.position, duration: snapshot.duration }
       : { kind: "standby" };
-  const needle = channelIndex / Math.max(1, band.stations.length - 1) * 100;
-  const marks = [...new Set(Array.from({ length: 5 }, (_, i) => Math.round((band.stations.length - 1) * i / 4)))];
+  const lastPreset = Math.max(1, band.stations.length - 1);
+  const needle = channelIndex / lastPreset;
+  const count = band.stations.length;
+  const density = count <= 12 ? "s" : count <= 19 ? "m" : count <= 23 ? "l" : "xl";
   const world = getWorld(band.id);
 
   useEffect(() => {
@@ -250,7 +253,7 @@ export function Tuner({
     const playable = forSpotify ? findPlayable(list, index, direction, unavailable.current) : undefined;
     const selected = playable ?? requested;
     if (forSpotify && list.length) {
-      if (!playable) tell("Spotify is unavailable on this station. Simulated radio.");
+      if (!playable) tell(NO_SPOTIFY_HERE);
       else if (fromError) tell("Spotify couldn’t play a track. Skipped ahead.");
       else if (playable.id !== requested?.id) tell("Skipped a track without a Spotify link.");
     }
@@ -285,6 +288,7 @@ export function Tuner({
       if (changeBand) {
         setLockedIndex(next);
         setCueId(null);
+        setSwitched(true);
       }
       setSeeking(!reduce);
     };
@@ -295,16 +299,11 @@ export function Tuner({
       chooseTrack(list, 0, 1, continuePlaying);
       setAnnouncement(`Tuned to ${station.name}, ${selected.name}`);
     };
-    if (changeBand && !reduce && document.startViewTransition) {
-      const transition = document.startViewTransition(() => flushSync(setDial));
-      void transition.updateCallbackDone.then(() => {
-        if (scan.current === scanId) lockTimer.current = window.setTimeout(lock, SCAN_TIME);
-      });
-    } else {
-      setDial();
-      if (reduce) lock();
-      else lockTimer.current = window.setTimeout(lock, SCAN_TIME);
-    }
+    // A new world is a tuning sweep inside the receiver: the skin and backdrop follow in CSS,
+    // and nothing outside the receiver is snapshotted or redrawn.
+    setDial();
+    if (reduce) lock();
+    else lockTimer.current = window.setTimeout(lock, changeBand ? BAND_SCAN_TIME : SCAN_TIME);
   }
 
   function cueRow(id: string) {
@@ -380,30 +379,51 @@ export function Tuner({
     const text = [songText.current, artistText.current];
     const update = () => {
       for (const item of text) {
-        if (item) item.tabIndex = item.scrollHeight > item.clientHeight ? 0 : -1;
+        if (item) item.tabIndex = item.scrollHeight > item.clientHeight || item.scrollWidth > item.clientWidth ? 0 : -1;
       }
     };
     const observer = new ResizeObserver(update);
     for (const item of text) {
       if (!item) continue;
       item.scrollTop = 0;
+      item.scrollLeft = 0;
       observer.observe(item);
     }
     update();
     return () => observer.disconnect();
-  }, [cueTitle, cueArtist]);
+  }, [cueTitle, cueArtist, band.id]);
 
   const notice = message || (live.status === "live"
     ? "Live visualizer on: the meter reacts to this tab’s sound. Nothing is recorded, stored or sent."
     : spotify.status === "failed"
-    ? "Spotify unavailable. Using simulated radio."
+    ? "Spotify didn’t load, so the setlist moves on without sound."
     : spotifyMode
       ? snapshot?.duration && snapshot.duration <= 31000
         ? "Playing a preview of up to 30 seconds. Sign in to Spotify for full tracks where available."
         : "Spotify may offer a preview when you’re signed out."
       : streamBlocked && canStartSpotify
-        ? "Spotify is unavailable on this station. Simulated radio."
+        ? NO_SPOTIFY_HERE
         : canStartSpotify ? "Press play to load Spotify." : "This station has no Spotify tracks.");
+
+
+  // The needle and its label slide on the compositor: a share of the scale's width, never `left`.
+  const needleAt = `calc(${needle} * (100cqw - 100%)) 0`;
+  const linkStation = candidate.href !== currentHref;
+  const identity = (
+    <>
+      <span className="tuner__caption">
+        {candidate.isFrequency ? (candidate.logo ? `FM ${candidate.code}` : "FM / MHz") : "Station"}
+      </span>
+      {candidate.logo ? (
+        <LogoPlate key={candidate.href} logo={candidate.logo} size="tuner" eager />
+      ) : (
+        <span key={candidate.href} className="tuner__code" data-frequency={candidate.isFrequency}>{candidate.code}</span>
+      )}
+      <span className="tuner__station" title={candidate.name}>{candidate.name}</span>
+      <span className="tuner__style">{candidate.kind === "talk" ? "Talk radio" : candidate.musicStyle}</span>
+      {linkStation ? <span className="tuner__station-go" aria-hidden="true">Station page <span>→</span></span> : null}
+    </>
+  );
 
   return (
     <div
@@ -412,6 +432,7 @@ export function Tuner({
       data-station={channel.href}
       data-multi={bands.length > 1}
       data-seeking={seeking}
+      data-switched={switched}
       data-playing={playing}
       aria-label="Radio tuner"
       role="region"
@@ -425,6 +446,7 @@ export function Tuner({
                 <button
                   key={preset.id}
                   type="button"
+                  data-world={preset.id}
                   onClick={() => { if (index !== bandIndex) tune(preset.defaultStation, index); }}
                   aria-label={preset.name}
                   aria-pressed={index === bandIndex}
@@ -455,93 +477,88 @@ export function Tuner({
               </span>
             </button>
             <span id={liveNoteId} className="visually-hidden">{LIVE_NOTE}</span>
-            <span className="tuner__mode">
-              {spotifyMode ? `Spotify · ${Math.floor(elapsed / 60)}:${String(elapsed % 60).padStart(2, "0")}` : "Simulated radio"}
-            </span>
           </span>
         </div>
 
         <div className="tuner__glass">
           <div className="tuner__readout">
-            <div className="tuner__identity">
-              {candidate.logo ? (
-                <>
-                  <span className="tuner__caption">{candidate.isFrequency ? `FM ${candidate.code}` : "Station"}</span>
-                  <LogoPlate key={candidate.href} logo={candidate.logo} size="tuner" eager />
-                </>
-              ) : (
-                <>
-                  <span className="tuner__caption">{candidate.isFrequency ? "FM / MHz" : "Station"}</span>
-                  <span className="tuner__code" data-frequency={candidate.isFrequency}>{candidate.code}</span>
-                </>
-              )}
-              <span className="tuner__station" title={candidate.name}>{candidate.name}</span>
-            </div>
+            {linkStation ? (
+              <a className="tuner__identity" href={candidate.href} aria-label={`Open ${candidate.name} station page`}>{identity}</a>
+            ) : (
+              <div className="tuner__identity">{identity}</div>
+            )}
             <div className="tuner__program">
               <span className="tuner__caption">
                 {seeking ? "Acquiring signal" : connecting ? "Cueing track" : track ? (playing ? "Now playing" : "Paused") : "On this station"}
               </span>
-              <span className="tuner__song" ref={songText} data-long={cueTitle.length > 22}
+              {/* The artist line sits above the title, so a one-line title leaves its spare line below. */}
+              <span className="tuner__artist" ref={artistText} title={cueArtist}>{cueArtist}</span>
+              {/* Keyed by world: its typeface changes with the world, so the text is replaced, not moved. */}
+              <span key={band.id} className="tuner__song" ref={songText} data-long={cueTitle.length > 22}
                 data-extended={cueTitle.length > 50} title={cueTitle}>{cueTitle}</span>
-              <span className="tuner__artist" ref={artistText} data-long={cueArtist.length > 42}
-                title={cueArtist}>{cueArtist}</span>
+              <div className="tuner__transport js-only" role="group" aria-label="Playback">
+                <button type="button" aria-label="Previous track" disabled={tracks.length < 2} onClick={() => moveTrack(-1)}>
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 5l-8 5 8 5z M4 5h2v10H4z" /></svg>
+                </button>
+                <button type="button" className="tuner__play" disabled={!track} aria-label={playLabel} onClick={togglePlayback}>
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d={pauseControl ? "M5 4h3v12H5z M12 4h3v12h-3z" : "M6 4l10 6-10 6z"} /></svg>
+                </button>
+                <button type="button" aria-label="Next track" disabled={tracks.length < 2} onClick={() => moveTrack(1)}>
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5l8 5-8 5z M14 5h2v10h-2z" /></svg>
+                </button>
+                {onStation && track ? (
+                  <a href={`#${track.id}`} className="tuner__jump">Current track <span aria-hidden="true">↓</span></a>
+                ) : null}
+              </div>
+              <div className="tuner__deck js-reserve">
+                <div className="tuner__stream" data-active={spotifyMode}>
+                  <div className="tuner__embed" data-visible={spotifyMode} ref={spotify.slot} />
+                  {!spotifyMode ? <div key={band.id} className="tuner__stream-id" aria-hidden="true"><span>{world.city}</span> <span>{world.era}</span></div> : null}
+                </div>
+                <p className="tuner__message" role="status">{notice}</p>
+              </div>
             </div>
             <ReceiverMeter source={meterSource} analyser={live.analyser} world={band.id} />
           </div>
-          <div className="tuner__dial-label" aria-hidden="true">Station presets <span className="js-only">Drag to tune</span></div>
-          <div className="tuner__dial">
-            <div className="tuner__scale" aria-hidden="true">
-              <div className="tuner__ticks" />
-              <div className="tuner__needle" style={{ left: `${needle}%` }} />
-              {marks.map((mark) => (
-                <span key={mark} style={{ left: `${mark / Math.max(1, band.stations.length - 1) * 100}%` }}>
-                  {String(mark + 1).padStart(2, "0")}
-                </span>
-              ))}
+          <div className="tuner__dial" data-density={density}>
+            <div className="tuner__dial-inner">
+              <div className="tuner__scale" aria-hidden="true">
+                <ol className="tuner__marks" key={band.id}>
+                  {band.stations.map((station, index) => (
+                    <li
+                      key={station.href}
+                      className="tuner__mark"
+                      style={{ left: `${index / lastPreset * 100}%` }}
+                      data-tuned={index === lockedIndex}
+                      data-under={index === channelIndex}
+                    >
+                      {station.logo ? (
+                        <LogoPlate logo={station.logo} size="sm" />
+                      ) : (
+                        <span className="tuner__mark-code">{station.code}</span>
+                      )}
+                      <span className="tuner__mark-name">{station.name}</span>
+                    </li>
+                  ))}
+                </ol>
+                <div className="tuner__ticks" />
+                <div className="tuner__needle" style={{ translate: needleAt }} />
+                <span className="tuner__needle-label" style={{ translate: needleAt }}>{candidate.name}</span>
+              </div>
+              <input
+                type="range"
+                className="tuner__range js-only"
+                aria-label={`Tune ${band.name} stations`}
+                aria-valuetext={`${candidate.name}, station ${channelIndex + 1} of ${band.stations.length}`}
+                min={0}
+                max={band.stations.length - 1}
+                value={channelIndex}
+                onChange={(event) => tune(event.currentTarget.valueAsNumber)}
+              />
             </div>
-            <input
-              type="range"
-              className="tuner__range js-only"
-              aria-label={`Tune ${band.name} stations`}
-              aria-valuetext={`${candidate.name}, station ${channelIndex + 1} of ${band.stations.length}`}
-              min={0}
-              max={band.stations.length - 1}
-              value={channelIndex}
-              onChange={(event) => tune(event.currentTarget.valueAsNumber)}
-            />
           </div>
         </div>
 
-        <div className="tuner__deck">
-          <div className="tuner__transport js-only">
-            <button type="button" aria-label="Previous track" disabled={tracks.length < 2} onClick={() => moveTrack(-1)}>
-              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 5l-8 5 8 5z M4 5h2v10H4z" /></svg>
-            </button>
-            <button type="button" disabled={!track} aria-label={playLabel} onClick={togglePlayback}>
-              <svg viewBox="0 0 20 20" aria-hidden="true"><path d={pauseControl ? "M5 4h3v12H5z M12 4h3v12h-3z" : "M6 4l10 6-10 6z"} /></svg>
-            </button>
-            <button type="button" aria-label="Next track" disabled={tracks.length < 2} onClick={() => moveTrack(1)}>
-              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5l8 5-8 5z M14 5h2v10h-2z" /></svg>
-            </button>
-          </div>
-          <p className="tuner__signal" aria-hidden="true">
-            <span>{seeking ? "Scanning" : "Signal locked"}</span>
-            <span>{channelIndex + 1} / {band.stations.length}</span>
-          </p>
-          <div className="tuner__links">
-            {multi ? <a href={band.href}>Browse {band.shortName.length > 3 ? band.shortName : `GTA ${band.shortName}`}</a> : null}
-            {onStation ? (
-              track ? <a href={`#${track.id}`} className="tuner__open">Current track <span aria-hidden="true">↓</span></a> : null
-            ) : (
-              <a href={candidate.href} className="tuner__open">Open station</a>
-            )}
-          </div>
-        </div>
-        <div className="tuner__stream js-reserve">
-          <div className="tuner__embed" data-visible={spotifyMode} ref={spotify.slot} />
-          {!spotifyMode ? <div className="tuner__stream-id"><span>{world.city}</span> <span>{world.era}</span></div> : null}
-          <p className="tuner__message" role="status">{notice}</p>
-        </div>
         <span className="visually-hidden" role="status">{announcement}</span>
       </div>
     </div>

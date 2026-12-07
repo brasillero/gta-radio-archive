@@ -102,11 +102,18 @@
   height: 58%;
 }
 
+/*
+ * One backdrop per world, stacked. The tuned world's art is shown; when the world changes the
+ * new art fades in on top while the old one stays put underneath until the fade is done, so
+ * the hero never dips to its bare colour. Art that has never been shown stays display:none,
+ * so its lazy image is not fetched until that world is chosen (or its key is hovered).
+ */
 .home-horizon .world-scene {
   position: absolute;
   width: 100%;
   height: 100%;
   display: none;
+  z-index: 0;
 }
 
 .home-hero:has(.tuner[data-game="gta-iii"]) { --horizon-case: #131e1a; }
@@ -121,7 +128,45 @@
 .home-hero:has(.tuner[data-game="gta-iv"]) .world-scene--gta-iv,
 .home-hero:has(.tuner[data-game="gta-v"]) .world-scene--gta-v {
   display: block;
+  z-index: 1;
 }
+
+/* Warm a world's art while the pointer or focus is on its key, so the crossfade has it ready. */
+.home-hero:has(.tuner__presets [data-world="gta-iii"]:is(:hover, :focus-visible)) .world-scene--gta-iii,
+.home-hero:has(.tuner__presets [data-world="gta-vice-city"]:is(:hover, :focus-visible)) .world-scene--gta-vice-city,
+.home-hero:has(.tuner__presets [data-world="gta-san-andreas"]:is(:hover, :focus-visible)) .world-scene--gta-san-andreas,
+.home-hero:has(.tuner__presets [data-world="gta-iv"]:is(:hover, :focus-visible)) .world-scene--gta-iv,
+.home-hero:has(.tuner__presets [data-world="gta-v"]:is(:hover, :focus-visible)) .world-scene--gta-v {
+  display: block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .home-hero { transition: --horizon-case 420ms ease; }
+
+  /* The outgoing art stays displayed under the incoming one for the length of the fade. */
+  .home-horizon .world-scene {
+    transition: display 0s 480ms allow-discrete;
+  }
+
+  /* The incoming art shows at once and, after a world key was pressed, fades in on top. */
+  .home-hero:has(.tuner[data-game="gta-iii"]) .world-scene--gta-iii,
+  .home-hero:has(.tuner[data-game="gta-vice-city"]) .world-scene--gta-vice-city,
+  .home-hero:has(.tuner[data-game="gta-san-andreas"]) .world-scene--gta-san-andreas,
+  .home-hero:has(.tuner[data-game="gta-iv"]) .world-scene--gta-iv,
+  .home-hero:has(.tuner[data-game="gta-v"]) .world-scene--gta-v {
+    transition: none;
+  }
+
+  .home-hero:has(.tuner[data-switched="true"][data-game="gta-iii"]) .world-scene--gta-iii,
+  .home-hero:has(.tuner[data-switched="true"][data-game="gta-vice-city"]) .world-scene--gta-vice-city,
+  .home-hero:has(.tuner[data-switched="true"][data-game="gta-san-andreas"]) .world-scene--gta-san-andreas,
+  .home-hero:has(.tuner[data-switched="true"][data-game="gta-iv"]) .world-scene--gta-iv,
+  .home-hero:has(.tuner[data-switched="true"][data-game="gta-v"]) .world-scene--gta-v {
+    animation: horizon-in 440ms ease both;
+  }
+}
+
+@keyframes horizon-in { from { opacity: 0; } }
 
 .world-scene--photo {
   overflow: clip;
@@ -149,6 +194,7 @@
 }
 
 .home-horizon::after {
+  z-index: 2;
   background:
     linear-gradient(0deg, #171b24 0%, color-mix(in srgb, #171b24 45%, transparent) 38%, transparent 74%),
     linear-gradient(90deg, color-mix(in srgb, var(--horizon-case, #0d131a) 86%, transparent) 0%, color-mix(in srgb, var(--horizon-case, #0d131a) 26%, transparent) 48%, color-mix(in srgb, var(--horizon-case, #0d131a) 74%, transparent) 100%);
@@ -617,187 +663,7 @@ html:not(.fragment-js) .world-page .track:target {
 }
 .site-header .preset-strip__key:focus-visible { outline-color: #fff; }
 
-.tuner {
-  --readout-height: 137px;
-  --tuner-muted: #d4dad9;
-  border-color: color-mix(in srgb, var(--world) 43%, #45484c);
-}
-.tuner__face {
-  background: repeating-linear-gradient(0deg, #fff06b0a 0 1px, transparent 1px 3px),
-    linear-gradient(var(--face-top), var(--face-bottom) 77%);
-}
-.home-receiver .tuner { --readout-height: 138px; }
-.home-receiver .tuner__presets { grid-template-columns: repeat(5, minmax(44px, 1fr)); }
-
-.tuner__readout {
-  grid-template-columns: minmax(108px, .56fr) minmax(0, 1fr);
-  gap: 10px;
-  padding-inline: clamp(8px, 1.25vw, 23px);
-}
-.tuner__readout { padding-block: 10px; align-items: stretch; }
-.tuner__identity,
-.tuner__program { grid-template-rows: 16px 54px minmax(0, 1fr); align-content: start; }
-.tuner__program { padding-inline-start: clamp(8px, 1.4vw, 23px); grid-template-rows: 16px 74px minmax(0, 1fr); }
-.home-receiver .tuner__identity { grid-template-rows: 16px 65px minmax(0, 1fr); }
-.tuner__meter { align-self: center; }
-.tuner[data-game="gta-iii"] .tuner__meter { --meter-low: #1fc46a; --meter-high: #c6ffd8; --meter-peak: #effff4; --meter-glow: #39ff8f99; }
-.tuner[data-game="gta-vice-city"] .tuner__meter { --meter-low: #3fd9c4; --meter-high: #ff8fd0; --meter-peak: #fff0fa; --meter-glow: #ff6fc890; }
-.tuner[data-game="gta-san-andreas"] .tuner__meter { --meter-low: #e8862e; --meter-high: #ffd98f; --meter-peak: #fff2d4; --meter-glow: #ffb3478f; }
-.tuner[data-game="gta-iv"] .tuner__meter { --meter-low: #5fb8e3; --meter-high: #e8f7ff; --meter-peak: #ffffff; --meter-glow: #8fd3ff80; }
-.tuner[data-game="gta-v"] .tuner__meter { --meter-low: #2f8cff; --meter-high: #b8ecff; --meter-peak: #ffffff; --meter-glow: #45b4ff8f; }
-.tuner__code,
-.tuner__station,
-.tuner__song,
-.tuner__artist {
-  overflow: visible;
-  white-space: normal;
-  overflow-wrap: anywhere;
-  text-overflow: clip;
-}
-.tuner__code,
-.home-receiver .tuner__code {
-  font: 700 clamp(26px, 3.4vw, 52px)/1.04 var(--readout-display);
-  letter-spacing: -.035em;
-}
-.tuner__code[data-frequency="true"] { white-space: nowrap; }
-/* The logo fills the readout row the code would use, at twice its height or the column's width. */
-.station-logo--tuner {
-  justify-self: start;
-  height: 100%;
-  aspect-ratio: 2;
-  max-width: 100%;
-  padding: 4px;
-  border-radius: 4px;
-}
-.tuner__code { align-self: start; }
-.tuner__station { align-self: start; }
-.tuner__song,
-.home-receiver .tuner__song {
-  font: 700 clamp(19px, 2.15vw, 29px)/1.05 var(--readout-display);
-  letter-spacing: -.025em;
-}
-.tuner__song[data-long="true"] { font-size: clamp(15px, 1.7vw, 22px); }
-.tuner__song[data-extended="true"] { font: 700 clamp(12px, 1vw, 16px)/1.12 var(--font-body); }
-.tuner__song, .tuner__artist { overflow: auto; scrollbar-width: thin; scrollbar-color: var(--world) var(--glass); }
-.tuner__song:focus-visible, .tuner__artist:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
-.tuner__station,
-.tuner__artist { color: #f2f1e9; font-size: 13px; line-height: 16px; margin-top: 2px; }
-.tuner__artist[data-long="true"] { font-size: 12px; line-height: 14px; }
-.tuner__needle { right: auto; width: 2px; }
-.tuner__dial-label {
-  display: flex;
-  justify-content: space-between;
-  padding-inline: 12px;
-  font: 600 11px/14px var(--readout-font);
-  color: var(--tuner-muted);
-}
-
-.tuner[data-game="gta-iii"] { border-radius: 15px; }
-.tuner[data-game="gta-iii"] .tuner__glass { border-radius: 18px / 12px; }
-.tuner[data-game="gta-iii"] .tuner__code { text-shadow: 0 0 8px #39ff8f55; }
-.tuner[data-game="gta-vice-city"] .tuner__glass { border-bottom-color: #48dbc4; }
-.tuner[data-game="gta-vice-city"] .tuner__ticks { color: #7cead9; }
-.tuner[data-game="gta-vice-city"] .tuner__transport button { box-shadow: inset 0 -3px #522743; border-color: #a4769a; }
-.tuner[data-game="gta-san-andreas"] .tuner__face { border-color: #aa825a; box-shadow: inset 0 0 0 1px #aa825a; }
-.tuner[data-game="gta-san-andreas"] .tuner__needle { color: #ff974e; }
-.tuner[data-game="gta-san-andreas"] .tuner__ticks { color: #ffeac1; }
-.tuner[data-game="gta-iv"] .tuner__face,
-.tuner[data-game="gta-iv"] .tuner__glass { border-radius: 2px; }
-.tuner[data-game="gta-iv"] .tuner__needle { color: #ffab6b; }
-.tuner[data-game="gta-v"] .tuner__glass { border-radius: 4px 13px 4px 13px; }
-.tuner[data-game="gta-v"] .tuner__needle { color: #ff9978; }
-.tuner[data-game="gta-v"] .tuner__open { border-radius: 0 8px 0 8px; }
-
-.tuner__stream { position: relative; min-width: 0; }
-.tuner__stream-id,
-.tuner__embed { min-height: 80px; }
-.tuner__embed[data-visible="false"] { display: none; }
-.tuner__embed iframe { display: block; width: 100%; max-width: 100%; height: 80px; border: 0; }
-.tuner__stream-id {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  align-content: center;
-  gap: 0 10px;
-  padding: 6px 14px;
-  color: var(--world);
-  background: linear-gradient(93deg, var(--glass), transparent);
-  border-inline-start: 3px solid var(--world);
-  font: 700 clamp(20px, 2.3vw, 32px)/1.08 var(--world-heading);
-}
-
-.tuner__stream-id span:last-child { color: #f0eee5; font: 700 13px var(--readout-font); }
-
-.tuner[data-game="gta-iii"] .tuner__stream-id {
-  background: repeating-linear-gradient(0deg, #82efb00e 0 1px, transparent 1px 4px), var(--glass);
-}
-.tuner[data-game="gta-vice-city"] .tuner__stream-id {
-  background:
-    radial-gradient(circle, var(--glass) 10%, #61c8b8 12%, var(--glass) 18% 34%, #ff9fdb66 36% 38%, transparent 41%) 97% 50% / 85px 60px no-repeat,
-    linear-gradient(102deg, var(--glass) 45%, #593353 45%);
-}
-.tuner[data-game="gta-san-andreas"] .tuner__stream-id {
-  background: repeating-linear-gradient(104deg, #ffd17c13 0 1px, transparent 1px 5px), linear-gradient(95deg, var(--glass), #61452b);
-}
-.tuner[data-game="gta-iv"] .tuner__stream-id {
-  background: linear-gradient(0deg, #152535, var(--glass));
-}
-.tuner[data-game="gta-v"] .tuner__stream-id {
-  background: linear-gradient(102deg, var(--glass) 74%, #8bdaff66 74% 75%, #173855 75% 79%, #ff9978 79% 80%, var(--glass) 80%);
-}
-.tuner__message {
-  padding-top: 5px;
-  min-height: 37px;
-  color: #f4efe7;
-  font-size: 12px;
-  line-height: 15px;
-}
-
-@media (min-width: 970px) {
-  .tuner__face { grid-template-columns: 138px minmax(0, 1fr); }
-  .tuner__plate, .tuner__glass { grid-column: 1 / -1; }
-  .tuner__deck {
-    align-items: start;
-    flex-direction: column;
-    justify-content: flex-start;
-    gap: 4px;
-  }
-  .receiver-layout .tuner__signal { display: none; }
-  .tuner__stream { border-inline-start: 1px solid #c2c5c34d; padding-inline-start: 8px; }
-  .tuner__stream-id { padding-inline: 10px; }
-  .home-receiver .tuner__face { grid-template-columns: minmax(275px, .65fr) minmax(0, 1fr); }
-  .home-receiver .tuner__deck { justify-content: center; }
-  .home-receiver .tuner__signal {
-    display: flex;
-    position: static;
-    transform: none;
-  }
-}
-
-@media (min-width: 1250px) {
-  .home-receiver .tuner__deck { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap; }
-  .home-receiver .tuner__signal { display: none; }
-}
-
-@media (min-width: 680px) {
-  .home-receiver .tuner__readout { grid-template-columns: minmax(142px, .46fr) minmax(0, 1fr) auto; }
-}
-@media (min-width: 1260px) {
-  .receiver-layout .tuner__readout { grid-template-columns: minmax(137px, .55fr) minmax(0, 1fr) 52px; }
-}
-@media (min-width: 970px) and (max-width: 1480px) {
-  .receiver-layout .tuner__code[data-frequency="true"] { font-size: 37px; }
-}
-@media (max-width: 679px) {
-  .home-receiver .tuner__readout { padding-inline: 8px; }
-  .tuner__code[data-frequency="true"],
-  .home-receiver .tuner__code[data-frequency="true"] { font-size: 29px; }
-  .tuner__station, .tuner__artist { font-size: 12px; }
-  .tuner__identity, .home-receiver .tuner__identity { grid-template-rows: 16px 39px minmax(0, 1fr); }
-}
 @media (prefers-reduced-motion: no-preference) {
-  .tuner__needle { transition: left 190ms cubic-bezier(.2, .72, .22, 1); }
-  .home-horizon { view-transition-name: horizon; }
   .world-preview__portal .world-scene__img { transition: filter 180ms ease; }
   .world-preview__portal:hover .world-scene__img { filter: brightness(1.08); }
   @keyframes rain-fall { to { transform: translate(-20px, 42px); } }
