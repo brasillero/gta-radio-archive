@@ -223,8 +223,8 @@
    * The case, faceplate and screen are tinted glass over a blur of what is behind the receiver,
    * so the world's art glows through as colour and light while the text keeps its contrast.
    */
-  --see-through: 0.62;
-  background: rgb(11 13 18 / 0.5);
+  --see-through: 0.4;
+  background: rgb(11 13 18 / 0.28);
   -webkit-backdrop-filter: blur(16px) saturate(1.25);
   backdrop-filter: blur(16px) saturate(1.25);
   padding: 4px;
@@ -244,7 +244,7 @@
   border: 1px solid #55535d;
   border-radius: 10px;
   background: repeating-linear-gradient(0deg, #fff06b0a 0 1px, transparent 1px 3px),
-    linear-gradient(color-mix(in srgb, var(--face-top) 52%, transparent), color-mix(in srgb, var(--face-bottom) 64%, transparent) 77%);
+    linear-gradient(color-mix(in srgb, var(--face-top) 30%, transparent), color-mix(in srgb, var(--face-bottom) 40%, transparent) 77%);
 }
 
 /* Plate: world keys on the left, the live visualizer switch on the right, one 44px row. */
@@ -267,6 +267,11 @@
 }
 
 .tuner__band { padding-inline: 6px; color: #e6e4df; }
+
+/* The glass is see-through, so text on it carries a soft shadow to stay clear over bright art. */
+.tuner__screen,
+.tuner__dial,
+.tuner__plate { text-shadow: 0 1px 2px rgb(0 0 0 / 0.55); }
 
 /* The world keys: a segmented switch, each key with its world's lamp. */
 .tuner__presets {
@@ -550,7 +555,7 @@ a.tuner__identity:focus-visible .tuner__station {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: var(--world);
+  color: color-mix(in srgb, var(--world) 72%, #fff);
   text-transform: uppercase;
 }
 
@@ -787,7 +792,7 @@ a.tuner__identity:focus-visible .tuner__station {
   margin: 0;
   padding: 0 18px;
   color: var(--tuner-muted);
-  background: rgb(0 0 0 / 0.26);
+  background: rgb(0 0 0 / 0.42);
   border: 1px solid var(--tuner-rule);
   border-radius: 12px;
   font: 500 14px/20px var(--font-body);

@@ -197,8 +197,8 @@
 .home-horizon::after {
   z-index: 2;
   background:
-    linear-gradient(0deg, color-mix(in srgb, #171b24 72%, transparent) 0%, color-mix(in srgb, #171b24 30%, transparent) 40%, transparent 70%),
-    linear-gradient(90deg, color-mix(in srgb, var(--horizon-case, #0d131a) 86%, transparent) 0%, color-mix(in srgb, var(--horizon-case, #0d131a) 26%, transparent) 48%, color-mix(in srgb, var(--horizon-case, #0d131a) 74%, transparent) 100%);
+    linear-gradient(0deg, color-mix(in srgb, #171b24 45%, transparent) 0%, color-mix(in srgb, #171b24 12%, transparent) 40%, transparent 70%),
+    linear-gradient(90deg, color-mix(in srgb, var(--horizon-case, #0d131a) 70%, transparent) 0%, color-mix(in srgb, var(--horizon-case, #0d131a) 14%, transparent) 48%, color-mix(in srgb, var(--horizon-case, #0d131a) 50%, transparent) 100%);
 }
 
 .world-banner > .world-scene { z-index: -2; }
