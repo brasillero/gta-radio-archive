@@ -109,6 +109,9 @@ async function fileInfo(path) {
 function cacheControlFor(pathname, ext) {
   if (pathname.startsWith("/_next/static/")) return "public, max-age=31536000, immutable";
   if (ext === ".html") return "no-cache";
+  // Game art and station logos change only with a new release; a day keeps page switches from
+  // revalidating dozens of images, and stale-while-revalidate refreshes them in the background.
+  if (/^\/(game-art|station-logos)\//.test(pathname)) return "public, max-age=86400, stale-while-revalidate=604800";
   return "public, max-age=0, must-revalidate";
 }
 

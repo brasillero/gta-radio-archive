@@ -343,7 +343,6 @@
     inset 0 0 0 1px rgb(255 255 255 / 0.06),
     0 1px 2px rgb(0 0 0 / 0.2),
     0 24px 60px -24px rgb(0 0 0 / 0.6);
-  view-transition-name: receiver;
 }
 
 /*
@@ -1698,20 +1697,12 @@ a.tuner__station:focus-visible { outline: 2px solid currentColor; outline-offset
 }
 
 /*
- * Motion. Page navigations crossfade with the browser's default blend and the receiver morphs
- * into its place on the next page. A world switch on the home receiver is not a view
- * transition: the receiver's skin blends through its registered colours, the backdrop art
+ * Motion. Page navigations have no view transition: a cross-document transition holds the old
+ * page until the new one is ready and then animates, which made every page switch feel slow.
+ * A world switch blends the receiver's skin through its registered colours, the backdrop art
  * crossfades and the dial sweeps, while the rest of the page stays as it is.
  */
 @media (prefers-reduced-motion: no-preference) {
-  @view-transition {
-    navigation: auto;
-  }
-
-  ::view-transition-group(receiver) {
-    animation-duration: 280ms;
-  }
-
   .tuner {
     transition: --world 420ms ease, --glass 420ms ease, --face-top 420ms ease, --face-bottom 420ms ease, border-radius 420ms ease;
   }
