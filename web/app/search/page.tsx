@@ -125,7 +125,7 @@ export default function SearchPage() {
               <ul>
                 {games.map((game, index) => (
                   <li key={game.slug}>
-                    <Link prefetch={false} href={game.href}>
+                    <Link href={game.href}>
                       <span className="browse__index" aria-hidden="true">
                         {index + 1}
                       </span>

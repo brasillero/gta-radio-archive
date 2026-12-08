@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ArchiveHeader } from "@/components/archive-header";
@@ -191,7 +192,7 @@ export default async function StationPage({ params }: StationPageProps) {
           <div className="shell page-intro page-intro--station receiver-layout">
             <div>
               <nav aria-label="Breadcrumb" className="breadcrumb">
-                <a href={game.href}>{game.game.name}</a>
+                <Link href={game.href}>{game.game.name}</Link>
               </nav>
               <div className="station-hero">
                 <StationLogo
@@ -377,7 +378,7 @@ export default async function StationPage({ params }: StationPageProps) {
               <ul>
                 {game.stations.map((other) => (
                   <li key={other.slug}>
-                    <a href={other.href} aria-current={other.slug === view.slug ? "page" : undefined}>
+                    <Link href={other.href} aria-current={other.slug === view.slug ? "page" : undefined}>
                       <StationLogo
                         logo={other.logo}
                         name={other.station.name}
@@ -387,7 +388,7 @@ export default async function StationPage({ params }: StationPageProps) {
                         size="sm"
                       />
                       <span className="station-nav__name">{other.station.name}</span>
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>

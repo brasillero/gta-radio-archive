@@ -52,7 +52,7 @@ export default async function GamePage({ params }: GamePageProps) {
               <p className="world-summary">{summary(game)}</p>
               <div className="world-actions">
                 <a href="#releases">Release history</a>
-                <Link prefetch={false} href={searchHref({ game: game.slug })}>Search this game</Link>
+                <Link href={searchHref({ game: game.slug })}>Search this game</Link>
               </div>
             </div>
             <RadioReceiver games={[game]} />
@@ -65,7 +65,7 @@ export default async function GamePage({ params }: GamePageProps) {
               {game.game.modes.length > 1 ? (
                 <nav className="world-modes" aria-label="Search by game mode">
                   {game.game.modes.map((mode) => (
-                    <Link key={mode.id} prefetch={false} href={searchHref({ game: game.slug, mode: mode.id })}>
+                    <Link key={mode.id} href={searchHref({ game: game.slug, mode: mode.id })}>
                       {mode.name}
                     </Link>
                   ))}

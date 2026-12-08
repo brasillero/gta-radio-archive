@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useId, useRef, useState, type CSSProperties } from "react";
+import Link from "next/link";
+import { useEffect, useId, useRef, useState, ViewTransition, type CSSProperties } from "react";
 import type { RadioSetlists, RadioTrack } from "@/lib/radio";
 import type { StationLogo } from "@/lib/station-logo";
 import { getWorld } from "@/lib/worlds";
@@ -444,7 +445,7 @@ export function Tuner({
       */}
       <span key={candidate.href} className="tuner__meta">
         {linkStation ? (
-          <a className="tuner__station" href={candidate.href} title={`Open ${candidate.name} station page`}>{candidate.name}</a>
+          <Link className="tuner__station" href={candidate.href} title={`Open ${candidate.name} station page`}>{candidate.name}</Link>
         ) : (
           <span className="tuner__station" title={candidate.name}>{candidate.name}</span>
         )}
@@ -465,201 +466,204 @@ export function Tuner({
   const shortWorld = (name: string) => name === "Vice City" ? "VC" : name === "San Andreas" ? "SA" : name;
 
   return (
-    <div
-      className="tuner"
-      data-game={band.id}
-      data-station={channel.href}
-      data-multi={multi}
-      data-seeking={seeking}
-      data-switched={switched}
-      data-playing={playing}
-      style={tunerStyle}
-      data-spotify={spotifyMode}
-      aria-label="Radio tuner"
-      role="region"
-      tabIndex={-1}
-    >
-      <div className="tuner__face">
-        <div className="tuner__plate">
-          {multi ? (
-            <div
-              className="tuner__presets js-only"
-              role="group"
-              aria-label="Game presets"
-              // The hover pill slides to the key under the pointer (CSS, from these properties).
-              onPointerMove={(event) => {
-                const box = event.currentTarget.getBoundingClientRect();
-                const key = event.target instanceof Element ? event.target.closest("button") : null;
-                if (key) {
-                  const rect = key.getBoundingClientRect();
-                  event.currentTarget.style.setProperty("--hx", `${rect.left - box.left}px`);
-                  event.currentTarget.style.setProperty("--hw", `${rect.width}px`);
-                  event.currentTarget.dataset.hover = "true";
-                }
+    // The receiver is one object across pages: on an in-app navigation it morphs into its new place.
+    <ViewTransition name="receiver" share="receiver-morph" default="none">
+      <div
+        className="tuner"
+        data-game={band.id}
+        data-station={channel.href}
+        data-multi={multi}
+        data-seeking={seeking}
+        data-switched={switched}
+        data-playing={playing}
+        style={tunerStyle}
+        data-spotify={spotifyMode}
+        aria-label="Radio tuner"
+        role="region"
+        tabIndex={-1}
+      >
+        <div className="tuner__face">
+          <div className="tuner__plate">
+            {multi ? (
+              <div
+                className="tuner__presets js-only"
+                role="group"
+                aria-label="Game presets"
+                // The hover pill slides to the key under the pointer (CSS, from these properties).
+                onPointerMove={(event) => {
+                  const box = event.currentTarget.getBoundingClientRect();
+                  const key = event.target instanceof Element ? event.target.closest("button") : null;
+                  if (key) {
+                    const rect = key.getBoundingClientRect();
+                    event.currentTarget.style.setProperty("--hx", `${rect.left - box.left}px`);
+                    event.currentTarget.style.setProperty("--hw", `${rect.width}px`);
+                    event.currentTarget.dataset.hover = "true";
+                  }
+                }}
+                onPointerLeave={(event) => { event.currentTarget.dataset.hover = "false"; }}
+              >
+                {bands.map((preset, index) => (
+                  <button
+                    key={preset.id}
+                    type="button"
+                    data-world={preset.id}
+                    onClick={() => { if (index !== bandIndex) tune(preset.defaultStation, index); }}
+                    aria-label={preset.name}
+                    aria-pressed={index === bandIndex}
+                  >
+                    <span className="tuner__preset-led" aria-hidden="true" />
+                    <span className="tuner__preset-long" aria-hidden="true">
+                      {preset.shortName.length > 3 ? preset.shortName : `GTA ${preset.shortName}`}
+                    </span>
+                    <span className="tuner__preset-short" aria-hidden="true">{shortWorld(preset.shortName)}</span>
+                  </button>
+                ))}
+              </div>
+            ) : <span className="tuner__band">{world.deck}</span>}
+            <button
+              type="button"
+              className="tuner__live js-only"
+              aria-pressed={live.status === "live"}
+              aria-describedby={liveNoteId}
+              data-state={live.status}
+              disabled={live.status === "starting"}
+              title={LIVE_NOTE}
+              onClick={() => {
+                if (live.status === "live") live.stop();
+                else void live.start();
               }}
-              onPointerLeave={(event) => { event.currentTarget.dataset.hover = "false"; }}
             >
-              {bands.map((preset, index) => (
-                <button
-                  key={preset.id}
-                  type="button"
-                  data-world={preset.id}
-                  onClick={() => { if (index !== bandIndex) tune(preset.defaultStation, index); }}
-                  aria-label={preset.name}
-                  aria-pressed={index === bandIndex}
-                >
-                  <span className="tuner__preset-led" aria-hidden="true" />
-                  <span className="tuner__preset-long" aria-hidden="true">
-                    {preset.shortName.length > 3 ? preset.shortName : `GTA ${preset.shortName}`}
+              <span className="tuner__live-chip">
+                <span className="tuner__live-led" aria-hidden="true" />
+                {/* On a narrow receiver the switch is just its lamp and this level icon. */}
+                <svg className="tuner__live-icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M3 10v3M6.5 6v7M10 3v10M13.5 8v5" />
+                </svg>
+                {/* One line of text, so the label and its state share a baseline. */}
+                <span className="tuner__live-text">
+                  Visualizer{" "}
+                  <span className="tuner__live-state">
+                    {live.status === "live" ? "live from this tab" : live.status === "starting" ? "connecting…" : "simulated"}
                   </span>
-                  <span className="tuner__preset-short" aria-hidden="true">{shortWorld(preset.shortName)}</span>
-                </button>
-              ))}
-            </div>
-          ) : <span className="tuner__band">{world.deck}</span>}
-          <button
-            type="button"
-            className="tuner__live js-only"
-            aria-pressed={live.status === "live"}
-            aria-describedby={liveNoteId}
-            data-state={live.status}
-            disabled={live.status === "starting"}
-            title={LIVE_NOTE}
-            onClick={() => {
-              if (live.status === "live") live.stop();
-              else void live.start();
-            }}
-          >
-            <span className="tuner__live-chip">
-              <span className="tuner__live-led" aria-hidden="true" />
-              {/* On a narrow receiver the switch is just its lamp and this level icon. */}
-              <svg className="tuner__live-icon" viewBox="0 0 16 16" aria-hidden="true">
-                <path d="M3 10v3M6.5 6v7M10 3v10M13.5 8v5" />
-              </svg>
-              {/* One line of text, so the label and its state share a baseline. */}
-              <span className="tuner__live-text">
-                Visualizer{" "}
-                <span className="tuner__live-state">
-                  {live.status === "live" ? "live from this tab" : live.status === "starting" ? "connecting…" : "simulated"}
                 </span>
               </span>
-            </span>
-          </button>
-          <span id={liveNoteId} className="visually-hidden">{LIVE_NOTE}</span>
-        </div>
+            </button>
+            <span id={liveNoteId} className="visually-hidden">{LIVE_NOTE}</span>
+          </div>
 
-        <div className="tuner__glass">
-          <div className="tuner__screen">
-            {/* "here": the station this page is about, whose logo and name the page header already shows. */}
-            <div className="tuner__identity" data-here={!linkStation} data-on-page={currentHref ? true : undefined}>{identity}</div>
-            <div className="tuner__program">
-              <span className="tuner__status">
-                <span className="tuner__status-led" aria-hidden="true" />
-                {seeking ? "Tuning" : connecting ? "Cueing track" : track ? (playing ? "Now playing" : "Paused") : "On this station"}
-              </span>
-              {/*
-                Title and artist, one line each. Keyed by what they show, so a new track replaces them
-                rather than moving them.
-              */}
-              <div key={`${band.id}|${cueTitle}|${cueArtist}`} className="tuner__now">
-                <span
-                  className="tuner__song"
-                  ref={songText}
-                  title={cueTitle}
-                  data-marquee={marquee > 0}
-                  style={marqueeStyle}
-                >
-                  <span className="tuner__song-track">
-                    <span className="tuner__song-run" ref={songRun}>{cueTitle}</span>
-                    {marquee > 0 ? <span className="tuner__song-run" aria-hidden="true">{cueTitle}</span> : null}
-                  </span>
+          <div className="tuner__glass">
+            <div className="tuner__screen">
+              {/* "here": the station this page is about, whose logo and name the page header already shows. */}
+              <div className="tuner__identity" data-here={!linkStation} data-on-page={currentHref ? true : undefined}>{identity}</div>
+              <div className="tuner__program">
+                <span className="tuner__status">
+                  <span className="tuner__status-led" aria-hidden="true" />
+                  {seeking ? "Tuning" : connecting ? "Cueing track" : track ? (playing ? "Now playing" : "Paused") : "On this station"}
                 </span>
-                <span className="tuner__artist" ref={artistText} title={cueArtist}>{cueArtist}</span>
-              </div>
-              {/* The meter fills what the title leaves of this column (a strip on a phone). */}
-              <ReceiverMeter source={meterSource} analyser={live.analyser} world={band.id} />
-            </div>
-            {upNext.length ? (
-              <div className="tuner__next" aria-hidden={seeking}>
-                <span className="tuner__next-label">Up next</span>
-                <ol>
-                  {seeking ? null : upNext.map((item, index) => (
-                    <li key={item.id}>
-                      <span className="tuner__next-n">{String(index + 1).padStart(2, "0")}</span>
-                      <span className="tuner__next-title">{item.title}</span>
-                      <span className="tuner__next-artist">{item.artist}</span>
-                    </li>
-                  ))}
-                </ol>
-              </div>
-            ) : null}
-            <div className="tuner__controls">
-              <div className="tuner__transport js-only" role="group" aria-label="Playback">
-                <button type="button" aria-label="Previous track" disabled={tracks.length < 2} onClick={() => moveTrack(-1)}>
-                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 5l-8 5 8 5z M4 5h2v10H4z" /></svg>
-                </button>
-                <button type="button" className="tuner__play" disabled={!track} aria-label={playLabel} onClick={togglePlayback}>
-                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d={pauseControl ? "M5 4h3v12H5z M12 4h3v12h-3z" : "M6 4l10 6-10 6z"} /></svg>
-                </button>
-                <button type="button" aria-label="Next track" disabled={tracks.length < 2} onClick={() => moveTrack(1)}>
-                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5l8 5-8 5z M14 5h2v10h-2z" /></svg>
-                </button>
-              </div>
-              <div className="tuner__deck js-reserve">
-                <div className="tuner__stream">
-                  <div className="tuner__embed" data-visible={spotifyMode} ref={spotify.slot} />
-                  {!spotifyMode ? (
-                    <p className="tuner__standby">
-                      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" /><path d="M6.5 9.2c3.8-1.1 7.6-.8 11 1M7.2 12.4c3.1-.8 6.2-.5 9 .9M7.9 15.4c2.4-.6 4.8-.4 6.9.7" /></svg>
-                      <span>{standby}</span>
-                    </p>
-                  ) : null}
+                {/*
+                  Title and artist, one line each. Keyed by what they show, so a new track replaces them
+                  rather than moving them.
+                */}
+                <div key={`${band.id}|${cueTitle}|${cueArtist}`} className="tuner__now">
+                  <span
+                    className="tuner__song"
+                    ref={songText}
+                    title={cueTitle}
+                    data-marquee={marquee > 0}
+                    style={marqueeStyle}
+                  >
+                    <span className="tuner__song-track">
+                      <span className="tuner__song-run" ref={songRun}>{cueTitle}</span>
+                      {marquee > 0 ? <span className="tuner__song-run" aria-hidden="true">{cueTitle}</span> : null}
+                    </span>
+                  </span>
+                  <span className="tuner__artist" ref={artistText} title={cueArtist}>{cueArtist}</span>
                 </div>
-                <p className="tuner__message" role="status">{notice}</p>
+                {/* The meter fills what the title leaves of this column (a strip on a phone). */}
+                <ReceiverMeter source={meterSource} analyser={live.analyser} world={band.id} />
+              </div>
+              {upNext.length ? (
+                <div className="tuner__next" aria-hidden={seeking}>
+                  <span className="tuner__next-label">Up next</span>
+                  <ol>
+                    {seeking ? null : upNext.map((item, index) => (
+                      <li key={item.id}>
+                        <span className="tuner__next-n">{String(index + 1).padStart(2, "0")}</span>
+                        <span className="tuner__next-title">{item.title}</span>
+                        <span className="tuner__next-artist">{item.artist}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              ) : null}
+              <div className="tuner__controls">
+                <div className="tuner__transport js-only" role="group" aria-label="Playback">
+                  <button type="button" aria-label="Previous track" disabled={tracks.length < 2} onClick={() => moveTrack(-1)}>
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 5l-8 5 8 5z M4 5h2v10H4z" /></svg>
+                  </button>
+                  <button type="button" className="tuner__play" disabled={!track} aria-label={playLabel} onClick={togglePlayback}>
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d={pauseControl ? "M5 4h3v12H5z M12 4h3v12h-3z" : "M6 4l10 6-10 6z"} /></svg>
+                  </button>
+                  <button type="button" aria-label="Next track" disabled={tracks.length < 2} onClick={() => moveTrack(1)}>
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5l8 5-8 5z M14 5h2v10h-2z" /></svg>
+                  </button>
+                </div>
+                <div className="tuner__deck js-reserve">
+                  <div className="tuner__stream">
+                    <div className="tuner__embed" data-visible={spotifyMode} ref={spotify.slot} />
+                    {!spotifyMode ? (
+                      <p className="tuner__standby">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" /><path d="M6.5 9.2c3.8-1.1 7.6-.8 11 1M7.2 12.4c3.1-.8 6.2-.5 9 .9M7.9 15.4c2.4-.6 4.8-.4 6.9.7" /></svg>
+                        <span>{standby}</span>
+                      </p>
+                    ) : null}
+                  </div>
+                  <p className="tuner__message" role="status">{notice}</p>
+                </div>
+              </div>
+            </div>
+            <div className="tuner__dial" data-density={density} style={dialStyle}>
+              <div className="tuner__dial-inner">
+                <div className="tuner__scale" aria-hidden="true">
+                  <ol className="tuner__marks" key={band.id}>
+                    {band.stations.map((station, index) => (
+                      <li
+                        key={station.href}
+                        className="tuner__mark"
+                        style={{ left: `${index / lastPreset * 100}%` }}
+                        data-tuned={index === lockedIndex}
+                        data-under={index === channelIndex}
+                      >
+                        {station.logo ? (
+                          <LogoPlate logo={station.logo} size="sm" />
+                        ) : (
+                          <span className="tuner__mark-code">{station.code}</span>
+                        )}
+                        <span className="tuner__mark-name">{station.name}</span>
+                      </li>
+                    ))}
+                  </ol>
+                  <div className="tuner__ticks" />
+                  <div className="tuner__needle" style={{ translate: needleAt }} />
+                  <span className="tuner__needle-label" style={{ translate: needleAt }}>{candidate.name}</span>
+                </div>
+                <input
+                  type="range"
+                  className="tuner__range js-only"
+                  aria-label={`Tune ${band.name} stations`}
+                  aria-valuetext={`${candidate.name}, station ${channelIndex + 1} of ${band.stations.length}`}
+                  min={0}
+                  max={band.stations.length - 1}
+                  value={channelIndex}
+                  onChange={(event) => tune(event.currentTarget.valueAsNumber)}
+                />
               </div>
             </div>
           </div>
-          <div className="tuner__dial" data-density={density} style={dialStyle}>
-            <div className="tuner__dial-inner">
-              <div className="tuner__scale" aria-hidden="true">
-                <ol className="tuner__marks" key={band.id}>
-                  {band.stations.map((station, index) => (
-                    <li
-                      key={station.href}
-                      className="tuner__mark"
-                      style={{ left: `${index / lastPreset * 100}%` }}
-                      data-tuned={index === lockedIndex}
-                      data-under={index === channelIndex}
-                    >
-                      {station.logo ? (
-                        <LogoPlate logo={station.logo} size="sm" />
-                      ) : (
-                        <span className="tuner__mark-code">{station.code}</span>
-                      )}
-                      <span className="tuner__mark-name">{station.name}</span>
-                    </li>
-                  ))}
-                </ol>
-                <div className="tuner__ticks" />
-                <div className="tuner__needle" style={{ translate: needleAt }} />
-                <span className="tuner__needle-label" style={{ translate: needleAt }}>{candidate.name}</span>
-              </div>
-              <input
-                type="range"
-                className="tuner__range js-only"
-                aria-label={`Tune ${band.name} stations`}
-                aria-valuetext={`${candidate.name}, station ${channelIndex + 1} of ${band.stations.length}`}
-                min={0}
-                max={band.stations.length - 1}
-                value={channelIndex}
-                onChange={(event) => tune(event.currentTarget.valueAsNumber)}
-              />
-            </div>
-          </div>
-        </div>
 
-        <span className="visually-hidden" role="status">{announcement}</span>
+          <span className="visually-hidden" role="status">{announcement}</span>
+        </div>
       </div>
-    </div>
+    </ViewTransition>
   );
 }

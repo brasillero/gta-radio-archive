@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { PlaylistView } from "@/lib/catalog.server";
 import { formatDate, formatList, keepPlatformsTogether, plural, UNDATED_LABEL } from "@/lib/format";
 import { SourceList } from "./source-list";
@@ -26,8 +27,7 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
             <dd className="playlist__release">
               {date ? <time dateTime={date}>{formatDate(date)}</time> : <span>{UNDATED_LABEL}</span>}
               <span className="playlist__release-sep">, </span>
-              {/* A plain link: the game page loads with the release marked as :target. */}
-              <a href={release.href}>{keepPlatformsTogether(release.release.name)}</a>
+              <Link href={release.href}>{keepPlatformsTogether(release.release.name)}</Link>
             </dd>
           </div>
           <div>

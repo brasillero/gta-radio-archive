@@ -325,11 +325,11 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
                 <p>Search {plural(recordingCount, "song")} by title or artist.</p>
                 <p>
                   Try{" "}
-                  <Link prefetch={false} href={searchHref({ q: "Tainted Love" })}>
+                  <Link href={searchHref({ q: "Tainted Love" })}>
                     Tainted Love
                   </Link>{" "}
                   or{" "}
-                  <Link prefetch={false} href={searchHref({ q: "Bob Marley" })}>
+                  <Link href={searchHref({ q: "Bob Marley" })}>
                     Bob Marley
                   </Link>
                   .
@@ -351,7 +351,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
             <ul className="mode-stations__list">
               {selectedMode.stations.map((station) => (
                 <li key={station.slug}>
-                  <Link prefetch={false} href={station.href} className="mode-stations__link">
+                  <Link href={station.href} className="mode-stations__link">
                     <StationLogo
                       logo={station.logo}
                       name={station.name}
@@ -392,7 +392,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
               <ul>
                 {games.map((game) => (
                   <li key={game.id}>
-                    <Link prefetch={false} href={game.href} title={game.name}>
+                    <Link href={game.href} title={game.name}>
                       {game.shortName}
                     </Link>
                   </li>
@@ -429,8 +429,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
                 <ul className="result__appearances">
                   {result.appearances.map((hit) => (
                     <li key={hit.key}>
-                      {/* A plain link so the station page loads with the track row marked as :target. */}
-                      <a href={hit.href} className="hit" data-game={hit.gameId}>
+                      <Link href={hit.href} className="hit" data-game={hit.gameId}>
                         <span className="hit__station">
                           <StationLogo
                             logo={hit.stationLogo}
@@ -469,7 +468,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
                           <span className="visually-hidden">, </span>
                           <span className="hit__sub">{formatDate(hit.date)}</span>
                         </span>
-                      </a>
+                      </Link>
                     </li>
                   ))}
                 </ul>

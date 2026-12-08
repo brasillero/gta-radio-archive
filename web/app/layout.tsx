@@ -79,11 +79,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               <ul>
                 {games.map((game) => (
                   <li key={game.slug}>
-                    <a href={game.href}>{game.game.name}</a>
+                    <Link href={game.href}>{game.game.name}</Link>
                   </li>
                 ))}
                 <li>
-                  <Link prefetch={false} href={searchHref()}>Find a track</Link>
+                  <Link href={searchHref()}>Find a track</Link>
                 </li>
               </ul>
             </nav>

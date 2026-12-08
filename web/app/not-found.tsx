@@ -57,10 +57,10 @@ export default function NotFound() {
             <div className="recovery__actions">
               <p className="recovery__copy">Search for a track by title or artist, or pick a game to browse its stations.</p>
               <div className="not-found__actions">
-                <Link prefetch={false} href={searchHref()} className="button">
+                <Link href={searchHref()} className="button">
                   Find a track
                 </Link>
-                <Link prefetch={false} href={homeHref()} className="button button--quiet">
+                <Link href={homeHref()} className="button button--quiet">
                   Home
                 </Link>
               </div>
@@ -72,7 +72,7 @@ export default function NotFound() {
               <ul>
                 {games.map((game, index) => (
                   <li key={game.slug}>
-                    <Link prefetch={false} href={game.href}>
+                    <Link href={game.href}>
                       <span className="browse__index" aria-hidden="true">
                         {index + 1}
                       </span>

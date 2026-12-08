@@ -1702,6 +1702,30 @@ a.tuner__station:focus-visible { outline: 2px solid currentColor; outline-offset
  * A world switch blends the receiver's skin through its registered colours, the backdrop art
  * crossfades and the dial sweeps, while the rest of the page stays as it is.
  */
+/*
+ * Page navigations are in-app (next/link), so they use same-document view transitions: the page
+ * crossfades quickly and the receiver, named in tuner.tsx, morphs into its place on the new page.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 180ms;
+  }
+
+  ::view-transition-group(.receiver-morph) {
+    animation-duration: 300ms;
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .tuner {
     transition: --world 420ms ease, --glass 420ms ease, --face-top 420ms ease, --face-bottom 420ms ease, border-radius 420ms ease;

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { GameView, PlaylistView } from "@/lib/catalog.server";
 import { formatDate, keepPlatformsTogether, UNDATED_LABEL } from "@/lib/format";
 import { SourceList } from "./source-list";
@@ -36,8 +37,7 @@ export function ReleaseHistory({ game }: { game: GameView }) {
                 <ul className="timeline__stations" aria-labelledby={`${anchor}-added`}>
                   {stations.map((playlist) => (
                     <li key={playlist.playlist.id}>
-                      {/* Plain link so the station page loads with the playlist marked as :target. */}
-                      <a href={playlist.href}>{playlist.station.station.name}</a>
+                      <Link href={playlist.href}>{playlist.station.station.name}</Link>
                     </li>
                   ))}
                 </ul>
