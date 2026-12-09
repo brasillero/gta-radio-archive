@@ -3230,7 +3230,7 @@ html.has-mode .field--mode-reserve {
   }
 }
 
-/* No results: the five games inline, so there is always somewhere to go. */
+/* No results: every game inline, so there is always somewhere to go. */
 .empty-note--search {
   max-width: none;
 }
@@ -3725,7 +3725,7 @@ html.has-mode .field--mode-reserve {
   font-variant-numeric: tabular-nums;
 }
 
-/* 404: the off-air mark and dial in the banner, then actions and all five games in one panel. */
+/* 404: the off-air mark and dial in the banner, then actions and all six games in one panel. */
 
 .off-air-mark .station-mark__code {
   color: var(--gold);
@@ -3831,7 +3831,7 @@ html.has-mode .field--mode-reserve {
 
 /*
  * From 900px the advice runs as one row above the games (copy beside its buttons); from 1640px
- * it becomes a column beside them. The games follow their own panel's width: a row of five cards
+ * it becomes a column beside them. The games follow their own panel's width: a row of six cards
  * when the longest name fits, three and two below that, and a list in a narrow panel.
  */
 @media (min-width: 900px) {
@@ -3942,10 +3942,10 @@ html.has-mode .field--mode-reserve {
   }
 }
 
-/* Five across only when each card fits "Grand Theft Auto: San Andreas" on its lines. */
+/* Six across only when each card fits "Grand Theft Auto: San Andreas" on its lines. */
 @container recovery-browse (min-width: 1000px) {
   .recovery__browse ul {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
 

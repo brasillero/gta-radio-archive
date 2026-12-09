@@ -101,6 +101,26 @@
       "sourceUrl": "https://gta.wiki/images/LosSantos-GTAV-PC.jpg",
       "fetchUrl1920": "https://gta.wiki/images/thumb/LosSantos-GTAV-PC.jpg/1920px-LosSantos-GTAV-PC.jpg",
       "fetchUrl960": "https://gta.wiki/images/thumb/LosSantos-GTAV-PC.jpg/960px-LosSantos-GTAV-PC.jpg"
+    },
+    "gta-vi": {
+      "src": "/game-art/gta-vi.jpg",
+      "src960": "/game-art/gta-vi-960.jpg",
+      "format": "jpg",
+      "format960": "jpg",
+      "width": 1920,
+      "height": 1080,
+      "width960": 960,
+      "height960": 540,
+      "bytes": 530438,
+      "bytes960": 191086,
+      "sha256": "837efc09183a752dcaf327c69c26a8883126f97314672cac939649ba22cd091f",
+      "sha256_960": "2c223664f8b2444b0cb00cdd8141bf605e0cb62d6ac542ccc61c75a331cd6ba3",
+      "objectPosition": "56% 46%",
+      "alt": "Grand Theft Auto VI — an airplane flies over the illuminated Vice City sign at dusk",
+      "pageUrl": "https://gta.wiki/w/File:OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS1.jpg",
+      "sourceUrl": "https://gta.wiki/images/OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS1.jpg",
+      "fetchUrl1920": "https://gta.wiki/images/thumb/OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS1.jpg/1920px-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS1.jpg",
+      "fetchUrl960": "https://gta.wiki/images/thumb/OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS1.jpg/960px-OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS1.jpg"
     }
   }
 }

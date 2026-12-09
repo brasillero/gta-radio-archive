@@ -79,6 +79,12 @@ const GAME_ART_SOURCES = [
     objectPosition: "52% 42%",
     alt: "Grand Theft Auto V — Downtown Los Santos skyline and freeway at twilight",
   },
+  {
+    id: "gta-vi",
+    file: "OfficialScreenshots-GTAVI-PromotionalWebsite-ViceCity-SS1.jpg",
+    objectPosition: "56% 46%",
+    alt: "Grand Theft Auto VI — an airplane flies over the illuminated Vice City sign at dusk",
+  },
 ];
 
 function checkUrl(raw) {

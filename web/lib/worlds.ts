@@ -4,6 +4,7 @@ const worlds = {
   "gta-san-andreas": { city: "San Andreas", era: "1992", deck: "Analog dash" },
   "gta-iv": { city: "Liberty City", era: "2008", deck: "Digital LCD" },
   "gta-v": { city: "Los Santos", era: "2013", deck: "Infotainment" },
+  "gta-vi": { city: "Leonida", era: "c. 2026", deck: "Digital touchscreen" },
 };
 
 export type WorldSlug = keyof typeof worlds;

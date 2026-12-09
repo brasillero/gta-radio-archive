@@ -4,6 +4,7 @@ import test from "node:test";
 import { CatalogSchema } from "./catalog.ts";
 
 const catalog = CatalogSchema.parse(JSON.parse(await readFile(new URL("../data/catalog.json", import.meta.url), "utf8")));
+const gtaVi = CatalogSchema.parse(JSON.parse(await readFile(new URL("../data/gta-vi.json", import.meta.url), "utf8")));
 
 test("one recording can have separate station debuts", () => {
   const recordings = catalog.recordings.filter(({ title, artistCredit }) => title === "Gospel" && artistCredit === "Dr. Dre feat. Eminem");
@@ -49,4 +50,40 @@ test("malformed dates and Spotify URLs are rejected", () => {
   const paths = validation.error.issues.map(({ path }) => path.join("."));
   assert(paths.includes("releases.0.date"));
   assert(paths.includes("appearances.0.spotifyUrl"));
+});
+
+test("GTA VI talk stations have no setlists", () => {
+  const talk = gtaVi.stations.filter(({ kind }) => kind === "talk");
+  assert.deepEqual(talk.map(({ id }) => id), ["gta-vi/the-wipe", "gta-vi/wktt-talk-radio"]);
+  for (const station of talk) {
+    assert(!gtaVi.playlists.some(({ stationId }) => stationId === station.id));
+  }
+});
+
+test("a GTA VI recording can repeat across a station's credited setlists", () => {
+  const recording = gtaVi.recordings.find(({ title, artistCredit }) => title === "All There" && artistCredit === "Jeezy ft. Bankroll Fresh");
+  assert(recording);
+  const playlistIds = gtaVi.appearances.filter(({ recordingId }) => recordingId === recording.id).map(({ playlistId }) => playlistId);
+  assert.deepEqual(playlistIds.sort(), [
+    "gta-vi/vice-city-rap-radio/playlists/bodega-the-dj",
+    "gta-vi/vice-city-rap-radio/playlists/original-lineup",
+  ]);
+});
+
+test("GTA VI playlist positions run from 1 without gaps", () => {
+  for (const playlist of gtaVi.playlists) {
+    const positions = gtaVi.appearances
+      .filter(({ playlistId }) => playlistId === playlist.id)
+      .map(({ position }) => position)
+      .sort((a, b) => a - b);
+    assert(positions.length > 0, playlist.id);
+    assert.deepEqual(positions, positions.map((_, index) => index + 1), playlist.id);
+  }
+});
+
+test("the GTA VI local station has an undated first appearance", () => {
+  const playlist = gtaVi.playlists.find(({ stationId }) => stationId === "gta-vi/thrillbilly-mud-club-radio");
+  assert(playlist);
+  const release = gtaVi.releases.find(({ id }) => id === playlist.releaseId);
+  assert.equal(release?.date, null);
 });

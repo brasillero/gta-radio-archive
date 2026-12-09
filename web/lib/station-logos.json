@@ -821,6 +821,236 @@
       "bytes": 3186,
       "sha256": "6234f968d07c431909ae55ffd5901a7651c32e83ccaf905a0d913a6e792688b8",
       "sourceUrl": "https://gta.wiki/images/MediaPlayer-GTAO-HUDIcon.png"
+    },
+    "gta-vi/afrobank-fm": {
+      "src": "/station-logos/gta-vi/afrobank-fm.png",
+      "format": "png",
+      "width": 256,
+      "height": 223,
+      "plate": "light",
+      "bytes": 18925,
+      "sha256": "be244501d6dff760086e33b575fc7537f58f2904b22a24b9b1e2205db988afac",
+      "sourceUrl": "https://gta.wiki/images/AfroBank-GTAVI-Logo.png"
+    },
+    "gta-vi/back-country-radio": {
+      "src": "/station-logos/gta-vi/back-country-radio.png",
+      "format": "png",
+      "width": 256,
+      "height": 129,
+      "plate": "light",
+      "bytes": 23738,
+      "sha256": "68aded1b4e7c6e5e41381bb82e54c970b90e49df5fe444dc03f2d18094f37de3",
+      "sourceUrl": "https://gta.wiki/images/BackCountryRadio-GTAVI-Logo.png"
+    },
+    "gta-vi/circoloco-records-radio": {
+      "src": "/station-logos/gta-vi/circoloco-records-radio.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "plate": "light",
+      "bytes": 15100,
+      "sha256": "aa8fb0b2787ce219c41b048b4a0793909766ab519e03b136ff50b76588fc9b8b",
+      "sourceUrl": "https://gta.wiki/images/CircoLocoRecordsRadio-GTAVI-Logo.png"
+    },
+    "gta-vi/cocoteo-fm": {
+      "src": "/station-logos/gta-vi/cocoteo-fm.png",
+      "format": "png",
+      "width": 256,
+      "height": 192,
+      "plate": "light",
+      "bytes": 67653,
+      "sha256": "bfed3483085296d5c1969ec84608572a16837ea8437e0ef0030b13b22fb3fd19",
+      "sourceUrl": "https://gta.wiki/images/CocoteoFM-GTAVI-Logo.png"
+    },
+    "gta-vi/dirty-south-classics": {
+      "src": "/station-logos/gta-vi/dirty-south-classics.png",
+      "format": "png",
+      "width": 256,
+      "height": 113,
+      "plate": "light",
+      "bytes": 13239,
+      "sha256": "df26303187c0d46cfbc612badecedb697163798ba50bf0b40769e8d0295824ab",
+      "sourceUrl": "https://gta.wiki/images/DirtySouthClassics-GTAVI-Logo.png"
+    },
+    "gta-vi/emotion-98-3": {
+      "src": "/station-logos/gta-vi/emotion-98-3.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "light",
+      "bytes": 38390,
+      "sha256": "f2dd3269f48558745f521045a2cf8ac9b7aa0bb55ff2575bff05fa2bccfe0795",
+      "sourceUrl": "https://gta.wiki/images/Emotion983-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/flash-fm": {
+      "src": "/station-logos/gta-vi/flash-fm.png",
+      "format": "png",
+      "width": 256,
+      "height": 173,
+      "plate": "light",
+      "bytes": 10525,
+      "sha256": "52f6a48f003fe50282c590f6328fa3fc072a36ca7fddc6391585defa866c7335",
+      "sourceUrl": "https://gta.wiki/images/FlashFM-GTAVI-Logo.png"
+    },
+    "gta-vi/gloriana-blues-radio": {
+      "src": "/station-logos/gta-vi/gloriana-blues-radio.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "dark",
+      "bytes": 62113,
+      "sha256": "a7c946721859048a6d4005ce9e481424dea9e6cd20acc3114e2fb51440c641ae",
+      "sourceUrl": "https://gta.wiki/images/GlorianaBluesRadio-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/honey-fm": {
+      "src": "/station-logos/gta-vi/honey-fm.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "light",
+      "bytes": 29446,
+      "sha256": "f8a552e411a50e6ae9bf8f5aca1e1a2eeeb0e94cf022cb81eb000344d603c8b2",
+      "sourceUrl": "https://gta.wiki/images/HoneyFM-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/kaleidoscope-fm": {
+      "src": "/station-logos/gta-vi/kaleidoscope-fm.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "light",
+      "bytes": 35596,
+      "sha256": "6d353750063281e4088af73d95c0690ca16279493c5c4bb262feaf54660db510",
+      "sourceUrl": "https://gta.wiki/images/KaleidoscopeFM-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/leonida-jazz-radio": {
+      "src": "/station-logos/gta-vi/leonida-jazz-radio.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "dark",
+      "bytes": 32534,
+      "sha256": "00c0cfe44952837f329fa5055dc82322bd22bb526012745b52b8aecf0d2eca55",
+      "sourceUrl": "https://gta.wiki/images/LeonidaJazzRadio-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/radio-la-ola": {
+      "src": "/station-logos/gta-vi/radio-la-ola.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "light",
+      "bytes": 60103,
+      "sha256": "1820d2dc9ab89a79c0fecd9c13341405fd3288854fdee2434fb41e82b30306a1",
+      "sourceUrl": "https://gta.wiki/images/LaOla-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/radio-on-u": {
+      "src": "/station-logos/gta-vi/radio-on-u.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "light",
+      "bytes": 64372,
+      "sha256": "5c42a2984d28e78571c7208dd0385bb0eef9e23a26e0e9197d5fcc2afdeea711",
+      "sourceUrl": "https://gta.wiki/images/RadioOnU-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/stockyard-fm": {
+      "src": "/station-logos/gta-vi/stockyard-fm.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "dark",
+      "bytes": 68785,
+      "sha256": "311ec93812c3d26e3590148470c20592fba75a5ad5f53ae8f96cfdc66fdaf2cc",
+      "sourceUrl": "https://gta.wiki/images/StockyardFM-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/symphony-fm": {
+      "src": "/station-logos/gta-vi/symphony-fm.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "dark",
+      "bytes": 20962,
+      "sha256": "d7fec8e94bc7065ac6b021e1359a34d820cdb35fbc1fb67ecfbaf5beac25e02b",
+      "sourceUrl": "https://gta.wiki/images/SymphonyFM-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/the-chamber-106-6": {
+      "src": "/station-logos/gta-vi/the-chamber-106-6.png",
+      "format": "png",
+      "width": 256,
+      "height": 192,
+      "plate": "light",
+      "bytes": 35766,
+      "sha256": "bf67f755c4f253b143f023244f1949e0afff7f6923a3b8de932039e872529504",
+      "sourceUrl": "https://gta.wiki/images/TheChamber-GTAVI-Logo.png"
+    },
+    "gta-vi/vice-city-rap-radio": {
+      "src": "/station-logos/gta-vi/vice-city-rap-radio.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "light",
+      "bytes": 29916,
+      "sha256": "1694be5ac176e1debb2587a388969519893c3d24c0b504b7250092ea90d429ba",
+      "sourceUrl": "https://gta.wiki/images/ViceCityRapRadio-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/vice-city-fm": {
+      "src": "/station-logos/gta-vi/vice-city-fm.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "light",
+      "bytes": 52093,
+      "sha256": "6a480b9a2e8d58576f88230341fabe96c767811780e4385148d906c33c5190be",
+      "sourceUrl": "https://gta.wiki/images/ViceCityFM-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/v-rock": {
+      "src": "/station-logos/gta-vi/v-rock.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "light",
+      "bytes": 40337,
+      "sha256": "e84457be54be03889792afa8130091768c41966e0f4c864c0de3e6188d38a9e9",
+      "sourceUrl": "https://gta.wiki/images/VRock-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/worldwide-fm": {
+      "src": "/station-logos/gta-vi/worldwide-fm.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "light",
+      "bytes": 25073,
+      "sha256": "9f120ccbcb74de797146518ca7726d38a6f42d9e58c8c2d38dc4b03bfcb26ec3",
+      "sourceUrl": "https://gta.wiki/images/WorldWideFM-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/the-wipe": {
+      "src": "/station-logos/gta-vi/the-wipe.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "dark",
+      "bytes": 16798,
+      "sha256": "7368cae2cc4d65d9974043103f8f3b10f9a32fb537432366c19a39a41fe609c8",
+      "sourceUrl": "https://gta.wiki/images/TheWipe-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/wktt-talk-radio": {
+      "src": "/station-logos/gta-vi/wktt-talk-radio.png",
+      "format": "png",
+      "width": 217,
+      "height": 216,
+      "plate": "light",
+      "bytes": 41068,
+      "sha256": "bf7a1a223a9d5863befc8e07e684990ecbffc5cfb449f26d00837768157069cb",
+      "sourceUrl": "https://gta.wiki/images/WKTTTalkRadio-GTAVI-Icon-RadioWheel.png"
+    },
+    "gta-vi/thrillbilly-mud-club-radio": {
+      "src": "/station-logos/gta-vi/thrillbilly-mud-club-radio.png",
+      "format": "png",
+      "width": 256,
+      "height": 256,
+      "plate": "light",
+      "bytes": 130533,
+      "sha256": "9be0caa35e5fa7aa3e589b24b3bedbb7ff85e6a9b2d79af49846423d89d7f4c7",
+      "sourceUrl": "https://gta.wiki/images/ThrillbillyMudClubRadio-GTAVI-Icon-RadioWheel.png"
     }
   },
   "rejected": {}

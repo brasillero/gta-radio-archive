@@ -15,6 +15,7 @@ import gtaViceCityData from "../../data/gta-vice-city.json";
 import gtaSanAndreasData from "../../data/gta-san-andreas.json";
 import gtaIvData from "../../data/gta-iv.json";
 import gtaVData from "../../data/catalog.json";
+import gtaViData from "../../data/gta-vi.json";
 import { gameShortName, gameTitleParts } from "./format";
 import type { StationLogo } from "./station-logo";
 import { stationLogo } from "./station-logos.server";
@@ -36,11 +37,14 @@ const SOURCES: readonly { file: string; data: unknown }[] = [
   { file: "data/gta-san-andreas.json", data: gtaSanAndreasData },
   { file: "data/gta-iv.json", data: gtaIvData },
   { file: "data/catalog.json", data: gtaVData },
+  { file: "data/gta-vi.json", data: gtaViData },
 ];
 
 // The GTA IV catalog records which lineup introduced a track; what plays depends on the installed edition.
+// GTA VI lists Rockstar's credited lineups; some tracks and stations unlock as the story goes on.
 const PLAYBACK_CAVEATS: Readonly<Record<string, string>> = {
   "gta-iv": "In-game playback depends on your platform and edition.",
+  "gta-vi": "Some tracks and stations unlock during Story Mode.",
 };
 
 export interface ReleaseView {

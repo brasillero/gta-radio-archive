@@ -1,5 +1,14 @@
 import type { Metadata, Viewport } from "next";
-import { Alfa_Slab_One, Barlow_Condensed, Bricolage_Grotesque, Chakra_Petch, Instrument_Sans, JetBrains_Mono, Righteous } from "next/font/google";
+import {
+  Alfa_Slab_One,
+  Barlow_Condensed,
+  Bricolage_Grotesque,
+  Chakra_Petch,
+  Encode_Sans_Expanded,
+  Instrument_Sans,
+  JetBrains_Mono,
+  Righteous,
+} from "next/font/google";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { getArchive } from "@/lib/catalog.server";
@@ -29,11 +38,17 @@ const cassette = Righteous({ weight: "400", subsets: ["latin"], display: "option
 const analog = Alfa_Slab_One({ weight: "400", subsets: ["latin"], display: "optional", variable: "--font-analog" });
 const lcd = JetBrains_Mono({ weight: "700", subsets: ["latin"], display: "optional", variable: "--font-lcd" });
 const hud = Bricolage_Grotesque({ subsets: ["latin"], display: "optional", variable: "--font-hud" });
+const leonida = Encode_Sans_Expanded({
+  weight: ["700", "800"],
+  subsets: ["latin", "latin-ext"],
+  display: "optional",
+  variable: "--font-leonida",
+});
 
 export const metadata: Metadata = {
   title: { default: "GTA Radio Archive", template: "%s – GTA Radio Archive" },
   description:
-    "Radio stations, playlists and tracklists from Grand Theft Auto III to Grand Theft Auto V, with the edition changes each source documents.",
+    "Radio stations, playlists and tracklists from Grand Theft Auto III to Grand Theft Auto VI, with the edition changes each source documents.",
 };
 
 export const viewport: Viewport = {
@@ -43,7 +58,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   const { games } = getArchive();
-  const fonts = [display, text, crt, cassette, analog, lcd, hud].map((font) => font.variable).join(" ");
+  const fonts = [display, text, crt, cassette, analog, lcd, hud, leonida].map((font) => font.variable).join(" ");
   return (
     <html lang="en" className={fonts} suppressHydrationWarning>
       <head>
