@@ -1588,7 +1588,12 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/33363de9b202b387",
       "position": 1,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "1ydV6UvqM5c",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": "The game uses Cachao’s 1994 recording from Master Sessions, Volume 1."
     },
@@ -1599,6 +1604,10 @@
       "media": {
         "spotify": {
           "id": "6PsT5VwNU9QUVN76EZwVzd"
+        },
+        "youtube": {
+          "id": "51K3As5OT2w",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
@@ -1611,6 +1620,10 @@
       "media": {
         "spotify": {
           "id": "5QxnsmKg916cbbIuenv6Xc"
+        },
+        "youtube": {
+          "id": "3LYVii3feVU",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
@@ -1623,6 +1636,10 @@
       "media": {
         "spotify": {
           "id": "0OAg2SWTNUfrN0qTm4VqaQ"
+        },
+        "youtube": {
+          "id": "yuBmvHVa0Ok",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
@@ -1635,6 +1652,10 @@
       "media": {
         "spotify": {
           "id": "7aVMZsBS8DYOo1qPrGOn1c"
+        },
+        "youtube": {
+          "id": "qwk6eKDgC4k",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
@@ -1647,6 +1668,10 @@
       "media": {
         "spotify": {
           "id": "0Vw22NGjP5PNjtCPF4rFfj"
+        },
+        "youtube": {
+          "id": "QuygEsDTrgI",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
@@ -1659,6 +1684,10 @@
       "media": {
         "spotify": {
           "id": "7ci8IPrqVfhFNl0zC0WV3L"
+        },
+        "youtube": {
+          "id": "mUFI07hwqQA",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
@@ -1671,6 +1700,10 @@
       "media": {
         "spotify": {
           "id": "0trAimv8CnK9KYB2dzBklr"
+        },
+        "youtube": {
+          "id": "LwKesuz0e5c",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
@@ -1683,6 +1716,10 @@
       "media": {
         "spotify": {
           "id": "1DoWUjcc5sqpRioFPioogU"
+        },
+        "youtube": {
+          "id": "FS4fd6j0_50",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
@@ -1695,6 +1732,10 @@
       "media": {
         "spotify": {
           "id": "19bUrSZcpOUQ0qKbECjUhL"
+        },
+        "youtube": {
+          "id": "4vdEkHw9TVQ",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
@@ -1707,6 +1748,10 @@
       "media": {
         "spotify": {
           "id": "6NNfA0ej3KbnbJ5O1rT0vZ"
+        },
+        "youtube": {
+          "id": "QdTne_STM-I",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
@@ -1719,6 +1764,10 @@
       "media": {
         "spotify": {
           "id": "5uWBbn3YuXeXPSPu0OzEQN"
+        },
+        "youtube": {
+          "id": "IOjWVXWSmIc",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
@@ -1731,6 +1780,10 @@
       "media": {
         "spotify": {
           "id": "6myA9CujZgzAelvayoHnAA"
+        },
+        "youtube": {
+          "id": "bh29_1mqRPU",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
@@ -1743,6 +1796,10 @@
       "media": {
         "spotify": {
           "id": "0hk1gSyn3wKgdxqF6qaKUZ"
+        },
+        "youtube": {
+          "id": "tdrnAfgYfJg",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
@@ -1755,6 +1812,10 @@
       "media": {
         "spotify": {
           "id": "2OgVsp77En2nju8pnCieVU"
+        },
+        "youtube": {
+          "id": "BxxZUgiH-oo",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
@@ -1767,6 +1828,10 @@
       "media": {
         "spotify": {
           "id": "4XkeyeYnDu2ouLF4DjtCxI"
+        },
+        "youtube": {
+          "id": "n_JDjHJOHZM",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
@@ -1779,6 +1844,10 @@
       "media": {
         "spotify": {
           "id": "5r2z0FHOoFI06GZEVGDjzM"
+        },
+        "youtube": {
+          "id": "WWteW9MAzdo",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
@@ -1791,6 +1860,10 @@
       "media": {
         "spotify": {
           "id": "4rcHWl68ai6KvpXlc8vbnE"
+        },
+        "youtube": {
+          "id": "u-L_sGRyQHY",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
@@ -1803,6 +1876,10 @@
       "media": {
         "spotify": {
           "id": "4ByEFOBuLXpCqvO1kw8Wdm"
+        },
+        "youtube": {
+          "id": "luUBy_B7svQ",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
@@ -1815,6 +1892,10 @@
       "media": {
         "spotify": {
           "id": "6N7gPTru90HYLRUIVDQ185"
+        },
+        "youtube": {
+          "id": "wwXtPu-iA4Q",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
@@ -1827,6 +1908,10 @@
       "media": {
         "spotify": {
           "id": "2374M0fQpWi3dLnB54qaLX"
+        },
+        "youtube": {
+          "id": "LiAU9QlF7fA",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
@@ -1839,6 +1924,10 @@
       "media": {
         "spotify": {
           "id": "78FHUZRbFDCG6VkRAQdFLm"
+        },
+        "youtube": {
+          "id": "3TrH_R3aTKw",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
@@ -1851,6 +1940,10 @@
       "media": {
         "spotify": {
           "id": "1Qrdlkgg9I4J7r3P4kZNwr"
+        },
+        "youtube": {
+          "id": "Tg7vvmlrRzc",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
@@ -1863,6 +1956,10 @@
       "media": {
         "spotify": {
           "id": "3TnJ7M6in8Pb5EyGBUK02Y"
+        },
+        "youtube": {
+          "id": "QaDGFHK3K2Q",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
@@ -1875,6 +1972,10 @@
       "media": {
         "spotify": {
           "id": "57trQKFZdJxHia4sMJioWk"
+        },
+        "youtube": {
+          "id": "D7S2qCKb6XE",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
@@ -1887,6 +1988,10 @@
       "media": {
         "spotify": {
           "id": "3nFJbZCHP4d9vduKjJLdBL"
+        },
+        "youtube": {
+          "id": "86bFEosFg6E",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
@@ -1899,6 +2004,10 @@
       "media": {
         "spotify": {
           "id": "5NN5MQyE3Lo91zAEHpGa7S"
+        },
+        "youtube": {
+          "id": "0NBw9LohMKQ",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -1911,6 +2020,10 @@
       "media": {
         "spotify": {
           "id": "2nnK8on14B6tYkiPEBL84w"
+        },
+        "youtube": {
+          "id": "eG5U2Q-CL2A",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -1923,6 +2036,10 @@
       "media": {
         "spotify": {
           "id": "4QQEzkxcONBthDLfzqIh9S"
+        },
+        "youtube": {
+          "id": "MkeO7ThL8yg",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -1935,6 +2052,10 @@
       "media": {
         "spotify": {
           "id": "2a6rF2apJlh6YBZLAMPTJ6"
+        },
+        "youtube": {
+          "id": "39OWUMtroGQ",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -1947,6 +2068,10 @@
       "media": {
         "spotify": {
           "id": "5QIbR39hAEDIOkr4ggh4xc"
+        },
+        "youtube": {
+          "id": "zR40a7EhDR0",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -1959,6 +2084,10 @@
       "media": {
         "spotify": {
           "id": "2IJftBfq7pJ43tfnOR0RB3"
+        },
+        "youtube": {
+          "id": "AT_0zXw2rRo",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -1971,6 +2100,10 @@
       "media": {
         "spotify": {
           "id": "3icoX2tJfZd3UVWjPE9Bui"
+        },
+        "youtube": {
+          "id": "TxVXnx5rA6s",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -1983,6 +2116,10 @@
       "media": {
         "spotify": {
           "id": "0Xam0zVac3hKWWN4OQ5Gdr"
+        },
+        "youtube": {
+          "id": "Cb_7VFF1kFc",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -1995,6 +2132,10 @@
       "media": {
         "spotify": {
           "id": "5uRsBdLhn91AYcsTCOGNOC"
+        },
+        "youtube": {
+          "id": "JjKTafF8HSM",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -2007,6 +2148,10 @@
       "media": {
         "spotify": {
           "id": "7abGerACQx9G1OBqHYFKAb"
+        },
+        "youtube": {
+          "id": "2R0a3mCRSpU",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -2019,6 +2164,10 @@
       "media": {
         "spotify": {
           "id": "4OdhffpvG3HxDJMxYOKh97"
+        },
+        "youtube": {
+          "id": "YcvChkn0p6M",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -2031,6 +2180,10 @@
       "media": {
         "spotify": {
           "id": "4dk40nfaQav6b4ZsJ9OYUo"
+        },
+        "youtube": {
+          "id": "lY69Hs3qCQI",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -2043,6 +2196,10 @@
       "media": {
         "spotify": {
           "id": "7ygww884hGww5Ae7ggqk4W"
+        },
+        "youtube": {
+          "id": "VVyO_baQI-4",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -2055,6 +2212,10 @@
       "media": {
         "spotify": {
           "id": "2X9fsxb6O6bYEopJYmUbNC"
+        },
+        "youtube": {
+          "id": "3VYgLmHIbls",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -2067,6 +2228,10 @@
       "media": {
         "spotify": {
           "id": "2uO8ovp6GGs6DoSai0Y390"
+        },
+        "youtube": {
+          "id": "XpFDkDdjA50",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
@@ -2079,6 +2244,10 @@
       "media": {
         "spotify": {
           "id": "02RkunUrCBLE5J6jY56QH3"
+        },
+        "youtube": {
+          "id": "jzWlm49-q8E",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
