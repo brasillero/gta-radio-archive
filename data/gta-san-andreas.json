@@ -1194,7 +1194,12 @@
       "playlistId": "gta-san-andreas/playback-fm/playlists/original-lineup",
       "recordingId": "recordings/1eb798c669b8d5ae",
       "position": 1,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "8bvlNM3ZvEg",
+          "kind": "official-video"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Playback_FM#Tracklist",
       "notes": null
     },
@@ -1813,6 +1818,10 @@
       "media": {
         "spotify": {
           "id": "1hRDHWWealh2Pk3fnpIe75"
+        },
+        "youtube": {
+          "id": "DIfjheWQdVc",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
@@ -1825,6 +1834,10 @@
       "media": {
         "spotify": {
           "id": "3ApIYu95WxjzpQCnsLBbrv"
+        },
+        "youtube": {
+          "id": "yxGc1VLyjBM",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
@@ -1837,6 +1850,10 @@
       "media": {
         "spotify": {
           "id": "5r5s1o2BFnuO1zJhhBCZP9"
+        },
+        "youtube": {
+          "id": "r5wskl5NyCE",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
@@ -1849,6 +1866,10 @@
       "media": {
         "spotify": {
           "id": "7LHfhusSfulgzuiMg7e3Cz"
+        },
+        "youtube": {
+          "id": "DSaqyM6L3C4",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
@@ -1861,6 +1882,10 @@
       "media": {
         "spotify": {
           "id": "4feA9qWutYe5V4MHlxtiVu"
+        },
+        "youtube": {
+          "id": "-Cx25ZGsMwU",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
@@ -1873,6 +1898,10 @@
       "media": {
         "spotify": {
           "id": "1uDo3aV0mG2SDkSMoPwm0m"
+        },
+        "youtube": {
+          "id": "-bMGNlavT_8",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
@@ -1885,6 +1914,10 @@
       "media": {
         "spotify": {
           "id": "4UDgg6XL6hRkR7naHh6kze"
+        },
+        "youtube": {
+          "id": "wWiBJJ2dvBg",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
@@ -1897,6 +1930,10 @@
       "media": {
         "spotify": {
           "id": "0WA6sOhiywy0IGfxo4X6Ux"
+        },
+        "youtube": {
+          "id": "zdkXOIEWDnM",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Bounce_FM#Tracklist",
@@ -1921,6 +1958,10 @@
       "media": {
         "spotify": {
           "id": "4hnxvT9Api0zn2IrYCRSW8"
+        },
+        "youtube": {
+          "id": "8lylie2XMkk",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
@@ -1933,6 +1974,10 @@
       "media": {
         "spotify": {
           "id": "5mvkOONaApbeTziZvLRo86"
+        },
+        "youtube": {
+          "id": "cHqyAUhhmiU",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
@@ -1945,6 +1990,10 @@
       "media": {
         "spotify": {
           "id": "1Ex3FSidOBkODU3pcsCRYK"
+        },
+        "youtube": {
+          "id": "4w3EislUpqo",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
@@ -1957,6 +2006,10 @@
       "media": {
         "spotify": {
           "id": "0vryyKyxCFXT0gg670yNEw"
+        },
+        "youtube": {
+          "id": "ottFhv0zD_8",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
@@ -1981,6 +2034,10 @@
       "media": {
         "spotify": {
           "id": "2OaZqGUkuIVzzc8C3NRu2z"
+        },
+        "youtube": {
+          "id": "FN6apRgGQc8",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
@@ -1990,7 +2047,12 @@
       "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
       "recordingId": "recordings/7ce2e6908d79b70b",
       "position": 7,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "laDz0nSVS0o",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
       "notes": null
     },
@@ -2001,6 +2063,10 @@
       "media": {
         "spotify": {
           "id": "5bGlU4BXhMRMMHWZnHuKhj"
+        },
+        "youtube": {
+          "id": "-zraH7HkcOk",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
@@ -2022,7 +2088,12 @@
       "playlistId": "gta-san-andreas/sf-ur/playlists/original-lineup",
       "recordingId": "recordings/96d199e06449dcbc",
       "position": 10,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "ZyTRxPw-DdI",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
       "notes": null
     },
@@ -2033,6 +2104,10 @@
       "media": {
         "spotify": {
           "id": "4dKi8v4oeEpGDz18UXF2E5"
+        },
+        "youtube": {
+          "id": "4-WI_UkiUOI",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
@@ -2053,6 +2128,10 @@
       "media": {
         "spotify": {
           "id": "2VZBKkBC59IE6NbiDWzL65"
+        },
+        "youtube": {
+          "id": "5okFqOQRzPQ",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
@@ -2065,6 +2144,10 @@
       "media": {
         "spotify": {
           "id": "0y2H89pNuR7niAVuHhA1Le"
+        },
+        "youtube": {
+          "id": "pW2Q1XFdmW0",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
@@ -2077,6 +2160,10 @@
       "media": {
         "spotify": {
           "id": "5ZYVjWoREJbwcU9EiiSKZF"
+        },
+        "youtube": {
+          "id": "o7k5UL8SKk8",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/SF-UR#Tracklist",
@@ -2097,6 +2184,10 @@
       "media": {
         "spotify": {
           "id": "2EMauqGtcQBe2WpALvKh3j"
+        },
+        "youtube": {
+          "id": "Aqmftk1Bo50",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
@@ -2109,6 +2200,10 @@
       "media": {
         "spotify": {
           "id": "6QJOEIPT8g3fjdFxibpy2F"
+        },
+        "youtube": {
+          "id": "cDOEJ5YKuQQ",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
@@ -2121,6 +2216,10 @@
       "media": {
         "spotify": {
           "id": "5Tbpp3OLLClPJF8t1DmrFD"
+        },
+        "youtube": {
+          "id": "i4B5VcoaS9s",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
@@ -2133,6 +2232,10 @@
       "media": {
         "spotify": {
           "id": "0X9dXbxqD6S1dwjXLqZwQJ"
+        },
+        "youtube": {
+          "id": "N93HvO2SAxI",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
@@ -2169,6 +2272,10 @@
       "media": {
         "spotify": {
           "id": "3zCg6CUmhxHukbUs0nd7ar"
+        },
+        "youtube": {
+          "id": "9Q276UXtSW8",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
@@ -2181,6 +2288,10 @@
       "media": {
         "spotify": {
           "id": "6l4wMAXzI8RxIysQMYZY0w"
+        },
+        "youtube": {
+          "id": "VRvPHKH2Chw",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
@@ -2217,6 +2328,10 @@
       "media": {
         "spotify": {
           "id": "55JYAswiVAIhO8mK2VVLe1"
+        },
+        "youtube": {
+          "id": "md4ujXhHzLs",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
@@ -2229,6 +2344,10 @@
       "media": {
         "spotify": {
           "id": "2qOm7ukLyHUXWyR4ZWLwxA"
+        },
+        "youtube": {
+          "id": "LcF2KUJVdLE",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
@@ -2241,6 +2360,10 @@
       "media": {
         "spotify": {
           "id": "5jG3djnKEjdcJwidjYWtxL"
+        },
+        "youtube": {
+          "id": "KC8Uw-QSW14",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
@@ -2253,6 +2376,10 @@
       "media": {
         "spotify": {
           "id": "0tVSehz9YkXjtlMjtmQwLz"
+        },
+        "youtube": {
+          "id": "na6fsZawU1U",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
@@ -2277,6 +2404,10 @@
       "media": {
         "spotify": {
           "id": "16ePc0XhC3QFiC6qr6ZETA"
+        },
+        "youtube": {
+          "id": "OhAOVTd_loo",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Los_Santos_(3D_Universe)#Tracklist",
@@ -2289,6 +2420,10 @@
       "media": {
         "spotify": {
           "id": "0z25tUQgEI4cIyNZ1TgWig"
+        },
+        "youtube": {
+          "id": "ZP657058PbQ",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
@@ -2337,6 +2472,10 @@
       "media": {
         "spotify": {
           "id": "4WG7Z3bNM3iE4vCYcXsxNx"
+        },
+        "youtube": {
+          "id": "d5VYBPb3d9c",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
@@ -2349,6 +2488,10 @@
       "media": {
         "spotify": {
           "id": "67ncFJWaIbJdqZl1bpEppz"
+        },
+        "youtube": {
+          "id": "STt-yu2d3-k",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
@@ -2361,6 +2504,10 @@
       "media": {
         "spotify": {
           "id": "0G21yYKMZoHa30cYVi1iA8"
+        },
+        "youtube": {
+          "id": "okuctlQZUC0",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
@@ -2373,6 +2520,10 @@
       "media": {
         "spotify": {
           "id": "3z5ggGtcs4t8pizW521gW9"
+        },
+        "youtube": {
+          "id": "J2gv39H-iZQ",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
@@ -2385,6 +2536,10 @@
       "media": {
         "spotify": {
           "id": "4nvYDy427VvA1TcEkdgZII"
+        },
+        "youtube": {
+          "id": "3H7wlI23KLE",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
@@ -2397,6 +2552,10 @@
       "media": {
         "spotify": {
           "id": "6hqIXyo6GxydAnoI8XeIrV"
+        },
+        "youtube": {
+          "id": "QaoO5yu3smI",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",
@@ -2409,6 +2568,10 @@
       "media": {
         "spotify": {
           "id": "59WN2psjkt1tyaxjspN8fp"
+        },
+        "youtube": {
+          "id": "xe4wj2kqOrw",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_X#Tracklist",

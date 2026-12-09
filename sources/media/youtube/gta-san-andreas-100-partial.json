@@ -1,0 +1,24 @@
+{
+  "game": "gta-san-andreas",
+  "generatedAt": "2026-12-09T22:00:53.046Z",
+  "entries": [
+    {
+      "recordingId": "recordings/1eb798c669b8d5ae",
+      "playlistId": null,
+      "title": "Road to the Riches",
+      "artist": "Kool G Rap & DJ Polo",
+      "youtube": {
+        "id": "8bvlNM3ZvEg",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Kool G Rap & DJ Polo - Road To The Riches",
+        "channel": "UPROXX",
+        "checkedAt": "2026-12-09T22:00:53.046Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "The preserved Neon candidate is the UPROXX upload of the title track from the 1989 Cold Chillin' album."
+    }
+  ]
+}
