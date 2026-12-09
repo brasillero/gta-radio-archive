@@ -1,0 +1,600 @@
+{
+  "game": "gta-iv",
+  "generatedAt": "2026-12-09T19:45:00.000Z",
+  "entries": [
+    {
+      "recordingId": "recordings/bda249281eec11f1",
+      "playlistId": null,
+      "title": "Top Down",
+      "artist": "Swizz Beatz",
+      "youtube": {
+        "id": "mv3siAd-H9U",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV (GTA 4) - The Beat 102.7 | Swizz Beatz - \"Top Down\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-09T19:43:03.217Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Exact GTA IV The Beat 102.7 custom edit uploaded by GTA Soundtracks; prioritized over the commercial One Man Band Man Topic art-track (iaaNyXT6zbQ) because data/gta-iv.json notes the game plays a custom edit."
+    },
+    {
+      "recordingId": "recordings/8d7a2db85bdfd0db",
+      "playlistId": null,
+      "title": "War Is Necessary",
+      "artist": "Nas",
+      "youtube": {
+        "id": "Q795ixiF_fo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "War Is Necessary",
+        "channel": "Nas - Topic",
+        "checkedAt": "2026-12-09T19:43:03.644Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track from The Music of Grand Theft Auto IV."
+    },
+    {
+      "recordingId": "recordings/f1ae899ea8e95956",
+      "playlistId": null,
+      "title": "Flashing Lights",
+      "artist": "Kanye West feat. Dwele",
+      "youtube": {
+        "id": "ZAz3rnLGthg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Flashing Lights",
+        "channel": "Kanye West - Topic",
+        "checkedAt": "2026-12-09T19:43:03.877Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG art-track from Graduation."
+    },
+    {
+      "recordingId": "recordings/bab37192dfcd18d4",
+      "playlistId": null,
+      "title": "Hip Hop (Remix)",
+      "artist": "Joell Ortiz feat. Jadakiss & Saigon",
+      "youtube": {
+        "id": "jfxFtJRwgjA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Hip Hop (Remix)",
+        "channel": "Jadakiss - Topic",
+        "checkedAt": "2026-12-09T19:43:04.124Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official art-track on Jadakiss - Topic (The Orchard / Be Music Group) of the Joell Ortiz feat. Jadakiss & Saigon remix; matches Spotify Hip Hop - Remix."
+    },
+    {
+      "recordingId": "recordings/fe97171f1e005050",
+      "playlistId": null,
+      "title": "Crackhouse",
+      "artist": "Fat Joe feat. Lil Wayne",
+      "youtube": {
+        "id": "chS6rF-uLp8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Crackhouse",
+        "channel": "Fat Joe - Topic",
+        "checkedAt": "2026-12-09T19:43:04.359Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official art-track from The Elephant in the Room; matches Spotify title The Crackhouse."
+    },
+    {
+      "recordingId": "recordings/fd9e5eb33b2246f9",
+      "playlistId": null,
+      "title": "Dirty New Yorker",
+      "artist": "Mobb Deep",
+      "youtube": {
+        "id": "R_krEaaJA2I",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Dirty New Yorker ((From H.N.I.C. Part 2 Sessions))",
+        "channel": "Mobb Deep - Topic",
+        "checkedAt": "2026-12-09T19:43:04.595Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official art-track on Mobb Deep - Topic (From H.N.I.C. Part 2 Sessions / GTA IV soundtrack)."
+    },
+    {
+      "recordingId": "recordings/4a953b8752442de8",
+      "playlistId": null,
+      "title": "We Celebrate",
+      "artist": "Ghostface Killah feat. Kid Capri",
+      "youtube": {
+        "id": "dN3Dr1Mxjw0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "We Celebrate",
+        "channel": "Ghostface Killah - Topic",
+        "checkedAt": "2026-12-09T19:43:04.825Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG / Island Def Jam art-track from The Big Doe Rehab."
+    },
+    {
+      "recordingId": "recordings/f398d0ca592dcb28",
+      "playlistId": null,
+      "title": "Blow Ya Mind (Remix)",
+      "artist": "Styles P feat. Sheek Louch & Jadakiss",
+      "youtube": {
+        "id": "po3k3RzKcUs",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV (GTA 4) - The Beat 102.7 | Styles P (feat. Sheek Louch & Jadakiss) - \"Blow Ya Mind\" (Remix)",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-09T19:43:05.078Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "GTA IV exclusive remix not on Spotify or official YouTube Topic; corroborated GTA Soundtracks upload of the exact The Beat 102.7 cut (distinct from the Swizz Beatz original)."
+    },
+    {
+      "recordingId": "recordings/c46ec510dc472332",
+      "playlistId": null,
+      "title": "Stylin'",
+      "artist": "Papoose",
+      "youtube": {
+        "id": "9kZ-JuLebiU",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Papoose - Stylin' | The Beat 102.7 (GTA IV OST)",
+        "channel": "GameSound HUB",
+        "checkedAt": "2026-12-09T19:43:05.304Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "No official Topic art-track surfaced on YouTube; corroborated GTA IV The Beat 102.7 OST upload on GameSound HUB."
+    },
+    {
+      "recordingId": "recordings/c8b0dc7bc9dea043",
+      "playlistId": null,
+      "title": "What's The Problem",
+      "artist": "Styles P",
+      "youtube": {
+        "id": "xqEkla5qlhg",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV (GTA 4) - The Beat 102.7 | Styles P - \"What's the Problem\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-09T19:43:05.537Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "DJ Green Lantern Liberty City Invasion track; no official Topic art-track surfaced on YouTube; corroborated GTA Soundtracks upload of the exact Beat 102.7 recording."
+    },
+    {
+      "recordingId": "recordings/26b1a594f43836e2",
+      "playlistId": null,
+      "title": "Anybody Can Get It",
+      "artist": "Uncle Murda",
+      "youtube": {
+        "id": "nzFezLx0yE4",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV Soundtrack:Uncle Murda - \"Anybody Can Get It\"",
+        "channel": "Grand Theft Auto Legacy Radio",
+        "checkedAt": "2026-12-09T19:43:05.781Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "DJ Green Lantern Liberty City Invasion track; no official Topic art-track surfaced on YouTube; corroborated Grand Theft Auto Legacy Radio upload."
+    },
+    {
+      "recordingId": "recordings/4b510d958ce23408",
+      "playlistId": null,
+      "title": "Nickname",
+      "artist": "Qadir",
+      "youtube": {
+        "id": "kZOKvAOyF4E",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Qadir - Nickname | The Beat 102.7 (GTA IV OST)",
+        "channel": "GameSound HUB",
+        "checkedAt": "2026-12-09T19:43:06.047Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "DJ Green Lantern Liberty City Invasion track; no official Topic art-track surfaced on YouTube; corroborated GameSound HUB upload of the Beat 102.7 cut."
+    },
+    {
+      "recordingId": "recordings/cfb6b338f84e1b3e",
+      "playlistId": null,
+      "title": "Where's My Money",
+      "artist": "Busta Rhymes",
+      "youtube": {
+        "id": "FntOMSQmH74",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Where's My Money",
+        "channel": "Busta Rhymes - Topic",
+        "checkedAt": "2026-12-09T19:43:06.274Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track from The Music of Grand Theft Auto IV."
+    },
+    {
+      "recordingId": "recordings/089e44de6fb0135e",
+      "playlistId": null,
+      "title": "Getaway Driver",
+      "artist": "Maino",
+      "youtube": {
+        "id": "jR28v_ynVAo",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV (GTA 4) - The Beat 102.7 | Maino - \"Getaway Driver\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-09T19:43:06.622Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "DJ Green Lantern Liberty City Invasion track; no official Topic art-track surfaced on YouTube; corroborated GTA Soundtracks upload."
+    },
+    {
+      "recordingId": "recordings/b30e37df19b4f558",
+      "playlistId": null,
+      "title": "Freestyle",
+      "artist": "Fevah Leevah",
+      "youtube": {
+        "id": "bSzv-Ctwjm8",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV: Fevah Leevah - Freestyle (The Beat 102.7 Soundtrack)",
+        "channel": "Soundtracks King ZR1",
+        "checkedAt": "2026-12-09T19:43:06.849Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "In-station freestyle exclusive to DJ Green Lantern's mix (not on Spotify or official YouTube Topic); corroborated GTA IV Beat 102.7 soundtrack upload."
+    },
+    {
+      "recordingId": "recordings/e3a9ddc3dea6d49e",
+      "playlistId": null,
+      "title": "Stick'm",
+      "artist": "Red Cafe",
+      "youtube": {
+        "id": "YB22kqQSwbk",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV (GTA 4) - The Beat 102.7 | Red Cafe - \"Stick'm\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-09T19:43:07.086Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "DJ Green Lantern Liberty City Invasion track; no official Topic art-track surfaced on YouTube; corroborated GTA Soundtracks upload."
+    },
+    {
+      "recordingId": "recordings/5a5ef6a58d53e09b",
+      "playlistId": null,
+      "title": "Wet 'Em Up",
+      "artist": "Tru Life",
+      "youtube": {
+        "id": "sEFgvy_Peng",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV (GTA 4) - The Beat 102.7 | Tru Life - \"Wet 'Em Up\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-09T19:43:07.312Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "DJ Green Lantern Liberty City Invasion track; no official Topic art-track surfaced on YouTube; corroborated GTA Soundtracks upload."
+    },
+    {
+      "recordingId": "recordings/beff8012f032915b",
+      "playlistId": null,
+      "title": "Price On Your Head",
+      "artist": "Johnny Polygon",
+      "youtube": {
+        "id": "LcR0cR4HtCk",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV [The Beat 102.7] Johnny Polygon- Price On Your Head (2008)",
+        "channel": "GTA Forums FM",
+        "checkedAt": "2026-12-09T19:43:07.546Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "DJ Green Lantern Liberty City Invasion track; no official Topic art-track surfaced on YouTube; corroborated GTA Forums FM upload of the Beat 102.7 cut."
+    },
+    {
+      "recordingId": "recordings/190d8a0fbd126a96",
+      "playlistId": null,
+      "title": "Arab Money",
+      "artist": "Busta Rhymes feat. Ron Browz",
+      "youtube": {
+        "id": "8_-47ac5Jz4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Arab Money (Dirty)",
+        "channel": "Busta Rhymes - Topic",
+        "checkedAt": "2026-12-09T19:43:07.833Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG / Universal Motown art-track from Back on My B.S.; matches Spotify Arab Money - Dirty."
+    },
+    {
+      "recordingId": "recordings/da1e6d559453d8a9",
+      "playlistId": null,
+      "title": "Respect My Conglomerate",
+      "artist": "Busta Rhymes feat. Young Jeezy & Jadakiss",
+      "youtube": {
+        "id": "-r12L2PfNLw",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA EFLC [The Beat 102.7] Busta Rhymes- Respect My Conglomerate Ft. Young Jeezy & Jadakiss (2009)",
+        "channel": "GTA Forums FM",
+        "checkedAt": "2026-12-09T19:43:08.116Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Exact GTA IV TLAD / EFLC variant featuring Young Jeezy & Jadakiss; prioritized over the Back on My B.S. Topic art-track (V8MeN0zgJSs) which features Lil Wayne instead of Young Jeezy."
+    },
+    {
+      "recordingId": "recordings/464c28d7fe735bbe",
+      "playlistId": null,
+      "title": "Swing Ya Rag",
+      "artist": "T.I. feat. Swizz Beatz",
+      "youtube": {
+        "id": "6gqQKcf9WhU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Swing Ya Rag (feat. Swizz Beatz)",
+        "channel": "T.I. - Topic",
+        "checkedAt": "2026-12-09T19:43:08.338Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Atlantic / Grand Hustle art-track from Paper Trail."
+    },
+    {
+      "recordingId": "recordings/bdc60d632cd72c07",
+      "playlistId": null,
+      "title": "Jumping (Out the Window)",
+      "artist": "Ron Browz",
+      "youtube": {
+        "id": "kXk2ZaRzmcY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Jumping (Out The Window)",
+        "channel": "Ron Browz - Topic",
+        "checkedAt": "2026-12-09T19:43:08.579Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG / Motown art-track."
+    },
+    {
+      "recordingId": "recordings/0ecfab14ad2fe6a2",
+      "playlistId": null,
+      "title": "Go Hard",
+      "artist": "DJ Khaled feat. Kanye West & T-Pain",
+      "youtube": {
+        "id": "0l2WV0OxhUk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Go Hard",
+        "channel": "DJ Khaled - Topic",
+        "checkedAt": "2026-12-09T19:43:08.818Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official MNRK / We Global art-track of the original recording featuring Kanye West & T-Pain (not the Jay-Z remix)."
+    },
+    {
+      "recordingId": "recordings/271c6da50c87c86a",
+      "playlistId": null,
+      "title": "Dangerous (Remix)",
+      "artist": "Kardinal Offishall feat. Akon & Sean Paul",
+      "youtube": {
+        "id": "x7NeWHy_-80",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Dangerous (Remix version)",
+        "channel": "Kardinal Offishall - Topic",
+        "checkedAt": "2026-12-09T19:43:09.069Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG art-track of the Akon & Sean Paul remix; matches Spotify Dangerous - Remix version."
+    },
+    {
+      "recordingId": "recordings/21bc62bcbe25840a",
+      "playlistId": null,
+      "title": "Green Light",
+      "artist": "John Legend feat. André 3000",
+      "youtube": {
+        "id": "jtiSz2L4gG8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Green Light",
+        "channel": "John Legend - Topic",
+        "checkedAt": "2026-12-09T19:43:09.294Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia / G.O.O.D. Music art-track from Evolver."
+    },
+    {
+      "recordingId": "recordings/21814af884210107",
+      "playlistId": null,
+      "title": "Love Lockdown",
+      "artist": "Kanye West",
+      "youtube": {
+        "id": "ek_T6atbfe0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Love Lockdown",
+        "channel": "Kanye West - Topic",
+        "checkedAt": "2026-12-09T19:43:09.530Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG / Roc-A-Fella art-track from 808s & Heartbreak."
+    },
+    {
+      "recordingId": "recordings/8e0b4f7526922b88",
+      "playlistId": null,
+      "title": "Auto Tune",
+      "artist": "B.o.B",
+      "youtube": {
+        "id": "2y_FXs5khaM",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Auto Tune",
+        "channel": "B.o.B - Topic",
+        "checkedAt": "2026-12-09T19:43:09.780Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Virgin Music Group art-track of the TLAD interlude single."
+    },
+    {
+      "recordingId": "recordings/ed5d96ae329bf12e",
+      "playlistId": null,
+      "title": "Carjack",
+      "artist": "Freeway",
+      "youtube": {
+        "id": "dVI_QUwnFis",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV: TLaD & GTA: EFLC - The Beat 102.7 | Freeway - \"Carjack\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-09T19:43:10.020Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Statik Selektah The Lost and Damned EP track (Spotify title Car Jack); no Statik Selektah - Topic art-track surfaced; corroborated GTA Soundtracks upload of the TLAD Beat 102.7 cut."
+    },
+    {
+      "recordingId": "recordings/72a88f0e0afd3a93",
+      "playlistId": null,
+      "title": "Here in Liberty City",
+      "artist": "Termanology",
+      "youtube": {
+        "id": "mwg_QoEQzss",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Statik Selektah feat  Termanology - \"Here In Liberty City\"",
+        "channel": "StrictlyHits",
+        "checkedAt": "2026-12-09T19:43:10.251Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Statik Selektah The Lost and Damned EP track (Spotify title Here In Liberty City (feat. Termanology)); no Topic art-track surfaced; corroborated StrictlyHits upload."
+    },
+    {
+      "recordingId": "recordings/713ec7ecf554c83d",
+      "playlistId": null,
+      "title": "Spit",
+      "artist": "Saigon",
+      "youtube": {
+        "id": "xdDeaJlp2W4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Spit (feat. Saigon)",
+        "channel": "Statik Selektah - Topic",
+        "checkedAt": "2026-12-09T19:43:10.496Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Showoff Records art-track on Statik Selektah - Topic from Grand Theft Auto IV: The Lost & Damned EP Special Edition."
+    },
+    {
+      "recordingId": "recordings/5d3b0e75bc9ac727",
+      "playlistId": null,
+      "title": "The Chase Is On",
+      "artist": "Skyzoo",
+      "youtube": {
+        "id": "bbjEdEkEGko",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA EFLC - \"The Chase Is On\" - Statik Selektah feat. Skyzoo (The Beat 102.7)",
+        "channel": "RockStar Games Music",
+        "checkedAt": "2026-12-09T19:43:10.826Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Statik Selektah The Lost and Damned EP track; no Topic art-track surfaced; corroborated RockStar Games Music upload of the TLAD Beat 102.7 cut."
+    },
+    {
+      "recordingId": "recordings/c4dc1fb8ae4dab95",
+      "playlistId": null,
+      "title": "I Hear Footsteps",
+      "artist": "Consequence",
+      "youtube": {
+        "id": "04lj5UtIj40",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "I Hear Footsteps (feat. Consequence)",
+        "channel": "Statik Selektah - Topic",
+        "checkedAt": "2026-12-09T19:43:11.073Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Showoff Records art-track on Statik Selektah - Topic from Grand Theft Auto IV: The Lost & Damned EP Special Edition."
+    },
+    {
+      "recordingId": "recordings/309844ea9b1e7742",
+      "playlistId": null,
+      "title": "My Favorite Song",
+      "artist": "Talib Kweli",
+      "youtube": {
+        "id": "rPLkTOy2DSA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "My Favorite Song (feat. Talib Kweli & REKS)",
+        "channel": "Statik Selektah - Topic",
+        "checkedAt": "2026-12-09T19:43:11.304Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Showoff Records art-track on Statik Selektah - Topic from Grand Theft Auto IV: The Lost & Damned EP Special Edition (credited with featured verse by REKS)."
+    }
+  ]
+}

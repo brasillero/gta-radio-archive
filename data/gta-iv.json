@@ -2813,6 +2813,10 @@
       "media": {
         "spotify": {
           "id": "5j07XxMxvcOqQFLIUBkEws"
+        },
+        "youtube": {
+          "id": "mv3siAd-H9U",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
@@ -2825,6 +2829,10 @@
       "media": {
         "spotify": {
           "id": "0g9NT0ve6iUVUfNbRIaGNz"
+        },
+        "youtube": {
+          "id": "Q795ixiF_fo",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
@@ -2837,6 +2845,10 @@
       "media": {
         "spotify": {
           "id": "5TRPicyLGbAF2LGBFbHGvO"
+        },
+        "youtube": {
+          "id": "ZAz3rnLGthg",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
@@ -2849,6 +2861,10 @@
       "media": {
         "spotify": {
           "id": "3KO18OCNOcmQed6y5ZHwIx"
+        },
+        "youtube": {
+          "id": "jfxFtJRwgjA",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
@@ -2861,6 +2877,10 @@
       "media": {
         "spotify": {
           "id": "1nw0NaxlCbefJzEwH5JAgE"
+        },
+        "youtube": {
+          "id": "chS6rF-uLp8",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
@@ -2873,6 +2893,10 @@
       "media": {
         "spotify": {
           "id": "45oLEBw7IqGxMqqkwsL8st"
+        },
+        "youtube": {
+          "id": "R_krEaaJA2I",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
@@ -2885,6 +2909,10 @@
       "media": {
         "spotify": {
           "id": "1MXTo9ZDp027HXDiKhpabl"
+        },
+        "youtube": {
+          "id": "dN3Dr1Mxjw0",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
@@ -2894,7 +2922,12 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-mister-cee",
       "recordingId": "recordings/f398d0ca592dcb28",
       "position": 8,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "po3k3RzKcUs",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
       "notes": null
     },
@@ -2905,6 +2938,10 @@
       "media": {
         "spotify": {
           "id": "32PBYTadLIbRgNSu8nU9TS"
+        },
+        "youtube": {
+          "id": "9kZ-JuLebiU",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
@@ -2917,6 +2954,10 @@
       "media": {
         "spotify": {
           "id": "00eIJ8YeIraRtJ2Li5UEer"
+        },
+        "youtube": {
+          "id": "xqEkla5qlhg",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
@@ -2929,6 +2970,10 @@
       "media": {
         "spotify": {
           "id": "73KvopNzLKoaXEklI2SlYr"
+        },
+        "youtube": {
+          "id": "nzFezLx0yE4",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
@@ -2941,6 +2986,10 @@
       "media": {
         "spotify": {
           "id": "0djTP7PkLjlSXBN2oGvLZH"
+        },
+        "youtube": {
+          "id": "kZOKvAOyF4E",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
@@ -2953,6 +3002,10 @@
       "media": {
         "spotify": {
           "id": "4AksIGvPLAZQ7AzFZ12mYR"
+        },
+        "youtube": {
+          "id": "FntOMSQmH74",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
@@ -2965,6 +3018,10 @@
       "media": {
         "spotify": {
           "id": "1pmLNMzqcOikq4dZxZutgu"
+        },
+        "youtube": {
+          "id": "jR28v_ynVAo",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
@@ -2974,7 +3031,12 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-green-lantern",
       "recordingId": "recordings/b30e37df19b4f558",
       "position": 6,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "bSzv-Ctwjm8",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_IV#The_Beat_102.7",
       "notes": "In-station freestyle featured in DJ Green Lantern’s mix."
     },
@@ -2985,6 +3047,10 @@
       "media": {
         "spotify": {
           "id": "33XUpKIz1klvLiTuOfVT7Y"
+        },
+        "youtube": {
+          "id": "YB22kqQSwbk",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
@@ -2997,6 +3063,10 @@
       "media": {
         "spotify": {
           "id": "3rC7dTTYcFOtZTqE1nRCJr"
+        },
+        "youtube": {
+          "id": "sEFgvy_Peng",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
@@ -3009,6 +3079,10 @@
       "media": {
         "spotify": {
           "id": "3Y7AS8qwVwOaD2GBrboO47"
+        },
+        "youtube": {
+          "id": "LcR0cR4HtCk",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
@@ -3021,6 +3095,10 @@
       "media": {
         "spotify": {
           "id": "0Fs4DQKvmk5DPHfmOa3vZX"
+        },
+        "youtube": {
+          "id": "8_-47ac5Jz4",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
@@ -3033,6 +3111,10 @@
       "media": {
         "spotify": {
           "id": "632vbWjIFoUmXHkAkoBJuT"
+        },
+        "youtube": {
+          "id": "-r12L2PfNLw",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
@@ -3045,6 +3127,10 @@
       "media": {
         "spotify": {
           "id": "3DWHDJHIAmFXyjdN0I6rj1"
+        },
+        "youtube": {
+          "id": "6gqQKcf9WhU",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
@@ -3057,6 +3143,10 @@
       "media": {
         "spotify": {
           "id": "4nyxE9ib81Rxkd23t2N3bx"
+        },
+        "youtube": {
+          "id": "kXk2ZaRzmcY",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
@@ -3069,6 +3159,10 @@
       "media": {
         "spotify": {
           "id": "5NndUQ1bT0EVoWQk0FrBkQ"
+        },
+        "youtube": {
+          "id": "0l2WV0OxhUk",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
@@ -3081,6 +3175,10 @@
       "media": {
         "spotify": {
           "id": "01yieGnL3sNao5SlcZBlpd"
+        },
+        "youtube": {
+          "id": "x7NeWHy_-80",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
@@ -3093,6 +3191,10 @@
       "media": {
         "spotify": {
           "id": "72by3Re4C3eVEBXvsUo0zV"
+        },
+        "youtube": {
+          "id": "jtiSz2L4gG8",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
@@ -3105,6 +3207,10 @@
       "media": {
         "spotify": {
           "id": "1kxeWHF9PrCVZHvVskv8lg"
+        },
+        "youtube": {
+          "id": "ek_T6atbfe0",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
@@ -3117,6 +3223,10 @@
       "media": {
         "spotify": {
           "id": "2dbdUqCx8b6QECx3DzDwbX"
+        },
+        "youtube": {
+          "id": "2y_FXs5khaM",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Interlude",
@@ -3129,6 +3239,10 @@
       "media": {
         "spotify": {
           "id": "2xWM2UbXuKO5hVtV7myptE"
+        },
+        "youtube": {
+          "id": "dVI_QUwnFis",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Statik_Selektah",
@@ -3141,6 +3255,10 @@
       "media": {
         "spotify": {
           "id": "4XSLGJXWafFDNE5MszdgiU"
+        },
+        "youtube": {
+          "id": "mwg_QoEQzss",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Statik_Selektah",
@@ -3153,6 +3271,10 @@
       "media": {
         "spotify": {
           "id": "58cRwuY14941opg3Ur5Ftu"
+        },
+        "youtube": {
+          "id": "xdDeaJlp2W4",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Statik_Selektah",
@@ -3165,6 +3287,10 @@
       "media": {
         "spotify": {
           "id": "3h7nZVAap7ipXyRU8alpfh"
+        },
+        "youtube": {
+          "id": "bbjEdEkEGko",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Statik_Selektah",
@@ -3177,6 +3303,10 @@
       "media": {
         "spotify": {
           "id": "1l2zXimQrCpNxYcW1eJRlE"
+        },
+        "youtube": {
+          "id": "04lj5UtIj40",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Statik_Selektah",
@@ -3189,6 +3319,10 @@
       "media": {
         "spotify": {
           "id": "3YwDVM2ooYikysgJqU0hgQ"
+        },
+        "youtube": {
+          "id": "rPLkTOy2DSA",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Statik_Selektah",
