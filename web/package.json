@@ -13,7 +13,7 @@
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
     "serve": "node scripts/serve.mjs",
-    "deploy:vercel": "pnpm build && cp deploy/vercel.json out/vercel.json && vercel deploy out --prod --yes --project gta-fm",
+    "deploy:vercel": "cd .. && vercel deploy --prod --yes --project gta-fm --scope lucarampis-projects",
     "fetch:logos": "node scripts/fetch-logos.mjs",
     "fetch:game-art": "node scripts/fetch-game-art.mjs",
     "test:logos": "node --test scripts/logo-pipeline/*.test.mjs"

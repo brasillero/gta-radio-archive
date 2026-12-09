@@ -26,7 +26,7 @@ pnpm build
 
 ## Deploy
 
-The site is live at <https://gta-fm.vercel.app>. `pnpm deploy:vercel` builds it and uploads `out/` to the Vercel project `gta-fm` as a production deployment of static files, with `deploy/vercel.json` adding the same trailing-slash redirects and headers as `scripts/serve.mjs`. It needs the Vercel CLI, logged in to the account that owns the project.
+The site is live at <https://gta-fm.vercel.app>, the Vercel project `gta-fm` (team `lucarampis-projects`), which is connected to the GitHub repository: every push to `main` deploys to production and other branches get previews. The root `vercel.json` drives those builds (install pnpm and both packages, `pnpm --dir web build`, serve `web/out`) and adds the same trailing-slash redirects and headers as `scripts/serve.mjs`. `pnpm deploy:vercel` runs the same build on Vercel for a manual production deploy from your checkout; it needs the Vercel CLI, logged in to the account that owns the project.
 
 ## Station logos
 
