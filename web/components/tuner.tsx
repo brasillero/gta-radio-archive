@@ -2,13 +2,13 @@
 
 import Link from "next/link";
 import { useEffect, useId, useRef, useState, ViewTransition, type CSSProperties } from "react";
-import type { RadioSetlists, RadioTrack, TrackMedia } from "@/lib/radio";
+import type { RadioSetlists, RadioTrack, TrackMedia, YouTubeTrackKind } from "@/lib/radio";
 import type { StationLogo } from "@/lib/station-logo";
 import { getWorld } from "@/lib/worlds";
 import { FRAGMENT_JUMP } from "./fragment-links";
 import { useLiveAudio, type LiveEnd } from "./live-audio";
-import { getMediaProvider, mediaKey, trackMediaRef, type ProviderId } from "./media";
-import { useMediaPlayer } from "./media/use-media-player";
+import { MEDIA_PROVIDERS, mediaKey, trackMediaRef } from "./media";
+import { noProviderTracks, useMediaSession, type SessionStation } from "./media/media-session";
 import { recallPause, recallRadio, rememberRadio } from "./radio-memory";
 import { ReceiverMeter, type MeterSource } from "./receiver-meter";
 import { LogoPlate } from "./station-logo";
@@ -51,10 +51,6 @@ const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
 const EMPTY_TRACKS: RadioTrack[] = [];
 const setlistRequests = new Map<string, Promise<RadioSetlists>>();
 
-function noProviderTracks(label: string) {
-  return `${label} can’t play this station’s tracks, so the setlist moves on without sound.`;
-}
-
 function requestSetlists(href: string) {
   const cached = setlistRequests.get(href);
   if (cached) return cached;
@@ -83,15 +79,21 @@ function parsePositiveInt(value: string | undefined): number | undefined {
   return Number.isInteger(parsed) && parsed > 0 ? parsed : undefined;
 }
 
+function parseYouTubeKind(value: string | undefined): YouTubeTrackKind | undefined {
+  return value === "art-track" || value === "official-video" || value === "other" ? value : undefined;
+}
+
 function tracksOnPage() {
   return Array.from(document.querySelectorAll<HTMLElement>(".track[data-title]"), (row): RadioTrack => {
     const media: TrackMedia = {};
     if (row.dataset.sp) media.spotify = { id: row.dataset.sp };
     if (row.dataset.yt) {
+      const kind = parseYouTubeKind(row.dataset.ytKind);
       const start = parsePositiveInt(row.dataset.ytStart);
       const end = parsePositiveInt(row.dataset.ytEnd);
       media.youtube = {
         id: row.dataset.yt,
+        ...(kind ? { kind } : {}),
         ...(start !== undefined ? { start } : {}),
         ...(end !== undefined ? { end } : {}),
       };
@@ -115,21 +117,6 @@ function wrap(index: number, length: number) {
   return (index + length) % length;
 }
 
-function findPlayable(
-  tracks: RadioTrack[],
-  index: number,
-  direction: number,
-  providerId: ProviderId,
-  unavailable: ReadonlySet<string>,
-) {
-  for (let offset = 0; offset < tracks.length; offset += 1) {
-    const track = tracks[wrap(index + offset * direction, tracks.length)];
-    const ref = trackMediaRef(track, providerId);
-    if (ref && !unavailable.has(mediaKey(providerId, ref.id))) return track;
-  }
-  return undefined;
-}
-
 export function Tuner({
   bands,
   defaultBand,
@@ -139,6 +126,7 @@ export function Tuner({
   defaultBand: number;
   currentHref?: string;
 }) {
+  const media = useMediaSession();
   const initialBand = presetAt(bands, defaultBand);
   const [bandIndex, setBandIndex] = useState(defaultBand);
   const [channelIndex, setChannelIndex] = useState(initialBand.defaultStation);
@@ -153,11 +141,8 @@ export function Tuner({
   const [pageTracks, setPageTracks] = useState<RadioTrack[]>(EMPTY_TRACKS);
   const [setlists, setSetlists] = useState<RadioSetlists>({});
   const [announcement, setAnnouncement] = useState("");
-  const [message, setMessage] = useState("");
-  const [streamBlocked, setStreamBlocked] = useState(false);
-  const [activeProvider] = useState<ProviderId>("spotify");
-  const provider = getMediaProvider(activeProvider);
-  const unavailable = useRef(new Set<string>());
+  const [localMessage, setLocalMessage] = useState("");
+  const provider = media.provider;
   const lockTimer = useRef<number | undefined>(undefined);
   const scan = useRef(0);
   const songText = useRef<HTMLSpanElement>(null);
@@ -166,41 +151,38 @@ export function Tuner({
   const [marquee, setMarquee] = useState(0);
   const artistText = useRef<HTMLSpanElement>(null);
   const messageTimer = useRef<number | undefined>(undefined);
+  const initialSessionRef = useRef(media.session);
+
   const band = presetAt(bands, bandIndex);
   const channel = presetAt(band.stations, lockedIndex);
   const candidate = presetAt(band.stations, channelIndex);
   const multi = bands.length > 1;
   const onStation = currentHref === channel.href;
   const tracks = (onStation && pageTracks.length ? pageTracks : setlists[channel.href]) ?? channel.tracks;
-  const selectedTrack = tracks.find((item) => item.id === cueId) ?? tracks[0];
-  const player = useMediaPlayer(provider, {
-    onEnded(trackKey) {
-      if (selectedTrack?.id !== trackKey) return;
-      moveTrack(1, true, true, false);
-    },
-    onUnavailable(trackKey, mediaId) {
-      if (selectedTrack?.id !== trackKey) return;
-      unavailable.current.add(mediaKey(provider.id, mediaId));
-      moveTrack(1, true, true, true);
-    },
-    onAutoplayBlocked(trackKey) {
-      if (selectedTrack?.id !== trackKey) return;
-      setPaused(true);
-    },
-    onPauseChange: setPaused,
-  });
+
+  const sessionActiveOnChannel = Boolean(media.session && media.session.stationHref === channel.href);
+  const effectiveCueId = sessionActiveOnChannel && media.session?.trackKey ? media.session.trackKey : cueId;
+  const selectedTrack = tracks.find((item) => item.id === effectiveCueId) ?? tracks[0];
+  function tellLocal(text: string) {
+    window.clearTimeout(messageTimer.current);
+    setLocalMessage(text);
+    messageTimer.current = window.setTimeout(() => setLocalMessage(""), 4300);
+  }
+
   const liveNoteId = useId();
-  const live = useLiveAudio((reason) => { if (LIVE_ENDINGS[reason]) tell(LIVE_ENDINGS[reason]); });
-  const hasProvider = player.status === "ready" || player.status === "loading";
+  const live = useLiveAudio((reason) => { if (LIVE_ENDINGS[reason]) tellLocal(LIVE_ENDINGS[reason]); });
+
+  const hasProviderOnChannel = sessionActiveOnChannel && media.hasProvider;
   const selectedRef = trackMediaRef(selectedTrack, provider.id);
-  const providerMode = hasProvider && !streamBlocked && Boolean(selectedRef);
-  const snapshot = providerMode && player.snapshot?.trackKey === selectedTrack?.id ? player.snapshot : null;
+  const providerMode = hasProviderOnChannel && !media.streamBlocked && Boolean(selectedRef);
+  const snapshot = providerMode && media.snapshot?.trackKey === selectedTrack?.id ? media.snapshot : null;
+  const effectivePaused = sessionActiveOnChannel ? media.paused : paused;
   const confirmedPlaying = snapshot?.playing;
   const confirmedId = snapshot?.trackKey;
   const track = snapshot ? tracks.find((item) => item.id === snapshot.trackKey) : selectedTrack;
   const trackRef = trackMediaRef(track, provider.id);
   const connecting = providerMode && (!snapshot || snapshot.buffering);
-  const playing = !seeking && Boolean(track) && (providerMode ? Boolean(snapshot?.playing && !snapshot.buffering) : !paused);
+  const playing = !seeking && Boolean(track) && (providerMode ? Boolean(snapshot?.playing && !snapshot.buffering) : !effectivePaused);
   const meterSource: MeterSource = live.status === "live"
     ? { kind: "live" }
     : snapshot && trackRef
@@ -213,25 +195,42 @@ export function Tuner({
   const world = getWorld(band.id);
 
   useEffect(() => {
-    // Read the rendered setlist and the router-owned history entry after the initial commit.
+    // Read the rendered setlist, active shared session, and history entry after the initial commit.
     const restoreFrame = window.requestAnimationFrame(() => {
-      const memory = recallRadio(initialBand.id, multi, currentHref);
-      const storedBand = bands.findIndex((item) => item.id === memory?.band);
-      const restoredBand = bands[storedBand];
-      const storedStation = restoredBand?.stations.findIndex((item) => item.href === memory?.station) ?? -1;
-      if (storedBand >= 0 && storedStation >= 0) {
-        setBandIndex(storedBand);
-        setChannelIndex(storedStation);
-        setLockedIndex(storedStation);
-        setCueId(memory?.track ?? null);
+      const activeSession = initialSessionRef.current;
+      let restoredFromSession = false;
+      if (activeSession && (!currentHref || activeSession.stationHref === currentHref)) {
+        const sessionBand = bands.findIndex((item) => item.id === activeSession.bandId);
+        const sessionStation = sessionBand >= 0
+          ? bands[sessionBand]?.stations.findIndex((item) => item.href === activeSession.stationHref) ?? -1
+          : -1;
+        if (sessionBand >= 0 && sessionStation >= 0) {
+          setBandIndex(sessionBand);
+          setChannelIndex(sessionStation);
+          setLockedIndex(sessionStation);
+          setCueId(activeSession.trackKey || null);
+          restoredFromSession = true;
+        }
       }
-      setPaused(memory?.paused ?? recallPause());
+      if (!restoredFromSession) {
+        const memory = recallRadio(initialBand.id, multi, currentHref);
+        const storedBand = bands.findIndex((item) => item.id === memory?.band);
+        const restoredBand = bands[storedBand];
+        const storedStation = restoredBand?.stations.findIndex((item) => item.href === memory?.station) ?? -1;
+        if (storedBand >= 0 && storedStation >= 0) {
+          setBandIndex(storedBand);
+          setChannelIndex(storedStation);
+          setLockedIndex(storedStation);
+          setCueId(memory?.track ?? null);
+        }
+        setPaused(memory?.paused ?? recallPause());
+      }
       if (currentHref) {
         const list = tracksOnPage();
         const fragment = fragmentId();
         setPageTracks(list);
         const linked = list.find((item) => item.id === fragment || (fragment.startsWith("playlist-") && item.id.startsWith(fragment.replace(/^playlist-/, "track-") + "-")));
-        if (linked && !history.state?.archiveRadio) setCueId(linked.id);
+        if (linked && !restoredFromSession && !history.state?.archiveRadio) setCueId(linked.id);
       }
       setRestored(true);
     });
@@ -265,16 +264,24 @@ export function Tuner({
     return () => { canceled = true; };
   }, [band.href]);
 
+  // Keep the shared playback session updated once full setlist tracks load.
+  const { syncStationTracks } = media;
+  useEffect(() => {
+    if (sessionActiveOnChannel && tracks.length) {
+      syncStationTracks(channel.href, tracks);
+    }
+  }, [sessionActiveOnChannel, channel.href, tracks, syncStationTracks]);
+
   useEffect(() => {
     if (!restored || seeking) return;
     rememberRadio({
       band: band.id,
       station: channel.href,
       // A remembered track may be outside the initial set; retain it while the full set loads.
-      track: cueId ?? track?.id ?? null,
-      paused: confirmedPlaying === undefined ? paused : !confirmedPlaying,
+      track: effectiveCueId ?? track?.id ?? null,
+      paused: confirmedPlaying === undefined ? effectivePaused : !confirmedPlaying,
     }, multi);
-  }, [restored, band.id, channel.href, cueId, seeking, track?.id, paused, confirmedPlaying, multi]);
+  }, [restored, band.id, channel.href, effectiveCueId, seeking, track?.id, effectivePaused, confirmedPlaying, multi]);
 
   useEffect(() => {
     if (seeking) return;
@@ -301,33 +308,37 @@ export function Tuner({
     };
   }, [onStation, playing, seeking, track, providerMode, confirmedId]);
 
-  function tell(text: string) {
-    window.clearTimeout(messageTimer.current);
-    setMessage(text);
-    messageTimer.current = window.setTimeout(() => setMessage(""), 4300);
+  function stationInfo(targetBand = band, targetChannel = channel, targetTracks = tracks): SessionStation {
+    return {
+      bandId: targetBand.id,
+      stationHref: targetChannel.href,
+      stationName: targetChannel.name,
+      tracks: targetTracks,
+    };
   }
 
-  function chooseTrack(list: RadioTrack[], index: number, direction = 1, play = !paused, forProvider = hasProvider, fromError = false) {
+  function chooseTrack(
+    targetBand: TunerBand,
+    targetChannel: Channel,
+    list: RadioTrack[],
+    index: number,
+    direction = 1,
+    play = !effectivePaused,
+  ) {
+    if (media.hasProvider) {
+      const selected = media.selectInSession(stationInfo(targetBand, targetChannel, list), index, direction, play);
+      setCueId(selected?.id ?? null);
+      return;
+    }
     const requested = list[index];
-    const playable = forProvider ? findPlayable(list, index, direction, provider.id, unavailable.current) : undefined;
-    const selected = playable ?? requested;
-    if (forProvider && list.length) {
-      if (!playable) tell(noProviderTracks(provider.label));
-      else if (fromError) tell(`${provider.label} couldn’t play a track. Skipped ahead.`);
-      else if (playable.id !== requested?.id) tell(`Skipped a track without a ${provider.label} link.`);
-    }
-    setCueId(selected?.id ?? null);
-    setStreamBlocked(forProvider && !playable);
-    if (forProvider) {
-      player.select(playable ? { trackKey: playable.id, media: playable.media, autoplay: play } : null);
-    }
+    setCueId(requested?.id ?? null);
   }
 
-  function moveTrack(direction: number, play = snapshot?.playing ?? !paused, forceProvider = hasProvider, fromError = false) {
+  function moveTrack(direction: number, play = snapshot?.playing ?? !effectivePaused) {
     if (!tracks.length || seeking) return;
     const index = tracks.findIndex((item) => item.id === selectedTrack?.id);
-    const next = wrap(index + direction, tracks.length);
-    chooseTrack(tracks, next, direction, play, forceProvider, fromError);
+    const next = wrap((index < 0 ? 0 : index) + direction, tracks.length);
+    chooseTrack(band, channel, tracks, next, direction, play);
   }
 
   function tune(next: number, nextBand = bandIndex) {
@@ -335,7 +346,7 @@ export function Tuner({
     const station = presetAt(selected.stations, next);
     const list = (station.href === currentHref && pageTracks.length ? pageTracks : setlists[station.href]) ?? station.tracks;
     const reduce = matchMedia(REDUCED_MOTION).matches;
-    const continuePlaying = snapshot?.playing ?? !paused;
+    const continuePlaying = snapshot?.playing ?? !effectivePaused;
     const scanId = ++scan.current;
     window.clearTimeout(lockTimer.current);
     const changeBand = nextBand !== bandIndex;
@@ -355,7 +366,7 @@ export function Tuner({
       if (scan.current !== scanId) return;
       setLockedIndex(next);
       setSeeking(false);
-      chooseTrack(list, 0, 1, continuePlaying);
+      chooseTrack(selected, station, list, 0, 1, continuePlaying);
       setAnnouncement(`Tuned to ${station.name}, ${selected.name}`);
     };
     // A new world is a tuning sweep inside the receiver: the skin and backdrop follow in CSS,
@@ -368,14 +379,15 @@ export function Tuner({
   function cueRow(id: string) {
     if (!currentHref || !id) return;
     const index = pageTracks.findIndex((item) => item.id === id || (id.startsWith("playlist-") && item.id.startsWith(id.replace(/^playlist-/, "track-") + "-")));
-    if (index < 0 || (onStation && selectedTrack?.id === pageTracks[index]?.id)) return;
+    if (index < 0 || (onStation && (!media.hasProvider || sessionActiveOnChannel) && selectedTrack?.id === pageTracks[index]?.id)) return;
     scan.current += 1;
     window.clearTimeout(lockTimer.current);
     setBandIndex(defaultBand);
     setChannelIndex(initialBand.defaultStation);
     setLockedIndex(initialBand.defaultStation);
     setSeeking(false);
-    chooseTrack(pageTracks, index, 1, snapshot?.playing ?? !paused);
+    const targetStation = presetAt(initialBand.stations, initialBand.defaultStation);
+    chooseTrack(initialBand, targetStation, pageTracks, index, 1, snapshot?.playing ?? !effectivePaused);
   }
 
   function onTunerEvent(event: Event) {
@@ -405,26 +417,23 @@ export function Tuner({
     };
   });
 
-  const canStartProvider = tracks.some((item) => Boolean(trackMediaRef(item, provider.id)));
-  const canActivate = canStartProvider && player.status === "idle";
+  // Depend on unavailableVersion so playability updates after track failures.
+  void media.unavailableVersion;
+  const canStartProvider = media.hasPlayable(tracks, provider.id);
+  const canActivate = canStartProvider && (!sessionActiveOnChannel || media.status === "idle" || media.status === "failed" || media.streamBlocked);
   const pauseControl = providerMode
-    ? snapshot?.playing ?? (player.status === "loading" && !paused)
-    : Boolean(track) && !canActivate && !paused;
+    ? snapshot?.playing ?? (media.status === "loading" && !effectivePaused)
+    : Boolean(track) && !canActivate && !effectivePaused;
   const playLabel = pauseControl ? "Pause radio" : canActivate ? `Play on ${provider.label}` : "Play radio";
 
   function togglePlayback() {
     if (providerMode && selectedTrack) {
-      setPaused(pauseControl);
-      if (pauseControl) player.pause();
-      else player.play();
+      if (pauseControl) media.pause();
+      else media.play();
     } else if (canActivate) {
       const index = tracks.findIndex((item) => item.id === selectedTrack?.id);
-      const first = findPlayable(tracks, Math.max(0, index), 1, provider.id, unavailable.current);
-      if (!first || !trackMediaRef(first, provider.id)) return;
-      if (first.id !== selectedTrack?.id) tell(`Skipped a track without a ${provider.label} link.`);
-      setCueId(first.id);
-      setPaused(false);
-      player.start(first.id, first.media, true);
+      const started = media.startStation(stationInfo(), Math.max(0, index), true);
+      if (started) setCueId(started.id);
     } else {
       setPaused((previous) => !previous);
     }
@@ -456,19 +465,30 @@ export function Tuner({
     return () => observer.disconnect();
   }, [cueTitle, cueArtist, band.id]);
 
-  const notice = message || (player.status === "failed"
+  const notice = localMessage || media.message || (media.status === "failed"
     ? `${provider.label} didn’t load, so the setlist moves on without sound.`
     : providerMode
       ? snapshot?.isPreview
         ? `30-second previews. Sign in to ${provider.label} in this browser for full tracks.`
         : ""
-      : streamBlocked && canStartProvider ? noProviderTracks(provider.label) : "");
-  const standby = canStartProvider ? `Press play to listen on ${provider.label}` : `No ${provider.label} tracks on this station`;
+      : sessionActiveOnChannel && media.streamBlocked && tracks.length
+        ? noProviderTracks(provider.label)
+        : "");
+  const standby = providerMode
+    ? connecting
+      ? `Cueing on ${provider.label}…`
+      : playing
+        ? `Playing via ${provider.label}`
+        : `Paused on ${provider.label}`
+    : media.session && media.hasProvider && !sessionActiveOnChannel
+      ? `Playing ${media.session.stationName} via ${provider.label}`
+      : canStartProvider
+        ? `Press play to listen on ${provider.label}`
+        : `No ${provider.label} tracks on this station`;
   const trackAt = tracks.findIndex((item) => item.id === track?.id);
   const upNext = trackAt < 0 ? [] : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     .map((offset) => tracks[wrap(trackAt + offset, tracks.length)])
     .filter((item, index, list): item is RadioTrack => Boolean(item) && item?.id !== track?.id && list.indexOf(item) === index);
-
 
   // The needle and its label slide on the compositor: a share of the scale's width, never `left`.
   const needleAt = `calc(${needle} * (100cqw - 100%)) 0`;
@@ -519,8 +539,8 @@ export function Tuner({
         data-seeking={seeking}
         data-switched={switched}
         data-playing={playing}
+        data-provider={provider.id}
         style={tunerStyle}
-        data-spotify={activeProvider === "spotify" && providerMode}
         aria-label="Radio tuner"
         role="region"
         tabIndex={-1}
@@ -653,13 +673,23 @@ export function Tuner({
                 </div>
                 <div className="tuner__deck js-reserve">
                   <div className="tuner__stream">
-                    <div className="tuner__embed" data-visible={providerMode} ref={player.slot} />
-                    {!providerMode ? (
-                      <p className="tuner__standby">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" /><path d="M6.5 9.2c3.8-1.1 7.6-.8 11 1M7.2 12.4c3.1-.8 6.2-.5 9 .9M7.9 15.4c2.4-.6 4.8-.4 6.9.7" /></svg>
-                        <span>{standby}</span>
-                      </p>
-                    ) : null}
+                    <div className="tuner__providers js-only" role="group" aria-label="Playback provider">
+                      {MEDIA_PROVIDERS.map((item) => (
+                        <button
+                          key={item.id}
+                          type="button"
+                          data-provider={item.id}
+                          aria-pressed={item.id === provider.id}
+                          onClick={() => media.selectProvider(item.id)}
+                        >
+                          <span className="tuner__provider-led" aria-hidden="true" />
+                          <span>{item.label}</span>
+                        </button>
+                      ))}
+                    </div>
+                    <p className="tuner__standby">
+                      <span>{standby}</span>
+                    </p>
                   </div>
                   <p className="tuner__message" role="status">{notice}</p>
                 </div>

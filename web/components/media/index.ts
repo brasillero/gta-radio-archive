@@ -1,8 +1,14 @@
 import type { RadioTrack, TrackMedia } from "@/lib/radio";
 import { spotifyProvider } from "./spotify";
+import { youtubeProvider } from "./youtube";
 import type { AnyMediaProvider, MediaRefMap, PlayerEvents, ProviderId } from "./types";
 
-export const MEDIA_PROVIDERS: readonly [AnyMediaProvider, ...AnyMediaProvider[]] = [spotifyProvider];
+export const DEFAULT_PROVIDER_ID: ProviderId = "youtube";
+export const MEDIA_PROVIDERS: readonly [AnyMediaProvider, ...AnyMediaProvider[]] = [youtubeProvider, spotifyProvider];
+
+export function isProviderId(value: unknown): value is ProviderId {
+  return value === "youtube" || value === "spotify";
+}
 
 export function getMediaProvider(id: ProviderId): AnyMediaProvider {
   return MEDIA_PROVIDERS.find((provider) => provider.id === id) ?? MEDIA_PROVIDERS[0];
@@ -69,5 +75,5 @@ export function mountForTrack(
   }
 }
 
-export { spotifyProvider };
+export { spotifyProvider, youtubeProvider };
 export type { AnyMediaProvider, MediaProvider, MediaRefMap, PlaybackState, PlayerAdapter, PlayerEvents, ProviderId } from "./types";

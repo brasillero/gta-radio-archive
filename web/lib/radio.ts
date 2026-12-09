@@ -2,8 +2,11 @@ export interface SpotifyTrackRef {
   id: string;
 }
 
+export type YouTubeTrackKind = "art-track" | "official-video" | "other";
+
 export interface YouTubeTrackRef {
   id: string;
+  kind?: YouTubeTrackKind;
   start?: number;
   end?: number;
 }

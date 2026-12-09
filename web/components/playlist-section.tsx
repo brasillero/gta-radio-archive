@@ -3,6 +3,7 @@ import type { PlaylistView } from "@/lib/catalog.server";
 import { formatDate, formatList, keepPlatformsTogether, plural, UNDATED_LABEL } from "@/lib/format";
 import { SourceList } from "./source-list";
 import { spotifyProvider } from "./media/spotify";
+import { youtubeProvider } from "./media/youtube";
 import { NoteText } from "./note-text";
 
 /** `showModes` is false when the playlist plays in exactly the station's modes, which the banner states. */
@@ -47,6 +48,7 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
       <ol className={hasNotes ? "tracklist" : "tracklist tracklist--no-notes"}>
         {tracks.map(({ appearance, recording, anchor }) => {
           const { spotify, youtube } = appearance.media;
+          const youtubeLabel = youtube?.kind === "art-track" ? "YouTube Music" : "YouTube";
           return (
             <li
               key={anchor}
@@ -55,6 +57,7 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
               data-title={recording.title}
               data-sp={spotify?.id}
               data-yt={youtube?.id}
+              data-yt-kind={youtube?.kind}
               data-yt-start={youtube?.start}
               data-yt-end={youtube?.end}
             >
@@ -77,6 +80,20 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
                   <NoteText text={appearance.notes} />
                 </p> : null}
               <p className="track__action">
+                {youtube ? (
+                  <a
+                    href={youtubeProvider.externalUrl(youtube)}
+                    rel="external noreferrer"
+                    className="spotify-link"
+                    aria-label={`Open on ${youtubeLabel}: ${recording.title} by ${recording.artistCredit}`}
+                  >
+                    <svg className="spotify-link__icon" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false">
+                      <circle cx="10" cy="10" r="10" fill="currentColor" />
+                      <path d="M8 6.2v7.6L14 10z" fill="#FFFFFF" />
+                    </svg>
+                    <span>Open on {youtubeLabel}</span>
+                  </a>
+                ) : null}
                 {spotify ? (
                   <a
                     href={spotifyProvider.externalUrl(spotify)}
@@ -90,9 +107,10 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
                     </svg>
                     <span>Open on Spotify</span>
                   </a>
-                ) : (
-                  <span className="track__no-link">No Spotify link.</span>
-                )}
+                ) : null}
+                {!youtube && !spotify ? (
+                  <span className="track__no-link">No playback link.</span>
+                ) : null}
               </p>
             </li>
           );

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { TrackMedia } from "@/lib/radio";
-import { mountForTrack, type AnyMediaProvider, type BoundMediaAdapter } from "./index";
+import { mountForTrack, type AnyMediaProvider, type BoundMediaAdapter, type ProviderId } from "./index";
 import type { PlaybackState } from "./types";
 
 export type PlayerStatus = "idle" | "loading" | "ready" | "failed";
@@ -17,6 +17,7 @@ export interface MediaPlayerCallbacks {
 export function useMediaPlayer(provider: AnyMediaProvider, callbacks: MediaPlayerCallbacks) {
   const slot = useRef<HTMLDivElement>(null);
   const adapter = useRef<BoundMediaAdapter | null>(null);
+  const mountedProviderId = useRef<ProviderId | null>(null);
   const activeTrackKey = useRef<string | null>(null);
   const session = useRef(0);
   const latestCallbacks = useRef(callbacks);
@@ -27,13 +28,37 @@ export function useMediaPlayer(provider: AnyMediaProvider, callbacks: MediaPlaye
     latestCallbacks.current = callbacks;
   }, [callbacks]);
 
-  useEffect(() => () => {
+  function teardownAdapter() {
     session.current += 1;
     adapter.current?.destroy();
     adapter.current = null;
+    mountedProviderId.current = null;
+    activeTrackKey.current = null;
+  }
+
+  function destroy() {
+    teardownAdapter();
+    setStatus("idle");
+    setSnapshot(null);
+  }
+
+  useEffect(() => {
+    if (mountedProviderId.current && mountedProviderId.current !== provider.id) {
+      teardownAdapter();
+      setStatus("idle");
+      setSnapshot(null);
+    }
+  }, [provider.id]);
+
+  useEffect(() => () => {
+    teardownAdapter();
   }, []);
 
-  function start(trackKey: string, media: TrackMedia, autoplay: boolean) {
+  function start(trackKey: string, media: TrackMedia, autoplay: boolean, overrideProvider?: AnyMediaProvider) {
+    const targetProvider = overrideProvider ?? provider;
+    if (adapter.current && mountedProviderId.current !== targetProvider.id) {
+      teardownAdapter();
+    }
     activeTrackKey.current = trackKey;
     setSnapshot(null);
     if (adapter.current) {
@@ -43,12 +68,13 @@ export function useMediaPlayer(provider: AnyMediaProvider, callbacks: MediaPlaye
     if (!slot.current) return;
     const token = ++session.current;
     let failed = false;
-    const mounted = mountForTrack(provider, slot.current, trackKey, media, autoplay, {
+    const mounted = mountForTrack(targetProvider, slot.current, trackKey, media, autoplay, {
       onStatus(next) {
         if (token !== session.current) return;
         if (next === "failed") {
           failed = true;
           adapter.current = null;
+          mountedProviderId.current = null;
           setSnapshot(null);
         }
         setStatus(next);
@@ -71,7 +97,15 @@ export function useMediaPlayer(provider: AnyMediaProvider, callbacks: MediaPlaye
         latestCallbacks.current.onAutoplayBlocked(blockedKey);
       },
     });
-    if (mounted && !failed && token === session.current) adapter.current = mounted;
+    if (!mounted) {
+      setStatus("idle");
+      mountedProviderId.current = null;
+      return;
+    }
+    if (!failed && token === session.current) {
+      adapter.current = mounted;
+      mountedProviderId.current = targetProvider.id;
+    }
   }
 
   function select(target: { trackKey: string; media: TrackMedia; autoplay: boolean } | null) {
@@ -97,5 +131,5 @@ export function useMediaPlayer(provider: AnyMediaProvider, callbacks: MediaPlaye
     adapter.current?.seek?.(seconds);
   }
 
-  return { slot, status, snapshot, start, select, play, pause, seek };
+  return { slot, status, snapshot, start, select, play, pause, seek, destroy };
 }

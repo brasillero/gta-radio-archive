@@ -2834,6 +2834,10 @@ main:focus {
 }
 
 .track__action {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 16px;
   margin-top: -6px;
   margin-bottom: -6px;
   font-size: 14px;
@@ -2875,7 +2879,7 @@ main:focus {
 
 @media (min-width: 900px) {
   .track {
-    grid-template-columns: 2.75rem minmax(0, 1.15fr) minmax(0, 1fr) 10.5rem;
+    grid-template-columns: 2.75rem minmax(0, 1.15fr) minmax(0, 1fr) minmax(10.5rem, max-content);
     column-gap: 20px;
     align-items: center;
     padding: 12px 20px;
@@ -2893,13 +2897,15 @@ main:focus {
 
   .track__action {
     grid-column: 4;
+    flex-direction: column;
+    align-items: flex-end;
     margin-block: 0;
     justify-self: end;
     text-align: right;
   }
 
   .tracklist--no-notes .track {
-    grid-template-columns: 2.75rem minmax(0, 1fr) 10.5rem;
+    grid-template-columns: 2.75rem minmax(0, 1fr) minmax(10.5rem, max-content);
   }
 
   .tracklist--no-notes .track__action {
