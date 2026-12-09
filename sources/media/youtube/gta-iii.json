@@ -206,17 +206,17 @@
       "title": "Rigoletto: La donna è mobile",
       "artist": "Giuseppe Verdi; performed by Orchestra and Chorus of Teatro Comunale of Florence, Carlo Maria Giulini, Luciano Pavarotti and Renata Scotto",
       "youtube": {
-        "id": "DhANY2EUqbo",
-        "kind": "art-track"
+        "id": "-xUmze8Z2HA",
+        "kind": "other"
       },
       "evidence": {
-        "oembedTitle": "Verdi: Rigoletto, Act III: La donna è mobile (Live in Rome, 1966)",
-        "channel": "Luciano Pavarotti - Topic",
-        "checkedAt": "2026-12-09T19:14:21.171Z",
+        "oembedTitle": "GTA III (GTA 3) - Double Clef FM | Giuseppe Verdi - \"La donna è mobile\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-09T19:18:23.772Z",
         "embeddable": true
       },
       "confidence": "medium",
-      "notes": "1966 Giulini / Pavarotti / Scotto live broadcast recording; catalog credits Teatro Comunale of Florence whereas Opera d'Oro / YouTube Music labels it Live in Rome, 1966."
+      "notes": "Upload of the GTA III Double Clef FM cut. The previously considered UMG Art Track (DhANY2EUqbo) credits the Rome Opera orchestra, while the game tracklist credits the Florence orchestra. La Scala's Rigoletto discography lists two separate 1966 Giulini performances."
     },
     {
       "recordingId": "recordings/97bc6ec1c9ec4336",
