@@ -34,7 +34,9 @@ export function ArchiveHeader({ currentGame, onGamePage = false, onSearchPage = 
                     aria-current={current ? (onGamePage ? "page" : "true") : undefined}
                     title={game.game.name}
                   >
-                    {game.shortName}
+                    {/* The full label; very narrow headers show the short one, keeping the full name for screen readers. */}
+                    <span className="preset-strip__long">{game.shortName}</span>
+                    <span className="preset-strip__short" aria-hidden="true">{shortKey(game.shortName)}</span>
                   </Link>
                 </li>
               );
@@ -51,4 +53,11 @@ export function ArchiveHeader({ currentGame, onGamePage = false, onSearchPage = 
       </div>
     </header>
   );
+}
+
+/** "GTA III" → "III", "Vice City" → "VC", "San Andreas" → "SA". */
+function shortKey(name: string) {
+  if (name === "Vice City") return "VC";
+  if (name === "San Andreas") return "SA";
+  return name.replace(/^GTA /, "");
 }

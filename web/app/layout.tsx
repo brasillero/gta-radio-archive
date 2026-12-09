@@ -40,7 +40,8 @@ const lcd = JetBrains_Mono({ weight: "700", subsets: ["latin"], display: "option
 const hud = Bricolage_Grotesque({ subsets: ["latin"], display: "optional", variable: "--font-hud" });
 const leonida = Encode_Sans_Expanded({
   weight: ["700", "800"],
-  subsets: ["latin", "latin-ext"],
+  // Latin only, like the other world faces: it is preloaded on every page, so it stays small.
+  subsets: ["latin"],
   display: "optional",
   variable: "--font-leonida",
 });

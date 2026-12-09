@@ -1479,6 +1479,13 @@ a.tuner__station:focus-visible { outline: 2px solid currentColor; outline-offset
  */
 @container receiver (max-width: 639px) {
   .tuner[data-multi="true"] .tuner__presets { flex: 1 1 auto; }
+
+  /*
+   * The six keys never shrink below their 44px targets: when they and the visualizer switch
+   * don't fit on one row (narrow phones), the switch wraps to its own row at the right.
+   */
+  .tuner[data-multi="true"] .tuner__plate { flex-wrap: wrap; row-gap: 6px; }
+  .tuner[data-multi="true"] .tuner__presets { min-width: min-content; }
   .tuner__presets button { flex: 1 1 0; padding-inline: 4px; gap: 6px; }
 
   /* The visualizer switch shares the world keys' row: lamp and level icon, its words kept for screen readers. */
@@ -1881,6 +1888,21 @@ a.tuner__station:focus-visible { outline: 2px solid currentColor; outline-offset
   border: 0;
   border-radius: 999px;
   box-shadow: none;
+}
+
+.site-header .preset-strip__short { display: none; }
+
+/* Six keys don't fit their full names below 400px: short labels, full names kept for screen readers. */
+@media (max-width: 399px) {
+  .site-header .preset-strip__short { display: inline; }
+  .site-header .preset-strip__long {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 }
 
 .site-header .preset-strip ul .preset-strip__key::before {
