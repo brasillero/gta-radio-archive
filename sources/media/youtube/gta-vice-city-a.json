@@ -1,0 +1,1104 @@
+{
+  "game": "gta-vice-city",
+  "generatedAt": "2026-12-09T19:30:00.000Z",
+  "entries": [
+    {
+      "recordingId": "recordings/5c123401e7079b41",
+      "playlistId": null,
+      "title": "Pump Me Up",
+      "artist": "Trouble Funk",
+      "youtube": {
+        "id": "eMrkkUwpJAA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Pump Me Up",
+        "channel": "Trouble Funk - Topic",
+        "checkedAt": "2026-12-09T19:35:11.151Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Trouble Funk - Topic studio art-track (1982 recording)."
+    },
+    {
+      "recordingId": "recordings/031b488322426894",
+      "playlistId": null,
+      "title": "One for the Treble (Vocal Mix)",
+      "artist": "Davy DMX",
+      "youtube": {
+        "id": "4IzSUdYIhcE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "One for the Treble (Fresh)",
+        "channel": "Davy DMX - Topic",
+        "checkedAt": "2026-12-09T19:35:11.665Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Tuff City Records 1984 art-track; the 12\" A-side 'One for the Treble (Fresh)' is the Vocal Mix (matching Spotify's 'One For The Treble')."
+    },
+    {
+      "recordingId": "recordings/babce349af4dfa3c",
+      "playlistId": null,
+      "title": "Clear",
+      "artist": "Cybotron",
+      "youtube": {
+        "id": "Unc8kDUzbU8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Clear",
+        "channel": "Cybotron - Topic",
+        "checkedAt": "2026-12-09T19:35:11.898Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Fantasy Records / Concord / UMG art-track (1983 Enter album recording)."
+    },
+    {
+      "recordingId": "recordings/fbda96a45d7d67ec",
+      "playlistId": null,
+      "title": "Al-Naafiysh (The Soul) (B-Side)",
+      "artist": "Hashim",
+      "youtube": {
+        "id": "Ey8ais2OBCY",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Hashim - Al Naafiysh (The Soul) - It's Time - Just Feel It - Cutting Records",
+        "channel": "Cutting Records",
+        "checkedAt": "2026-12-09T19:35:12.130Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Official Cutting Records label channel upload explicitly titled with the 'It's Time' subtitle matching Spotify oEmbed ('Al-Naafyish (The Soul) - It's Time') for the B-Side variant; Hashim - Topic art-track D5CXWtwL7Hk ('Al-Naafyish (The Soul)') omits the B-Side / It's Time subtitle and uses the alternate 'Al-Naafyish' spelling."
+    },
+    {
+      "recordingId": "recordings/0a617c0ed509d586",
+      "playlistId": null,
+      "title": "Rockit",
+      "artist": "Herbie Hancock",
+      "youtube": {
+        "id": "7WXS6nzQ_Wg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Rockit",
+        "channel": "Herbie Hancock - Topic",
+        "checkedAt": "2026-12-09T19:35:12.363Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia / Legacy Recordings art-track (1983 Future Shock recording)."
+    },
+    {
+      "recordingId": "recordings/e609851f25386d57",
+      "playlistId": null,
+      "title": "Looking for the Perfect Beat",
+      "artist": "Afrika Bambaataa & The Soulsonic Force",
+      "youtube": {
+        "id": "TcbvQfjlsB8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Looking for the Perfect Beat (Original 12\" Version)",
+        "channel": "Afrika Bambaataa - Topic",
+        "checkedAt": "2026-12-09T19:35:12.609Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Tommy Boy / Afrika Bambaataa - Topic art-track for the Original 12\" Version, matching Spotify oEmbed ('Looking for the Perfect Beat - Original 12\" Version')."
+    },
+    {
+      "recordingId": "recordings/266626cc0b001409",
+      "playlistId": null,
+      "title": "Get It Girl",
+      "artist": "2 Live Crew",
+      "youtube": {
+        "id": "r0KT8Bew_8w",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Get It Girl",
+        "channel": "The 2 Live Crew - Topic",
+        "checkedAt": "2026-12-09T19:35:12.845Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Lil Joe Records / MVD art-track (1986 Is What We Are recording)."
+    },
+    {
+      "recordingId": "recordings/845d288174ffccbc",
+      "playlistId": null,
+      "title": "Rock Box",
+      "artist": "Run-D.M.C.",
+      "youtube": {
+        "id": "4Xpl5pt_YAw",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Rock Box",
+        "channel": "Run D.M.C. - Topic",
+        "checkedAt": "2026-12-09T19:35:13.107Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Arista / Legacy Recordings art-track (1984 debut album recording)."
+    },
+    {
+      "recordingId": "recordings/702034c9262e65a4",
+      "playlistId": null,
+      "title": "Bassline (Club Version)",
+      "artist": "Mantronix",
+      "youtube": {
+        "id": "--zqz4qM21k",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Bassline (Club Version)",
+        "channel": "Mantronix - Topic",
+        "checkedAt": "2026-12-09T19:35:13.336Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Sleeping Bag Records / The Orchard art-track for the exact Club Version, matching Spotify oEmbed ('Bassline - Club Version')."
+    },
+    {
+      "recordingId": "recordings/677193e4ce2c8004",
+      "playlistId": null,
+      "title": "The Smurf",
+      "artist": "Tyrone Brunson",
+      "youtube": {
+        "id": "ezYny28V6fg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Smurf",
+        "channel": "Tyrone Brunson - Topic",
+        "checkedAt": "2026-12-09T19:35:13.570Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Tyrone Brunson - Topic art-track (1982 recording)."
+    },
+    {
+      "recordingId": "recordings/fba0b61052c1fdf8",
+      "playlistId": null,
+      "title": "Magic's Wand",
+      "artist": "Whodini",
+      "youtube": {
+        "id": "zBeQvSM_uSQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Magic's Wand",
+        "channel": "Whodini - Topic",
+        "checkedAt": "2026-12-09T19:35:13.806Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Jive / Sony Music UK art-track (1982 recording, matching Spotify oEmbed)."
+    },
+    {
+      "recordingId": "recordings/d013e21a0a104049",
+      "playlistId": null,
+      "title": "More Bounce to the Ounce",
+      "artist": "Zapp & Roger",
+      "youtube": {
+        "id": "ry73m8lNnPA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "More Bounce to the Ounce",
+        "channel": "Zapp & Roger - Topic",
+        "checkedAt": "2026-12-09T19:35:14.034Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Warner Records art-track (1980 Zapp album recording, matching Spotify oEmbed)."
+    },
+    {
+      "recordingId": "recordings/660adc02d0d8a71f",
+      "playlistId": null,
+      "title": "The Message",
+      "artist": "Grandmaster Flash and the Furious Five",
+      "youtube": {
+        "id": "gYMkEMCHtJ4",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Grandmaster Flash & The Furious Five - The Message (Official Video)",
+        "channel": "UPROXX",
+        "checkedAt": "2026-12-09T19:35:14.314Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official WMG/UPROXX upload of the 1982 Sugar Hill Records official music video for the original recording; Grandmaster Flash - Topic art-tracks found in search are later re-recordings or the '97 Dungeon Mix."
+    },
+    {
+      "recordingId": "recordings/d38452aacd7d3f5b",
+      "playlistId": null,
+      "title": "The Breaks",
+      "artist": "Kurtis Blow",
+      "youtube": {
+        "id": "ulBhSNEkMrM",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Breaks",
+        "channel": "Kurtis Blow - Topic",
+        "checkedAt": "2026-12-09T19:35:14.546Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Universal Music Group / Mercury art-track (1980 recording)."
+    },
+    {
+      "recordingId": "recordings/6f991dc6923c3f31",
+      "playlistId": null,
+      "title": "Hip Hop, Be Bop (Don't Stop) (The Unauthorized Acid House Remix)",
+      "artist": "Man Parrish",
+      "youtube": {
+        "id": "T9OxXLdzqyI",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Man Parrish - Hip Hop Be Bop ( unauthorized 89 acid house remix)",
+        "channel": "kershy303",
+        "checkedAt": "2026-12-09T19:35:14.775Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Unofficial upload matching the exact 1988/89 Mike Gray 'Unauthorized Acid House Remix' heard on Wildstyle (also uploaded from DMC Commercial Collection 68 as j0c9vjRDbnU); Man Parrish - Topic art-tracks (Ym-PNRWJ3RI 1982 original, EpXM28nqIiM Jose 'Animal' Diaz 7:35 remix matching the Spotify link) are different mixes, and the upload title omits '(Don't Stop)' and inserts '89'."
+    },
+    {
+      "recordingId": "recordings/cd2d6957d3e00d75",
+      "playlistId": null,
+      "title": "Out of Touch (Video Mix)",
+      "artist": "Hall & Oates",
+      "youtube": {
+        "id": "VDoiFOXwjRQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Out of Touch (Video Mix)",
+        "channel": "Hall & Oates - Topic",
+        "checkedAt": "2026-12-09T19:35:15.011Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official RCA / Legacy art-track for the exact Video Mix, matching Spotify oEmbed ('Out of Touch - Video Mix')."
+    },
+    {
+      "recordingId": "recordings/34659a40d0733820",
+      "playlistId": null,
+      "title": "Dance Hall Days",
+      "artist": "Wang Chung",
+      "youtube": {
+        "id": "1OWrwH3ivo0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Dance Hall Days",
+        "channel": "Wang Chung - Topic",
+        "checkedAt": "2026-12-09T19:35:15.244Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Geffen / Universal Music Group art-track (1983 Points on the Curve recording)."
+    },
+    {
+      "recordingId": "recordings/8a08a3352d42009c",
+      "playlistId": null,
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "youtube": {
+        "id": "lr1gApNmFog",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Billie Jean",
+        "channel": "Michael Jackson - Topic",
+        "checkedAt": "2026-12-09T19:35:15.477Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Epic / MJJ Productions art-track (1982 Thriller recording)."
+    },
+    {
+      "recordingId": "recordings/c1cdfbccd45799f2",
+      "playlistId": null,
+      "title": "Self Control",
+      "artist": "Laura Branigan",
+      "youtube": {
+        "id": "KmP6Vyi5m5A",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Self Control",
+        "channel": "Laura Branigan - Topic",
+        "checkedAt": "2026-12-09T19:35:15.741Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Atlantic / Warner Music Group art-track (1984 Self Control recording)."
+    },
+    {
+      "recordingId": "recordings/d2c98adec62cbd75",
+      "playlistId": null,
+      "title": "Call Me",
+      "artist": "Go West",
+      "youtube": {
+        "id": "nFmv7FMGHCI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Call Me",
+        "channel": "Go West - Topic",
+        "checkedAt": "2026-12-09T19:35:15.975Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Chrysalis Records art-track (1985 Go West album recording)."
+    },
+    {
+      "recordingId": "recordings/14b1d493b7dcf716",
+      "playlistId": null,
+      "title": "Kiss the Dirt (Falling Down the Mountain)",
+      "artist": "INXS",
+      "youtube": {
+        "id": "14rFLpF6K9A",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Kiss The Dirt (Falling Down The Mountain)",
+        "channel": "INXS - Topic",
+        "checkedAt": "2026-12-09T19:35:16.203Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Petrol Records / Universal Music Group art-track (1985 Listen Like Thieves recording)."
+    },
+    {
+      "recordingId": "recordings/9ecefb7002206fbf",
+      "playlistId": null,
+      "title": "Run to You",
+      "artist": "Bryan Adams",
+      "youtube": {
+        "id": "nCBASt507WA",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Bryan Adams - Run To You",
+        "channel": "BryanAdamsVEVO",
+        "checkedAt": "2026-12-09T19:35:16.441Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official 1984 Vevo music video using the original Reckless studio master; Bryan Adams - Topic art-tracks returned in search are the 2022 re-recorded 'Classic Version' (UfK56xbHLVE) or live recordings."
+    },
+    {
+      "recordingId": "recordings/567b9091d5889ef8",
+      "playlistId": null,
+      "title": "Four Little Diamonds",
+      "artist": "Electric Light Orchestra",
+      "youtube": {
+        "id": "ruhzhTMWWCk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Four Little Diamonds",
+        "channel": "Electric Light Orchestra - Topic",
+        "checkedAt": "2026-12-09T19:35:16.675Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Epic / Legacy Recordings art-track (1983 Secret Messages recording)."
+    },
+    {
+      "recordingId": "recordings/8b474fe020fae173",
+      "playlistId": null,
+      "title": "Owner of a Lonely Heart",
+      "artist": "Yes",
+      "youtube": {
+        "id": "Jzo2ix0zgP0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Owner of a Lonely Heart",
+        "channel": "Yes - Topic",
+        "checkedAt": "2026-12-09T19:35:16.904Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Atlantic / Rhino / Warner Music Group art-track (1983 90125 recording)."
+    },
+    {
+      "recordingId": "recordings/6a80c398c886cb28",
+      "playlistId": null,
+      "title": "Video Killed the Radio Star",
+      "artist": "The Buggles",
+      "youtube": {
+        "id": "qGBohd0V2Mo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Video Killed The Radio Star",
+        "channel": "The Buggles - Topic",
+        "checkedAt": "2026-12-09T19:35:17.136Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Island / Universal Music Group art-track (1979 recording)."
+    },
+    {
+      "recordingId": "recordings/6a484a6e9ef072ed",
+      "playlistId": null,
+      "title": "Japanese Boy",
+      "artist": "Aneka",
+      "youtube": {
+        "id": "M26MGhyNrLQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Japanese Boy",
+        "channel": "Aneka - Topic",
+        "checkedAt": "2026-12-09T19:35:17.392Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Hansa / Virgin Music Group art-track (1981 recording)."
+    },
+    {
+      "recordingId": "recordings/0c4167b2e786a1ed",
+      "playlistId": null,
+      "title": "Life's What You Make It",
+      "artist": "Talk Talk",
+      "youtube": {
+        "id": "T2SzNRrE3-A",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Life's What You Make It",
+        "channel": "Talk Talk - Topic",
+        "checkedAt": "2026-12-09T19:35:17.641Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Parlophone / Warner Music Group art-track (1985 The Colour of Spring recording)."
+    },
+    {
+      "recordingId": "recordings/1b6ee7c920f3ed2b",
+      "playlistId": null,
+      "title": "Your Love",
+      "artist": "The Outfield",
+      "youtube": {
+        "id": "SUCy2Px5C3c",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Your Love",
+        "channel": "The Outfield - Topic",
+        "checkedAt": "2026-12-09T19:35:17.879Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia / Legacy Recordings art-track (1985 Play Deep recording)."
+    },
+    {
+      "recordingId": "recordings/49e0c428651073c6",
+      "playlistId": null,
+      "title": "Steppin' Out",
+      "artist": "Joe Jackson",
+      "youtube": {
+        "id": "UUgcBp6xNcg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Steppin' Out",
+        "channel": "Joe Jackson - Topic",
+        "checkedAt": "2026-12-09T19:35:18.107Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official A&M / Universal Music Group art-track (1982 Night and Day recording)."
+    },
+    {
+      "recordingId": "recordings/8939afbb1f6da181",
+      "playlistId": null,
+      "title": "One Thing Leads to Another",
+      "artist": "The Fixx",
+      "youtube": {
+        "id": "-Cm8XfpnOVY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "One Thing Leads To Another",
+        "channel": "The Fixx - Topic",
+        "checkedAt": "2026-12-09T19:35:18.339Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official MCA / Universal Music Group art-track (1983 Reach the Beach recording)."
+    },
+    {
+      "recordingId": "recordings/1ff60ae58d7835a6",
+      "playlistId": null,
+      "title": "Running with the Night",
+      "artist": "Lionel Richie",
+      "youtube": {
+        "id": "lN862kVi0KA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Running With The Night",
+        "channel": "Lionel Richie - Topic",
+        "checkedAt": "2026-12-09T19:35:18.577Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Motown / Universal Music Group art-track (1983 Can't Slow Down recording, matching Spotify oEmbed)."
+    },
+    {
+      "recordingId": "recordings/e0f539d08c1d04f4",
+      "playlistId": null,
+      "title": "And the Beat Goes On",
+      "artist": "The Whispers",
+      "youtube": {
+        "id": "BlKRx-haXsc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "And the Beat Goes On",
+        "channel": "The Whispers - Topic",
+        "checkedAt": "2026-12-09T19:35:18.779Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official SOLAR Records art-track (1979 recording, matching Spotify oEmbed)."
+    },
+    {
+      "recordingId": "recordings/0e3a9474723203c3",
+      "playlistId": null,
+      "title": "Act Like You Know",
+      "artist": "Fat Larry's Band",
+      "youtube": {
+        "id": "jPHE_6ofS1M",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Act Like You Know",
+        "channel": "Fat Larry's Band - Topic",
+        "checkedAt": "2026-12-09T19:35:19.024Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Unidisc Music art-track (1982 recording)."
+    },
+    {
+      "recordingId": "recordings/bd9587a489416861",
+      "playlistId": null,
+      "title": "Get Down Saturday Night",
+      "artist": "Oliver Cheatham",
+      "youtube": {
+        "id": "j51CHTmYgbo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Get Down Saturday Night",
+        "channel": "Oliver Cheatham - Topic",
+        "checkedAt": "2026-12-09T19:35:19.274Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official MCA / Geffen / Universal Music Group art-track (1983 recording, matching Spotify oEmbed)."
+    },
+    {
+      "recordingId": "recordings/11f10c2ed8933d36",
+      "playlistId": null,
+      "title": "Automatic",
+      "artist": "Pointer Sisters",
+      "youtube": {
+        "id": "-qvTFnLwWOM",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Automatic",
+        "channel": "The Pointer Sisters - Topic",
+        "checkedAt": "2026-12-09T19:35:19.505Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official RCA / Legacy Recordings art-track (1983 Break Out recording)."
+    },
+    {
+      "recordingId": "recordings/3c416830f52ca3be",
+      "playlistId": null,
+      "title": "I'll Be Good",
+      "artist": "René & Angela",
+      "youtube": {
+        "id": "oEqlOCdxxMA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "I'll Be Good",
+        "channel": "René & Angela - Topic",
+        "checkedAt": "2026-12-09T19:35:19.744Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Mercury / Universal Music Group art-track (1985 Street Called Desire recording)."
+    },
+    {
+      "recordingId": "recordings/0cec43b056465a4c",
+      "playlistId": null,
+      "title": "All Night Long",
+      "artist": "Mary Jane Girls",
+      "youtube": {
+        "id": "WREJHHrmn6A",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "All Night Long",
+        "channel": "Mary Jane Girls - Topic",
+        "checkedAt": "2026-12-09T19:35:20.002Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Gordy / Universal Music Group art-track (1983 recording)."
+    },
+    {
+      "recordingId": "recordings/2e75a055e4ee1dec",
+      "playlistId": null,
+      "title": "Ghetto Life",
+      "artist": "Rick James",
+      "youtube": {
+        "id": "GxBPFWuaIz4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Ghetto Life",
+        "channel": "Rick James - Topic",
+        "checkedAt": "2026-12-09T19:35:20.264Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Gordy / Universal Music Group art-track (1981 Street Songs recording)."
+    },
+    {
+      "recordingId": "recordings/148ad003dc3c3e3b",
+      "playlistId": null,
+      "title": "Wanna Be Startin' Somethin'",
+      "artist": "Michael Jackson",
+      "youtube": {
+        "id": "BNaae82bq8s",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Wanna Be Startin' Somethin'",
+        "channel": "Michael Jackson - Topic",
+        "checkedAt": "2026-12-09T19:35:20.497Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Epic / MJJ Productions art-track (1982 Thriller recording, matching Spotify oEmbed)."
+    },
+    {
+      "recordingId": "recordings/5da4166cf3e6dce1",
+      "playlistId": null,
+      "title": "Shame",
+      "artist": "Evelyn \"Champagne\" King",
+      "youtube": {
+        "id": "UjGLKlhadBg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Shame",
+        "channel": "Evelyn \"Champagne\" King - Topic",
+        "checkedAt": "2026-12-09T19:35:20.750Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official RCA / Legacy Recordings art-track (1977 Smooth Talk recording)."
+    },
+    {
+      "recordingId": "recordings/45d1bafe5ffa0854",
+      "playlistId": null,
+      "title": "Behind the Groove",
+      "artist": "Teena Marie",
+      "youtube": {
+        "id": "WLuEfdrjyYc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Behind The Groove",
+        "channel": "Teena Marie - Topic",
+        "checkedAt": "2026-12-09T19:35:20.999Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Motown / Universal Music Group art-track (1980 Lady T recording)."
+    },
+    {
+      "recordingId": "recordings/c5180d3c80604c02",
+      "playlistId": null,
+      "title": "Juicy Fruit",
+      "artist": "Mtume",
+      "youtube": {
+        "id": "Vw99In9cK6U",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Juicy Fruit",
+        "channel": "James Mtume - Topic",
+        "checkedAt": "2026-12-09T19:35:21.233Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Epic / Legacy Recordings art-track on James Mtume - Topic (1983 Juicy Fruit recording)."
+    },
+    {
+      "recordingId": "recordings/373795f982e79783",
+      "playlistId": null,
+      "title": "Summer Madness",
+      "artist": "Kool & the Gang",
+      "youtube": {
+        "id": "pOXGr-9Afio",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Summer Madness",
+        "channel": "Kool & The Gang - Topic",
+        "checkedAt": "2026-12-09T19:35:21.494Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official De-Lite / Universal Music Group art-track (1974 Light of Worlds recording)."
+    },
+    {
+      "recordingId": "recordings/89a096db59ead10e",
+      "playlistId": null,
+      "title": "Last Night a D.J. Saved My Life",
+      "artist": "Indeep",
+      "youtube": {
+        "id": "f2-ttdhEXv4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Last Night a D.J. Saved My Life",
+        "channel": "Indeep - Topic",
+        "checkedAt": "2026-12-09T19:35:21.732Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Becket / The Orchard Enterprises art-track (1982 recording, matching Spotify oEmbed)."
+    },
+    {
+      "recordingId": "recordings/5a965c9141573a42",
+      "playlistId": null,
+      "title": "I Wanna Rock",
+      "artist": "Twisted Sister",
+      "youtube": {
+        "id": "1NRHinw68nc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "I Wanna Rock",
+        "channel": "Twisted Sister - Topic",
+        "checkedAt": "2026-12-09T19:35:21.961Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Atlantic / Warner Music Group art-track (1984 Stay Hungry recording)."
+    },
+    {
+      "recordingId": "recordings/ec3ae56a301d049e",
+      "playlistId": null,
+      "title": "Too Young to Fall in Love",
+      "artist": "Mötley Crüe",
+      "youtube": {
+        "id": "3HV4k60oJ2w",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Too Young to Fall in Love",
+        "channel": "Mötley Crüe - Topic",
+        "checkedAt": "2026-12-09T19:35:22.217Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official BMG / Mötley Records art-track (1983 Shout at the Devil recording)."
+    },
+    {
+      "recordingId": "recordings/6f1d18482da44347",
+      "playlistId": null,
+      "title": "Cum On Feel the Noize",
+      "artist": "Quiet Riot",
+      "youtube": {
+        "id": "qNREl82ut2U",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Cum on Feel the Noize",
+        "channel": "Quiet Riot - Topic",
+        "checkedAt": "2026-12-09T19:35:22.465Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Pasha / Epic / Legacy Recordings art-track (1983 Metal Health recording)."
+    },
+    {
+      "recordingId": "recordings/467d2798e9ae6123",
+      "playlistId": null,
+      "title": "She Sells Sanctuary",
+      "artist": "The Cult",
+      "youtube": {
+        "id": "cQS4TzB0EvU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "She Sells Sanctuary",
+        "channel": "The Cult - Topic",
+        "checkedAt": "2026-12-09T19:35:22.709Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Beggars Banquet art-track (1985 Love recording)."
+    },
+    {
+      "recordingId": "recordings/e772f6657edc1e4e",
+      "playlistId": null,
+      "title": "Bark at the Moon",
+      "artist": "Ozzy Osbourne",
+      "youtube": {
+        "id": "HVKOj32abWA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Bark at the Moon",
+        "channel": "Ozzy Osbourne - Topic",
+        "checkedAt": "2026-12-09T19:35:22.939Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Epic / Legacy Recordings art-track (1983 Bark at the Moon recording)."
+    },
+    {
+      "recordingId": "recordings/f10fc71d164241b9",
+      "playlistId": null,
+      "title": "Dangerous Bastard",
+      "artist": "Love Fist",
+      "youtube": {
+        "id": "-BviIRSJIuc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Dangerous Bastard",
+        "channel": "Love Fist - Topic",
+        "checkedAt": "2026-12-09T19:35:23.175Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track for the Vice City original track."
+    },
+    {
+      "recordingId": "recordings/dbe5a9371621cf6b",
+      "playlistId": null,
+      "title": "2 Minutes to Midnight",
+      "artist": "Iron Maiden",
+      "youtube": {
+        "id": "YCmUqAffWS8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "2 Minutes to Midnight (2015 Remaster)",
+        "channel": "Iron Maiden - Topic",
+        "checkedAt": "2026-12-09T19:35:23.410Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Parlophone / Warner Music Group art-track (2015 remaster of the 1984 Powerslave recording, matching Spotify oEmbed)."
+    },
+    {
+      "recordingId": "recordings/d9d7a88294ac55c8",
+      "playlistId": null,
+      "title": "Working for the Weekend",
+      "artist": "Loverboy",
+      "youtube": {
+        "id": "4eK_mRRwV78",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Working for the Weekend",
+        "channel": "Loverboy - Topic",
+        "checkedAt": "2026-12-09T19:35:23.651Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia / Legacy Recordings art-track (1981 Get Lucky recording)."
+    },
+    {
+      "recordingId": "recordings/91dd85ebaf481da0",
+      "playlistId": null,
+      "title": "God Blessed Video",
+      "artist": "Alcatrazz",
+      "youtube": {
+        "id": "l-d-gf2hBSg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "God Blessed Video",
+        "channel": "Alcatrazz - Topic",
+        "checkedAt": "2026-12-09T19:35:23.879Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Capitol / Universal Music Group art-track (1985 Disturbing the Peace recording)."
+    },
+    {
+      "recordingId": "recordings/114e24e19f6f515c",
+      "playlistId": null,
+      "title": "Cumin' Atcha Live",
+      "artist": "Tesla",
+      "youtube": {
+        "id": "AQYoSj1Iaac",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Cumin' Atcha Live",
+        "channel": "Tesla - Topic",
+        "checkedAt": "2026-12-09T19:35:24.107Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Geffen / Universal Music Group art-track (1986 Mechanical Resonance studio recording)."
+    },
+    {
+      "recordingId": "recordings/bf396807d8fe1c88",
+      "playlistId": null,
+      "title": "Turn Up the Radio",
+      "artist": "Autograph",
+      "youtube": {
+        "id": "YxP9NGCobJI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Turn Up The Radio",
+        "channel": "Autograph - Topic",
+        "checkedAt": "2026-12-09T19:35:24.354Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official RCA / Legacy Recordings art-track (1984 Sign In Please recording)."
+    },
+    {
+      "recordingId": "recordings/4b85101e4473b8d3",
+      "playlistId": null,
+      "title": "Peace Sells",
+      "artist": "Megadeth",
+      "youtube": {
+        "id": "QquQkSNHdes",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Peace Sells (Remastered)",
+        "channel": "Megadeth - Topic",
+        "checkedAt": "2026-12-09T19:35:24.617Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Capitol / Universal Music Group 2011 remaster of the original 1986 mix (matching Spotify oEmbed 'Peace Sells - Remastered', avoiding the 2004 remix)."
+    },
+    {
+      "recordingId": "recordings/fe8604a255db4ca0",
+      "playlistId": null,
+      "title": "Madhouse",
+      "artist": "Anthrax",
+      "youtube": {
+        "id": "C9zZEqFCjk4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Madhouse",
+        "channel": "Anthrax - Topic",
+        "checkedAt": "2026-12-09T19:35:24.853Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Island / Megaforce / Universal Music Group art-track (1985 Spreading the Disease recording)."
+    },
+    {
+      "recordingId": "recordings/9cae72a6e88c2a44",
+      "playlistId": null,
+      "title": "Raining Blood",
+      "artist": "Slayer",
+      "youtube": {
+        "id": "CkaE237oiwE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Raining Blood",
+        "channel": "Slayer - Topic",
+        "checkedAt": "2026-12-09T19:35:25.099Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Def Jam / American / Universal Music Group art-track (1986 Reign in Blood recording)."
+    },
+    {
+      "recordingId": "recordings/61b5bc43ef2efb7a",
+      "playlistId": null,
+      "title": "You've Got Another Thing Comin'",
+      "artist": "Judas Priest",
+      "youtube": {
+        "id": "EtVCMK5WIhc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "You've Got Another Thing Comin'",
+        "channel": "Judas Priest - Topic",
+        "checkedAt": "2026-12-09T19:35:25.345Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia / Legacy Recordings art-track (1982 Screaming for Vengeance recording)."
+    },
+    {
+      "recordingId": "recordings/19703474df935ab3",
+      "playlistId": null,
+      "title": "Fist Fury",
+      "artist": "Love Fist",
+      "youtube": {
+        "id": "-6NsGyhhSJ0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Fist Fury",
+        "channel": "Love Fist - Topic",
+        "checkedAt": "2026-12-09T19:35:25.585Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track for the Vice City original track."
+    },
+    {
+      "recordingId": "recordings/2fe2b572c4d7a31c",
+      "playlistId": null,
+      "title": "Yankee Rose",
+      "artist": "David Lee Roth",
+      "youtube": {
+        "id": "op7yk_YgjEk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Yankee Rose",
+        "channel": "David Lee Roth - Topic",
+        "checkedAt": "2026-12-09T19:35:25.813Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Warner Records / Rhino art-track (1986 Eat 'Em and Smile recording)."
+    }
+  ]
+}
