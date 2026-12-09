@@ -9,6 +9,7 @@ function trackMedia(media: StationView["playlists"][number]["tracks"][number]["a
   if (media.youtube) {
     result.youtube = {
       id: media.youtube.id,
+      kind: media.youtube.kind,
       ...(media.youtube.start !== undefined ? { start: media.youtube.start } : {}),
       ...(media.youtube.end !== undefined ? { end: media.youtube.end } : {}),
     };

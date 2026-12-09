@@ -2,6 +2,7 @@
 
 import {
   createContext,
+  useCallback,
   useContext,
   useEffect,
   useRef,
@@ -11,6 +12,7 @@ import {
   type RefObject,
 } from "react";
 import type { RadioTrack } from "@/lib/radio";
+import type { StationLogo } from "@/lib/station-logo";
 import {
   DEFAULT_PROVIDER_ID,
   getMediaProvider,
@@ -27,6 +29,13 @@ export interface SessionStation {
   bandId: string;
   stationHref: string;
   stationName: string;
+  stationMark: {
+    logo: StationLogo | null;
+    code: string;
+    isFrequency: boolean;
+    musicStyle: string;
+    kind: string;
+  };
   tracks: RadioTrack[];
 }
 
@@ -122,6 +131,7 @@ interface MediaSessionContextValue {
   ): RadioTrack | undefined;
   play(): void;
   pause(): void;
+  cueWithoutPlayback(stationHref: string, trackKey: string): void;
   seek(seconds: number): void;
   selectProvider(nextId: ProviderId): void;
   syncStationTracks(stationHref: string, tracks: RadioTrack[]): void;
@@ -187,7 +197,7 @@ export function MediaPlayerProvider({ children }: { children: ReactNode }) {
       const nextSession = selected ? { ...active, trackKey: selected.id } : active;
       sessionRef.current = nextSession;
       setSession(nextSession);
-      player.select(null);
+      player.destroy();
       return;
     }
     if (fromError) tell(`${currentProvider.label} couldn’t play a track. Skipped ahead.`);
@@ -196,7 +206,11 @@ export function MediaPlayerProvider({ children }: { children: ReactNode }) {
     sessionRef.current = nextSession;
     setSession(nextSession);
     setStreamBlocked(false);
-    player.select({ trackKey: playable.id, media: playable.media, autoplay: true });
+    player.select({
+      trackKey: playable.id,
+      media: playable.media,
+      autoplay: !fromError || !pausedRef.current,
+    });
   }
 
   const player = useMediaPlayer(provider, {
@@ -279,9 +293,18 @@ export function MediaPlayerProvider({ children }: { children: ReactNode }) {
       pausedRef.current = !autoplay;
       setPaused(!autoplay);
     }
-    player.select(playable ? { trackKey: playable.id, media: playable.media, autoplay } : null);
+    if (playable) player.start(playable.id, playable.media, autoplay, provider);
+    else player.destroy();
     return selected;
   }
+
+  const cueWithoutPlayback = useCallback((stationHref: string, trackKey: string) => {
+    const active = sessionRef.current;
+    if (active?.stationHref !== stationHref) return;
+    const nextSession = { ...active, trackKey };
+    sessionRef.current = nextSession;
+    setSession(nextSession);
+  }, []);
 
   function play() {
     pausedRef.current = false;
@@ -334,7 +357,7 @@ export function MediaPlayerProvider({ children }: { children: ReactNode }) {
   function syncStationTracks(stationHref: string, tracks: RadioTrack[]) {
     const active = sessionRef.current;
     if (!active || active.stationHref !== stationHref) return;
-    if (tracks.length <= active.tracks.length && tracks.every((item, i) => item.id === active.tracks[i]?.id)) return;
+    if (tracks.length <= active.tracks.length) return;
     const nextSession: ActiveSession = { ...active, tracks };
     sessionRef.current = nextSession;
     setSession(nextSession);
@@ -361,6 +384,7 @@ export function MediaPlayerProvider({ children }: { children: ReactNode }) {
         selectInSession,
         play,
         pause,
+        cueWithoutPlayback,
         seek: player.seek,
         selectProvider,
         syncStationTracks,

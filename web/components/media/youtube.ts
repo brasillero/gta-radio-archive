@@ -323,7 +323,7 @@ export const youtubeProvider: MediaProvider<"youtube", YouTubeTrackRef> = {
       slot.append(wrapper);
 
       const playerVars: YTPlayerVars = {
-        autoplay: current.autoplay ? 1 : 0,
+        autoplay: 0,
         playsinline: 1,
         rel: 0,
         enablejsapi: 1,
@@ -398,7 +398,10 @@ export const youtubeProvider: MediaProvider<"youtube", YouTubeTrackRef> = {
                   stopPolling();
                   if (ended) return;
                   const { rawTime } = normalizedTiming();
-                  if (!expectingStart && current.ref.end !== undefined && seenBeforeEnd && rawTime >= current.ref.end - 0.5) {
+                  if (
+                    current.autoplay && !expectingStart && current.ref.end !== undefined
+                    && seenBeforeEnd && rawTime >= current.ref.end - 0.5
+                  ) {
                     ended = true;
                     clearAutoplayTimer();
                     events.onEnded(current.trackKey);
