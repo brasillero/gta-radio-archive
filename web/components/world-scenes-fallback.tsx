@@ -10,7 +10,7 @@ interface WorldSceneFallbackProps {
 }
 
 /**
- * Fallback layered SVG atmospheric diorama for each of the five GTA worlds.
+ * Fallback layered SVG atmospheric diorama for each of the six GTA worlds.
  * Rendered only when a game's self-hosted artwork is absent or fails to load.
  */
 export function WorldSceneFallback({ world, variant = "hero", className }: WorldSceneFallbackProps) {
@@ -31,6 +31,8 @@ export function WorldSceneFallback({ world, variant = "hero", className }: World
       return <Liberty2008Scene uid={uid} className={cls} />;
     case "gta-v":
       return <LosSantos2013Scene uid={uid} className={cls} />;
+    case "gta-vi":
+      return <Leonida2026Scene uid={uid} className={cls} />;
   }
 }
 
@@ -592,6 +594,108 @@ function LosSantos2013Scene({ uid, className }: { uid: string; className: string
 
       {/* Glossy sunset horizon ribbon */}
       <rect x="0" y="328" width="1200" height="12" fill="#FF8C5A" opacity="0.22" />
+    </svg>
+  );
+}
+
+function Leonida2026Scene({ uid, className }: { uid: string; className: string }) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 1200 340"
+      preserveAspectRatio="xMidYMax slice"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <defs>
+        <linearGradient id={`${uid}-sky`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#1E1A33" />
+          <stop offset="40%" stopColor="#4A3058" />
+          <stop offset="72%" stopColor="#C46F7E" />
+          <stop offset="90%" stopColor="#FFB394" />
+          <stop offset="100%" stopColor="#3A2645" />
+        </linearGradient>
+        <radialGradient id={`${uid}-glow`} cx="0.62" cy="0.78" r="0.4">
+          <stop offset="0%" stopColor="#FFE2C4" stopOpacity="0.85" />
+          <stop offset="100%" stopColor="#FFC0A5" stopOpacity="0" />
+        </radialGradient>
+        <linearGradient id={`${uid}-bay`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#5B3A5E" />
+          <stop offset="100%" stopColor="#1B1629" />
+        </linearGradient>
+      </defs>
+
+      <rect width="1200" height="340" fill={`url(#${uid}-sky)`} />
+      <rect width="1200" height="340" fill={`url(#${uid}-glow)`} />
+
+      {/* Thin dusk clouds */}
+      <g fill="#FFC0A5" opacity="0.22">
+        <rect x="120" y="96" width="360" height="5" rx="2.5" />
+        <rect x="560" y="74" width="420" height="4" rx="2" />
+        <rect x="820" y="124" width="300" height="5" rx="2.5" />
+      </g>
+
+      {/* An airliner crossing the dusk, with its landing light */}
+      <g fill="#1E1A33">
+        <path d="M402 118 l64 -4 l10 -6 l4 1 l-6 6 l18 -1 l6 -5 l3 1 l-3 6 l-3 3 l-90 4 Z" />
+        <circle cx="400" cy="120" r="2.4" fill="#FFF3E5" />
+      </g>
+
+      {/* Bay with teal and coral reflections */}
+      <rect x="0" y="262" width="1200" height="78" fill={`url(#${uid}-bay)`} />
+      <line x1="0" y1="262" x2="1200" y2="262" stroke="#86EAD3" strokeWidth="1.5" opacity="0.55" />
+      <g opacity="0.5">
+        <rect x="660" y="272" width="170" height="3" rx="1.5" fill="#FFAE8C" />
+        <rect x="690" y="283" width="110" height="2.5" rx="1.2" fill="#FFC0A5" />
+        <rect x="160" y="278" width="96" height="2" rx="1" fill="#86EAD3" />
+        <rect x="420" y="290" width="128" height="2" rx="1" fill="#FFAE8C" />
+        <rect x="960" y="286" width="90" height="2" rx="1" fill="#86EAD3" />
+      </g>
+
+      {/* Modern glass towers along the waterfront */}
+      <g fill="#241E34">
+        <path d="M40 262 V196 h70 V262 Z" />
+        <path d="M128 262 V150 l46 -18 V262 Z" />
+        <path d="M190 262 V178 h58 V262 Z" />
+        <path d="M520 262 V124 h22 v-16 h20 v16 h22 V262 Z" />
+        <path d="M604 262 V168 q34 -22 68 0 V262 Z" />
+        <path d="M690 262 V142 h50 V262 Z" />
+        <path d="M760 262 V196 h80 V262 Z" />
+        <path d="M1080 262 V160 l64 -14 V262 Z" />
+      </g>
+
+      {/* Lit floors and coral rooftop lights */}
+      <g fill="none" strokeWidth="2">
+        <path d="M136 168 h30 M136 186 h30 M136 204 h30" stroke="#FFC0A5" opacity="0.55" />
+        <path d="M528 140 h48 M528 158 h48" stroke="#86EAD3" opacity="0.6" />
+        <path d="M698 160 h34 M698 178 h34 M698 196 h34" stroke="#FFAE8C" opacity="0.55" />
+        <path d="M1088 178 h48 M1088 196 h48" stroke="#86EAD3" opacity="0.55" />
+      </g>
+      <g fill="#FF9B77">
+        <circle cx="552" cy="104" r="2.5" />
+        <circle cx="715" cy="138" r="2" />
+        <circle cx="151" cy="128" r="2" />
+      </g>
+
+      {/* Foreground palms */}
+      <g fill="#171325">
+        <path d="M322 340 Q340 254 378 186 L386 190 Q352 258 338 340 Z" />
+        <g className="scene-palm" style={{ transformOrigin: "382px 188px" }}>
+          <path d="M382 188 Q336 162 298 186 Q340 178 382 192 Z" />
+          <path d="M382 188 Q352 140 316 146 Q354 158 382 188 Z" />
+          <path d="M382 188 Q402 138 444 146 Q406 158 382 188 Z" />
+          <path d="M382 188 Q428 166 462 194 Q422 182 382 192 Z" />
+          <path d="M382 188 Q410 194 430 230 Q404 206 382 194 Z" />
+        </g>
+
+        <path d="M968 340 Q948 250 904 176 L896 180 Q934 254 952 340 Z" />
+        <g className="scene-palm scene-palm--alt" style={{ transformOrigin: "900px 178px" }}>
+          <path d="M900 178 Q852 152 814 176 Q858 168 900 182 Z" />
+          <path d="M900 178 Q874 130 838 134 Q874 148 900 178 Z" />
+          <path d="M900 178 Q928 130 970 140 Q930 150 900 178 Z" />
+          <path d="M900 178 Q948 156 984 186 Q942 172 900 182 Z" />
+        </g>
+      </g>
     </svg>
   );
 }

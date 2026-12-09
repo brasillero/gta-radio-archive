@@ -19,7 +19,7 @@ export default function HomePage() {
         <div className="shell home-top">
           <div className="home-top__intro">
             <h1 className="home-title">GTA Radio Archive</h1>
-            <p className="lede">Tune into five games and explore their radio stations and setlists.</p>
+            <p className="lede">Tune into {plural(games.length, "game")} and explore their radio stations and setlists.</p>
           </div>
           <form className="quick-search js-only" role="search" action={searchHref()} method="get">
             {/* The placeholder says what the field finds; the label stays for screen readers. */}

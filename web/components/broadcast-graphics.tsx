@@ -301,7 +301,7 @@ const FM_LOW = 88;
 const FM_HIGH = 108;
 const FM_LABELS = [88, 92, 96, 100, 104, 108];
 
-/** The 404's dial: the five preset marks of the home bank, the needle parked between two of them. */
+/** The 404's dial: the six preset marks of the home bank, the needle parked between two of them. */
 export function OffAirDial({ label = "No station on this frequency" }: { label?: string }) {
   return (
     <Dial
@@ -311,8 +311,8 @@ export function OffAirDial({ label = "No station on this frequency" }: { label?:
       labels={FM_LABELS.map((value) => ({ value, text: String(value) }))}
       steps={40}
       major={8}
-      marks={[90, 94, 98, 102, 106].map((value) => ({ value }))}
-      needle={100}
+      marks={[90, 93.2, 96.4, 99.6, 102.8, 106].map((value) => ({ value }))}
+      needle={101.2}
       needleLabel={label}
     />
   );

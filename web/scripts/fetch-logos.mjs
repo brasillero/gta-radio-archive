@@ -29,7 +29,7 @@ const WEB = fileURLToPath(new URL("..", import.meta.url));
 const DATA = join(WEB, "..", "data");
 const OUT_DIR = join(WEB, "public", "station-logos");
 const MANIFEST = join(WEB, "lib", "station-logos.json");
-const DATA_FILES = ["gta-iii.json", "gta-vice-city.json", "gta-san-andreas.json", "gta-iv.json", "catalog.json"];
+const DATA_FILES = ["gta-iii.json", "gta-vice-city.json", "gta-san-andreas.json", "gta-iv.json", "catalog.json", "gta-vi.json"];
 
 const ALLOWED_HOST = "gta.wiki";
 const USER_AGENT = "Mozilla/5.0";

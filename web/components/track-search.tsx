@@ -175,7 +175,7 @@ export function TrackSearch({ games, recordingCount }: TrackSearchProps) {
   const hasQuery = filters.q.trim().length > 0;
   const hasFilters = filters.game !== "";
   const ready = indexState.status === "ready";
-  // Narrow screens: with no results, the five games show inside the panel and the Browse by game
+  // Narrow screens: with no results, the games show inside the panel and the Browse by game
   // card (below the reserved space, off-screen) is hidden, so the games are listed only once.
   const noResults = hasQuery && ready && results.length === 0;
   useEffect(() => {

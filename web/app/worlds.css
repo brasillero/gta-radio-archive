@@ -75,6 +75,21 @@
     repeating-linear-gradient(0deg, #8bdaff09 0 1px, transparent 1px 19px);
 }
 
+[data-game="gta-vi"] {
+  --world: #ffc0a5;
+  --world-shade: #38253d;
+  --world-ink: #733749;
+  --world-paper: #f5ded7;
+  --world-canvas: #fbf1ec;
+  --case: #262039;
+  --glass: #151322;
+  --face-top: #493553;
+  --face-bottom: #241e34;
+  --world-heading: var(--font-leonida), var(--font-head);
+  --readout-display: var(--font-hud), var(--font-head);
+  --glass-texture: linear-gradient(146deg, #ffc0a527 0%, transparent 42%, #86ead31c 100%);
+}
+
 .home-main {
   background: #eee9df;
 }
@@ -122,12 +137,14 @@
 .home-hero:has(.tuner[data-game="gta-san-andreas"]) { --horizon-case: #2e1f13; }
 .home-hero:has(.tuner[data-game="gta-iv"]) { --horizon-case: #1c242a; }
 .home-hero:has(.tuner[data-game="gta-v"]) { --horizon-case: #0e283f; }
+.home-hero:has(.tuner[data-game="gta-vi"]) { --horizon-case: #262039; }
 
 .home-hero:has(.tuner[data-game="gta-iii"]) .world-scene--gta-iii,
 .home-hero:has(.tuner[data-game="gta-vice-city"]) .world-scene--gta-vice-city,
 .home-hero:has(.tuner[data-game="gta-san-andreas"]) .world-scene--gta-san-andreas,
 .home-hero:has(.tuner[data-game="gta-iv"]) .world-scene--gta-iv,
-.home-hero:has(.tuner[data-game="gta-v"]) .world-scene--gta-v {
+.home-hero:has(.tuner[data-game="gta-v"]) .world-scene--gta-v,
+.home-hero:has(.tuner[data-game="gta-vi"]) .world-scene--gta-vi {
   display: block;
   z-index: 1;
 }
@@ -137,7 +154,8 @@
 .home-hero:has(.tuner__presets [data-world="gta-vice-city"]:is(:hover, :focus-visible)) .world-scene--gta-vice-city,
 .home-hero:has(.tuner__presets [data-world="gta-san-andreas"]:is(:hover, :focus-visible)) .world-scene--gta-san-andreas,
 .home-hero:has(.tuner__presets [data-world="gta-iv"]:is(:hover, :focus-visible)) .world-scene--gta-iv,
-.home-hero:has(.tuner__presets [data-world="gta-v"]:is(:hover, :focus-visible)) .world-scene--gta-v {
+.home-hero:has(.tuner__presets [data-world="gta-v"]:is(:hover, :focus-visible)) .world-scene--gta-v,
+.home-hero:has(.tuner__presets [data-world="gta-vi"]:is(:hover, :focus-visible)) .world-scene--gta-vi {
   display: block;
 }
 
@@ -154,7 +172,8 @@
   .home-hero:has(.tuner[data-game="gta-vice-city"]) .world-scene--gta-vice-city,
   .home-hero:has(.tuner[data-game="gta-san-andreas"]) .world-scene--gta-san-andreas,
   .home-hero:has(.tuner[data-game="gta-iv"]) .world-scene--gta-iv,
-  .home-hero:has(.tuner[data-game="gta-v"]) .world-scene--gta-v {
+  .home-hero:has(.tuner[data-game="gta-v"]) .world-scene--gta-v,
+  .home-hero:has(.tuner[data-game="gta-vi"]) .world-scene--gta-vi {
     transition: none;
   }
 
@@ -162,7 +181,8 @@
   .home-hero:has(.tuner[data-switched="true"][data-game="gta-vice-city"]) .world-scene--gta-vice-city,
   .home-hero:has(.tuner[data-switched="true"][data-game="gta-san-andreas"]) .world-scene--gta-san-andreas,
   .home-hero:has(.tuner[data-switched="true"][data-game="gta-iv"]) .world-scene--gta-iv,
-  .home-hero:has(.tuner[data-switched="true"][data-game="gta-v"]) .world-scene--gta-v {
+  .home-hero:has(.tuner[data-switched="true"][data-game="gta-v"]) .world-scene--gta-v,
+  .home-hero:has(.tuner[data-switched="true"][data-game="gta-vi"]) .world-scene--gta-vi {
     animation: horizon-in 440ms ease both;
   }
 }
@@ -375,6 +395,7 @@
 [data-game="gta-san-andreas"] .world-preset { border-block: 1px solid var(--world-ink); border-inline-start-width: 3px; }
 [data-game="gta-iv"] .world-preset { border-top-width: 1px; border-bottom: 3px solid var(--world-ink); }
 [data-game="gta-v"] .world-preset { border-radius: 0 12px 0 0; }
+[data-game="gta-vi"] .world-preset { border-radius: 10px; border-top-color: #b85a6e; }
 .world-preset:has(button[aria-pressed="true"]) { background: var(--world-paper); box-shadow: inset 0 0 0 2px var(--world-ink); }
 
 .world-preset__station {
@@ -613,12 +634,14 @@ html:not(.fragment-js) .world-page .track:target {
   text-decoration: none;
 }
 
+/* Six worlds: two across, then three across from 900px. */
 @media (min-width: 670px) {
-  .world-previews { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  .world-preview { grid-column: span 2; }
-  .world-preview .world-preview__portal { min-height: 176px; }
-  .world-preview:nth-child(-n+2) { grid-column: span 3; }
-  .world-preview:nth-child(-n+2) .world-preview__portal { min-height: 214px; }
+  .world-previews { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .world-preview .world-preview__portal { min-height: 196px; }
+}
+
+@media (min-width: 900px) {
+  .world-previews { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 @media (max-width: 1023px) {
@@ -635,7 +658,7 @@ html:not(.fragment-js) .world-page .track:target {
   }
   .preset-strip ul {
     display: grid;
-    grid-template-columns: .65fr 1.14fr 1.3fr .65fr .65fr;
+    grid-template-columns: .65fr 1.14fr 1.3fr .65fr .65fr .65fr;
     list-style: none;
     padding: 0;
     margin: 0;

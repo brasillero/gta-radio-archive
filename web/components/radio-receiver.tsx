@@ -10,6 +10,7 @@ const FAVORITES: Readonly<Record<string, string>> = {
   "gta-san-andreas": "radio-los-santos",
   "gta-iv": "the-beat-102-7",
   "gta-v": "non-stop-pop-fm",
+  "gta-vi": "flash-fm",
 };
 
 function bandFor(game: GameView, current?: StationView): TunerBand {

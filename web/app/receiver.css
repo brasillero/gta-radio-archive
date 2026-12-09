@@ -498,6 +498,7 @@
 .tuner__presets [data-world="gta-san-andreas"] { --lamp: #ffd17c; }
 .tuner__presets [data-world="gta-iv"] { --lamp: #b8e4fc; }
 .tuner__presets [data-world="gta-v"] { --lamp: #8bdaff; }
+.tuner__presets [data-world="gta-vi"] { --lamp: #ffc0a5; }
 
 .tuner__preset-led {
   flex: none;
@@ -819,7 +820,7 @@ a.tuner__station:focus-visible { outline: 2px solid currentColor; outline-offset
 
 /*
  * The title is always one line. Every world's display face is drawn at the same cap height
- * (font-size-adjust), so a title is the same size in all five. The box clips only sideways, so
+ * (font-size-adjust), so a title is the same size in every world. The box clips only sideways, so
  * accents and descenders reach past the line and the artist can sit close under the title. A title wider
  * than the line scrolls by as a marquee: two copies side by side, the track sliding one copy's
  * width, pausing at the start of each pass, with the edges fading out.
@@ -953,6 +954,7 @@ a.tuner__station:focus-visible { outline: 2px solid currentColor; outline-offset
 .tuner[data-game="gta-san-andreas"] .tuner__meter { --meter-low: #e8862e; --meter-high: #ffd98f; --meter-peak: #fff2d4; --meter-glow: #ffb3478f; }
 .tuner[data-game="gta-iv"] .tuner__meter { --meter-low: #5fb8e3; --meter-high: #e8f7ff; --meter-peak: #ffffff; --meter-glow: #8fd3ff80; }
 .tuner[data-game="gta-v"] .tuner__meter { --meter-low: #2f8cff; --meter-high: #b8ecff; --meter-peak: #ffffff; --meter-glow: #45b4ff8f; }
+.tuner[data-game="gta-vi"] .tuner__meter { --meter-low: #64d9c6; --meter-high: #ffae8c; --meter-peak: #fff3e5; --meter-glow: #ff9b7788; }
 
 /* Control bar: transport keys, then the Spotify slot and its status line. */
 .tuner__controls {
@@ -1013,6 +1015,7 @@ a.tuner__station:focus-visible { outline: 2px solid currentColor; outline-offset
 .tuner[data-game="gta-san-andreas"] .tuner__transport button { border-radius: 6px; box-shadow: inset 0 -3px rgb(0 0 0 / 0.35); }
 .tuner[data-game="gta-iv"] .tuner__transport button { border-radius: 4px; }
 .tuner[data-game="gta-v"] .tuner__transport button { border-radius: 6px 16px 6px 16px; }
+.tuner[data-game="gta-vi"] .tuner__transport button { border-radius: 12px; }
 
 /*
  * The Spotify slot is held at the embed's own height (80px) from first paint. Before Play it
@@ -1208,8 +1211,10 @@ a.tuner__station:focus-visible { outline: 2px solid currentColor; outline-offset
 .tuner[data-game="gta-san-andreas"] .tuner__needle { color: #ff974e; }
 .tuner[data-game="gta-iv"] .tuner__needle { color: #ffab6b; }
 .tuner[data-game="gta-v"] .tuner__needle { color: #ff9978; }
+.tuner[data-game="gta-vi"] .tuner__needle { color: #ffae8c; }
 .tuner[data-game="gta-vice-city"] .tuner__ticks { color: #7cead9; }
 .tuner[data-game="gta-san-andreas"] .tuner__ticks { color: #ffeac1; }
+.tuner[data-game="gta-vi"] .tuner__ticks { color: #a6e7d9; }
 
 .tuner__needle::before {
   position: absolute;
@@ -1469,11 +1474,18 @@ a.tuner__station:focus-visible { outline: 2px solid currentColor; outline-offset
 }
 
 /*
- * A narrow receiver: the five world keys share one row; the station gets the full width and the
+ * A narrow receiver: the six world keys share one row; the station gets the full width and the
  * meter becomes a small strip at the end of the status line.
  */
 @container receiver (max-width: 639px) {
   .tuner[data-multi="true"] .tuner__presets { flex: 1 1 auto; }
+
+  /*
+   * The six keys never shrink below their 44px targets: when they and the visualizer switch
+   * don't fit on one row (narrow phones), the switch wraps to its own row at the right.
+   */
+  .tuner[data-multi="true"] .tuner__plate { flex-wrap: wrap; row-gap: 6px; }
+  .tuner[data-multi="true"] .tuner__presets { min-width: min-content; }
   .tuner__presets button { flex: 1 1 0; padding-inline: 4px; gap: 6px; }
 
   /* The visualizer switch shares the world keys' row: lamp and level icon, its words kept for screen readers. */
@@ -1876,6 +1888,21 @@ a.tuner__station:focus-visible { outline: 2px solid currentColor; outline-offset
   border: 0;
   border-radius: 999px;
   box-shadow: none;
+}
+
+.site-header .preset-strip__short { display: none; }
+
+/* Six keys don't fit their full names below 400px: short labels, full names kept for screen readers. */
+@media (max-width: 399px) {
+  .site-header .preset-strip__short { display: inline; }
+  .site-header .preset-strip__long {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 }
 
 .site-header .preset-strip ul .preset-strip__key::before {
