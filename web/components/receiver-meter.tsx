@@ -5,8 +5,9 @@ import { useEffect, useRef } from "react";
 /**
  * What drives the receiver's level meter:
  * - `live`: this tab's sound, through an AnalyserNode (the live visualizer);
- * - `track`: Spotify's own playback state. The bars follow a pattern seeded by the track and
- *   stepped by the real playback position, so they stop on pause and jump with a seek;
+ * - `track`: the active player's playback state (position and duration in seconds). The bars follow
+ *   a pattern seeded by the track and stepped by the real playback position, so they stop on pause
+ *   and jump with a seek;
  * - `standby`: nothing is playing, so the meter rests flat.
  */
 export type MeterSource =
@@ -211,10 +212,10 @@ export function ReceiverMeter({ source, analyser, world }: { source: MeterSource
           pattern = trackPattern(current.seed, bars);
           patternKey = key;
         }
-        // Spotify reports the position a few times a second; between reports the clock runs on.
-        const elapsed = current.position + (now - at);
+        // Players report the position a few times a second; between reports the clock runs on.
+        const elapsed = current.position + (now - at) / 1000;
         const position = current.duration > 0 ? Math.min(current.duration, elapsed) : elapsed;
-        if (pattern) patternLevels(pattern, position / 1000, targets);
+        if (pattern) patternLevels(pattern, position, targets);
         return true;
       }
       return false;

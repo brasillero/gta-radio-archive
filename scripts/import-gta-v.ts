@@ -85,6 +85,13 @@ function requiredLink(row: WorkbookRow, header: string): string {
   return link;
 }
 
+function spotifyTrackId(url: string | null, rowLabel: string): string | null {
+  if (url === null) return null;
+  const match = /^https:\/\/open\.spotify\.com\/track\/([A-Za-z0-9]{22})(?:[?#].*)?$/.exec(url);
+  assert(match, rowLabel + " has an invalid Spotify track URL: " + url);
+  return match[1];
+}
+
 function readDate(row: WorkbookRow, header: string): string | null {
   const value = row.get(header)?.v;
   if (value == null) return null;
@@ -209,15 +216,15 @@ async function importWorkbook(path: string): Promise<Catalog> {
 
     const position = (positions.get(playlistId) ?? 0) + 1;
     positions.set(playlistId, position);
-    const spotifyUrl = readLink(row, "Spotify");
+    const spotifyId = spotifyTrackId(readLink(row, "Spotify"), row.label);
     stationTrackCounts.set(stationName, (stationTrackCounts.get(stationName) ?? 0) + 1);
-    stationSpotifyCounts.set(stationName, (stationSpotifyCounts.get(stationName) ?? 0) + Number(spotifyUrl !== null));
+    stationSpotifyCounts.set(stationName, (stationSpotifyCounts.get(stationName) ?? 0) + Number(spotifyId !== null));
     releaseTrackCounts.set(release.id, (releaseTrackCounts.get(release.id) ?? 0) + 1);
     return {
       playlistId,
       recordingId,
       position,
-      spotifyUrl,
+      media: spotifyId ? { spotify: { id: spotifyId } } : {},
       notes: optionalText(row, "Notes"),
       sourceUrl: requiredLink(row, "Source"),
     };
@@ -233,7 +240,7 @@ async function importWorkbook(path: string): Promise<Catalog> {
   });
 
   return CatalogSchema.parse({
-    schemaVersion: 1,
+    schemaVersion: 2,
     games: [game],
     stations,
     releases,
@@ -289,7 +296,7 @@ function mergeGame(catalog: Catalog, imported: Catalog): Catalog {
   }
 
   return CatalogSchema.parse({
-    schemaVersion: 1,
+    schemaVersion: 2,
     games: replaceRows(catalog.games, imported.games, ({ id }) => id === game.id, byId),
     stations: replaceRows(catalog.stations, imported.stations, belongsToGame, byId),
     releases: replaceRows(catalog.releases, imported.releases, belongsToGame, byId),

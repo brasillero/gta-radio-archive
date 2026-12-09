@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "games": [
     {
       "id": "gta-vice-city",
@@ -856,7 +856,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/5c123401e7079b41",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/4lz2rMdMB596mLwjaO2mpb",
+      "media": {
+        "spotify": {
+          "id": "4lz2rMdMB596mLwjaO2mpb"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": "Nintendo Wire lists this track on Wildstyle in The Definitive Edition, and a guide to the Switch audio identifies it. VGC’s launch-era list marks it missing."
     },
@@ -864,7 +868,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/031b488322426894",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/7wvOhtzyWmGueH4tthPFI6",
+      "media": {
+        "spotify": {
+          "id": "7wvOhtzyWmGueH4tthPFI6"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": null
     },
@@ -872,7 +880,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/babce349af4dfa3c",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/5NKHUvpRs7zr0yOQjx8Exr",
+      "media": {
+        "spotify": {
+          "id": "5NKHUvpRs7zr0yOQjx8Exr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": null
     },
@@ -880,7 +892,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/fbda96a45d7d67ec",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/1ZWP9VUefoGj29xGqc7wS6",
+      "media": {
+        "spotify": {
+          "id": "1ZWP9VUefoGj29xGqc7wS6"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": null
     },
@@ -888,7 +904,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/0a617c0ed509d586",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/2nWHzbBWBOePUvAImQv2So",
+      "media": {
+        "spotify": {
+          "id": "2nWHzbBWBOePUvAImQv2So"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": "Absent from the 2012 mobile edition and The Definitive Edition."
     },
@@ -896,7 +916,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/e609851f25386d57",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/2bhr1LI24makfP843l4lMB",
+      "media": {
+        "spotify": {
+          "id": "2bhr1LI24makfP843l4lMB"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": "Absent from the 2012 mobile edition and The Definitive Edition."
     },
@@ -904,7 +928,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/266626cc0b001409",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/7DEpSeyiupvwY5tB8Yqbhh",
+      "media": {
+        "spotify": {
+          "id": "7DEpSeyiupvwY5tB8Yqbhh"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": null
     },
@@ -912,7 +940,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/845d288174ffccbc",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/2XYNq7LIQrh82m7LPiPN8w",
+      "media": {
+        "spotify": {
+          "id": "2XYNq7LIQrh82m7LPiPN8w"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": null
     },
@@ -920,7 +952,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/702034c9262e65a4",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/3EVRpyDLUFiho8xoNDdM58",
+      "media": {
+        "spotify": {
+          "id": "3EVRpyDLUFiho8xoNDdM58"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": null
     },
@@ -928,7 +964,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/677193e4ce2c8004",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/0NB3i5GSB3bUfBvNDZh8y2",
+      "media": {
+        "spotify": {
+          "id": "0NB3i5GSB3bUfBvNDZh8y2"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": "Absent from the 2012 mobile edition and The Definitive Edition."
     },
@@ -936,7 +976,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/fba0b61052c1fdf8",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/6IPq5NmsnWnZchXJCmAbzT",
+      "media": {
+        "spotify": {
+          "id": "6IPq5NmsnWnZchXJCmAbzT"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": null
     },
@@ -944,7 +988,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/d013e21a0a104049",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/1LiwqqaafXkNQuWGW3HeId",
+      "media": {
+        "spotify": {
+          "id": "1LiwqqaafXkNQuWGW3HeId"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": null
     },
@@ -952,7 +1000,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/660adc02d0d8a71f",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/5isA9icHWl2651hvfr1EOV",
+      "media": {
+        "spotify": {
+          "id": "5isA9icHWl2651hvfr1EOV"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": null
     },
@@ -960,7 +1012,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/d38452aacd7d3f5b",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/19tYXOfQFZ7gdGA3LAH76I",
+      "media": {
+        "spotify": {
+          "id": "19tYXOfQFZ7gdGA3LAH76I"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": null
     },
@@ -968,7 +1024,11 @@
       "playlistId": "gta-vice-city/wildstyle/playlists/original-lineup",
       "recordingId": "recordings/6f991dc6923c3f31",
       "position": 15,
-      "spotifyUrl": "https://open.spotify.com/track/16PGuHoUos815gxJBBUf5c",
+      "media": {
+        "spotify": {
+          "id": "16PGuHoUos815gxJBBUf5c"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wildstyle#Tracklist",
       "notes": null
     },
@@ -976,7 +1036,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/cd2d6957d3e00d75",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/2V9XOpWE0capgHnbJkeAh1",
+      "media": {
+        "spotify": {
+          "id": "2V9XOpWE0capgHnbJkeAh1"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -984,7 +1048,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/34659a40d0733820",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/2JvPJ8ydPuN2NhpH4oti6I",
+      "media": {
+        "spotify": {
+          "id": "2JvPJ8ydPuN2NhpH4oti6I"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -992,7 +1060,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/8a08a3352d42009c",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj",
+      "media": {
+        "spotify": {
+          "id": "7J1uxwnxfQLu4APicE5Rnj"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": "Absent from the 2012 mobile edition and The Definitive Edition."
     },
@@ -1000,7 +1072,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/c1cdfbccd45799f2",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/6JNJERZGJwDVgkmbohBw7u",
+      "media": {
+        "spotify": {
+          "id": "6JNJERZGJwDVgkmbohBw7u"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1008,7 +1084,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/d2c98adec62cbd75",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/1QFJpg154LuFMYfTryKadD",
+      "media": {
+        "spotify": {
+          "id": "1QFJpg154LuFMYfTryKadD"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1016,7 +1096,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/14b1d493b7dcf716",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/22QhcxdbUZhmsefzYzAHCK",
+      "media": {
+        "spotify": {
+          "id": "22QhcxdbUZhmsefzYzAHCK"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1024,7 +1108,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/9ecefb7002206fbf",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/2RWFncSWZEhSRRifqiDNVV",
+      "media": {
+        "spotify": {
+          "id": "2RWFncSWZEhSRRifqiDNVV"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1032,7 +1120,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/567b9091d5889ef8",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/3JLX8R2EP8pjNna83AEO7X",
+      "media": {
+        "spotify": {
+          "id": "3JLX8R2EP8pjNna83AEO7X"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1040,7 +1132,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/8b474fe020fae173",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/0GTK6TesV108Jj5D3MHsYb",
+      "media": {
+        "spotify": {
+          "id": "0GTK6TesV108Jj5D3MHsYb"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1048,7 +1144,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/6a80c398c886cb28",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/7nm8w9dMwTjlWDosdnxBSn",
+      "media": {
+        "spotify": {
+          "id": "7nm8w9dMwTjlWDosdnxBSn"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1056,7 +1156,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/6a484a6e9ef072ed",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/4VmmNHz5nigftA0B3GR0M5",
+      "media": {
+        "spotify": {
+          "id": "4VmmNHz5nigftA0B3GR0M5"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1064,7 +1168,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/0c4167b2e786a1ed",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/2iWTHXaFtRSMhd5OLpYD7f",
+      "media": {
+        "spotify": {
+          "id": "2iWTHXaFtRSMhd5OLpYD7f"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1072,7 +1180,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/1b6ee7c920f3ed2b",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/0WoFs3EdGOx58yX5BtXvOa",
+      "media": {
+        "spotify": {
+          "id": "0WoFs3EdGOx58yX5BtXvOa"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1080,7 +1192,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/49e0c428651073c6",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/1qaS4rwkm52lpkDZVmvF52",
+      "media": {
+        "spotify": {
+          "id": "1qaS4rwkm52lpkDZVmvF52"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1088,7 +1204,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/8939afbb1f6da181",
       "position": 15,
-      "spotifyUrl": "https://open.spotify.com/track/5B37ocpk2zxeZL1lq5F6ui",
+      "media": {
+        "spotify": {
+          "id": "5B37ocpk2zxeZL1lq5F6ui"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1096,7 +1216,11 @@
       "playlistId": "gta-vice-city/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/1ff60ae58d7835a6",
       "position": 16,
-      "spotifyUrl": "https://open.spotify.com/track/64gd0sYZyawZebzZAO6eqS",
+      "media": {
+        "spotify": {
+          "id": "64gd0sYZyawZebzZAO6eqS"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flash_FM_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": "Heard on early PlayStation 2 pressings and omitted from the original PC port. Sources disagree about its availability in The Definitive Edition."
     },
@@ -1104,7 +1228,11 @@
       "playlistId": "gta-vice-city/fever-105/playlists/original-lineup",
       "recordingId": "recordings/e0f539d08c1d04f4",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/4pr1yNekK91QWzerHdlFDr",
+      "media": {
+        "spotify": {
+          "id": "4pr1yNekK91QWzerHdlFDr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fever_105#Tracklist",
       "notes": null
     },
@@ -1112,7 +1240,11 @@
       "playlistId": "gta-vice-city/fever-105/playlists/original-lineup",
       "recordingId": "recordings/0e3a9474723203c3",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/1AOacbO5iSMxrGMihq9QDA",
+      "media": {
+        "spotify": {
+          "id": "1AOacbO5iSMxrGMihq9QDA"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fever_105#Tracklist",
       "notes": null
     },
@@ -1120,7 +1252,11 @@
       "playlistId": "gta-vice-city/fever-105/playlists/original-lineup",
       "recordingId": "recordings/bd9587a489416861",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/4kTS0Ioxdm6uSGmFNvhnGQ",
+      "media": {
+        "spotify": {
+          "id": "4kTS0Ioxdm6uSGmFNvhnGQ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fever_105#Tracklist",
       "notes": null
     },
@@ -1128,7 +1264,11 @@
       "playlistId": "gta-vice-city/fever-105/playlists/original-lineup",
       "recordingId": "recordings/11f10c2ed8933d36",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/38TuEl4QqLM1VtJ5LK6FK0",
+      "media": {
+        "spotify": {
+          "id": "38TuEl4QqLM1VtJ5LK6FK0"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fever_105#Tracklist",
       "notes": null
     },
@@ -1136,7 +1276,11 @@
       "playlistId": "gta-vice-city/fever-105/playlists/original-lineup",
       "recordingId": "recordings/3c416830f52ca3be",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/2SPNs07BKygbkbf48KNFEQ",
+      "media": {
+        "spotify": {
+          "id": "2SPNs07BKygbkbf48KNFEQ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fever_105#Tracklist",
       "notes": null
     },
@@ -1144,7 +1288,11 @@
       "playlistId": "gta-vice-city/fever-105/playlists/original-lineup",
       "recordingId": "recordings/0cec43b056465a4c",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/62ubbkWAhTOftwgRjHS1UH",
+      "media": {
+        "spotify": {
+          "id": "62ubbkWAhTOftwgRjHS1UH"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fever_105#Tracklist",
       "notes": null
     },
@@ -1152,7 +1300,11 @@
       "playlistId": "gta-vice-city/fever-105/playlists/original-lineup",
       "recordingId": "recordings/2e75a055e4ee1dec",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/5Od8o3WsbeLxlGP1vmH6s6",
+      "media": {
+        "spotify": {
+          "id": "5Od8o3WsbeLxlGP1vmH6s6"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fever_105#Tracklist",
       "notes": null
     },
@@ -1160,7 +1312,11 @@
       "playlistId": "gta-vice-city/fever-105/playlists/original-lineup",
       "recordingId": "recordings/148ad003dc3c3e3b",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/1hu2s7qkm5bo03eODpRQO3",
+      "media": {
+        "spotify": {
+          "id": "1hu2s7qkm5bo03eODpRQO3"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fever_105#Tracklist",
       "notes": "Absent from the 2012 mobile edition and The Definitive Edition."
     },
@@ -1168,7 +1324,11 @@
       "playlistId": "gta-vice-city/fever-105/playlists/original-lineup",
       "recordingId": "recordings/5da4166cf3e6dce1",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/3V11D8SpsSSh3nH31XTxjr",
+      "media": {
+        "spotify": {
+          "id": "3V11D8SpsSSh3nH31XTxjr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fever_105#Tracklist",
       "notes": null
     },
@@ -1176,7 +1336,11 @@
       "playlistId": "gta-vice-city/fever-105/playlists/original-lineup",
       "recordingId": "recordings/45d1bafe5ffa0854",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/6nXCHvql32RBADi95fvHo9",
+      "media": {
+        "spotify": {
+          "id": "6nXCHvql32RBADi95fvHo9"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fever_105#Tracklist",
       "notes": null
     },
@@ -1184,7 +1348,11 @@
       "playlistId": "gta-vice-city/fever-105/playlists/original-lineup",
       "recordingId": "recordings/c5180d3c80604c02",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/223kK8LVBwzkk3Ck7Ua0Sk",
+      "media": {
+        "spotify": {
+          "id": "223kK8LVBwzkk3Ck7Ua0Sk"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fever_105#Tracklist",
       "notes": null
     },
@@ -1192,7 +1360,11 @@
       "playlistId": "gta-vice-city/fever-105/playlists/original-lineup",
       "recordingId": "recordings/373795f982e79783",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/2uMqG8w8oi09fB2YA2QLOm",
+      "media": {
+        "spotify": {
+          "id": "2uMqG8w8oi09fB2YA2QLOm"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fever_105#Tracklist",
       "notes": null
     },
@@ -1200,7 +1372,11 @@
       "playlistId": "gta-vice-city/fever-105/playlists/original-lineup",
       "recordingId": "recordings/89a096db59ead10e",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/7pHswjfOmxFhnsq5XYrkTS",
+      "media": {
+        "spotify": {
+          "id": "7pHswjfOmxFhnsq5XYrkTS"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fever_105#Tracklist",
       "notes": null
     },
@@ -1208,7 +1384,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/5a965c9141573a42",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/64ywvJE5j3PmRHzuah2WKR",
+      "media": {
+        "spotify": {
+          "id": "64ywvJE5j3PmRHzuah2WKR"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1216,7 +1396,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/ec3ae56a301d049e",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/08zvzy2FD1V0wFn8mhiQaH",
+      "media": {
+        "spotify": {
+          "id": "08zvzy2FD1V0wFn8mhiQaH"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1224,7 +1408,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/6f1d18482da44347",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/3vV3cr2TpPqFk07zxYUbla",
+      "media": {
+        "spotify": {
+          "id": "3vV3cr2TpPqFk07zxYUbla"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1232,7 +1420,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/467d2798e9ae6123",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/3qLZ866ZfaK0B0R5FIqXLG",
+      "media": {
+        "spotify": {
+          "id": "3qLZ866ZfaK0B0R5FIqXLG"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1240,7 +1432,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/e772f6657edc1e4e",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/2E7W1X4maFFcjHrVrFA7Vs",
+      "media": {
+        "spotify": {
+          "id": "2E7W1X4maFFcjHrVrFA7Vs"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": "Absent from the 2012 mobile edition and The Definitive Edition."
     },
@@ -1248,7 +1444,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/f10fc71d164241b9",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/65lKVwKPHakSbvmbifjpx2",
+      "media": {
+        "spotify": {
+          "id": "65lKVwKPHakSbvmbifjpx2"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": "Performed by Love Fist, a fictional band created for the game."
     },
@@ -1256,7 +1456,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/dbe5a9371621cf6b",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/2SrVGpjv0mqCR6j9EZPSm2",
+      "media": {
+        "spotify": {
+          "id": "2SrVGpjv0mqCR6j9EZPSm2"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1264,7 +1468,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/d9d7a88294ac55c8",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/6pY88I8vkB0sY3Za4LuTYE",
+      "media": {
+        "spotify": {
+          "id": "6pY88I8vkB0sY3Za4LuTYE"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1272,7 +1480,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/91dd85ebaf481da0",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/2nsrALjWaiP5WqyzIkJlHe",
+      "media": {
+        "spotify": {
+          "id": "2nsrALjWaiP5WqyzIkJlHe"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1280,7 +1492,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/114e24e19f6f515c",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/3U61Hscyv1eoDYr8kOPwrq",
+      "media": {
+        "spotify": {
+          "id": "3U61Hscyv1eoDYr8kOPwrq"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1288,7 +1504,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/bf396807d8fe1c88",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/7u0b4DthVvd2F2EzCiOx0Z",
+      "media": {
+        "spotify": {
+          "id": "7u0b4DthVvd2F2EzCiOx0Z"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1296,7 +1516,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/4b85101e4473b8d3",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/5a2hIQWInPjqkkFiUEgxoX",
+      "media": {
+        "spotify": {
+          "id": "5a2hIQWInPjqkkFiUEgxoX"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1304,7 +1528,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/fe8604a255db4ca0",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/76BYv24CcZt2u94JRjmATX",
+      "media": {
+        "spotify": {
+          "id": "76BYv24CcZt2u94JRjmATX"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1312,7 +1540,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/9cae72a6e88c2a44",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/4fiOTntQKr24p07FvQDHZE",
+      "media": {
+        "spotify": {
+          "id": "4fiOTntQKr24p07FvQDHZE"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1320,7 +1552,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/61b5bc43ef2efb7a",
       "position": 15,
-      "spotifyUrl": "https://open.spotify.com/track/4f3RDq9nYPBeR1yMSgnmBm",
+      "media": {
+        "spotify": {
+          "id": "4f3RDq9nYPBeR1yMSgnmBm"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1328,7 +1564,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/19703474df935ab3",
       "position": 16,
-      "spotifyUrl": "https://open.spotify.com/track/1UqJVBMiaiBcYxdi043YdM",
+      "media": {
+        "spotify": {
+          "id": "1UqJVBMiaiBcYxdi043YdM"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": "Nintendo Wire lists this track on V-Rock in The Definitive Edition, and a guide to the Switch audio identifies it. VGC’s launch-era list marks it missing."
     },
@@ -1336,7 +1576,11 @@
       "playlistId": "gta-vice-city/v-rock/playlists/original-lineup",
       "recordingId": "recordings/2fe2b572c4d7a31c",
       "position": 17,
-      "spotifyUrl": "https://open.spotify.com/track/5Fh5nmTu6TEk0ze8QAU7og",
+      "media": {
+        "spotify": {
+          "id": "5Fh5nmTu6TEk0ze8QAU7og"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/V-Rock_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1344,7 +1588,7 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/33363de9b202b387",
       "position": 1,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": "The game uses Cachao’s 1994 recording from Master Sessions, Volume 1."
     },
@@ -1352,7 +1596,11 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/a975cb7fdf5d32dd",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/6PsT5VwNU9QUVN76EZwVzd",
+      "media": {
+        "spotify": {
+          "id": "6PsT5VwNU9QUVN76EZwVzd"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1360,7 +1608,11 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/74b6c807781e6906",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/5QxnsmKg916cbbIuenv6Xc",
+      "media": {
+        "spotify": {
+          "id": "5QxnsmKg916cbbIuenv6Xc"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1368,7 +1620,11 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/f88bff5608f04d25",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/0OAg2SWTNUfrN0qTm4VqaQ",
+      "media": {
+        "spotify": {
+          "id": "0OAg2SWTNUfrN0qTm4VqaQ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1376,7 +1632,11 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/f20ccf367a774b68",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/7aVMZsBS8DYOo1qPrGOn1c",
+      "media": {
+        "spotify": {
+          "id": "7aVMZsBS8DYOo1qPrGOn1c"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1384,7 +1644,11 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/6e4477dcf15543af",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/0Vw22NGjP5PNjtCPF4rFfj",
+      "media": {
+        "spotify": {
+          "id": "0Vw22NGjP5PNjtCPF4rFfj"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1392,7 +1656,11 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/b4600a5c268f081e",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/7ci8IPrqVfhFNl0zC0WV3L",
+      "media": {
+        "spotify": {
+          "id": "7ci8IPrqVfhFNl0zC0WV3L"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1400,7 +1668,11 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/8d2323cd89f7dd47",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/0trAimv8CnK9KYB2dzBklr",
+      "media": {
+        "spotify": {
+          "id": "0trAimv8CnK9KYB2dzBklr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1408,7 +1680,11 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/9edbbbcb9de04b79",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/1DoWUjcc5sqpRioFPioogU",
+      "media": {
+        "spotify": {
+          "id": "1DoWUjcc5sqpRioFPioogU"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1416,7 +1692,11 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/6f48072ba977fbbe",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/19bUrSZcpOUQ0qKbECjUhL",
+      "media": {
+        "spotify": {
+          "id": "19bUrSZcpOUQ0qKbECjUhL"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": "The game manual credits this recording as “Aguanile”. Absent from the 2012 mobile edition and The Definitive Edition."
     },
@@ -1424,7 +1704,11 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/a853c9e3ff0e3ffa",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/6NNfA0ej3KbnbJ5O1rT0vZ",
+      "media": {
+        "spotify": {
+          "id": "6NNfA0ej3KbnbJ5O1rT0vZ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1432,7 +1716,11 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/e039895e37ac728b",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/5uWBbn3YuXeXPSPu0OzEQN",
+      "media": {
+        "spotify": {
+          "id": "5uWBbn3YuXeXPSPu0OzEQN"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1440,7 +1728,11 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/77d711071412d7a9",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/6myA9CujZgzAelvayoHnAA",
+      "media": {
+        "spotify": {
+          "id": "6myA9CujZgzAelvayoHnAA"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1448,7 +1740,11 @@
       "playlistId": "gta-vice-city/radio-espantoso/playlists/original-lineup",
       "recordingId": "recordings/f753fc6db32f58fc",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/0hk1gSyn3wKgdxqF6qaKUZ",
+      "media": {
+        "spotify": {
+          "id": "0hk1gSyn3wKgdxqF6qaKUZ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Espantoso#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1456,7 +1752,11 @@
       "playlistId": "gta-vice-city/emotion-98-3/playlists/original-lineup",
       "recordingId": "recordings/4102d967487a39cb",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/2OgVsp77En2nju8pnCieVU",
+      "media": {
+        "spotify": {
+          "id": "2OgVsp77En2nju8pnCieVU"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1464,7 +1764,11 @@
       "playlistId": "gta-vice-city/emotion-98-3/playlists/original-lineup",
       "recordingId": "recordings/91b3bb6a3180f140",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/4XkeyeYnDu2ouLF4DjtCxI",
+      "media": {
+        "spotify": {
+          "id": "4XkeyeYnDu2ouLF4DjtCxI"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": "Absent from the 2012 mobile edition and The Definitive Edition."
     },
@@ -1472,7 +1776,11 @@
       "playlistId": "gta-vice-city/emotion-98-3/playlists/original-lineup",
       "recordingId": "recordings/d8a647a63b24fff4",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/5r2z0FHOoFI06GZEVGDjzM",
+      "media": {
+        "spotify": {
+          "id": "5r2z0FHOoFI06GZEVGDjzM"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1480,7 +1788,11 @@
       "playlistId": "gta-vice-city/emotion-98-3/playlists/original-lineup",
       "recordingId": "recordings/649e8223978b7c74",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/4rcHWl68ai6KvpXlc8vbnE",
+      "media": {
+        "spotify": {
+          "id": "4rcHWl68ai6KvpXlc8vbnE"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1488,7 +1800,11 @@
       "playlistId": "gta-vice-city/emotion-98-3/playlists/original-lineup",
       "recordingId": "recordings/0002bb6351d91461",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/4ByEFOBuLXpCqvO1kw8Wdm",
+      "media": {
+        "spotify": {
+          "id": "4ByEFOBuLXpCqvO1kw8Wdm"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1496,7 +1812,11 @@
       "playlistId": "gta-vice-city/emotion-98-3/playlists/original-lineup",
       "recordingId": "recordings/870949e6b8015777",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/6N7gPTru90HYLRUIVDQ185",
+      "media": {
+        "spotify": {
+          "id": "6N7gPTru90HYLRUIVDQ185"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1504,7 +1824,11 @@
       "playlistId": "gta-vice-city/emotion-98-3/playlists/original-lineup",
       "recordingId": "recordings/24fbd46032fca997",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/2374M0fQpWi3dLnB54qaLX",
+      "media": {
+        "spotify": {
+          "id": "2374M0fQpWi3dLnB54qaLX"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1512,7 +1836,11 @@
       "playlistId": "gta-vice-city/emotion-98-3/playlists/original-lineup",
       "recordingId": "recordings/74673dacbbe95103",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/78FHUZRbFDCG6VkRAQdFLm",
+      "media": {
+        "spotify": {
+          "id": "78FHUZRbFDCG6VkRAQdFLm"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1520,7 +1848,11 @@
       "playlistId": "gta-vice-city/emotion-98-3/playlists/original-lineup",
       "recordingId": "recordings/1a21c77e48e9cdf6",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/1Qrdlkgg9I4J7r3P4kZNwr",
+      "media": {
+        "spotify": {
+          "id": "1Qrdlkgg9I4J7r3P4kZNwr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1528,7 +1860,11 @@
       "playlistId": "gta-vice-city/emotion-98-3/playlists/original-lineup",
       "recordingId": "recordings/aa37cf5426f4cc93",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/3TnJ7M6in8Pb5EyGBUK02Y",
+      "media": {
+        "spotify": {
+          "id": "3TnJ7M6in8Pb5EyGBUK02Y"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1536,7 +1872,11 @@
       "playlistId": "gta-vice-city/emotion-98-3/playlists/original-lineup",
       "recordingId": "recordings/dd209d2697fc6d00",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/57trQKFZdJxHia4sMJioWk",
+      "media": {
+        "spotify": {
+          "id": "57trQKFZdJxHia4sMJioWk"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1544,7 +1884,11 @@
       "playlistId": "gta-vice-city/emotion-98-3/playlists/original-lineup",
       "recordingId": "recordings/e2ed41c52f82cf30",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/3nFJbZCHP4d9vduKjJLdBL",
+      "media": {
+        "spotify": {
+          "id": "3nFJbZCHP4d9vduKjJLdBL"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Emotion_98.3_(3D_Universe)#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1552,7 +1896,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/9b993f314bd38718",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/5NN5MQyE3Lo91zAEHpGa7S",
+      "media": {
+        "spotify": {
+          "id": "5NN5MQyE3Lo91zAEHpGa7S"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1560,7 +1908,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/8576a60e79b01c4f",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/2nnK8on14B6tYkiPEBL84w",
+      "media": {
+        "spotify": {
+          "id": "2nnK8on14B6tYkiPEBL84w"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1568,7 +1920,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/09fee256b4dad619",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/4QQEzkxcONBthDLfzqIh9S",
+      "media": {
+        "spotify": {
+          "id": "4QQEzkxcONBthDLfzqIh9S"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1576,7 +1932,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/7ead945849b9f2dc",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/2a6rF2apJlh6YBZLAMPTJ6",
+      "media": {
+        "spotify": {
+          "id": "2a6rF2apJlh6YBZLAMPTJ6"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1584,7 +1944,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/54a7ae215f38861a",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/5QIbR39hAEDIOkr4ggh4xc",
+      "media": {
+        "spotify": {
+          "id": "5QIbR39hAEDIOkr4ggh4xc"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1592,7 +1956,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/fbb7e2be58596371",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/2IJftBfq7pJ43tfnOR0RB3",
+      "media": {
+        "spotify": {
+          "id": "2IJftBfq7pJ43tfnOR0RB3"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1600,7 +1968,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/260749ad3de33fe1",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/3icoX2tJfZd3UVWjPE9Bui",
+      "media": {
+        "spotify": {
+          "id": "3icoX2tJfZd3UVWjPE9Bui"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1608,7 +1980,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/4114d3956971920a",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/0Xam0zVac3hKWWN4OQ5Gdr",
+      "media": {
+        "spotify": {
+          "id": "0Xam0zVac3hKWWN4OQ5Gdr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1616,7 +1992,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/31f90db8d0f40688",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/5uRsBdLhn91AYcsTCOGNOC",
+      "media": {
+        "spotify": {
+          "id": "5uRsBdLhn91AYcsTCOGNOC"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1624,7 +2004,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/160d7797df7749d6",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/7abGerACQx9G1OBqHYFKAb",
+      "media": {
+        "spotify": {
+          "id": "7abGerACQx9G1OBqHYFKAb"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1632,7 +2016,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/1c4c249f26509d65",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/4OdhffpvG3HxDJMxYOKh97",
+      "media": {
+        "spotify": {
+          "id": "4OdhffpvG3HxDJMxYOKh97"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1640,7 +2028,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/216683e395ba50ca",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/4dk40nfaQav6b4ZsJ9OYUo",
+      "media": {
+        "spotify": {
+          "id": "4dk40nfaQav6b4ZsJ9OYUo"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1648,7 +2040,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/6740976eee42a810",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/7ygww884hGww5Ae7ggqk4W",
+      "media": {
+        "spotify": {
+          "id": "7ygww884hGww5Ae7ggqk4W"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1656,7 +2052,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/c01600049fe9f305",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/2X9fsxb6O6bYEopJYmUbNC",
+      "media": {
+        "spotify": {
+          "id": "2X9fsxb6O6bYEopJYmUbNC"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1664,7 +2064,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/76e737336d3096c5",
       "position": 15,
-      "spotifyUrl": "https://open.spotify.com/track/2uO8ovp6GGs6DoSai0Y390",
+      "media": {
+        "spotify": {
+          "id": "2uO8ovp6GGs6DoSai0Y390"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     },
@@ -1672,7 +2076,11 @@
       "playlistId": "gta-vice-city/wave-103/playlists/original-lineup",
       "recordingId": "recordings/fb9f32b16d759f9e",
       "position": 16,
-      "spotifyUrl": "https://open.spotify.com/track/02RkunUrCBLE5J6jY56QH3",
+      "media": {
+        "spotify": {
+          "id": "02RkunUrCBLE5J6jY56QH3"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Wave_103#Grand_Theft_Auto:_Vice_City",
       "notes": null
     }

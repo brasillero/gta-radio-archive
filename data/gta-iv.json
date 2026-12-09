@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "games": [
     {
       "id": "gta-iv",
@@ -2810,7 +2810,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-mister-cee",
       "recordingId": "recordings/bda249281eec11f1",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/5j07XxMxvcOqQFLIUBkEws",
+      "media": {
+        "spotify": {
+          "id": "5j07XxMxvcOqQFLIUBkEws"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
       "notes": "The game plays a custom edit. Spotify links to the commercially released version."
     },
@@ -2818,7 +2822,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-mister-cee",
       "recordingId": "recordings/8d7a2db85bdfd0db",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/0g9NT0ve6iUVUfNbRIaGNz",
+      "media": {
+        "spotify": {
+          "id": "0g9NT0ve6iUVUfNbRIaGNz"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
       "notes": null
     },
@@ -2826,7 +2834,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-mister-cee",
       "recordingId": "recordings/f1ae899ea8e95956",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/5TRPicyLGbAF2LGBFbHGvO",
+      "media": {
+        "spotify": {
+          "id": "5TRPicyLGbAF2LGBFbHGvO"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
       "notes": null
     },
@@ -2834,7 +2846,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-mister-cee",
       "recordingId": "recordings/bab37192dfcd18d4",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/3KO18OCNOcmQed6y5ZHwIx",
+      "media": {
+        "spotify": {
+          "id": "3KO18OCNOcmQed6y5ZHwIx"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
       "notes": null
     },
@@ -2842,7 +2858,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-mister-cee",
       "recordingId": "recordings/fe97171f1e005050",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/1nw0NaxlCbefJzEwH5JAgE",
+      "media": {
+        "spotify": {
+          "id": "1nw0NaxlCbefJzEwH5JAgE"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -2850,7 +2870,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-mister-cee",
       "recordingId": "recordings/fd9e5eb33b2246f9",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/45oLEBw7IqGxMqqkwsL8st",
+      "media": {
+        "spotify": {
+          "id": "45oLEBw7IqGxMqqkwsL8st"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
       "notes": null
     },
@@ -2858,7 +2882,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-mister-cee",
       "recordingId": "recordings/4a953b8752442de8",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/1MXTo9ZDp027HXDiKhpabl",
+      "media": {
+        "spotify": {
+          "id": "1MXTo9ZDp027HXDiKhpabl"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
       "notes": null
     },
@@ -2866,7 +2894,7 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-mister-cee",
       "recordingId": "recordings/f398d0ca592dcb28",
       "position": 8,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
       "notes": null
     },
@@ -2874,7 +2902,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-mister-cee",
       "recordingId": "recordings/c46ec510dc472332",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/32PBYTadLIbRgNSu8nU9TS",
+      "media": {
+        "spotify": {
+          "id": "32PBYTadLIbRgNSu8nU9TS"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Mister_Cee",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -2882,7 +2914,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-green-lantern",
       "recordingId": "recordings/c8b0dc7bc9dea043",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/00eIJ8YeIraRtJ2Li5UEer",
+      "media": {
+        "spotify": {
+          "id": "00eIJ8YeIraRtJ2Li5UEer"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
       "notes": null
     },
@@ -2890,7 +2926,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-green-lantern",
       "recordingId": "recordings/26b1a594f43836e2",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/73KvopNzLKoaXEklI2SlYr",
+      "media": {
+        "spotify": {
+          "id": "73KvopNzLKoaXEklI2SlYr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
       "notes": null
     },
@@ -2898,7 +2938,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-green-lantern",
       "recordingId": "recordings/4b510d958ce23408",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/0djTP7PkLjlSXBN2oGvLZH",
+      "media": {
+        "spotify": {
+          "id": "0djTP7PkLjlSXBN2oGvLZH"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
       "notes": null
     },
@@ -2906,7 +2950,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-green-lantern",
       "recordingId": "recordings/cfb6b338f84e1b3e",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/4AksIGvPLAZQ7AzFZ12mYR",
+      "media": {
+        "spotify": {
+          "id": "4AksIGvPLAZQ7AzFZ12mYR"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
       "notes": null
     },
@@ -2914,7 +2962,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-green-lantern",
       "recordingId": "recordings/089e44de6fb0135e",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/1pmLNMzqcOikq4dZxZutgu",
+      "media": {
+        "spotify": {
+          "id": "1pmLNMzqcOikq4dZxZutgu"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
       "notes": null
     },
@@ -2922,7 +2974,7 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-green-lantern",
       "recordingId": "recordings/b30e37df19b4f558",
       "position": 6,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_IV#The_Beat_102.7",
       "notes": "In-station freestyle featured in DJ Green Lantern’s mix."
     },
@@ -2930,7 +2982,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-green-lantern",
       "recordingId": "recordings/e3a9ddc3dea6d49e",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/33XUpKIz1klvLiTuOfVT7Y",
+      "media": {
+        "spotify": {
+          "id": "33XUpKIz1klvLiTuOfVT7Y"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
       "notes": null
     },
@@ -2938,7 +2994,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-green-lantern",
       "recordingId": "recordings/5a5ef6a58d53e09b",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/3rC7dTTYcFOtZTqE1nRCJr",
+      "media": {
+        "spotify": {
+          "id": "3rC7dTTYcFOtZTqE1nRCJr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
       "notes": null
     },
@@ -2946,7 +3006,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/original-console-dj-green-lantern",
       "recordingId": "recordings/beff8012f032915b",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/3Y7AS8qwVwOaD2GBrboO47",
+      "media": {
+        "spotify": {
+          "id": "3Y7AS8qwVwOaD2GBrboO47"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Green_Lantern",
       "notes": null
     },
@@ -2954,7 +3018,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-dj-funkmaster-flex",
       "recordingId": "recordings/190d8a0fbd126a96",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/0Fs4DQKvmk5DPHfmOa3vZX",
+      "media": {
+        "spotify": {
+          "id": "0Fs4DQKvmk5DPHfmOa3vZX"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
       "notes": null
     },
@@ -2962,7 +3030,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-dj-funkmaster-flex",
       "recordingId": "recordings/da1e6d559453d8a9",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/632vbWjIFoUmXHkAkoBJuT",
+      "media": {
+        "spotify": {
+          "id": "632vbWjIFoUmXHkAkoBJuT"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
       "notes": null
     },
@@ -2970,7 +3042,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-dj-funkmaster-flex",
       "recordingId": "recordings/464c28d7fe735bbe",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/3DWHDJHIAmFXyjdN0I6rj1",
+      "media": {
+        "spotify": {
+          "id": "3DWHDJHIAmFXyjdN0I6rj1"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
       "notes": null
     },
@@ -2978,7 +3054,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-dj-funkmaster-flex",
       "recordingId": "recordings/bdc60d632cd72c07",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/4nyxE9ib81Rxkd23t2N3bx",
+      "media": {
+        "spotify": {
+          "id": "4nyxE9ib81Rxkd23t2N3bx"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
       "notes": null
     },
@@ -2986,7 +3066,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-dj-funkmaster-flex",
       "recordingId": "recordings/0ecfab14ad2fe6a2",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/5NndUQ1bT0EVoWQk0FrBkQ",
+      "media": {
+        "spotify": {
+          "id": "5NndUQ1bT0EVoWQk0FrBkQ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
       "notes": null
     },
@@ -2994,7 +3078,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-dj-funkmaster-flex",
       "recordingId": "recordings/271c6da50c87c86a",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/01yieGnL3sNao5SlcZBlpd",
+      "media": {
+        "spotify": {
+          "id": "01yieGnL3sNao5SlcZBlpd"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
       "notes": null
     },
@@ -3002,7 +3090,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-dj-funkmaster-flex",
       "recordingId": "recordings/21bc62bcbe25840a",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/72by3Re4C3eVEBXvsUo0zV",
+      "media": {
+        "spotify": {
+          "id": "72by3Re4C3eVEBXvsUo0zV"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
       "notes": null
     },
@@ -3010,7 +3102,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-dj-funkmaster-flex",
       "recordingId": "recordings/21814af884210107",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/1kxeWHF9PrCVZHvVskv8lg",
+      "media": {
+        "spotify": {
+          "id": "1kxeWHF9PrCVZHvVskv8lg"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#DJ_Funkmaster_Flex",
       "notes": null
     },
@@ -3018,7 +3114,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-interlude",
       "recordingId": "recordings/8e0b4f7526922b88",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/2dbdUqCx8b6QECx3DzDwbX",
+      "media": {
+        "spotify": {
+          "id": "2dbdUqCx8b6QECx3DzDwbX"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Interlude",
       "notes": null
     },
@@ -3026,7 +3126,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-statik-selektah",
       "recordingId": "recordings/ed5d96ae329bf12e",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/2xWM2UbXuKO5hVtV7myptE",
+      "media": {
+        "spotify": {
+          "id": "2xWM2UbXuKO5hVtV7myptE"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Statik_Selektah",
       "notes": null
     },
@@ -3034,7 +3138,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-statik-selektah",
       "recordingId": "recordings/72a88f0e0afd3a93",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/4XSLGJXWafFDNE5MszdgiU",
+      "media": {
+        "spotify": {
+          "id": "4XSLGJXWafFDNE5MszdgiU"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Statik_Selektah",
       "notes": null
     },
@@ -3042,7 +3150,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-statik-selektah",
       "recordingId": "recordings/713ec7ecf554c83d",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/58cRwuY14941opg3Ur5Ftu",
+      "media": {
+        "spotify": {
+          "id": "58cRwuY14941opg3Ur5Ftu"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Statik_Selektah",
       "notes": null
     },
@@ -3050,7 +3162,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-statik-selektah",
       "recordingId": "recordings/5d3b0e75bc9ac727",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/3h7nZVAap7ipXyRU8alpfh",
+      "media": {
+        "spotify": {
+          "id": "3h7nZVAap7ipXyRU8alpfh"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Statik_Selektah",
       "notes": null
     },
@@ -3058,7 +3174,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-statik-selektah",
       "recordingId": "recordings/c4dc1fb8ae4dab95",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/1l2zXimQrCpNxYcW1eJRlE",
+      "media": {
+        "spotify": {
+          "id": "1l2zXimQrCpNxYcW1eJRlE"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Statik_Selektah",
       "notes": null
     },
@@ -3066,7 +3186,11 @@
       "playlistId": "gta-iv/the-beat-102-7/playlists/the-lost-and-damned-statik-selektah",
       "recordingId": "recordings/309844ea9b1e7742",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/3YwDVM2ooYikysgJqU0hgQ",
+      "media": {
+        "spotify": {
+          "id": "3YwDVM2ooYikysgJqU0hgQ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Beat_102.7#Statik_Selektah",
       "notes": null
     },
@@ -3074,7 +3198,11 @@
       "playlistId": "gta-iv/the-classics-104-1/playlists/original-lineup",
       "recordingId": "recordings/215711de84f54310",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/2QECh0fEPnaTxRWsVBrUz7",
+      "media": {
+        "spotify": {
+          "id": "2QECh0fEPnaTxRWsVBrUz7"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Classics_104.1#Tracklist",
       "notes": null
     },
@@ -3082,7 +3210,11 @@
       "playlistId": "gta-iv/the-classics-104-1/playlists/original-lineup",
       "recordingId": "recordings/d80df99a356ceb72",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/0oRhyzPYXQojkIoSgwmrZy",
+      "media": {
+        "spotify": {
+          "id": "0oRhyzPYXQojkIoSgwmrZy"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Classics_104.1#Tracklist",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -3090,7 +3222,11 @@
       "playlistId": "gta-iv/the-classics-104-1/playlists/original-lineup",
       "recordingId": "recordings/dc52968921e4034a",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/68DGiGtJrVcGBeOf5UNpVz",
+      "media": {
+        "spotify": {
+          "id": "68DGiGtJrVcGBeOf5UNpVz"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Classics_104.1#Tracklist",
       "notes": null
     },
@@ -3098,7 +3234,11 @@
       "playlistId": "gta-iv/the-classics-104-1/playlists/original-lineup",
       "recordingId": "recordings/a99eedfc6db5cbe4",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/4p8Qf6AayqI1cwy5k7ZOWP",
+      "media": {
+        "spotify": {
+          "id": "4p8Qf6AayqI1cwy5k7ZOWP"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Classics_104.1#Tracklist",
       "notes": null
     },
@@ -3106,7 +3246,11 @@
       "playlistId": "gta-iv/the-classics-104-1/playlists/original-lineup",
       "recordingId": "recordings/5c29ddeabeb07c82",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/7JFhmMmqdlVuIepbyLC6nY",
+      "media": {
+        "spotify": {
+          "id": "7JFhmMmqdlVuIepbyLC6nY"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Classics_104.1#Tracklist",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -3114,7 +3258,11 @@
       "playlistId": "gta-iv/the-classics-104-1/playlists/original-lineup",
       "recordingId": "recordings/5006aa059c94191c",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/7eqc9fIfoRMeZpx2F29K5N",
+      "media": {
+        "spotify": {
+          "id": "7eqc9fIfoRMeZpx2F29K5N"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Classics_104.1#Tracklist",
       "notes": null
     },
@@ -3122,7 +3270,11 @@
       "playlistId": "gta-iv/the-classics-104-1/playlists/original-lineup",
       "recordingId": "recordings/33828d3f58c6006d",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/10cokM4cY7B3nBGv5vE111",
+      "media": {
+        "spotify": {
+          "id": "10cokM4cY7B3nBGv5vE111"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Classics_104.1#Tracklist",
       "notes": null
     },
@@ -3130,7 +3282,7 @@
       "playlistId": "gta-iv/the-classics-104-1/playlists/original-lineup",
       "recordingId": "recordings/da63f97908225ca1",
       "position": 8,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/The_Classics_104.1#Tracklist",
       "notes": null
     },
@@ -3138,7 +3290,11 @@
       "playlistId": "gta-iv/the-classics-104-1/playlists/original-lineup",
       "recordingId": "recordings/43eb2324cd5eca03",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/6SuIF8oh96UPJIIJjKvtIe",
+      "media": {
+        "spotify": {
+          "id": "6SuIF8oh96UPJIIJjKvtIe"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Classics_104.1#Tracklist",
       "notes": null
     },
@@ -3146,7 +3302,11 @@
       "playlistId": "gta-iv/the-classics-104-1/playlists/original-lineup",
       "recordingId": "recordings/b24d49fe595ae4d6",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/1DjT07bjc0kg5IK6PPwPkp",
+      "media": {
+        "spotify": {
+          "id": "1DjT07bjc0kg5IK6PPwPkp"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Classics_104.1#Tracklist",
       "notes": null
     },
@@ -3154,7 +3314,11 @@
       "playlistId": "gta-iv/the-classics-104-1/playlists/original-lineup",
       "recordingId": "recordings/2f5a6c0c6122e8ff",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/4PvcavllGpo6lB8VkIgXIZ",
+      "media": {
+        "spotify": {
+          "id": "4PvcavllGpo6lB8VkIgXIZ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Classics_104.1#Tracklist",
       "notes": null
     },
@@ -3162,7 +3326,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/55c381bc376f357e",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/3UjmqZAdGJ3bQkREqbjedn",
+      "media": {
+        "spotify": {
+          "id": "3UjmqZAdGJ3bQkREqbjedn"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3170,7 +3338,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/33cd5fc961c6dac7",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/2OaDuNfF6tT6RJSgbfc5Dl",
+      "media": {
+        "spotify": {
+          "id": "2OaDuNfF6tT6RJSgbfc5Dl"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3178,7 +3350,7 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/370ce1618567594d",
       "position": 3,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3186,7 +3358,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/0209ee517ba84ec3",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/1OsIe9ycZkD1w50cfALpOq",
+      "media": {
+        "spotify": {
+          "id": "1OsIe9ycZkD1w50cfALpOq"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3194,7 +3370,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/eb511e8859d3f2c9",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/5hMxewzO4SmtSDWPr2utOq",
+      "media": {
+        "spotify": {
+          "id": "5hMxewzO4SmtSDWPr2utOq"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3202,7 +3382,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/1796629768097571",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/6UfUIlSYyWy1GH61lV0MO9",
+      "media": {
+        "spotify": {
+          "id": "6UfUIlSYyWy1GH61lV0MO9"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3210,7 +3394,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/8baef17a1292fd99",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/02uGtKXWZmyOk9naSTxBW7",
+      "media": {
+        "spotify": {
+          "id": "02uGtKXWZmyOk9naSTxBW7"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3218,7 +3406,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/7e2a3a3cb3f4e186",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/1J5Z0AVsxRejfrtZGGAcWO",
+      "media": {
+        "spotify": {
+          "id": "1J5Z0AVsxRejfrtZGGAcWO"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3226,7 +3418,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/93d964f06c98e504",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/21fQcgKqU6hdPJKlZVvGPF",
+      "media": {
+        "spotify": {
+          "id": "21fQcgKqU6hdPJKlZVvGPF"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3234,7 +3430,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/ef3c8a34a30823ab",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/3TMwHtO5c4jlnnFZK8MuBH",
+      "media": {
+        "spotify": {
+          "id": "3TMwHtO5c4jlnnFZK8MuBH"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3242,7 +3442,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/55884fbf69903771",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/3tEgmjbPjqPwc8BBNfvL31",
+      "media": {
+        "spotify": {
+          "id": "3tEgmjbPjqPwc8BBNfvL31"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3250,7 +3454,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/8f38c5bd160576a2",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/6f2vw5bO6TRwK1bWnqA5SU",
+      "media": {
+        "spotify": {
+          "id": "6f2vw5bO6TRwK1bWnqA5SU"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3258,7 +3466,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/b230d26190ce2137",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/3BExnYCJuZdIwm2hPdjzDo",
+      "media": {
+        "spotify": {
+          "id": "3BExnYCJuZdIwm2hPdjzDo"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3266,7 +3478,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/original-lineup",
       "recordingId": "recordings/485e8133a93a4cc1",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/5ISPoYHI87FmHKV5mVS514",
+      "media": {
+        "spotify": {
+          "id": "5ISPoYHI87FmHKV5mVS514"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3274,7 +3490,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/568c4bcc49986249",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/5diKEDPd84ysYOO7XWGKJ6",
+      "media": {
+        "spotify": {
+          "id": "5diKEDPd84ysYOO7XWGKJ6"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3282,7 +3502,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/87cf23c8104a825a",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/0Y9dxToE4XjLzQVrOrv7rr",
+      "media": {
+        "spotify": {
+          "id": "0Y9dxToE4XjLzQVrOrv7rr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3290,7 +3514,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/76124d523e19423b",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/6WlkmR6nCyliMWDmUdAxlp",
+      "media": {
+        "spotify": {
+          "id": "6WlkmR6nCyliMWDmUdAxlp"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3298,7 +3526,7 @@
       "playlistId": "gta-iv/electro-choc/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/e27f1d00cf77d086",
       "position": 4,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3306,7 +3534,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/f1b024bf2141ddbf",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/3ZDOJmN6ilauG73cPjhd1Y",
+      "media": {
+        "spotify": {
+          "id": "3ZDOJmN6ilauG73cPjhd1Y"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3314,7 +3546,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/95c9d48bbe37790c",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/3DykDSgUjrxRXXm0SFAfKu",
+      "media": {
+        "spotify": {
+          "id": "3DykDSgUjrxRXXm0SFAfKu"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3322,7 +3558,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/63a51b3466728e17",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/56oDhnNPfq4omCtVIaBUe4",
+      "media": {
+        "spotify": {
+          "id": "56oDhnNPfq4omCtVIaBUe4"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3330,7 +3570,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/117ba45efd737ab5",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/5Yyzh9erfViNQcS8fVvSzw",
+      "media": {
+        "spotify": {
+          "id": "5Yyzh9erfViNQcS8fVvSzw"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3338,7 +3582,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/63327281efa3d9cf",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/5Hkhb1yGk2duhmsGLQPPRA",
+      "media": {
+        "spotify": {
+          "id": "5Hkhb1yGk2duhmsGLQPPRA"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3346,7 +3594,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/706673b2147703c2",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/1JjXAZQNGVHpleUS6xniBL",
+      "media": {
+        "spotify": {
+          "id": "1JjXAZQNGVHpleUS6xniBL"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3354,7 +3606,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/ce61e8d83201e47f",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/1mUpbvnBhdGuzUg91Ypysp",
+      "media": {
+        "spotify": {
+          "id": "1mUpbvnBhdGuzUg91Ypysp"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3362,7 +3618,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/c7fc9547a4864cf0",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/6rvTQwMRAoNbO4LhWd3agl",
+      "media": {
+        "spotify": {
+          "id": "6rvTQwMRAoNbO4LhWd3agl"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3370,7 +3630,11 @@
       "playlistId": "gta-iv/electro-choc/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/e04bfbbe882241b2",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/1plGw2K6F9Malfu1UPNtB2",
+      "media": {
+        "spotify": {
+          "id": "1plGw2K6F9Malfu1UPNtB2"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3378,7 +3642,11 @@
       "playlistId": "gta-iv/fusion-fm/playlists/original-lineup",
       "recordingId": "recordings/cce14b90357bb305",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/4cPynHy6YisnxMhPCMglO5",
+      "media": {
+        "spotify": {
+          "id": "4cPynHy6YisnxMhPCMglO5"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fusion_FM#Tracklist",
       "notes": null
     },
@@ -3386,7 +3654,11 @@
       "playlistId": "gta-iv/fusion-fm/playlists/original-lineup",
       "recordingId": "recordings/f1c6c4eb09252421",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/5qNHt6PPCmSC1vFehpDhJA",
+      "media": {
+        "spotify": {
+          "id": "5qNHt6PPCmSC1vFehpDhJA"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fusion_FM#Tracklist",
       "notes": null
     },
@@ -3394,7 +3666,11 @@
       "playlistId": "gta-iv/fusion-fm/playlists/original-lineup",
       "recordingId": "recordings/5a4197a7c7c28714",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/3olJm5hPTWRM89ZNuPbNMg",
+      "media": {
+        "spotify": {
+          "id": "3olJm5hPTWRM89ZNuPbNMg"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fusion_FM#Tracklist",
       "notes": null
     },
@@ -3402,7 +3678,11 @@
       "playlistId": "gta-iv/fusion-fm/playlists/original-lineup",
       "recordingId": "recordings/cf62b627620f0769",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/0VF21fEzB6OszZcJlKzyg5",
+      "media": {
+        "spotify": {
+          "id": "0VF21fEzB6OszZcJlKzyg5"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fusion_FM#Tracklist",
       "notes": null
     },
@@ -3410,7 +3690,11 @@
       "playlistId": "gta-iv/fusion-fm/playlists/original-lineup",
       "recordingId": "recordings/d2687fcba9ce6aed",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/4TYEIckMi7PTCh1kiknKSy",
+      "media": {
+        "spotify": {
+          "id": "4TYEIckMi7PTCh1kiknKSy"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fusion_FM#Tracklist",
       "notes": null
     },
@@ -3418,7 +3702,11 @@
       "playlistId": "gta-iv/fusion-fm/playlists/original-lineup",
       "recordingId": "recordings/0328521eda2d5f91",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/5hvYoXfzqejoelQweonE0T",
+      "media": {
+        "spotify": {
+          "id": "5hvYoXfzqejoelQweonE0T"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fusion_FM#Tracklist",
       "notes": null
     },
@@ -3426,7 +3714,11 @@
       "playlistId": "gta-iv/fusion-fm/playlists/original-lineup",
       "recordingId": "recordings/bb11c4f239f0b250",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/7p1BtAqBqOfqDoYOLv2Dq8",
+      "media": {
+        "spotify": {
+          "id": "7p1BtAqBqOfqDoYOLv2Dq8"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fusion_FM#Tracklist",
       "notes": null
     },
@@ -3434,7 +3726,11 @@
       "playlistId": "gta-iv/fusion-fm/playlists/original-lineup",
       "recordingId": "recordings/6f8ea0d8a0984d64",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/5asesWgkuMVRAdn8G9Z5vH",
+      "media": {
+        "spotify": {
+          "id": "5asesWgkuMVRAdn8G9Z5vH"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fusion_FM#Tracklist",
       "notes": null
     },
@@ -3442,7 +3738,11 @@
       "playlistId": "gta-iv/fusion-fm/playlists/original-lineup",
       "recordingId": "recordings/6f6be0a91b531690",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/1BYVhbLZ6PAsv36Gc8iPuK",
+      "media": {
+        "spotify": {
+          "id": "1BYVhbLZ6PAsv36Gc8iPuK"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fusion_FM#Tracklist",
       "notes": null
     },
@@ -3450,7 +3750,11 @@
       "playlistId": "gta-iv/fusion-fm/playlists/original-lineup",
       "recordingId": "recordings/6159937fa263df6e",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/4pKaT7HhbCqWE69PdcAAk5",
+      "media": {
+        "spotify": {
+          "id": "4pKaT7HhbCqWE69PdcAAk5"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Fusion_FM#Tracklist",
       "notes": null
     },
@@ -3458,7 +3762,11 @@
       "playlistId": "gta-iv/international-funk-99/playlists/original-lineup",
       "recordingId": "recordings/f94ab145fab2bcb4",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/2n6TplmDNIyNQLv5k8c0rD",
+      "media": {
+        "spotify": {
+          "id": "2n6TplmDNIyNQLv5k8c0rD"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/IF99_-_International_Funk#Tracklist",
       "notes": null
     },
@@ -3466,7 +3774,11 @@
       "playlistId": "gta-iv/international-funk-99/playlists/original-lineup",
       "recordingId": "recordings/134c8d00faa8ba4f",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/1SbA3jg6wqrUcmvSk4Fw7x",
+      "media": {
+        "spotify": {
+          "id": "1SbA3jg6wqrUcmvSk4Fw7x"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/IF99_-_International_Funk#Tracklist",
       "notes": null
     },
@@ -3474,7 +3786,11 @@
       "playlistId": "gta-iv/international-funk-99/playlists/original-lineup",
       "recordingId": "recordings/23687016b4237973",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/2ROR4vROCM58XLVIoCUgbm",
+      "media": {
+        "spotify": {
+          "id": "2ROR4vROCM58XLVIoCUgbm"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/IF99_-_International_Funk#Tracklist",
       "notes": null
     },
@@ -3482,7 +3798,11 @@
       "playlistId": "gta-iv/international-funk-99/playlists/original-lineup",
       "recordingId": "recordings/f31376bed5f9d606",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/7Fztxy3uXxR169c6vLzhS9",
+      "media": {
+        "spotify": {
+          "id": "7Fztxy3uXxR169c6vLzhS9"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/IF99_-_International_Funk#Tracklist",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -3490,7 +3810,11 @@
       "playlistId": "gta-iv/international-funk-99/playlists/original-lineup",
       "recordingId": "recordings/884df1b653bf5895",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/1TB0dZqFRQsnf4fLLLRKQV",
+      "media": {
+        "spotify": {
+          "id": "1TB0dZqFRQsnf4fLLLRKQV"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/IF99_-_International_Funk#Tracklist",
       "notes": null
     },
@@ -3498,7 +3822,11 @@
       "playlistId": "gta-iv/international-funk-99/playlists/original-lineup",
       "recordingId": "recordings/661997ffa5b2cc6c",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/62W5VouctXG9jggZdHaEi1",
+      "media": {
+        "spotify": {
+          "id": "62W5VouctXG9jggZdHaEi1"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/IF99_-_International_Funk#Tracklist",
       "notes": null
     },
@@ -3506,7 +3834,11 @@
       "playlistId": "gta-iv/international-funk-99/playlists/original-lineup",
       "recordingId": "recordings/c2d1c151421d885d",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/32CdxI1J7RuzQSE4A9AnbV",
+      "media": {
+        "spotify": {
+          "id": "32CdxI1J7RuzQSE4A9AnbV"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/IF99_-_International_Funk#Tracklist",
       "notes": null
     },
@@ -3514,7 +3846,11 @@
       "playlistId": "gta-iv/international-funk-99/playlists/original-lineup",
       "recordingId": "recordings/cfce4ff54915f052",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/6fYajDuOVqVJR56Y51hyk2",
+      "media": {
+        "spotify": {
+          "id": "6fYajDuOVqVJR56Y51hyk2"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/IF99_-_International_Funk#Tracklist",
       "notes": null
     },
@@ -3522,7 +3858,11 @@
       "playlistId": "gta-iv/international-funk-99/playlists/original-lineup",
       "recordingId": "recordings/326160d4043f8bb9",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/1W4c00Xfegbub8Py3IN28b",
+      "media": {
+        "spotify": {
+          "id": "1W4c00Xfegbub8Py3IN28b"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/IF99_-_International_Funk#Tracklist",
       "notes": null
     },
@@ -3530,7 +3870,11 @@
       "playlistId": "gta-iv/international-funk-99/playlists/original-lineup",
       "recordingId": "recordings/21c71b4e5ad7b5b4",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/6dydpMse4j5H9rGjfkrlmq",
+      "media": {
+        "spotify": {
+          "id": "6dydpMse4j5H9rGjfkrlmq"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/IF99_-_International_Funk#Tracklist",
       "notes": null
     },
@@ -3538,7 +3882,7 @@
       "playlistId": "gta-iv/international-funk-99/playlists/original-lineup",
       "recordingId": "recordings/d9645077b585c802",
       "position": 11,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/IF99_-_International_Funk#Tracklist",
       "notes": null
     },
@@ -3546,7 +3890,11 @@
       "playlistId": "gta-iv/international-funk-99/playlists/original-lineup",
       "recordingId": "recordings/eb686b0a8b39e103",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/3RZoPvPHZsPTTc94DfWSCL",
+      "media": {
+        "spotify": {
+          "id": "3RZoPvPHZsPTTc94DfWSCL"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/IF99_-_International_Funk#Tracklist",
       "notes": null
     },
@@ -3554,7 +3902,11 @@
       "playlistId": "gta-iv/jazz-nation-radio-108-5/playlists/original-lineup",
       "recordingId": "recordings/c59163a4626b3e8b",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/4zPDDG7AFlPiiCakUDfprJ",
+      "media": {
+        "spotify": {
+          "id": "4zPDDG7AFlPiiCakUDfprJ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Jazz_Nation_Radio_108.5#Tracklist",
       "notes": null
     },
@@ -3562,7 +3914,11 @@
       "playlistId": "gta-iv/jazz-nation-radio-108-5/playlists/original-lineup",
       "recordingId": "recordings/a34e099d52693f4b",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/0UZFhlhUMrYyzzyOHkylM3",
+      "media": {
+        "spotify": {
+          "id": "0UZFhlhUMrYyzzyOHkylM3"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Jazz_Nation_Radio_108.5#Tracklist",
       "notes": null
     },
@@ -3570,7 +3926,11 @@
       "playlistId": "gta-iv/jazz-nation-radio-108-5/playlists/original-lineup",
       "recordingId": "recordings/3ee1e56c045424c1",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/0gCKwy3YmhKc9rzjYjTQKx",
+      "media": {
+        "spotify": {
+          "id": "0gCKwy3YmhKc9rzjYjTQKx"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Jazz_Nation_Radio_108.5#Tracklist",
       "notes": null
     },
@@ -3578,7 +3938,11 @@
       "playlistId": "gta-iv/jazz-nation-radio-108-5/playlists/original-lineup",
       "recordingId": "recordings/f305664a1e98b161",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/4Tq2fWpX1nLCkMSOPkYb1Y",
+      "media": {
+        "spotify": {
+          "id": "4Tq2fWpX1nLCkMSOPkYb1Y"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Jazz_Nation_Radio_108.5#Tracklist",
       "notes": null
     },
@@ -3586,7 +3950,11 @@
       "playlistId": "gta-iv/jazz-nation-radio-108-5/playlists/original-lineup",
       "recordingId": "recordings/5cd0f5aeb084b30b",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/6N2MV3aq1kqOWEcqMJGUt2",
+      "media": {
+        "spotify": {
+          "id": "6N2MV3aq1kqOWEcqMJGUt2"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Jazz_Nation_Radio_108.5#Tracklist",
       "notes": null
     },
@@ -3594,7 +3962,11 @@
       "playlistId": "gta-iv/jazz-nation-radio-108-5/playlists/original-lineup",
       "recordingId": "recordings/3d6df18b85fe89b2",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/4OFy5EsDyLE43FiEityt4T",
+      "media": {
+        "spotify": {
+          "id": "4OFy5EsDyLE43FiEityt4T"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Jazz_Nation_Radio_108.5#Tracklist",
       "notes": null
     },
@@ -3602,7 +3974,11 @@
       "playlistId": "gta-iv/jazz-nation-radio-108-5/playlists/original-lineup",
       "recordingId": "recordings/87011377179977f4",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/5qSuEeFjcPRFZNo5OBgHeW",
+      "media": {
+        "spotify": {
+          "id": "5qSuEeFjcPRFZNo5OBgHeW"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Jazz_Nation_Radio_108.5#Tracklist",
       "notes": null
     },
@@ -3610,7 +3986,11 @@
       "playlistId": "gta-iv/jazz-nation-radio-108-5/playlists/original-lineup",
       "recordingId": "recordings/8d102e7b757bb719",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/0zQE77yszbyv61M4NboU2u",
+      "media": {
+        "spotify": {
+          "id": "0zQE77yszbyv61M4NboU2u"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Jazz_Nation_Radio_108.5#Tracklist",
       "notes": null
     },
@@ -3618,7 +3998,11 @@
       "playlistId": "gta-iv/jazz-nation-radio-108-5/playlists/original-lineup",
       "recordingId": "recordings/8af5c0cea0ee4dff",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/1d65gmoCyOQhE9JiR3vEQr",
+      "media": {
+        "spotify": {
+          "id": "1d65gmoCyOQhE9JiR3vEQr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Jazz_Nation_Radio_108.5#Tracklist",
       "notes": null
     },
@@ -3626,7 +4010,11 @@
       "playlistId": "gta-iv/jazz-nation-radio-108-5/playlists/original-lineup",
       "recordingId": "recordings/6437e1961f63e8a4",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/4p4XgwnZJCYOWSvz8ruiOY",
+      "media": {
+        "spotify": {
+          "id": "4p4XgwnZJCYOWSvz8ruiOY"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Jazz_Nation_Radio_108.5#Tracklist",
       "notes": null
     },
@@ -3634,7 +4022,11 @@
       "playlistId": "gta-iv/the-journey/playlists/original-lineup",
       "recordingId": "recordings/09e8984905a97045",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/6Et8ZWmPFWMH6d4yE1riQZ",
+      "media": {
+        "spotify": {
+          "id": "6Et8ZWmPFWMH6d4yE1riQZ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Journey#Tracklist",
       "notes": null
     },
@@ -3642,7 +4034,11 @@
       "playlistId": "gta-iv/the-journey/playlists/original-lineup",
       "recordingId": "recordings/fd9e19063c1802b1",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/0aGvcIUEdMq9PelZIGJOBU",
+      "media": {
+        "spotify": {
+          "id": "0aGvcIUEdMq9PelZIGJOBU"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Journey#Tracklist",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -3650,7 +4046,11 @@
       "playlistId": "gta-iv/the-journey/playlists/original-lineup",
       "recordingId": "recordings/77697033a8cf8d8c",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/6tZ1vCG5l0656V1ZX8wZmC",
+      "media": {
+        "spotify": {
+          "id": "6tZ1vCG5l0656V1ZX8wZmC"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Journey#Tracklist",
       "notes": "Credited in the game manual. Reports indicate it may be absent from the PlayStation 3 rotation."
     },
@@ -3658,7 +4058,11 @@
       "playlistId": "gta-iv/the-journey/playlists/original-lineup",
       "recordingId": "recordings/cf7f18f1dba5c1ff",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/0cHDmicADJTNbm84WaR7vu",
+      "media": {
+        "spotify": {
+          "id": "0cHDmicADJTNbm84WaR7vu"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Journey#Tracklist",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -3666,7 +4070,11 @@
       "playlistId": "gta-iv/the-journey/playlists/original-lineup",
       "recordingId": "recordings/1fc5a4ee4c60de7f",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/0Tt2jli0yAD1MKSTb5MvS2",
+      "media": {
+        "spotify": {
+          "id": "0Tt2jli0yAD1MKSTb5MvS2"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Journey#Tracklist",
       "notes": null
     },
@@ -3674,7 +4082,11 @@
       "playlistId": "gta-iv/the-journey/playlists/original-lineup",
       "recordingId": "recordings/59a516289c2cfe4e",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/3uTs9nQZP5qNZQSXVVLxzD",
+      "media": {
+        "spotify": {
+          "id": "3uTs9nQZP5qNZQSXVVLxzD"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Journey#Tracklist",
       "notes": "1998 re-recorded version."
     },
@@ -3682,7 +4094,11 @@
       "playlistId": "gta-iv/the-journey/playlists/original-lineup",
       "recordingId": "recordings/7f796c0056538ab6",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/2wJs1KTtF4VGdXvLCf2fTA",
+      "media": {
+        "spotify": {
+          "id": "2wJs1KTtF4VGdXvLCf2fTA"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Journey#Tracklist",
       "notes": null
     },
@@ -3690,7 +4106,11 @@
       "playlistId": "gta-iv/the-journey/playlists/original-lineup",
       "recordingId": "recordings/456dde4a17d90b0f",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/5Ae091FBx68ZZ6JrCue7XI",
+      "media": {
+        "spotify": {
+          "id": "5Ae091FBx68ZZ6JrCue7XI"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Journey#Tracklist",
       "notes": "Also released under the title “#17”."
     },
@@ -3698,7 +4118,11 @@
       "playlistId": "gta-iv/the-journey/playlists/original-lineup",
       "recordingId": "recordings/74b454e2d2402506",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/3wNdebqmHRSVm17wWKu8Kw",
+      "media": {
+        "spotify": {
+          "id": "3wNdebqmHRSVm17wWKu8Kw"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Journey#Tracklist",
       "notes": null
     },
@@ -3706,7 +4130,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/original-lineup",
       "recordingId": "recordings/90de12d6bb12a817",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/4oKXy4DGbzcGMgnDjp48jc",
+      "media": {
+        "spotify": {
+          "id": "4oKXy4DGbzcGMgnDjp48jc"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3714,7 +4142,7 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/original-lineup",
       "recordingId": "recordings/d2a2c6c34317d457",
       "position": 2,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -3722,7 +4150,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/original-lineup",
       "recordingId": "recordings/de6417adf2c6d14e",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/4lteGaLzU5veJOe6wnOvz4",
+      "media": {
+        "spotify": {
+          "id": "4lteGaLzU5veJOe6wnOvz4"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3730,7 +4162,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/original-lineup",
       "recordingId": "recordings/5b4afed2881a3152",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/4K0BuTBpAXAzDoTRZIdZ0y",
+      "media": {
+        "spotify": {
+          "id": "4K0BuTBpAXAzDoTRZIdZ0y"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3738,7 +4174,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/original-lineup",
       "recordingId": "recordings/e353026568c93fbb",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/6HTYCpsZU4uAaVibXydKTF",
+      "media": {
+        "spotify": {
+          "id": "6HTYCpsZU4uAaVibXydKTF"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3746,7 +4186,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/original-lineup",
       "recordingId": "recordings/4d8dd95d43465e1f",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/0sPPdRHpEoFZLuBTgXkh4K",
+      "media": {
+        "spotify": {
+          "id": "0sPPdRHpEoFZLuBTgXkh4K"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3754,7 +4198,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/original-lineup",
       "recordingId": "recordings/fc5bdef5d0476667",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/00RHrZB3i6B6PwX30ouZBK",
+      "media": {
+        "spotify": {
+          "id": "00RHrZB3i6B6PwX30ouZBK"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3762,7 +4210,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/original-lineup",
       "recordingId": "recordings/5c11f69cb842ef76",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/4nAseQNK8U3fQ9tz7ySp3g",
+      "media": {
+        "spotify": {
+          "id": "4nAseQNK8U3fQ9tz7ySp3g"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3770,7 +4222,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/original-lineup",
       "recordingId": "recordings/053d65b8db0e4d5a",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/6Kx8BnlhpywATbzjFNKgW1",
+      "media": {
+        "spotify": {
+          "id": "6Kx8BnlhpywATbzjFNKgW1"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3778,7 +4234,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/original-lineup",
       "recordingId": "recordings/adef754e760531b8",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/3qJwTiBUZ0IC250fu6gLhm",
+      "media": {
+        "spotify": {
+          "id": "3qJwTiBUZ0IC250fu6gLhm"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3786,7 +4246,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/91c8773dda2df996",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/4TG6Mu9c0229TzjPr83X9o",
+      "media": {
+        "spotify": {
+          "id": "4TG6Mu9c0229TzjPr83X9o"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3794,7 +4258,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/f18835765750f7c9",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/1kWqY6h6McouejRwhmqtSw",
+      "media": {
+        "spotify": {
+          "id": "1kWqY6h6McouejRwhmqtSw"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3802,7 +4270,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/0688ce6509ef0294",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/3XVTVSC3cohl5WmNdtLkrA",
+      "media": {
+        "spotify": {
+          "id": "3XVTVSC3cohl5WmNdtLkrA"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3810,7 +4282,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/49c9ed5e3e6af1e8",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/1Rl9GHgsflyIVqBRyO45Zo",
+      "media": {
+        "spotify": {
+          "id": "1Rl9GHgsflyIVqBRyO45Zo"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3818,7 +4294,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/421585ab2c799577",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/5jUA1njy3h6ynHLvPdEVHt",
+      "media": {
+        "spotify": {
+          "id": "5jUA1njy3h6ynHLvPdEVHt"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3826,7 +4306,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/de2c258ff3492be8",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/6Xhm6INTYa6oHfvNa6Hbux",
+      "media": {
+        "spotify": {
+          "id": "6Xhm6INTYa6oHfvNa6Hbux"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3834,7 +4318,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/9b812e3e94150fb0",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/15ifyO8wYntwyXAptfxhKr",
+      "media": {
+        "spotify": {
+          "id": "15ifyO8wYntwyXAptfxhKr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3842,7 +4330,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/54ba709281ad44e1",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/5WwRKYnVy9dekqXAGPbAvU",
+      "media": {
+        "spotify": {
+          "id": "5WwRKYnVy9dekqXAGPbAvU"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3850,7 +4342,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/8103bde8af7778b7",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/6YubCZtFeDgWvTRAvr1REM",
+      "media": {
+        "spotify": {
+          "id": "6YubCZtFeDgWvTRAvr1REM"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3858,7 +4354,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/06838826278273a1",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/7G0jq4sJ8oFfpfRzjFqeND",
+      "media": {
+        "spotify": {
+          "id": "7G0jq4sJ8oFfpfRzjFqeND"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3866,7 +4366,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/2f55ee26beef6856",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/5T3pKiZCEYMpmiJxpkmEZl",
+      "media": {
+        "spotify": {
+          "id": "5T3pKiZCEYMpmiJxpkmEZl"
+        }
+      },
       "sourceUrl": "https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/manuals/en_uk/GTAEFLC_G4W_MANUAL_CRED18_ENG.pdf#page=12",
       "notes": null
     },
@@ -3874,7 +4378,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/65876ff568b8ca42",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/6UW4Uo5zRI5gJw5urNwiwN",
+      "media": {
+        "spotify": {
+          "id": "6UW4Uo5zRI5gJw5urNwiwN"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3882,7 +4390,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/67b23a5ede2deef7",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/5o89Bf80t8ko3uNXJkYoVs",
+      "media": {
+        "spotify": {
+          "id": "5o89Bf80t8ko3uNXJkYoVs"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3890,7 +4402,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/e2d3ec4de7716c2e",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/5BRKwovSQQAxCQzKzD3MqV",
+      "media": {
+        "spotify": {
+          "id": "5BRKwovSQQAxCQzKzD3MqV"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -3898,7 +4414,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/db514dca8f0daf2e",
       "position": 15,
-      "spotifyUrl": "https://open.spotify.com/track/238ktHqrZJtfyoF1xcvfSR",
+      "media": {
+        "spotify": {
+          "id": "238ktHqrZJtfyoF1xcvfSR"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3906,7 +4426,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/61f8a88a23abdc1a",
       "position": 16,
-      "spotifyUrl": "https://open.spotify.com/track/3MFa9idQuY4iJLWsZl3tIQ",
+      "media": {
+        "spotify": {
+          "id": "3MFa9idQuY4iJLWsZl3tIQ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -3914,7 +4438,11 @@
       "playlistId": "gta-iv/k109-the-studio/playlists/station-idents",
       "recordingId": "recordings/d71d165ce5d2e41f",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/4W7XJbLHbUVitwizANbsvm",
+      "media": {
+        "spotify": {
+          "id": "4W7XJbLHbUVitwizANbsvm"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_IV#Other_Songs",
       "notes": "A station ident interpolates the song."
     },
@@ -3922,7 +4450,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/original-lineup",
       "recordingId": "recordings/34dd2ce52f1de73a",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/6trKzNTrjIPAWTCKM3g0P6",
+      "media": {
+        "spotify": {
+          "id": "6trKzNTrjIPAWTCKM3g0P6"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3930,7 +4462,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/original-lineup",
       "recordingId": "recordings/dbf362e5bf741911",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/4BEJyP7wDFeA88J7wOGPyC",
+      "media": {
+        "spotify": {
+          "id": "4BEJyP7wDFeA88J7wOGPyC"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3938,7 +4474,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/original-lineup",
       "recordingId": "recordings/83ef5e24ff6ba43d",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/0eksNVtscutcTKGZkDEDKH",
+      "media": {
+        "spotify": {
+          "id": "0eksNVtscutcTKGZkDEDKH"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3946,7 +4486,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/original-lineup",
       "recordingId": "recordings/cc61a7537b554cb8",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/4gOQgEXfu2QlKBcnI8v9cN",
+      "media": {
+        "spotify": {
+          "id": "4gOQgEXfu2QlKBcnI8v9cN"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -3954,7 +4498,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/original-lineup",
       "recordingId": "recordings/c03a4f8ead42361e",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/5AUlwP1gZFUcfMfkyVDKPW",
+      "media": {
+        "spotify": {
+          "id": "5AUlwP1gZFUcfMfkyVDKPW"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3962,7 +4510,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/original-lineup",
       "recordingId": "recordings/d549aaeb92d58a77",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/1uxq5CUoUcCf8vGeeERBXw",
+      "media": {
+        "spotify": {
+          "id": "1uxq5CUoUcCf8vGeeERBXw"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -3970,7 +4522,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/original-lineup",
       "recordingId": "recordings/ae45b8c5ad1894e9",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/0ETYq8WqqAzTcXfwqwD2iF",
+      "media": {
+        "spotify": {
+          "id": "0ETYq8WqqAzTcXfwqwD2iF"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3978,7 +4534,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/original-lineup",
       "recordingId": "recordings/9284f2a7d154715d",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/5LVC9BaSd6RlaMqX6LDbS2",
+      "media": {
+        "spotify": {
+          "id": "5LVC9BaSd6RlaMqX6LDbS2"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3986,7 +4546,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/original-lineup",
       "recordingId": "recordings/950bf75bfc834b09",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/4PHp7S4kQEsrhZplcTeIlp",
+      "media": {
+        "spotify": {
+          "id": "4PHp7S4kQEsrhZplcTeIlp"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -3994,7 +4558,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/original-lineup",
       "recordingId": "recordings/7cbb331e97649d58",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/3GeQrdOKBhoHmIat2ZMiqn",
+      "media": {
+        "spotify": {
+          "id": "3GeQrdOKBhoHmIat2ZMiqn"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4002,7 +4570,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/the-lost-and-damned",
       "recordingId": "recordings/1f99e3b38e8f1391",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/1fIPIs4e7K4xHQtuVrI8VR",
+      "media": {
+        "spotify": {
+          "id": "1fIPIs4e7K4xHQtuVrI8VR"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Episodes_from_Liberty_City",
       "notes": "The station ident uses the intro."
     },
@@ -4010,7 +4582,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/the-lost-and-damned",
       "recordingId": "recordings/aea4629368f3f91a",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/74sEzDFrgGFxaM7xrEyOkG",
+      "media": {
+        "spotify": {
+          "id": "74sEzDFrgGFxaM7xrEyOkG"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4018,7 +4594,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/the-lost-and-damned",
       "recordingId": "recordings/2a0f5a5956dc0889",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/2v74ik56b9FHNwdhoAEVOd",
+      "media": {
+        "spotify": {
+          "id": "2v74ik56b9FHNwdhoAEVOd"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Episodes_from_Liberty_City",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4026,7 +4606,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/the-lost-and-damned",
       "recordingId": "recordings/eff5cf3e501ebc9f",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/3bQoMbPYOvvseHaSOWAQ3Q",
+      "media": {
+        "spotify": {
+          "id": "3bQoMbPYOvvseHaSOWAQ3Q"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4034,7 +4618,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/the-lost-and-damned",
       "recordingId": "recordings/0e9c127fb19b76d4",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/3erQAddOalef7tmVpAZ3BV",
+      "media": {
+        "spotify": {
+          "id": "3erQAddOalef7tmVpAZ3BV"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4042,7 +4630,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/the-lost-and-damned",
       "recordingId": "recordings/da0ee3ba6cb6248f",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/3dfO5e6kvudYYQwWiLbBoo",
+      "media": {
+        "spotify": {
+          "id": "3dfO5e6kvudYYQwWiLbBoo"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4050,7 +4642,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/the-lost-and-damned",
       "recordingId": "recordings/df1ec698be3b64bc",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/7B6ww9qBlLU8KRvMIvSVQb",
+      "media": {
+        "spotify": {
+          "id": "7B6ww9qBlLU8KRvMIvSVQb"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4058,7 +4654,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/the-lost-and-damned",
       "recordingId": "recordings/b6d9e84e373f4ba2",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/3lvdRS9ic7JRAKXQpdOvzF",
+      "media": {
+        "spotify": {
+          "id": "3lvdRS9ic7JRAKXQpdOvzF"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4066,7 +4666,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/the-lost-and-damned",
       "recordingId": "recordings/42f4961682209277",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/6nsr10dwz4r4dy1aqlGOe8",
+      "media": {
+        "spotify": {
+          "id": "6nsr10dwz4r4dy1aqlGOe8"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Episodes_from_Liberty_City",
       "notes": "Originally exclusive to the Xbox 360 download of The Lost and Damned. Removed in the April 26, 2018 licensing update."
     },
@@ -4074,7 +4678,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/the-lost-and-damned",
       "recordingId": "recordings/acb215d970491d26",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/2Vy4z1ZUN7RvN7syWI2yef",
+      "media": {
+        "spotify": {
+          "id": "2Vy4z1ZUN7RvN7syWI2yef"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4082,7 +4690,11 @@
       "playlistId": "gta-iv/liberty-city-hardcore/playlists/the-lost-and-damned",
       "recordingId": "recordings/0410426ead7bbad5",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/5316Jxdg95Bt9VeGuioYuf",
+      "media": {
+        "spotify": {
+          "id": "5316Jxdg95Bt9VeGuioYuf"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4090,7 +4702,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/2d8ab53c574eb35d",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/3Y8Ff1nH44jFywAtpgmleZ",
+      "media": {
+        "spotify": {
+          "id": "3Y8Ff1nH44jFywAtpgmleZ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4098,7 +4714,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/551c1c942f6d9aab",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/4DykTgqMgAjDR7wSKnjVSG",
+      "media": {
+        "spotify": {
+          "id": "4DykTgqMgAjDR7wSKnjVSG"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4106,7 +4726,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/82bc79da8854fc6b",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/3XfCNac1soQxgfNen0D0dN",
+      "media": {
+        "spotify": {
+          "id": "3XfCNac1soQxgfNen0D0dN"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4114,7 +4738,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/b71d97fff88b5792",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/286oOUWsKLgh9DMcOqKkkQ",
+      "media": {
+        "spotify": {
+          "id": "286oOUWsKLgh9DMcOqKkkQ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4122,7 +4750,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/a1b38c008a23fee5",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/7L3b6iaVhDVjfo52Hbvh9Z",
+      "media": {
+        "spotify": {
+          "id": "7L3b6iaVhDVjfo52Hbvh9Z"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4130,7 +4762,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/07873b8b87c2d6d9",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/5qRJD1yaLJ5s0J3JpbgnwA",
+      "media": {
+        "spotify": {
+          "id": "5qRJD1yaLJ5s0J3JpbgnwA"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4138,7 +4774,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/d3599296b5299b29",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/1ipVdOvDm2PrCTWu3T24I2",
+      "media": {
+        "spotify": {
+          "id": "1ipVdOvDm2PrCTWu3T24I2"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4146,7 +4786,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/7cf90130980fe54b",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/7I5eQZFdlPV8LZWH2FeqaW",
+      "media": {
+        "spotify": {
+          "id": "7I5eQZFdlPV8LZWH2FeqaW"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4154,7 +4798,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/b641ef1e2cc51d86",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/3Jl5GohfNwozDmpzmQBLDI",
+      "media": {
+        "spotify": {
+          "id": "3Jl5GohfNwozDmpzmQBLDI"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4162,7 +4810,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/771cfe4f01e4bab1",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/7q8ma1NaWeQfmO6zdvuuT6",
+      "media": {
+        "spotify": {
+          "id": "7q8ma1NaWeQfmO6zdvuuT6"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4170,7 +4822,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/53af4c2c1117b148",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/672N8DGGTOLCOgWe0koX5g",
+      "media": {
+        "spotify": {
+          "id": "672N8DGGTOLCOgWe0koX5g"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4178,7 +4834,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/05ad6c775481f087",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/6ULwhgWVBtR6wcv4zaXkHv",
+      "media": {
+        "spotify": {
+          "id": "6ULwhgWVBtR6wcv4zaXkHv"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4186,7 +4846,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/ab39c43d69606f22",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/2yoxrylewWNxsho30a5FJ5",
+      "media": {
+        "spotify": {
+          "id": "2yoxrylewWNxsho30a5FJ5"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4194,7 +4858,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/695698717b06dcb6",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/76kITm22xAXmFWDV4Mxq1E",
+      "media": {
+        "spotify": {
+          "id": "76kITm22xAXmFWDV4Mxq1E"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4202,7 +4870,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/62b16baba633936b",
       "position": 15,
-      "spotifyUrl": "https://open.spotify.com/track/4Z4c5kIxq6QYa2nQdGopwW",
+      "media": {
+        "spotify": {
+          "id": "4Z4c5kIxq6QYa2nQdGopwW"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4210,7 +4882,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/96277d9b76c3388e",
       "position": 16,
-      "spotifyUrl": "https://open.spotify.com/track/6llJQueoTgqptK1HVUJBSI",
+      "media": {
+        "spotify": {
+          "id": "6llJQueoTgqptK1HVUJBSI"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4218,7 +4894,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/bef2a62c85548cc8",
       "position": 17,
-      "spotifyUrl": "https://open.spotify.com/track/2XHjFJVXYlEzoDvN82h8s5",
+      "media": {
+        "spotify": {
+          "id": "2XHjFJVXYlEzoDvN82h8s5"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4226,7 +4906,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/d5dd0af7afb87c79",
       "position": 18,
-      "spotifyUrl": "https://open.spotify.com/track/2TSUqWz3F1h08y8jeXcqTC",
+      "media": {
+        "spotify": {
+          "id": "2TSUqWz3F1h08y8jeXcqTC"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4234,7 +4918,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/27e1cfa1eb3bd116",
       "position": 19,
-      "spotifyUrl": "https://open.spotify.com/track/2gjLi2PuS3jBmaLF1JOqKb",
+      "media": {
+        "spotify": {
+          "id": "2gjLi2PuS3jBmaLF1JOqKb"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4242,7 +4930,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/3af18e003de1469d",
       "position": 20,
-      "spotifyUrl": "https://open.spotify.com/track/12ucCd1VANzNJSCMQ5UMvO",
+      "media": {
+        "spotify": {
+          "id": "12ucCd1VANzNJSCMQ5UMvO"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4250,7 +4942,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/9bf324b2d9796f21",
       "position": 21,
-      "spotifyUrl": "https://open.spotify.com/track/2pOk2SDsJhO7o8xtfXf1jy",
+      "media": {
+        "spotify": {
+          "id": "2pOk2SDsJhO7o8xtfXf1jy"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4258,7 +4954,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/original-lineup",
       "recordingId": "recordings/b400d0c0844e8b6e",
       "position": 22,
-      "spotifyUrl": "https://open.spotify.com/track/6iDd1LdgjoOCPz22caqTLo",
+      "media": {
+        "spotify": {
+          "id": "6iDd1LdgjoOCPz22caqTLo"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4266,7 +4966,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/95c6e179be2bd8c3",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/1wXE6zvNWRz8GuMfEUgETz",
+      "media": {
+        "spotify": {
+          "id": "1wXE6zvNWRz8GuMfEUgETz"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4274,7 +4978,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/b8a46371ee983efe",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/1CQqupcyMg7176PPmIVmSj",
+      "media": {
+        "spotify": {
+          "id": "1CQqupcyMg7176PPmIVmSj"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4282,7 +4990,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/d5662936fdabf554",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/6zKsn1GnIFyGl5gCpuSmly",
+      "media": {
+        "spotify": {
+          "id": "6zKsn1GnIFyGl5gCpuSmly"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4290,7 +5002,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/3d87fd20dea5d2f0",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/0ZQmpf5gk4k5VMopcAtyAc",
+      "media": {
+        "spotify": {
+          "id": "0ZQmpf5gk4k5VMopcAtyAc"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4298,7 +5014,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/e724d3a6812ae248",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/5h6SovHOYpIMlAkafxcbq3",
+      "media": {
+        "spotify": {
+          "id": "5h6SovHOYpIMlAkafxcbq3"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4306,7 +5026,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/033f39d9bf3e18b2",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/4DhbiXEuV7JxSR0wuqetTa",
+      "media": {
+        "spotify": {
+          "id": "4DhbiXEuV7JxSR0wuqetTa"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4314,7 +5038,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/bccafed7deccb13a",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/5QXFlowFZXYvOGfbwLzkID",
+      "media": {
+        "spotify": {
+          "id": "5QXFlowFZXYvOGfbwLzkID"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4322,7 +5050,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/08ee0fcb921c7515",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/4gVTozEmzwAUXpwj3jEetX",
+      "media": {
+        "spotify": {
+          "id": "4gVTozEmzwAUXpwj3jEetX"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4330,7 +5062,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/d4e367fed4b6db47",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/2j0zExWFB0PowLOeoZosjK",
+      "media": {
+        "spotify": {
+          "id": "2j0zExWFB0PowLOeoZosjK"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4338,7 +5074,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/239ddb320881bc6b",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/330EfGkhYhSake0MY2SOiA",
+      "media": {
+        "spotify": {
+          "id": "330EfGkhYhSake0MY2SOiA"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4346,7 +5086,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/43d994b0a184291c",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/4IxCudQYUrgPu6qVrwnB5p",
+      "media": {
+        "spotify": {
+          "id": "4IxCudQYUrgPu6qVrwnB5p"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4354,7 +5098,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/2d62724918e8efbd",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/02WVK9TPtjSOcmy9cDkd5D",
+      "media": {
+        "spotify": {
+          "id": "02WVK9TPtjSOcmy9cDkd5D"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4362,7 +5110,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/b689a12f5b76cda9",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/0fFtudFYi0ZJwGQEZEh6PU",
+      "media": {
+        "spotify": {
+          "id": "0fFtudFYi0ZJwGQEZEh6PU"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4370,7 +5122,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/1a1df9b73b1b9027",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/4Zc7TCHzuNwL0AFBlyLdyr",
+      "media": {
+        "spotify": {
+          "id": "4Zc7TCHzuNwL0AFBlyLdyr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4378,7 +5134,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/59edd1c647271b1b",
       "position": 15,
-      "spotifyUrl": "https://open.spotify.com/track/2xsQ3kF2f34BZizpx8Ik99",
+      "media": {
+        "spotify": {
+          "id": "2xsQ3kF2f34BZizpx8Ik99"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4386,7 +5146,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/44e3fa43226c6606",
       "position": 16,
-      "spotifyUrl": "https://open.spotify.com/track/3GeOgqyN2qTvmEox6zSqRX",
+      "media": {
+        "spotify": {
+          "id": "3GeOgqyN2qTvmEox6zSqRX"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4394,7 +5158,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/caf384bc6144bc3d",
       "position": 17,
-      "spotifyUrl": "https://open.spotify.com/track/7cy1bEJV6FCtDaYpsk8aG6",
+      "media": {
+        "spotify": {
+          "id": "7cy1bEJV6FCtDaYpsk8aG6"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4402,7 +5170,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/the-lost-and-damned",
       "recordingId": "recordings/9c8443a1ef190857",
       "position": 18,
-      "spotifyUrl": "https://open.spotify.com/track/2Ee2Bq4UnGePwXItIGKT7a",
+      "media": {
+        "spotify": {
+          "id": "2Ee2Bq4UnGePwXItIGKT7a"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4410,7 +5182,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/station-idents",
       "recordingId": "recordings/f3d4f7a8d0330a8f",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/4eGHEHqoDMMejzPhRFTc7p",
+      "media": {
+        "spotify": {
+          "id": "4eGHEHqoDMMejzPhRFTc7p"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_IV#Other_Songs",
       "notes": "A station ident uses an excerpt."
     },
@@ -4418,7 +5194,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/station-idents",
       "recordingId": "recordings/375e2c36a55c4147",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/7BXb6KR6v5tmFZDCsWEITT",
+      "media": {
+        "spotify": {
+          "id": "7BXb6KR6v5tmFZDCsWEITT"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_IV#Other_Songs",
       "notes": "A station ident uses an excerpt."
     },
@@ -4426,7 +5206,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/station-idents",
       "recordingId": "recordings/f700ee738e17e595",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/3yR6QIK5t05ZzJojA23QVj",
+      "media": {
+        "spotify": {
+          "id": "3yR6QIK5t05ZzJojA23QVj"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_IV#Other_Songs",
       "notes": "A station ident uses an excerpt."
     },
@@ -4434,7 +5218,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/station-idents",
       "recordingId": "recordings/9fe94a47dcfafe1a",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/6TGw6QkUsQIcAxfq1EFfjP",
+      "media": {
+        "spotify": {
+          "id": "6TGw6QkUsQIcAxfq1EFfjP"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_IV#Other_Songs",
       "notes": "A station ident uses an excerpt."
     },
@@ -4442,7 +5230,11 @@
       "playlistId": "gta-iv/liberty-rock-radio/playlists/station-idents",
       "recordingId": "recordings/d9fe9ca6038dc7a5",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/0NFTDgHG43h75kcanbfg7l",
+      "media": {
+        "spotify": {
+          "id": "0NFTDgHG43h75kcanbfg7l"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_IV#Other_Songs",
       "notes": "A station ident uses an excerpt."
     },
@@ -4450,7 +5242,11 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/c248aea602327f2d",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/3Knly16msnmUJaLe3qcjVO",
+      "media": {
+        "spotify": {
+          "id": "3Knly16msnmUJaLe3qcjVO"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4458,7 +5254,11 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/f0cf5aca7d8624b6",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/32fKlaChYwc5o9RE75Hfky",
+      "media": {
+        "spotify": {
+          "id": "32fKlaChYwc5o9RE75Hfky"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4466,7 +5266,11 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/c9bb18f24964e772",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/3foRkRaWDIjcZISxXdhIqq",
+      "media": {
+        "spotify": {
+          "id": "3foRkRaWDIjcZISxXdhIqq"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4474,7 +5278,7 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/3589a4bb12bab202",
       "position": 4,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4482,7 +5286,11 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/254730af854b1643",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/2vCvnokoGFkbocqiV8motO",
+      "media": {
+        "spotify": {
+          "id": "2vCvnokoGFkbocqiV8motO"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4490,7 +5298,11 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/9931642068050aa0",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/4VoYv3ByzeEEIb8YEOT2rg",
+      "media": {
+        "spotify": {
+          "id": "4VoYv3ByzeEEIb8YEOT2rg"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4498,7 +5310,11 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/49db614ef7368f44",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/6uDxYrEFsyoIetSFRKyNfI",
+      "media": {
+        "spotify": {
+          "id": "6uDxYrEFsyoIetSFRKyNfI"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4506,7 +5322,11 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/ad5c8bcdefa3e5f3",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/1z79WX25pKF5y019lggl0S",
+      "media": {
+        "spotify": {
+          "id": "1z79WX25pKF5y019lggl0S"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4514,7 +5334,11 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/2ae1792233f84bfe",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/4uBFOEVsAo3nklWeoTqffS",
+      "media": {
+        "spotify": {
+          "id": "4uBFOEVsAo3nklWeoTqffS"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4522,7 +5346,11 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/8b12556c820549fb",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/1DraadLSa9Jy3n07652AQH",
+      "media": {
+        "spotify": {
+          "id": "1DraadLSa9Jy3n07652AQH"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4530,7 +5358,11 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/96cc99f1c44c176c",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/3GlVzVGh00JBz21uHS91GY",
+      "media": {
+        "spotify": {
+          "id": "3GlVzVGh00JBz21uHS91GY"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4538,7 +5370,11 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/537b418f013918a6",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/2CwlYdxDIv0gH0WmjptMaH",
+      "media": {
+        "spotify": {
+          "id": "2CwlYdxDIv0gH0WmjptMaH"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4546,7 +5382,11 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/9115c1217fe4c26a",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/342QOw825NoAqOxK6daEL3",
+      "media": {
+        "spotify": {
+          "id": "342QOw825NoAqOxK6daEL3"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4554,7 +5394,11 @@
       "playlistId": "gta-iv/massive-b-soundsystem-96-9/playlists/original-lineup",
       "recordingId": "recordings/bd287827fa445612",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/2AtaSQqA447DWROcmspL8V",
+      "media": {
+        "spotify": {
+          "id": "2AtaSQqA447DWROcmspL8V"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
       "notes": null
     },
@@ -4562,7 +5406,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/8eb4f6d0ac3b4c7a",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/0jHduPg7IbVOLnEtkQMEBp",
+      "media": {
+        "spotify": {
+          "id": "0jHduPg7IbVOLnEtkQMEBp"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4570,7 +5418,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/337b7bdd515f5de4",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/46auX6BnTRuNXOqih9tnNt",
+      "media": {
+        "spotify": {
+          "id": "46auX6BnTRuNXOqih9tnNt"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4578,7 +5430,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/9993731f89f184f7",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/7shs2laSUU40GvFhNVybaw",
+      "media": {
+        "spotify": {
+          "id": "7shs2laSUU40GvFhNVybaw"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4586,7 +5442,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/68e6c7223f1ae693",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/0Ct2XTT4UBt9Y196i0Ido2",
+      "media": {
+        "spotify": {
+          "id": "0Ct2XTT4UBt9Y196i0Ido2"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4594,7 +5454,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/0b56cf389474cf9a",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/00h28KayWTgaPisdg5150e",
+      "media": {
+        "spotify": {
+          "id": "00h28KayWTgaPisdg5150e"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4602,7 +5466,7 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/a1e9487d981bc90c",
       "position": 6,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4610,7 +5474,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/255c21dc548c1069",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/5v5X87O2cq1QyfB4IumOhu",
+      "media": {
+        "spotify": {
+          "id": "5v5X87O2cq1QyfB4IumOhu"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4618,7 +5486,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/07c3f684be5a97c4",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/2P8xgessXZqmrM7IKif641",
+      "media": {
+        "spotify": {
+          "id": "2P8xgessXZqmrM7IKif641"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4626,7 +5498,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/44373a6f071f2ccb",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/73ETWVEpeJGOn4TiqtQ0IB",
+      "media": {
+        "spotify": {
+          "id": "73ETWVEpeJGOn4TiqtQ0IB"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4634,7 +5510,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/89b2a6b744ae3fba",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/0ka1Ct1hpHkKDrNhzDIgQf",
+      "media": {
+        "spotify": {
+          "id": "0ka1Ct1hpHkKDrNhzDIgQf"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4642,7 +5522,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/af501da0b4d73063",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/0jQ9L1JFHGRpEGf2KtVED9",
+      "media": {
+        "spotify": {
+          "id": "0jQ9L1JFHGRpEGf2KtVED9"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4650,7 +5534,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/9425de4a5909eacb",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/5WndemLVAlchcuQLGH5gQL",
+      "media": {
+        "spotify": {
+          "id": "5WndemLVAlchcuQLGH5gQL"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4658,7 +5546,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/78ebb9957d2bada3",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/34s0ek30iQm4heRAkjYCre",
+      "media": {
+        "spotify": {
+          "id": "34s0ek30iQm4heRAkjYCre"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4666,7 +5558,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/a0f67ee662a493e5",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/5JwgFMhdswkDRAWdxO09o2",
+      "media": {
+        "spotify": {
+          "id": "5JwgFMhdswkDRAWdxO09o2"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4674,7 +5570,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/eb936895b96b5b62",
       "position": 15,
-      "spotifyUrl": "https://open.spotify.com/track/0Wne46Juo79BRl4nZkIaIk",
+      "media": {
+        "spotify": {
+          "id": "0Wne46Juo79BRl4nZkIaIk"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4682,7 +5582,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/7018d137fefa5767",
       "position": 16,
-      "spotifyUrl": "https://open.spotify.com/track/4SCbooLkDvSKGUZZbWN8Ye",
+      "media": {
+        "spotify": {
+          "id": "4SCbooLkDvSKGUZZbWN8Ye"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4690,7 +5594,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/7afe39161b85e298",
       "position": 17,
-      "spotifyUrl": "https://open.spotify.com/track/751cOvCwhpfYftzZNOVaSs",
+      "media": {
+        "spotify": {
+          "id": "751cOvCwhpfYftzZNOVaSs"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4698,7 +5606,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/374369ff7795db82",
       "position": 18,
-      "spotifyUrl": "https://open.spotify.com/track/4mGFoqLKo5fPW8l0QrxO69",
+      "media": {
+        "spotify": {
+          "id": "4mGFoqLKo5fPW8l0QrxO69"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4706,7 +5618,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/63b69c238d5b5e75",
       "position": 19,
-      "spotifyUrl": "https://open.spotify.com/track/6l5grTJZVPDRJeD0P7DSex",
+      "media": {
+        "spotify": {
+          "id": "6l5grTJZVPDRJeD0P7DSex"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4714,7 +5630,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/the-lost-and-damned",
       "recordingId": "recordings/294d8fbc8b98db6c",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/44pZYJkk7XDYb5oaKSrYai",
+      "media": {
+        "spotify": {
+          "id": "44pZYJkk7XDYb5oaKSrYai"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4722,7 +5642,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/the-lost-and-damned",
       "recordingId": "recordings/dd2f988fd0fc1661",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/0yM9P53rzIzr6yTaDaoPHA",
+      "media": {
+        "spotify": {
+          "id": "0yM9P53rzIzr6yTaDaoPHA"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4730,7 +5654,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/the-lost-and-damned",
       "recordingId": "recordings/1904aa261bcb9493",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/7m5acB7TGGsTjoUzjNwtlY",
+      "media": {
+        "spotify": {
+          "id": "7m5acB7TGGsTjoUzjNwtlY"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4738,7 +5666,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/the-lost-and-damned",
       "recordingId": "recordings/e029bf995c408f58",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/39WoPuXbGlqT03cPY36IXM",
+      "media": {
+        "spotify": {
+          "id": "39WoPuXbGlqT03cPY36IXM"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4746,7 +5678,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/the-lost-and-damned",
       "recordingId": "recordings/de0d68cf67874f0e",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/2qnlwgQt1bWZP8QZYu0Kvz",
+      "media": {
+        "spotify": {
+          "id": "2qnlwgQt1bWZP8QZYu0Kvz"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4754,7 +5690,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/the-lost-and-damned",
       "recordingId": "recordings/e79a028cc2354b02",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/36i0zUcovvR0yo0xrNK6el",
+      "media": {
+        "spotify": {
+          "id": "36i0zUcovvR0yo0xrNK6el"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4762,7 +5702,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/the-lost-and-damned",
       "recordingId": "recordings/ea315de7955d2328",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/4Q91skMdc8zyyA2Za02Lgs",
+      "media": {
+        "spotify": {
+          "id": "4Q91skMdc8zyyA2Za02Lgs"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4770,7 +5714,7 @@
       "playlistId": "gta-iv/radio-broker/playlists/the-lost-and-damned",
       "recordingId": "recordings/5e3ddf7a32ad389f",
       "position": 8,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4778,7 +5722,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/the-lost-and-damned",
       "recordingId": "recordings/2fa6ea38aae53017",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/7e1QZK9j3ZsxHQe1LYFKa6",
+      "media": {
+        "spotify": {
+          "id": "7e1QZK9j3ZsxHQe1LYFKa6"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4786,7 +5734,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/the-lost-and-damned",
       "recordingId": "recordings/4579bafe92dff603",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/1ltgJso8aaCVryaCDfXTel",
+      "media": {
+        "spotify": {
+          "id": "1ltgJso8aaCVryaCDfXTel"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4794,7 +5746,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/the-lost-and-damned",
       "recordingId": "recordings/9dabf1086640e34d",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/6agReVGtmZryA1xx931ddU",
+      "media": {
+        "spotify": {
+          "id": "6agReVGtmZryA1xx931ddU"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4802,7 +5758,11 @@
       "playlistId": "gta-iv/radio-broker/playlists/the-lost-and-damned",
       "recordingId": "recordings/d90a738567698c0e",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/1W2VODdQejAPHgQMEaFXOr",
+      "media": {
+        "spotify": {
+          "id": "1W2VODdQejAPHgQMEaFXOr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4810,7 +5770,11 @@
       "playlistId": "gta-iv/ramjam-fm/playlists/standalone-lineup",
       "recordingId": "recordings/a9cdaab89a5a3146",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/0Q6Qq5bIHDMnOgGcIE0h7i",
+      "media": {
+        "spotify": {
+          "id": "0Q6Qq5bIHDMnOgGcIE0h7i"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
       "notes": null
     },
@@ -4818,7 +5782,11 @@
       "playlistId": "gta-iv/ramjam-fm/playlists/standalone-lineup",
       "recordingId": "recordings/ac6047dd8198e577",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/7e3TYHB4b9Zz1tib1YPzUf",
+      "media": {
+        "spotify": {
+          "id": "7e3TYHB4b9Zz1tib1YPzUf"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
       "notes": null
     },
@@ -4826,7 +5794,7 @@
       "playlistId": "gta-iv/ramjam-fm/playlists/standalone-lineup",
       "recordingId": "recordings/33deaac16ff5e315",
       "position": 3,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
       "notes": null
     },
@@ -4834,7 +5802,11 @@
       "playlistId": "gta-iv/ramjam-fm/playlists/standalone-lineup",
       "recordingId": "recordings/14495d013a7a8990",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/0QrjZiwSVPS38ByqO8nKa1",
+      "media": {
+        "spotify": {
+          "id": "0QrjZiwSVPS38ByqO8nKa1"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
       "notes": null
     },
@@ -4842,7 +5814,11 @@
       "playlistId": "gta-iv/ramjam-fm/playlists/standalone-lineup",
       "recordingId": "recordings/24382a0a485f0552",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/5qsPnAXsBGdJItnNoz1jyJ",
+      "media": {
+        "spotify": {
+          "id": "5qsPnAXsBGdJItnNoz1jyJ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
       "notes": null
     },
@@ -4850,7 +5826,11 @@
       "playlistId": "gta-iv/ramjam-fm/playlists/standalone-lineup",
       "recordingId": "recordings/6d6bc9a49e89a406",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/5EXKVcwMSR8WuGVFU1yH7b",
+      "media": {
+        "spotify": {
+          "id": "5EXKVcwMSR8WuGVFU1yH7b"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
       "notes": null
     },
@@ -4858,7 +5838,11 @@
       "playlistId": "gta-iv/ramjam-fm/playlists/standalone-lineup",
       "recordingId": "recordings/2c44047b11d211b4",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/7LOAChK8Lkj8ZdF1LuhNWP",
+      "media": {
+        "spotify": {
+          "id": "7LOAChK8Lkj8ZdF1LuhNWP"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
       "notes": null
     },
@@ -4866,7 +5850,11 @@
       "playlistId": "gta-iv/ramjam-fm/playlists/standalone-lineup",
       "recordingId": "recordings/d7ee0f591912558e",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/4jIJYp6oczuTm9ArjVHrj3",
+      "media": {
+        "spotify": {
+          "id": "4jIJYp6oczuTm9ArjVHrj3"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
       "notes": null
     },
@@ -4874,7 +5862,11 @@
       "playlistId": "gta-iv/ramjam-fm/playlists/standalone-lineup",
       "recordingId": "recordings/4f8a0df994df988c",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/2HH11JnHm4SIEgJmONGWfF",
+      "media": {
+        "spotify": {
+          "id": "2HH11JnHm4SIEgJmONGWfF"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
       "notes": null
     },
@@ -4882,7 +5874,11 @@
       "playlistId": "gta-iv/ramjam-fm/playlists/standalone-lineup",
       "recordingId": "recordings/3a208c3710c81dd4",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/1q8gelFgFYUwoWpQV7WNCe",
+      "media": {
+        "spotify": {
+          "id": "1q8gelFgFYUwoWpQV7WNCe"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
       "notes": null
     },
@@ -4890,7 +5886,11 @@
       "playlistId": "gta-iv/ramjam-fm/playlists/standalone-lineup",
       "recordingId": "recordings/64edec310b4280e1",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/3t7kbmFEqvCAPB1adJVM7F",
+      "media": {
+        "spotify": {
+          "id": "3t7kbmFEqvCAPB1adJVM7F"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
       "notes": null
     },
@@ -4898,7 +5898,11 @@
       "playlistId": "gta-iv/ramjam-fm/playlists/standalone-lineup",
       "recordingId": "recordings/0f1dda5e404a9d5b",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/6kFvWpCvxcegBbBrPC7elT",
+      "media": {
+        "spotify": {
+          "id": "6kFvWpCvxcegBbBrPC7elT"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
       "notes": null
     },
@@ -4906,7 +5910,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/original-lineup",
       "recordingId": "recordings/554cf3a1fe7b5d04",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/1q8NdCAQ9QUjpYiqzdd3mv",
+      "media": {
+        "spotify": {
+          "id": "1q8NdCAQ9QUjpYiqzdd3mv"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4914,7 +5922,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/original-lineup",
       "recordingId": "recordings/bfce8eb0f96028f5",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/6Whz0X5fTmsTMrWuFTBp60",
+      "media": {
+        "spotify": {
+          "id": "6Whz0X5fTmsTMrWuFTBp60"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4922,7 +5934,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/original-lineup",
       "recordingId": "recordings/11f5bd9f6061970e",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/4OA9pwMDiCmmc7d8ibU2IM",
+      "media": {
+        "spotify": {
+          "id": "4OA9pwMDiCmmc7d8ibU2IM"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4930,7 +5946,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/original-lineup",
       "recordingId": "recordings/684cc41f558191e2",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/76I7x5dXK4Pt61NyqoAuJF",
+      "media": {
+        "spotify": {
+          "id": "76I7x5dXK4Pt61NyqoAuJF"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4938,7 +5958,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/original-lineup",
       "recordingId": "recordings/f52abb885f803002",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/6FAK91hFMEqNWDG1IYLKCx",
+      "media": {
+        "spotify": {
+          "id": "6FAK91hFMEqNWDG1IYLKCx"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4946,7 +5970,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/original-lineup",
       "recordingId": "recordings/da3f3bf3f8e52543",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/08Nmr7uvpPxo9qJh0KZmbJ",
+      "media": {
+        "spotify": {
+          "id": "08Nmr7uvpPxo9qJh0KZmbJ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4954,7 +5982,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/original-lineup",
       "recordingId": "recordings/9bd1644f16262ea3",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/5v0jVSPTspMrhweCCEfh5b",
+      "media": {
+        "spotify": {
+          "id": "5v0jVSPTspMrhweCCEfh5b"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -4962,7 +5994,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/original-lineup",
       "recordingId": "recordings/fed99650481e8b12",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/5nZYc9ZDMhlXv6iWahZTU8",
+      "media": {
+        "spotify": {
+          "id": "5nZYc9ZDMhlXv6iWahZTU8"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4970,7 +6006,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/b2a266c8d68cd959",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/4m9QqcnlQtpCvqxCoClkh3",
+      "media": {
+        "spotify": {
+          "id": "4m9QqcnlQtpCvqxCoClkh3"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Episodes_from_Liberty_City",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4978,7 +6018,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/6a10152920057e84",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/7JIjUx3GsL0upxmNJacmtz",
+      "media": {
+        "spotify": {
+          "id": "7JIjUx3GsL0upxmNJacmtz"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -4986,7 +6030,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/4bfb57db4bf88cb4",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/2Jz1X6ZB0gkkCVgmeVGVGp",
+      "media": {
+        "spotify": {
+          "id": "2Jz1X6ZB0gkkCVgmeVGVGp"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Episodes_from_Liberty_City",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -4994,7 +6042,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/9a4260c59bfa7030",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/05cCqj5LEDwQvkZBAtWCJS",
+      "media": {
+        "spotify": {
+          "id": "05cCqj5LEDwQvkZBAtWCJS"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Episodes_from_Liberty_City",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5002,7 +6054,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/5ed66e0e58129686",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/5nJaS3PEpyPfaWiLxIGtRX",
+      "media": {
+        "spotify": {
+          "id": "5nJaS3PEpyPfaWiLxIGtRX"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5010,7 +6066,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/2efc940d87533507",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/2kJHrc3xrh644ZZUiynzgR",
+      "media": {
+        "spotify": {
+          "id": "2kJHrc3xrh644ZZUiynzgR"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5018,7 +6078,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/940fc2680fffa5fc",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/42LFpmFNacf6rAIZqaCiWt",
+      "media": {
+        "spotify": {
+          "id": "42LFpmFNacf6rAIZqaCiWt"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Episodes_from_Liberty_City",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5026,7 +6090,11 @@
       "playlistId": "gta-iv/san-juan-sounds/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/6229300e66a17830",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/4jRxEVNituPZObHbCSBZL3",
+      "media": {
+        "spotify": {
+          "id": "4jRxEVNituPZObHbCSBZL3"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5034,7 +6102,11 @@
       "playlistId": "gta-iv/self-actualization-fm/playlists/standalone-lineup",
       "recordingId": "recordings/3cae97088192c697",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/6QlhejdyjN55Lh5KnvcSpW",
+      "media": {
+        "spotify": {
+          "id": "6QlhejdyjN55Lh5KnvcSpW"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Self-Actualization_FM#Tracklist",
       "notes": null
     },
@@ -5042,7 +6114,11 @@
       "playlistId": "gta-iv/self-actualization-fm/playlists/standalone-lineup",
       "recordingId": "recordings/a924f08c34795e70",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/1HqsCe5diyYpJC7M1ybdtl",
+      "media": {
+        "spotify": {
+          "id": "1HqsCe5diyYpJC7M1ybdtl"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Self-Actualization_FM#Tracklist",
       "notes": null
     },
@@ -5050,7 +6126,11 @@
       "playlistId": "gta-iv/self-actualization-fm/playlists/standalone-lineup",
       "recordingId": "recordings/524a2aaf19bc1004",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/4v9rHzCDgQXbDdB7t4Nwcz",
+      "media": {
+        "spotify": {
+          "id": "4v9rHzCDgQXbDdB7t4Nwcz"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Self-Actualization_FM#Tracklist",
       "notes": null
     },
@@ -5058,7 +6138,11 @@
       "playlistId": "gta-iv/self-actualization-fm/playlists/standalone-lineup",
       "recordingId": "recordings/8a7a62a699ed2663",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/4zj5dRPBEmHsjNBkLSqS10",
+      "media": {
+        "spotify": {
+          "id": "4zj5dRPBEmHsjNBkLSqS10"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Self-Actualization_FM#Tracklist",
       "notes": null
     },
@@ -5066,7 +6150,11 @@
       "playlistId": "gta-iv/self-actualization-fm/playlists/standalone-lineup",
       "recordingId": "recordings/edaabebb9001f792",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/1njDeyaEYMs6BzJTVcB2sN",
+      "media": {
+        "spotify": {
+          "id": "1njDeyaEYMs6BzJTVcB2sN"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Self-Actualization_FM#Tracklist",
       "notes": null
     },
@@ -5074,7 +6162,11 @@
       "playlistId": "gta-iv/self-actualization-fm/playlists/standalone-lineup",
       "recordingId": "recordings/bd2ead1088033cff",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/1v6jTX14paNA1gQYb1O1iC",
+      "media": {
+        "spotify": {
+          "id": "1v6jTX14paNA1gQYb1O1iC"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Self-Actualization_FM#Tracklist",
       "notes": null
     },
@@ -5082,7 +6174,7 @@
       "playlistId": "gta-iv/self-actualization-fm/playlists/standalone-lineup",
       "recordingId": "recordings/d0f6ac78b47807d2",
       "position": 7,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Self-Actualization_FM#Tracklist",
       "notes": null
     },
@@ -5090,7 +6182,11 @@
       "playlistId": "gta-iv/self-actualization-fm/playlists/standalone-lineup",
       "recordingId": "recordings/822292128d2fcfff",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/22wutvyWjsaS0nuEdJjL9D",
+      "media": {
+        "spotify": {
+          "id": "22wutvyWjsaS0nuEdJjL9D"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Self-Actualization_FM#Tracklist",
       "notes": null
     },
@@ -5098,7 +6194,11 @@
       "playlistId": "gta-iv/tuff-gong-radio/playlists/original-lineup",
       "recordingId": "recordings/47b547ca50eba5d9",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/6k9oXMIgOgRRCQWcwdWOal",
+      "media": {
+        "spotify": {
+          "id": "6k9oXMIgOgRRCQWcwdWOal"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Tuff_Gong_Radio#Tracklist",
       "notes": null
     },
@@ -5106,7 +6206,11 @@
       "playlistId": "gta-iv/tuff-gong-radio/playlists/original-lineup",
       "recordingId": "recordings/0844f1f64c26c3db",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/2AFJm70C2psT6i9IM5WF2U",
+      "media": {
+        "spotify": {
+          "id": "2AFJm70C2psT6i9IM5WF2U"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Tuff_Gong_Radio#Tracklist",
       "notes": null
     },
@@ -5114,7 +6218,11 @@
       "playlistId": "gta-iv/tuff-gong-radio/playlists/original-lineup",
       "recordingId": "recordings/30b5abc8b09ff1f5",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/1AsXLexHNj8MRgi82n1YFU",
+      "media": {
+        "spotify": {
+          "id": "1AsXLexHNj8MRgi82n1YFU"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Tuff_Gong_Radio#Tracklist",
       "notes": null
     },
@@ -5122,7 +6230,11 @@
       "playlistId": "gta-iv/tuff-gong-radio/playlists/original-lineup",
       "recordingId": "recordings/48a091cd5eea32d9",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/1EiMF6r1Ox9nXxjklpUX7v",
+      "media": {
+        "spotify": {
+          "id": "1EiMF6r1Ox9nXxjklpUX7v"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Tuff_Gong_Radio#Tracklist",
       "notes": null
     },
@@ -5130,7 +6242,11 @@
       "playlistId": "gta-iv/tuff-gong-radio/playlists/original-lineup",
       "recordingId": "recordings/9b8b1d3f0296dc25",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/3pkpnlyr02QIQaavn7MF1s",
+      "media": {
+        "spotify": {
+          "id": "3pkpnlyr02QIQaavn7MF1s"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Tuff_Gong_Radio#Tracklist",
       "notes": null
     },
@@ -5138,7 +6254,11 @@
       "playlistId": "gta-iv/tuff-gong-radio/playlists/original-lineup",
       "recordingId": "recordings/3cb645ea4ab39e2c",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/3WYG4dAAkx1omjdmp6CiNP",
+      "media": {
+        "spotify": {
+          "id": "3WYG4dAAkx1omjdmp6CiNP"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Tuff_Gong_Radio#Tracklist",
       "notes": null
     },
@@ -5146,7 +6266,11 @@
       "playlistId": "gta-iv/tuff-gong-radio/playlists/original-lineup",
       "recordingId": "recordings/75c6f3732f886a20",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/29eoTI0PTTiqm8t2q6TOnA",
+      "media": {
+        "spotify": {
+          "id": "29eoTI0PTTiqm8t2q6TOnA"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Tuff_Gong_Radio#Tracklist",
       "notes": null
     },
@@ -5154,7 +6278,11 @@
       "playlistId": "gta-iv/tuff-gong-radio/playlists/original-lineup",
       "recordingId": "recordings/c2ba57f5b5ed091f",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/3p60ih8Ur9MfYVW5yIKApb",
+      "media": {
+        "spotify": {
+          "id": "3p60ih8Ur9MfYVW5yIKApb"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Tuff_Gong_Radio#Tracklist",
       "notes": null
     },
@@ -5162,7 +6290,11 @@
       "playlistId": "gta-iv/tuff-gong-radio/playlists/original-lineup",
       "recordingId": "recordings/5e3bfed27c144c83",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/636DYnEIqhgRU7KAZ0HWPo",
+      "media": {
+        "spotify": {
+          "id": "636DYnEIqhgRU7KAZ0HWPo"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Tuff_Gong_Radio#Tracklist",
       "notes": null
     },
@@ -5170,7 +6302,11 @@
       "playlistId": "gta-iv/tuff-gong-radio/playlists/station-idents",
       "recordingId": "recordings/621d3844ab645000",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/1lRkDJ9hMuiE1GZOlbgkam",
+      "media": {
+        "spotify": {
+          "id": "1lRkDJ9hMuiE1GZOlbgkam"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_IV#Other_Songs",
       "notes": "A station ident uses an excerpt."
     },
@@ -5178,7 +6314,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/d2fe4ecb80f5f7bc",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/6CFPFnS9EcLs2I0nWqtWci",
+      "media": {
+        "spotify": {
+          "id": "6CFPFnS9EcLs2I0nWqtWci"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5186,7 +6326,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/84515c6254aeb3ec",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/0DBIL8arX0Zo6eAuxNIpik",
+      "media": {
+        "spotify": {
+          "id": "0DBIL8arX0Zo6eAuxNIpik"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5194,7 +6338,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/f03d9be3f01eae97",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/0yyRUuWV28gUB4FFblyZS8",
+      "media": {
+        "spotify": {
+          "id": "0yyRUuWV28gUB4FFblyZS8"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5202,7 +6350,7 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/f761c49bcca56faa",
       "position": 4,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5210,7 +6358,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/938a3fab79f2a4ae",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/2B2MpyO86cVAVjNyBDhXYc",
+      "media": {
+        "spotify": {
+          "id": "2B2MpyO86cVAVjNyBDhXYc"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5218,7 +6370,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/e0376003470b2171",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/1tL5a9jowsWMtn3wkFYsG9",
+      "media": {
+        "spotify": {
+          "id": "1tL5a9jowsWMtn3wkFYsG9"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5226,7 +6382,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/1282efa95c3de886",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/43sNw9nvGYGLYnNiwI8oMZ",
+      "media": {
+        "spotify": {
+          "id": "43sNw9nvGYGLYnNiwI8oMZ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5234,7 +6394,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/1a28913acec52a3a",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/2a03afRiyAbNAleOByVju4",
+      "media": {
+        "spotify": {
+          "id": "2a03afRiyAbNAleOByVju4"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5242,7 +6406,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/6e381d550a427121",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/28EL5veTZtx38TqxIZwFyQ",
+      "media": {
+        "spotify": {
+          "id": "28EL5veTZtx38TqxIZwFyQ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5250,7 +6418,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/81fb925bf377bba3",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/4p6oBRvpqyngp4qstr5GBe",
+      "media": {
+        "spotify": {
+          "id": "4p6oBRvpqyngp4qstr5GBe"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5258,7 +6430,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/9b07cfdd46c41747",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/4uSpCtFtrK65GoqJpQj6V6",
+      "media": {
+        "spotify": {
+          "id": "4uSpCtFtrK65GoqJpQj6V6"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5266,7 +6442,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/166441c085556344",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/5IFJ7QvhzJxdPsM0THX87y",
+      "media": {
+        "spotify": {
+          "id": "5IFJ7QvhzJxdPsM0THX87y"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5274,7 +6454,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/5a8010ad73a1a7f4",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/5eCdoaEz2mwttV4fexFJdi",
+      "media": {
+        "spotify": {
+          "id": "5eCdoaEz2mwttV4fexFJdi"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5282,7 +6466,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/2da56a6238752555",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/1HdNTlZrGTlgxDn31GB6Sv",
+      "media": {
+        "spotify": {
+          "id": "1HdNTlZrGTlgxDn31GB6Sv"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5290,7 +6478,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/65f7b3843f0c414d",
       "position": 15,
-      "spotifyUrl": "https://open.spotify.com/track/7huxHHCXiJDDizWoVw2o8h",
+      "media": {
+        "spotify": {
+          "id": "7huxHHCXiJDDizWoVw2o8h"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5298,7 +6490,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/e24a524a4cb3343f",
       "position": 16,
-      "spotifyUrl": "https://open.spotify.com/track/6IVZzwTkBuc2rXI4lqCCq9",
+      "media": {
+        "spotify": {
+          "id": "6IVZzwTkBuc2rXI4lqCCq9"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5306,7 +6502,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/d324ce8700398638",
       "position": 17,
-      "spotifyUrl": "https://open.spotify.com/track/1482bMc9Tn0uQxsJqV7eSP",
+      "media": {
+        "spotify": {
+          "id": "1482bMc9Tn0uQxsJqV7eSP"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5314,7 +6514,7 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/c9fd980bf7bcdc58",
       "position": 18,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5322,7 +6522,11 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/27fe341d9116dd9f",
       "position": 19,
-      "spotifyUrl": "https://open.spotify.com/track/4RMIDsxooqjhLIkxhlWzLa",
+      "media": {
+        "spotify": {
+          "id": "4RMIDsxooqjhLIkxhlWzLa"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -5330,7 +6534,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/079c411e12ceeaec",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/7j74lucZ59vqN67Ipe2ZcY",
+      "media": {
+        "spotify": {
+          "id": "7j74lucZ59vqN67Ipe2ZcY"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5338,7 +6546,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/ad48b4a76ae67d22",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/7bRcgBFPDgWhVuopP5x6MW",
+      "media": {
+        "spotify": {
+          "id": "7bRcgBFPDgWhVuopP5x6MW"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5346,7 +6558,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/b5e94301dc5c6f56",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/5xfHxpIGtUUPibew9W5gBJ",
+      "media": {
+        "spotify": {
+          "id": "5xfHxpIGtUUPibew9W5gBJ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5354,7 +6570,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/2775a56c4fb33e17",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/0ZYf6N5eBeXStMri0mf3DZ",
+      "media": {
+        "spotify": {
+          "id": "0ZYf6N5eBeXStMri0mf3DZ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5362,7 +6582,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/9041a78db560d1a0",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/5uhxoEaWGasTiGwLV6azhH",
+      "media": {
+        "spotify": {
+          "id": "5uhxoEaWGasTiGwLV6azhH"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5370,7 +6594,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/cbf18dbee9f2d30c",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/0AXvsShBtCtMVx1kRPOu6T",
+      "media": {
+        "spotify": {
+          "id": "0AXvsShBtCtMVx1kRPOu6T"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5378,7 +6606,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/52a828c844f94b21",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/5JsIknb4lyIKQCytjv0Uw5",
+      "media": {
+        "spotify": {
+          "id": "5JsIknb4lyIKQCytjv0Uw5"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5386,7 +6618,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/88187643323e554c",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/5LXdVAUaoRxM9ud6lVk13Z",
+      "media": {
+        "spotify": {
+          "id": "5LXdVAUaoRxM9ud6lVk13Z"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5394,7 +6630,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/ee6dde5169418039",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/721DwsHOeKf7zHRABCR2rh",
+      "media": {
+        "spotify": {
+          "id": "721DwsHOeKf7zHRABCR2rh"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5402,7 +6642,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/d3d50bb98ae094b4",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/34zDwAdksPXYzGINUT0oW7",
+      "media": {
+        "spotify": {
+          "id": "34zDwAdksPXYzGINUT0oW7"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5410,7 +6654,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/29e6e67849c7fd1f",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/1fhgKyaLp2W3Z9RRpkkoOT",
+      "media": {
+        "spotify": {
+          "id": "1fhgKyaLp2W3Z9RRpkkoOT"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5418,7 +6666,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/2537ede190f6324f",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/1AdWUUtL9w50K4HGcakkfO",
+      "media": {
+        "spotify": {
+          "id": "1AdWUUtL9w50K4HGcakkfO"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5426,7 +6678,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/a8c34f2b9ac19af3",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/60rhBTUmtubm0OnLv9Mlim",
+      "media": {
+        "spotify": {
+          "id": "60rhBTUmtubm0OnLv9Mlim"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5434,7 +6690,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/600502a403cf7ece",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/3e4IdAxjdAWjZFEOMmvDVP",
+      "media": {
+        "spotify": {
+          "id": "3e4IdAxjdAWjZFEOMmvDVP"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5442,7 +6702,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/cee386d67927ac1e",
       "position": 15,
-      "spotifyUrl": "https://open.spotify.com/track/7nx6bmfojpAW4SCwoZM13B",
+      "media": {
+        "spotify": {
+          "id": "7nx6bmfojpAW4SCwoZM13B"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5450,7 +6714,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/67ceda60f7a4e17b",
       "position": 16,
-      "spotifyUrl": "https://open.spotify.com/track/1y748kOQshZECWk5MddfOv",
+      "media": {
+        "spotify": {
+          "id": "1y748kOQshZECWk5MddfOv"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5458,7 +6726,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/5d5f9df7249ede7e",
       "position": 17,
-      "spotifyUrl": "https://open.spotify.com/track/1aYkkrAbPmMuorVz5HWIqE",
+      "media": {
+        "spotify": {
+          "id": "1aYkkrAbPmMuorVz5HWIqE"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5466,7 +6738,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/63f22cb2f3dd3e87",
       "position": 18,
-      "spotifyUrl": "https://open.spotify.com/track/0r5Ju8WyodpXBHmg3f4zYf",
+      "media": {
+        "spotify": {
+          "id": "0r5Ju8WyodpXBHmg3f4zYf"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5474,7 +6750,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/97a7b1a3ff78cd41",
       "position": 19,
-      "spotifyUrl": "https://open.spotify.com/track/6NiHQZdBG5Kkj87x5yfPtU",
+      "media": {
+        "spotify": {
+          "id": "6NiHQZdBG5Kkj87x5yfPtU"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5482,7 +6762,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/af3fa64db2c7f1fc",
       "position": 20,
-      "spotifyUrl": "https://open.spotify.com/track/7BRWasZWZXdKy2By201ITV",
+      "media": {
+        "spotify": {
+          "id": "7BRWasZWZXdKy2By201ITV"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5490,7 +6774,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/178902a11b640d53",
       "position": 21,
-      "spotifyUrl": "https://open.spotify.com/track/0KCCNoVVXBatkTRvKOEf2t",
+      "media": {
+        "spotify": {
+          "id": "0KCCNoVVXBatkTRvKOEf2t"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5498,7 +6786,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/f319b613b7f69086",
       "position": 22,
-      "spotifyUrl": "https://open.spotify.com/track/0oGqRBV2SNFhdksWr7N4l3",
+      "media": {
+        "spotify": {
+          "id": "0oGqRBV2SNFhdksWr7N4l3"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5506,7 +6798,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/e136d7fc66a84dd7",
       "position": 23,
-      "spotifyUrl": "https://open.spotify.com/track/3XWgwgbWDI56mf1Wl3cLzb",
+      "media": {
+        "spotify": {
+          "id": "3XWgwgbWDI56mf1Wl3cLzb"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5514,7 +6810,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/fcc97464f2198c55",
       "position": 24,
-      "spotifyUrl": "https://open.spotify.com/track/2JlYX5EawTwTjwa6z7DGjD",
+      "media": {
+        "spotify": {
+          "id": "2JlYX5EawTwTjwa6z7DGjD"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5522,7 +6822,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/b465c906291694f0",
       "position": 25,
-      "spotifyUrl": "https://open.spotify.com/track/1qUnsbjlAvbTI479jdGQMb",
+      "media": {
+        "spotify": {
+          "id": "1qUnsbjlAvbTI479jdGQMb"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5530,7 +6834,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/b2975654ceef225f",
       "position": 26,
-      "spotifyUrl": "https://open.spotify.com/track/0GZzK43dJ6uNjOuitlCxDr",
+      "media": {
+        "spotify": {
+          "id": "0GZzK43dJ6uNjOuitlCxDr"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5538,7 +6846,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/e30c4a54c9b0dcee",
       "position": 27,
-      "spotifyUrl": "https://open.spotify.com/track/09huOVRryZNV2deKFZLJDC",
+      "media": {
+        "spotify": {
+          "id": "09huOVRryZNV2deKFZLJDC"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5546,7 +6858,11 @@
       "playlistId": "gta-iv/vice-city-fm/playlists/standalone-lineup",
       "recordingId": "recordings/8f00d5966d1e8eab",
       "position": 28,
-      "spotifyUrl": "https://open.spotify.com/track/4w55wTh9ZbVgD9YC5Z4pZZ",
+      "media": {
+        "spotify": {
+          "id": "4w55wTh9ZbVgD9YC5Z4pZZ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
       "notes": null
     },
@@ -5554,7 +6870,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/4d671d4d65f4e13a",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/7psGkZlVISuCkpkVF1vD5R",
+      "media": {
+        "spotify": {
+          "id": "7psGkZlVISuCkpkVF1vD5R"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": "Retained on Vladivostok FM in the April 26, 2018 music update."
     },
@@ -5562,7 +6882,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/2c376d1ed8735d8a",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/44BuVyAMmkIHHtq8mxlwhA",
+      "media": {
+        "spotify": {
+          "id": "44BuVyAMmkIHHtq8mxlwhA"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5570,7 +6894,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/2bad750a6f680b23",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/4iXWZPYvUKgI45mGrz6CrE",
+      "media": {
+        "spotify": {
+          "id": "4iXWZPYvUKgI45mGrz6CrE"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5578,7 +6906,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/d20aacce3381e14b",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/3BfaXx0zcDeaoCQ8PL5JdL",
+      "media": {
+        "spotify": {
+          "id": "3BfaXx0zcDeaoCQ8PL5JdL"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5586,7 +6918,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/88f3656896196bbe",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/42EqK5p4Xq87BINqTVKJJ7",
+      "media": {
+        "spotify": {
+          "id": "42EqK5p4Xq87BINqTVKJJ7"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5594,7 +6930,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/cec33c489836ab37",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/2dpGc40PtSLEeNAGrTnJGI",
+      "media": {
+        "spotify": {
+          "id": "2dpGc40PtSLEeNAGrTnJGI"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5602,7 +6942,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/5e0db339f17800d1",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/2A1n78YHtXy9o0bGizDbyy",
+      "media": {
+        "spotify": {
+          "id": "2A1n78YHtXy9o0bGizDbyy"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5610,7 +6954,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/c8ccc7573693ac7b",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/29R1X6eDfUUeAWIB0LuHPU",
+      "media": {
+        "spotify": {
+          "id": "29R1X6eDfUUeAWIB0LuHPU"
+        }
+      },
       "sourceUrl": "https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/manuals/en_uk/GTAIV_360_MANUAL_CRED18_ENG.pdf#page=13",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5618,7 +6966,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/708ad0d6d5e02c72",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/23zGKZnHrck0XCGXSbW4yK",
+      "media": {
+        "spotify": {
+          "id": "23zGKZnHrck0XCGXSbW4yK"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5626,7 +6978,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/9074bb1406dd46cf",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/6GALCQGBt53MJwOilgZZEP",
+      "media": {
+        "spotify": {
+          "id": "6GALCQGBt53MJwOilgZZEP"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5634,7 +6990,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/e345c514fa28d9ad",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/4GuP7YCzgqEn5YIcWnqESC",
+      "media": {
+        "spotify": {
+          "id": "4GuP7YCzgqEn5YIcWnqESC"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5642,7 +7002,7 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/4f91a650bcde6aef",
       "position": 12,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5650,7 +7010,7 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/464febfefb615259",
       "position": 13,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5658,7 +7018,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/2018-replacements",
       "recordingId": "recordings/833c9ea403305ef3",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/3kKjv8ULAn91823cU45nMJ",
+      "media": {
+        "spotify": {
+          "id": "3kKjv8ULAn91823cU45nMJ"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -5666,7 +7030,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/2018-replacements",
       "recordingId": "recordings/c4de82de5cced432",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/7lT7hgsFfWc0NgVakf1iHo",
+      "media": {
+        "spotify": {
+          "id": "7lT7hgsFfWc0NgVakf1iHo"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -5674,7 +7042,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/2018-replacements",
       "recordingId": "recordings/ef556b343e3a0c5d",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/124nlDd4EcG7dQgRmuWX0g",
+      "media": {
+        "spotify": {
+          "id": "124nlDd4EcG7dQgRmuWX0g"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -5682,7 +7054,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/2018-replacements",
       "recordingId": "recordings/002121bb7fce23ae",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/5H4YRUssPVmv2CvZqF3QSO",
+      "media": {
+        "spotify": {
+          "id": "5H4YRUssPVmv2CvZqF3QSO"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -5690,7 +7066,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/2018-replacements",
       "recordingId": "recordings/88c354b1397044e1",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/3SDVz2McfZ504tMjkiKd9y",
+      "media": {
+        "spotify": {
+          "id": "3SDVz2McfZ504tMjkiKd9y"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -5698,7 +7078,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/2018-replacements",
       "recordingId": "recordings/2ca3a3d9780af441",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/4Mx08MVt1EmhQ5pV2Mwqxq",
+      "media": {
+        "spotify": {
+          "id": "4Mx08MVt1EmhQ5pV2Mwqxq"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -5706,7 +7090,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/2018-replacements",
       "recordingId": "recordings/b6bb5d31fd3fb4f6",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/6ZE9ZZwcUqgtlxYqMFYoR0",
+      "media": {
+        "spotify": {
+          "id": "6ZE9ZZwcUqgtlxYqMFYoR0"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -5714,7 +7102,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/2018-replacements",
       "recordingId": "recordings/aca6f233076c7d3d",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/0AmfR6C3o1EjJOsabc5Q3x",
+      "media": {
+        "spotify": {
+          "id": "0AmfR6C3o1EjJOsabc5Q3x"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -5722,7 +7114,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/2018-replacements",
       "recordingId": "recordings/dda63f7320e9abf2",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/0pK816OPRHTO29YFdElliz",
+      "media": {
+        "spotify": {
+          "id": "0pK816OPRHTO29YFdElliz"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -5730,7 +7126,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/2018-replacements",
       "recordingId": "recordings/9817f6184943cd06",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/6hJd9TMP2NfgvZaMsIjJzV",
+      "media": {
+        "spotify": {
+          "id": "6hJd9TMP2NfgvZaMsIjJzV"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -5738,7 +7138,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/2018-replacements",
       "recordingId": "recordings/60b2cb3819768ee7",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/7yua9aCGXgVAdlXwQQj5pU",
+      "media": {
+        "spotify": {
+          "id": "7yua9aCGXgVAdlXwQQj5pU"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -5746,7 +7150,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/8391d7868ac6f7e6",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/7vd8ptYENz0X08WM907gz6",
+      "media": {
+        "spotify": {
+          "id": "7vd8ptYENz0X08WM907gz6"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5754,7 +7162,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/035a9cc629278b97",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/1kdpsGmXm5wpsX9mHKttww",
+      "media": {
+        "spotify": {
+          "id": "1kdpsGmXm5wpsX9mHKttww"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5762,7 +7174,7 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/27f2d15274eec80d",
       "position": 3,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5770,7 +7182,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/a7670e74a6f4ee8a",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/6Pvuy7Lsp3Oqh2HUw7406K",
+      "media": {
+        "spotify": {
+          "id": "6Pvuy7Lsp3Oqh2HUw7406K"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5778,7 +7194,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/3cd6357fd373f2be",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/2vQYbzkIljwJZFHc3bdgWk",
+      "media": {
+        "spotify": {
+          "id": "2vQYbzkIljwJZFHc3bdgWk"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5786,7 +7206,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/0d727173f8e3687e",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/4rlQc5xD1BzmYAHIpJyRsy",
+      "media": {
+        "spotify": {
+          "id": "4rlQc5xD1BzmYAHIpJyRsy"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": "The game plays a custom edit. Spotify links to the commercially released version."
     },
@@ -5794,7 +7218,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/b13dde90f5d7395a",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/2d6kU8J16F3fqpbYKZiLP3",
+      "media": {
+        "spotify": {
+          "id": "2d6kU8J16F3fqpbYKZiLP3"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5802,7 +7230,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/fd9660490f9993fb",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/5QMUpBG9BKawnPeRDcYGwp",
+      "media": {
+        "spotify": {
+          "id": "5QMUpBG9BKawnPeRDcYGwp"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5810,7 +7242,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/416cce207be376d5",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/01ZJgF5oIz42tPFSmHgMkG",
+      "media": {
+        "spotify": {
+          "id": "01ZJgF5oIz42tPFSmHgMkG"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5818,7 +7254,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/457e015383bdea5f",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/3Qdy6rcMtHbAcCfE6OOoic",
+      "media": {
+        "spotify": {
+          "id": "3Qdy6rcMtHbAcCfE6OOoic"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -5826,7 +7266,7 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/df328cd008138a0b",
       "position": 11,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5834,7 +7274,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/5b36d1ae8d8c4e8a",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/5DOoeM5c3CPkOPlExnhi1V",
+      "media": {
+        "spotify": {
+          "id": "5DOoeM5c3CPkOPlExnhi1V"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5842,7 +7286,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/55018bca794c22f4",
       "position": 13,
-      "spotifyUrl": "https://open.spotify.com/track/5klOsSNG0Ew9Dp6LeNw7CG",
+      "media": {
+        "spotify": {
+          "id": "5klOsSNG0Ew9Dp6LeNw7CG"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5850,7 +7298,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/18f009b93f1d2d1f",
       "position": 14,
-      "spotifyUrl": "https://open.spotify.com/track/0noVd1VU93X8TEZMmpR3yN",
+      "media": {
+        "spotify": {
+          "id": "0noVd1VU93X8TEZMmpR3yN"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": null
     },
@@ -5858,7 +7310,11 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/the-ballad-of-gay-tony",
       "recordingId": "recordings/5a7262fb9319a7a4",
       "position": 15,
-      "spotifyUrl": "https://open.spotify.com/track/1hRFVIy9As8OVRk8B7CrD5",
+      "media": {
+        "spotify": {
+          "id": "1hRFVIy9As8OVRk8B7CrD5"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
       "notes": "Removed in the April 26, 2018 licensing update."
     }

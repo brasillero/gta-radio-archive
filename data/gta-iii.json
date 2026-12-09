@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "games": [
     {
       "id": "gta-iii",
@@ -607,7 +607,11 @@
       "playlistId": "gta-iii/head-radio/playlists/original-lineup",
       "recordingId": "recordings/a2a01f59bb944249",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/5hW667Mdvc1HKWFv3B9CeG",
+      "media": {
+        "spotify": {
+          "id": "5hW667Mdvc1HKWFv3B9CeG"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -615,7 +619,11 @@
       "playlistId": "gta-iii/head-radio/playlists/original-lineup",
       "recordingId": "recordings/57e8d7d2f67fe7e3",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/6rCZjqfoTrOKXbbeEVhjDD",
+      "media": {
+        "spotify": {
+          "id": "6rCZjqfoTrOKXbbeEVhjDD"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -623,7 +631,11 @@
       "playlistId": "gta-iii/head-radio/playlists/original-lineup",
       "recordingId": "recordings/a460e3b48ebe2e1d",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/1BUZ8xsTdOFFq8Qxichblb",
+      "media": {
+        "spotify": {
+          "id": "1BUZ8xsTdOFFq8Qxichblb"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -631,7 +643,11 @@
       "playlistId": "gta-iii/head-radio/playlists/original-lineup",
       "recordingId": "recordings/d755c433542252b5",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/2cynDwURUjGR7ZXhJ0Ipll",
+      "media": {
+        "spotify": {
+          "id": "2cynDwURUjGR7ZXhJ0Ipll"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -639,7 +655,11 @@
       "playlistId": "gta-iii/head-radio/playlists/original-lineup",
       "recordingId": "recordings/8b4bc1ef59af84db",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/6wol9dKx8ork7pDRF8dGZl",
+      "media": {
+        "spotify": {
+          "id": "6wol9dKx8ork7pDRF8dGZl"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -647,7 +667,11 @@
       "playlistId": "gta-iii/head-radio/playlists/original-lineup",
       "recordingId": "recordings/f1180bb4b4de5ca1",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/0Td8xtwzlQkBid117VmDC0",
+      "media": {
+        "spotify": {
+          "id": "0Td8xtwzlQkBid117VmDC0"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -655,7 +679,11 @@
       "playlistId": "gta-iii/head-radio/playlists/original-lineup",
       "recordingId": "recordings/a6094c056061c5fd",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/6RyZYHKb44gI6HSwy8cusB",
+      "media": {
+        "spotify": {
+          "id": "6RyZYHKb44gI6HSwy8cusB"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Head_Radio_(3D_Universe)#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -663,7 +691,11 @@
       "playlistId": "gta-iii/double-clef-fm/playlists/original-lineup",
       "recordingId": "recordings/7aa431cea7668749",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/6MTs9kdVCowg6cVlBb8m6c",
+      "media": {
+        "spotify": {
+          "id": "6MTs9kdVCowg6cVlBb8m6c"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Double_Clef_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -671,7 +703,11 @@
       "playlistId": "gta-iii/double-clef-fm/playlists/original-lineup",
       "recordingId": "recordings/978bfbdb644acd55",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/3cXmuIEWWjU5RPUEx2SlPf",
+      "media": {
+        "spotify": {
+          "id": "3cXmuIEWWjU5RPUEx2SlPf"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Double_Clef_FM#Grand_Theft_Auto_III_2",
       "notes": "Heard only on the original PlayStation 2 release. Absent from later ports, the 10 Year Anniversary Edition, and The Definitive Edition."
     },
@@ -679,7 +715,11 @@
       "playlistId": "gta-iii/double-clef-fm/playlists/original-lineup",
       "recordingId": "recordings/9f32fed977397e76",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/5ZFO3QlBkxsXbUm5o66xdf",
+      "media": {
+        "spotify": {
+          "id": "5ZFO3QlBkxsXbUm5o66xdf"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Double_Clef_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -687,7 +727,11 @@
       "playlistId": "gta-iii/double-clef-fm/playlists/original-lineup",
       "recordingId": "recordings/1ffbb8c2a09c538c",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/0jbkaTv36thXxiy791EX2Y",
+      "media": {
+        "spotify": {
+          "id": "0jbkaTv36thXxiy791EX2Y"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Double_Clef_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -695,7 +739,11 @@
       "playlistId": "gta-iii/double-clef-fm/playlists/original-lineup",
       "recordingId": "recordings/22df57226a52e851",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/7g7l4IvGpNWXHzHxqu6Cir",
+      "media": {
+        "spotify": {
+          "id": "7g7l4IvGpNWXHzHxqu6Cir"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Double_Clef_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -703,7 +751,11 @@
       "playlistId": "gta-iii/double-clef-fm/playlists/original-lineup",
       "recordingId": "recordings/97bc6ec1c9ec4336",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/5tNxpz5DAmfiPLeUTXCJgD",
+      "media": {
+        "spotify": {
+          "id": "5tNxpz5DAmfiPLeUTXCJgD"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Double_Clef_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -711,7 +763,11 @@
       "playlistId": "gta-iii/k-jah/playlists/original-lineup",
       "recordingId": "recordings/d1ca96c8d06c1110",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/1vexvgYQCSVjT8yPB5ZFcx",
+      "media": {
+        "spotify": {
+          "id": "1vexvgYQCSVjT8yPB5ZFcx"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K-JAH#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -719,7 +775,11 @@
       "playlistId": "gta-iii/k-jah/playlists/original-lineup",
       "recordingId": "recordings/b6b258a451699482",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/64Feu35n4vHRll3my5xReI",
+      "media": {
+        "spotify": {
+          "id": "64Feu35n4vHRll3my5xReI"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K-JAH#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -727,7 +787,11 @@
       "playlistId": "gta-iii/k-jah/playlists/original-lineup",
       "recordingId": "recordings/26dbad698cd36d55",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/4gHhBrG6Yq8dWNDAJk3tge",
+      "media": {
+        "spotify": {
+          "id": "4gHhBrG6Yq8dWNDAJk3tge"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K-JAH#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -735,7 +799,11 @@
       "playlistId": "gta-iii/k-jah/playlists/original-lineup",
       "recordingId": "recordings/9533faca50a32540",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/1lnyNmZQ0gSeHjeMqB1PcC",
+      "media": {
+        "spotify": {
+          "id": "1lnyNmZQ0gSeHjeMqB1PcC"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K-JAH#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -743,7 +811,11 @@
       "playlistId": "gta-iii/k-jah/playlists/original-lineup",
       "recordingId": "recordings/e7cb2a359044ea55",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/4JLXnzqN0tM50obScvVNqy",
+      "media": {
+        "spotify": {
+          "id": "4JLXnzqN0tM50obScvVNqy"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/K-JAH#Grand_Theft_Auto_III_2",
       "notes": "Game edit ends at 2:31."
     },
@@ -751,7 +823,7 @@
       "playlistId": "gta-iii/rise-fm/playlists/original-lineup",
       "recordingId": "recordings/0b1edd74290356ba",
       "position": 1,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Rise_FM#Grand_Theft_Auto_III",
       "notes": "Mixes in again at the end of the set to complete the loop."
     },
@@ -759,7 +831,7 @@
       "playlistId": "gta-iii/rise-fm/playlists/original-lineup",
       "recordingId": "recordings/7b4078a148d5f162",
       "position": 2,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Rise_FM#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -767,7 +839,7 @@
       "playlistId": "gta-iii/rise-fm/playlists/original-lineup",
       "recordingId": "recordings/31fb0118f1474b3d",
       "position": 3,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Rise_FM#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -775,7 +847,11 @@
       "playlistId": "gta-iii/rise-fm/playlists/original-lineup",
       "recordingId": "recordings/81b0e573b9842789",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/4OGb8IOVLtaWtZM6KlaEx2",
+      "media": {
+        "spotify": {
+          "id": "4OGb8IOVLtaWtZM6KlaEx2"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Rise_FM#Grand_Theft_Auto_III",
       "notes": "The Spotify release credits this recording to Raving Loonatics as “Pounding Music Culture”."
     },
@@ -783,7 +859,7 @@
       "playlistId": "gta-iii/rise-fm/playlists/original-lineup",
       "recordingId": "recordings/0638c3b9dd9a66f7",
       "position": 5,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Rise_FM#Grand_Theft_Auto_III",
       "notes": "Spotify only has a different version, credited to Raving Loonatics as “The One”."
     },
@@ -791,7 +867,11 @@
       "playlistId": "gta-iii/lips-106/playlists/original-lineup",
       "recordingId": "recordings/4deb08fdc9ad43a1",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/67GibVD2gYnawwA2QKaEDK",
+      "media": {
+        "spotify": {
+          "id": "67GibVD2gYnawwA2QKaEDK"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
       "notes": "Cut from the final playlist. Only a brief excerpt plays in the station’s opening promo. Rockstar later released the full song."
     },
@@ -799,7 +879,11 @@
       "playlistId": "gta-iii/lips-106/playlists/original-lineup",
       "recordingId": "recordings/803f669a3eb66ad1",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/0pVOwTf0BoqYRhNOqLKm4r",
+      "media": {
+        "spotify": {
+          "id": "0pVOwTf0BoqYRhNOqLKm4r"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -807,7 +891,11 @@
       "playlistId": "gta-iii/lips-106/playlists/original-lineup",
       "recordingId": "recordings/61006e66ccd2b3cf",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/3cpsDJjWqjO71MuKUP0Rsq",
+      "media": {
+        "spotify": {
+          "id": "3cpsDJjWqjO71MuKUP0Rsq"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -815,7 +903,11 @@
       "playlistId": "gta-iii/lips-106/playlists/original-lineup",
       "recordingId": "recordings/dd2e54217d84e4d7",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/7JZjHHg0Wtledq3vFEVkLB",
+      "media": {
+        "spotify": {
+          "id": "7JZjHHg0Wtledq3vFEVkLB"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -823,7 +915,11 @@
       "playlistId": "gta-iii/lips-106/playlists/original-lineup",
       "recordingId": "recordings/c062553312c415f6",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/4fkexLeiIta9SkyifNXq5d",
+      "media": {
+        "spotify": {
+          "id": "4fkexLeiIta9SkyifNXq5d"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -831,7 +927,11 @@
       "playlistId": "gta-iii/lips-106/playlists/original-lineup",
       "recordingId": "recordings/8fcb2f6295795b43",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/6fgs51z23fXGoRLkQJyFl6",
+      "media": {
+        "spotify": {
+          "id": "6fgs51z23fXGoRLkQJyFl6"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
       "notes": "Originally featured in the first Grand Theft Auto."
     },
@@ -839,7 +939,11 @@
       "playlistId": "gta-iii/lips-106/playlists/original-lineup",
       "recordingId": "recordings/47601227928e0375",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/4zQ3lqo51WscxVHZ6ZbAEA",
+      "media": {
+        "spotify": {
+          "id": "4zQ3lqo51WscxVHZ6ZbAEA"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Lips_106#Grand_Theft_Auto_III",
       "notes": null
     },
@@ -847,7 +951,11 @@
       "playlistId": "gta-iii/game-radio/playlists/original-lineup",
       "recordingId": "recordings/e0f37f665a908fa5",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/2nEsXVeTIFjOAeiAe02zQF",
+      "media": {
+        "spotify": {
+          "id": "2nEsXVeTIFjOAeiAe02zQF"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
       "notes": "Game edit ends at 2:10."
     },
@@ -855,7 +963,7 @@
       "playlistId": "gta-iii/game-radio/playlists/original-lineup",
       "recordingId": "recordings/120a0932fcc83744",
       "position": 2,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
       "notes": null
     },
@@ -863,7 +971,7 @@
       "playlistId": "gta-iii/game-radio/playlists/original-lineup",
       "recordingId": "recordings/acc18ff6ea8431cb",
       "position": 3,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
       "notes": null
     },
@@ -871,7 +979,11 @@
       "playlistId": "gta-iii/game-radio/playlists/original-lineup",
       "recordingId": "recordings/9f292fc8a8022fbf",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/4kDf04OtbWSGSqro4pgJg1",
+      "media": {
+        "spotify": {
+          "id": "4kDf04OtbWSGSqro4pgJg1"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
       "notes": "Game edit ends at 2:28."
     },
@@ -879,7 +991,11 @@
       "playlistId": "gta-iii/game-radio/playlists/original-lineup",
       "recordingId": "recordings/3839109a5575e477",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/6KBgHS3uvznYP1ngp0CtdX",
+      "media": {
+        "spotify": {
+          "id": "6KBgHS3uvznYP1ngp0CtdX"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
       "notes": "Game edit ends at 2:39."
     },
@@ -887,7 +1003,7 @@
       "playlistId": "gta-iii/game-radio/playlists/original-lineup",
       "recordingId": "recordings/9447ee16b8d71841",
       "position": 6,
-      "spotifyUrl": null,
+      "media": {},
       "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
       "notes": null
     },
@@ -895,7 +1011,11 @@
       "playlistId": "gta-iii/game-radio/playlists/original-lineup",
       "recordingId": "recordings/6ecf4a7bd6fa6b8a",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/3eFyL2sxUrjWxtJsAMe9VE",
+      "media": {
+        "spotify": {
+          "id": "3eFyL2sxUrjWxtJsAMe9VE"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Game_Radio#Tracklist",
       "notes": "Game edit ends at 2:21."
     },
@@ -903,7 +1023,11 @@
       "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
       "recordingId": "recordings/393a92d9280cd2f9",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/2NvSTBEwHxJq3cMuwP2aYd",
+      "media": {
+        "spotify": {
+          "id": "2NvSTBEwHxJq3cMuwP2aYd"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -911,7 +1035,11 @@
       "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
       "recordingId": "recordings/fa7ec6b72e933460",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/5ORgYL4pWLmxIimhmTdICj",
+      "media": {
+        "spotify": {
+          "id": "5ORgYL4pWLmxIimhmTdICj"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -919,7 +1047,11 @@
       "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
       "recordingId": "recordings/513c5bb2a2100fca",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/33zcJX5LkzU6JuztW1npBz",
+      "media": {
+        "spotify": {
+          "id": "33zcJX5LkzU6JuztW1npBz"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -927,7 +1059,11 @@
       "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
       "recordingId": "recordings/1a41fcb60d5649a8",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/5yYpb2KydUKOmlWnLSZ3lf",
+      "media": {
+        "spotify": {
+          "id": "5yYpb2KydUKOmlWnLSZ3lf"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -935,7 +1071,11 @@
       "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
       "recordingId": "recordings/6dab867052ebb895",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/3HdCfmoVtfL9rJmXejlSYT",
+      "media": {
+        "spotify": {
+          "id": "3HdCfmoVtfL9rJmXejlSYT"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -943,7 +1083,11 @@
       "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
       "recordingId": "recordings/347a8a44b082e981",
       "position": 6,
-      "spotifyUrl": "https://open.spotify.com/track/51fVdAb5WmTBLHzaYABBTq",
+      "media": {
+        "spotify": {
+          "id": "51fVdAb5WmTBLHzaYABBTq"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -951,7 +1095,11 @@
       "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
       "recordingId": "recordings/610b805355593308",
       "position": 7,
-      "spotifyUrl": "https://open.spotify.com/track/1faF5FvkbykeEp5yKvjs7E",
+      "media": {
+        "spotify": {
+          "id": "1faF5FvkbykeEp5yKvjs7E"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -959,7 +1107,11 @@
       "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
       "recordingId": "recordings/b2f39c4d95afa874",
       "position": 8,
-      "spotifyUrl": "https://open.spotify.com/track/5dIWIH6lG92lOUAlGLPAwE",
+      "media": {
+        "spotify": {
+          "id": "5dIWIH6lG92lOUAlGLPAwE"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -967,7 +1119,11 @@
       "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
       "recordingId": "recordings/46f316eac70aa772",
       "position": 9,
-      "spotifyUrl": "https://open.spotify.com/track/1ABCRNjFNpo8ZtF46hUsHP",
+      "media": {
+        "spotify": {
+          "id": "1ABCRNjFNpo8ZtF46hUsHP"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -975,7 +1131,11 @@
       "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
       "recordingId": "recordings/5c4b9092a0cb92de",
       "position": 10,
-      "spotifyUrl": "https://open.spotify.com/track/4Dxl6rTCRVFdmyvyXDFWL1",
+      "media": {
+        "spotify": {
+          "id": "4Dxl6rTCRVFdmyvyXDFWL1"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -983,7 +1143,11 @@
       "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
       "recordingId": "recordings/bbbf44346dc0b074",
       "position": 11,
-      "spotifyUrl": "https://open.spotify.com/track/0RaCZD0OjitjpIcXrRYL8S",
+      "media": {
+        "spotify": {
+          "id": "0RaCZD0OjitjpIcXrRYL8S"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
       "notes": null
     },
@@ -991,7 +1155,11 @@
       "playlistId": "gta-iii/msx-fm/playlists/original-lineup",
       "recordingId": "recordings/f5e03403c9360168",
       "position": 12,
-      "spotifyUrl": "https://open.spotify.com/track/4U8SkeDiv4Iu8K9lXJBfKa",
+      "media": {
+        "spotify": {
+          "id": "4U8SkeDiv4Iu8K9lXJBfKa"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/MSX_FM#Grand_Theft_Auto_III_2",
       "notes": "Not a standalone track. The game manual credits it, and it is mixed into other songs in the set."
     },
@@ -999,7 +1167,11 @@
       "playlistId": "gta-iii/flashback-95-6/playlists/original-lineup",
       "recordingId": "recordings/656b1d80ec8518f4",
       "position": 1,
-      "spotifyUrl": "https://open.spotify.com/track/3CmRWiI6G11QnjjYiFzM0Y",
+      "media": {
+        "spotify": {
+          "id": "3CmRWiI6G11QnjjYiFzM0Y"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flashback_95.6#Grand_Theft_Auto_III",
       "notes": "Game edit starts at 0:13 and ends at 3:20."
     },
@@ -1007,7 +1179,11 @@
       "playlistId": "gta-iii/flashback-95-6/playlists/original-lineup",
       "recordingId": "recordings/e8ce468d8fe8f244",
       "position": 2,
-      "spotifyUrl": "https://open.spotify.com/track/1Gul5TEz2cI4uE7t1DuPjY",
+      "media": {
+        "spotify": {
+          "id": "1Gul5TEz2cI4uE7t1DuPjY"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flashback_95.6#Grand_Theft_Auto_III",
       "notes": "Game edit ends at 3:17."
     },
@@ -1015,7 +1191,11 @@
       "playlistId": "gta-iii/flashback-95-6/playlists/original-lineup",
       "recordingId": "recordings/886db9da4c4c7eb2",
       "position": 3,
-      "spotifyUrl": "https://open.spotify.com/track/0H6rpW1xnJ8qRQwSrIADPE",
+      "media": {
+        "spotify": {
+          "id": "0H6rpW1xnJ8qRQwSrIADPE"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flashback_95.6#Grand_Theft_Auto_III",
       "notes": "Game edit ends at 2:35."
     },
@@ -1023,7 +1203,11 @@
       "playlistId": "gta-iii/flashback-95-6/playlists/original-lineup",
       "recordingId": "recordings/a9d67f9edcea1093",
       "position": 4,
-      "spotifyUrl": "https://open.spotify.com/track/6mfOyqROx7tnXkL9pNAp75",
+      "media": {
+        "spotify": {
+          "id": "6mfOyqROx7tnXkL9pNAp75"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flashback_95.6#Grand_Theft_Auto_III",
       "notes": "Game edit ends at 3:19."
     },
@@ -1031,7 +1215,11 @@
       "playlistId": "gta-iii/flashback-95-6/playlists/original-lineup",
       "recordingId": "recordings/7fe9fc979fa63384",
       "position": 5,
-      "spotifyUrl": "https://open.spotify.com/track/0NyHYTAbkw7AEXs1Z47rsb",
+      "media": {
+        "spotify": {
+          "id": "0NyHYTAbkw7AEXs1Z47rsb"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Flashback_95.6#Grand_Theft_Auto_III",
       "notes": null
     }
