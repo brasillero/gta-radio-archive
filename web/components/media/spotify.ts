@@ -87,6 +87,7 @@ export const spotifyProvider: MediaProvider<"spotify", SpotifyTrackRef> = {
     let ready = false;
     let loadedUri: string | null = null;
     let timeout: number | undefined;
+    let selectionCleared = false;
     let ended = false;
     let restarting = false;
     let lastTrackKey: string | null = null;
@@ -115,6 +116,8 @@ export const spotifyProvider: MediaProvider<"spotify", SpotifyTrackRef> = {
 
     function load(trackKey: string, ref: SpotifyTrackRef, autoplay: boolean) {
       if (destroyed) return;
+      const repeat = selectionCleared || ended || current.trackKey !== trackKey;
+      selectionCleared = false;
       current = { trackKey, ref, autoplay };
       ended = false;
       restarting = false;
@@ -128,8 +131,12 @@ export const spotifyProvider: MediaProvider<"spotify", SpotifyTrackRef> = {
         waitForReady();
         controller.loadEntity(nextUri);
       } else if (ready && autoplay) {
-        restarting = true;
-        controller.restart();
+        if (repeat) {
+          restarting = true;
+          controller.restart();
+        } else {
+          controller.play();
+        }
       } else if (ready) {
         controller.pause();
       }
@@ -217,6 +224,12 @@ export const spotifyProvider: MediaProvider<"spotify", SpotifyTrackRef> = {
       if (!destroyed) fail();
     });
 
+    function pause() {
+      if (destroyed) return;
+      current.autoplay = false;
+      controller?.pause();
+    }
+
     return {
       load,
       play() {
@@ -226,10 +239,10 @@ export const spotifyProvider: MediaProvider<"spotify", SpotifyTrackRef> = {
         if (lastTrackKey === current.trackKey && lastPosition > 0) controller.resume();
         else controller.play();
       },
-      pause() {
-        if (destroyed) return;
-        current.autoplay = false;
-        controller?.pause();
+      pause,
+      clear() {
+        selectionCleared = true;
+        pause();
       },
       destroy() {
         destroyed = true;

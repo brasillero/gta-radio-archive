@@ -20,6 +20,7 @@ export interface BoundMediaAdapter {
   load(trackKey: string, media: TrackMedia, autoplay: boolean): void;
   play(): void;
   pause(): void;
+  clear(): void;
   seek?(seconds: number): void;
   destroy(): void;
 }
@@ -40,10 +41,11 @@ export function mountForTrack(
       return {
         load(nextKey, nextMedia, nextAutoplay) {
           if (nextMedia.spotify) adapter.load(nextKey, nextMedia.spotify, nextAutoplay);
-          else adapter.pause();
+          else adapter.clear();
         },
         play: () => adapter.play(),
         pause: () => adapter.pause(),
+        clear: () => adapter.clear(),
         ...(adapter.seek ? { seek: (seconds: number) => adapter.seek?.(seconds) } : {}),
         destroy: () => adapter.destroy(),
       };
@@ -55,10 +57,11 @@ export function mountForTrack(
       return {
         load(nextKey, nextMedia, nextAutoplay) {
           if (nextMedia.youtube) adapter.load(nextKey, nextMedia.youtube, nextAutoplay);
-          else adapter.pause();
+          else adapter.clear();
         },
         play: () => adapter.play(),
         pause: () => adapter.pause(),
+        clear: () => adapter.clear(),
         ...(adapter.seek ? { seek: (seconds: number) => adapter.seek?.(seconds) } : {}),
         destroy: () => adapter.destroy(),
       };

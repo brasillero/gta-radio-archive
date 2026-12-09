@@ -79,7 +79,7 @@ export function useMediaPlayer(provider: AnyMediaProvider, callbacks: MediaPlaye
     setSnapshot(null);
     if (!adapter.current) return;
     if (!target) {
-      adapter.current.pause();
+      adapter.current.clear();
       return;
     }
     adapter.current.load(target.trackKey, target.media, target.autoplay);

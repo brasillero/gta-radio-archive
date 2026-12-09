@@ -27,6 +27,7 @@ export interface PlayerAdapter<Ref> {
   load(trackKey: string, ref: Ref, autoplay: boolean): void;
   play(): void;
   pause(): void;
+  clear(): void;
   seek?(seconds: number): void;
   destroy(): void;
 }
