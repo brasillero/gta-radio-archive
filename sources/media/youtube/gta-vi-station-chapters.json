@@ -1,0 +1,3561 @@
+{
+  "game": "gta-vi",
+  "generatedAt": "2026-12-11T20:11:27.585Z",
+  "entries": [
+    {
+      "recordingId": "recordings/48780238395d5641",
+      "playlistId": null,
+      "title": "Government",
+      "artist": "Balcony Mix Africa, Lady Du, Focalistic, Major League DJz, LuuDadeejay, Aunty Gelato",
+      "youtube": {
+        "id": "gYU6LoX2MAw",
+        "kind": "other",
+        "start": 829,
+        "end": 1067
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - AfroBank FM | Full Radio Station (31 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:18.702Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the AfroBank FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/b2e80c04a70287de",
+      "playlistId": null,
+      "title": "HOW FAR",
+      "artist": "NO11 & Ayjay bobo ft. Monochrome",
+      "youtube": {
+        "id": "gYU6LoX2MAw",
+        "kind": "other",
+        "end": 156
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - AfroBank FM | Full Radio Station (31 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:18.702Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the AfroBank FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/1a050d7bcb490a16",
+      "playlistId": null,
+      "title": "Gye Wani",
+      "artist": "Pat Thomas, Ebo Taylor",
+      "youtube": {
+        "id": "gYU6LoX2MAw",
+        "kind": "other",
+        "start": 6268,
+        "end": 6670
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - AfroBank FM | Full Radio Station (31 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:18.702Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the AfroBank FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/0ad9deba8f31157b",
+      "playlistId": null,
+      "title": "SEX BILLS BASS THRILLS",
+      "artist": "Ayra Starr",
+      "youtube": {
+        "id": "gYU6LoX2MAw",
+        "kind": "other",
+        "start": 4207,
+        "end": 4447
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - AfroBank FM | Full Radio Station (31 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:18.702Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the AfroBank FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/a68d3581ce3adacc",
+      "playlistId": null,
+      "title": "You Can Have Her",
+      "artist": "George Jones, Johnny Paycheck",
+      "youtube": {
+        "id": "Z_Kcq0-wmJ4",
+        "kind": "other",
+        "start": 2879,
+        "end": 3074
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Back Country Radio | Full Radio Station (24 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.188Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Back Country Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/e17867ced0ce74dd",
+      "playlistId": null,
+      "title": "The Conversation",
+      "artist": "Hank Williams, Jr., Waylon Jennings",
+      "youtube": {
+        "id": "Z_Kcq0-wmJ4",
+        "kind": "other",
+        "start": 2113,
+        "end": 2359
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Back Country Radio | Full Radio Station (24 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.188Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Back Country Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/2b38856f8fb9ade3",
+      "playlistId": null,
+      "title": "Someone to Give My Love To",
+      "artist": "Johnny Paycheck",
+      "youtube": {
+        "id": "Z_Kcq0-wmJ4",
+        "kind": "other",
+        "start": 4143,
+        "end": 4401
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Back Country Radio | Full Radio Station (24 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.188Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Back Country Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/edd84ab82f48356a",
+      "playlistId": null,
+      "title": "Louisiana Saturday Night",
+      "artist": "Mel McDaniel",
+      "youtube": {
+        "id": "Z_Kcq0-wmJ4",
+        "kind": "other",
+        "start": 4764,
+        "end": 4904
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Back Country Radio | Full Radio Station (24 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.188Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Back Country Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/152b44a8788a78f4",
+      "playlistId": null,
+      "title": "Stop The World And Let Me Off",
+      "artist": "Merle Haggard",
+      "youtube": {
+        "id": "Z_Kcq0-wmJ4",
+        "kind": "other",
+        "start": 3074,
+        "end": 3344
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Back Country Radio | Full Radio Station (24 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.188Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Back Country Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/b892e4431b65f504",
+      "playlistId": null,
+      "title": "Just to Satisfy You",
+      "artist": "Waylon Jennings, Willie Nelson",
+      "youtube": {
+        "id": "Z_Kcq0-wmJ4",
+        "kind": "other",
+        "start": 373,
+        "end": 534
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Back Country Radio | Full Radio Station (24 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.188Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Back Country Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/c74a2531d14d0543",
+      "playlistId": null,
+      "title": "MYSTERY OF RAW",
+      "artist": "Michael Bibi & KETTAMA",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 5144,
+        "end": 5374
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/5243270308fcd1f6",
+      "playlistId": null,
+      "title": "The Attention Deficit Track",
+      "artist": "Skream & Jackmaster",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 1928,
+        "end": 2228
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/7c5cf95e785393f4",
+      "playlistId": null,
+      "title": "Home Now",
+      "artist": "Aline Umber & Krol ft. Tillmann Ostendarp",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 1434,
+        "end": 1669
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/a6ff47dd660103b5",
+      "playlistId": null,
+      "title": "Coming Back To Life",
+      "artist": "Aline Umber, Maxime dB ft. André Baum",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 4331,
+        "end": 4568
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/f580a8e4a9428db3",
+      "playlistId": null,
+      "title": "Bickering (Max Dean Remix)",
+      "artist": "Black Lounge",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 192,
+        "end": 403
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/756aa0bea3b8c4ff",
+      "playlistId": null,
+      "title": "Last Night",
+      "artist": "Carlita & Bakar",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 2460,
+        "end": 2661
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/e299665fa09d8e82",
+      "playlistId": null,
+      "title": "I FEEL LOVE",
+      "artist": "Chloé Caillet & MYD",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 5596,
+        "end": 6035
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/e8aa18e75a1cb41d",
+      "playlistId": null,
+      "title": "We On This Ride",
+      "artist": "CHRIS STASSY",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 5374,
+        "end": 5596
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/3166f0b31171825d",
+      "playlistId": null,
+      "title": "Never Look Back",
+      "artist": "DJ Tennis ft. Tomike",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 6253,
+        "end": 6444
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/3994ca1516fab7c0",
+      "playlistId": null,
+      "title": "Don't Break My Heart",
+      "artist": "Jimi Jules",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 3332,
+        "end": 3649
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/b3f90ee04e99e049",
+      "playlistId": null,
+      "title": "ROCKMI",
+      "artist": "Map.ache",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 4568,
+        "end": 4763
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/6253a322da9e2d2c",
+      "playlistId": null,
+      "title": "Rhythm of the Night",
+      "artist": "Michael Bibi",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 403,
+        "end": 620
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/614f3b64db38e396",
+      "playlistId": null,
+      "title": "Let It Go",
+      "artist": "Mind Against",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 3649,
+        "end": 3879
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/9e43da20db2c18f2",
+      "playlistId": null,
+      "title": "CeeSeeMee",
+      "artist": "Pional",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 6035,
+        "end": 6253
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/fed9a5f9ac4a63da",
+      "playlistId": null,
+      "title": "Deep n Sexy",
+      "artist": "Rossi. & Demi Riquísimo",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 4105,
+        "end": 4331
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/aaad8b0a9a7483c7",
+      "playlistId": null,
+      "title": "Bootlicker",
+      "artist": "Seth Troxler",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 1229,
+        "end": 1434
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:19.657Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the CircoLoco Records Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/ef1ee883da7a5aeb",
+      "playlistId": null,
+      "title": "Amanece",
+      "artist": "Anuel AA, Haze",
+      "youtube": {
+        "id": "qtrFpZpj13g",
+        "kind": "other",
+        "start": 4615,
+        "end": 4815
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Cocoteo FM | Full Radio Station (30 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.120Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Cocoteo FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/51181ee6fa79fb13",
+      "playlistId": null,
+      "title": "Suave Mix (Blass Remix)",
+      "artist": "Calle 13",
+      "youtube": {
+        "id": "qtrFpZpj13g",
+        "kind": "other",
+        "start": 339,
+        "end": 568
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Cocoteo FM | Full Radio Station (30 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.120Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Cocoteo FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/33c5c10fbc682b3d",
+      "playlistId": null,
+      "title": "La Mamá de la Mamá",
+      "artist": "El Alfa, CJ, Chael Produciendo, El Cherry Scom",
+      "youtube": {
+        "id": "qtrFpZpj13g",
+        "kind": "other",
+        "start": 4069,
+        "end": 4381
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Cocoteo FM | Full Radio Station (30 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.120Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Cocoteo FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/babc3edaa4fca193",
+      "playlistId": null,
+      "title": "EL MAKINON",
+      "artist": "KAROL G, Mariah Angeliq",
+      "youtube": {
+        "id": "qtrFpZpj13g",
+        "kind": "other",
+        "start": 3875,
+        "end": 4069
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Cocoteo FM | Full Radio Station (30 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.120Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Cocoteo FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/4a9237b83ad2b64a",
+      "playlistId": null,
+      "title": "mariposas en el estómago",
+      "artist": "RaiNao & El Laberinto del Coco",
+      "youtube": {
+        "id": "qtrFpZpj13g",
+        "kind": "other",
+        "start": 852,
+        "end": 1068
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Cocoteo FM | Full Radio Station (30 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.120Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Cocoteo FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/a3cd4942db49d2cd",
+      "playlistId": null,
+      "title": "CELOS",
+      "artist": "Tokischa, Bulin 47",
+      "youtube": {
+        "id": "qtrFpZpj13g",
+        "kind": "other",
+        "start": 1613,
+        "end": 1850
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Cocoteo FM | Full Radio Station (30 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.120Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Cocoteo FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/30122a985bbb6a58",
+      "playlistId": null,
+      "title": "No Lie",
+      "artist": "2 Chainz, Drake",
+      "youtube": {
+        "id": "ZSCLM_kGzkU",
+        "kind": "other",
+        "start": 5277,
+        "end": 5523
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Dirty South Classics | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.584Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Dirty South Classics game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/3bec80aae5a02078",
+      "playlistId": null,
+      "title": "Pop Bottles",
+      "artist": "Birdman, Lil Wayne",
+      "youtube": {
+        "id": "ZSCLM_kGzkU",
+        "kind": "other",
+        "start": 8120,
+        "end": 8402
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Dirty South Classics | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.584Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Dirty South Classics game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/072e52834b91e4e1",
+      "playlistId": null,
+      "title": "Holidae In",
+      "artist": "Chingy, Ludacris, Snoop Dogg",
+      "youtube": {
+        "id": "ZSCLM_kGzkU",
+        "kind": "other",
+        "start": 5853,
+        "end": 6173
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Dirty South Classics | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.585Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Dirty South Classics game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/2c3a8ff6444d0f30",
+      "playlistId": null,
+      "title": "Choppa Style",
+      "artist": "Choppa Style ft. Master P",
+      "youtube": {
+        "id": "ZSCLM_kGzkU",
+        "kind": "other",
+        "start": 6724,
+        "end": 6994
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Dirty South Classics | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.585Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Dirty South Classics game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/a905f7d776e61f77",
+      "playlistId": null,
+      "title": "HelluvaLife",
+      "artist": "Gorilla Zoe, Gucci Mane, OJ da Juiceman",
+      "youtube": {
+        "id": "ZSCLM_kGzkU",
+        "kind": "other",
+        "start": 10251,
+        "end": 10453
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Dirty South Classics | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.585Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Dirty South Classics game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/2be7a6617017cd04",
+      "playlistId": null,
+      "title": "Big Pimpin'",
+      "artist": "JAŸ-Z, UGK",
+      "youtube": {
+        "id": "ZSCLM_kGzkU",
+        "kind": "other",
+        "end": 265
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Dirty South Classics | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.585Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Dirty South Classics game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/d6f48a8a3c5ef8db",
+      "playlistId": null,
+      "title": "Seen It All",
+      "artist": "Jeezy, JAŸ-Z",
+      "youtube": {
+        "id": "ZSCLM_kGzkU",
+        "kind": "other",
+        "start": 4718,
+        "end": 5008
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Dirty South Classics | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.585Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Dirty South Classics game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/922cb982b7b5a985",
+      "playlistId": null,
+      "title": "What's Happenin!",
+      "artist": "Ying Yang Twins, Trick Daddy",
+      "youtube": {
+        "id": "ZSCLM_kGzkU",
+        "kind": "other",
+        "start": 7623,
+        "end": 7882
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Dirty South Classics | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.585Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Dirty South Classics game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/01fae4e0038e4b82",
+      "playlistId": "gta-vi/dirty-south-classics/playlists/original-lineup",
+      "title": "It's Goin' Down",
+      "artist": "Yung Joc, Nitti",
+      "youtube": {
+        "id": "ZSCLM_kGzkU",
+        "kind": "other",
+        "start": 4207,
+        "end": 4454
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Dirty South Classics | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:20.585Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Dirty South Classics game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/f8da7f91d5b8658f",
+      "playlistId": null,
+      "title": "Tonight, Tonight, Tonight",
+      "artist": "Genesis",
+      "youtube": {
+        "id": "Hr4UgN6UbSw",
+        "kind": "other",
+        "start": 8996,
+        "end": 9534
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Emotion 98.3 | Full Radio Station (34 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:21.033Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Emotion 98.3 game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/0ae65340eeccd3f5",
+      "playlistId": null,
+      "title": "Voices",
+      "artist": "Russ Ballard",
+      "youtube": {
+        "id": "Hr4UgN6UbSw",
+        "kind": "other",
+        "start": 2941,
+        "end": 3342
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Emotion 98.3 | Full Radio Station (34 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:21.033Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Emotion 98.3 game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/fc7e22aa36d5eecb",
+      "playlistId": null,
+      "title": "Smokestack Lightnin'",
+      "artist": "Howlin' Wolf",
+      "youtube": {
+        "id": "-P5WQoSdhHg",
+        "kind": "other",
+        "start": 221,
+        "end": 404
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Gloriana Blues Radio | Full Radio Station (23 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:21.580Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Gloriana Blues Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/cb7bf717c4e941c2",
+      "playlistId": null,
+      "title": "That's All Right",
+      "artist": "Jimmy Rogers",
+      "youtube": {
+        "id": "-P5WQoSdhHg",
+        "kind": "other",
+        "start": 2279,
+        "end": 2540
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Gloriana Blues Radio | Full Radio Station (23 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:21.580Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Gloriana Blues Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/3878cd893d95b157",
+      "playlistId": null,
+      "title": "Hoodoo Blues",
+      "artist": "Lightnin' Slim",
+      "youtube": {
+        "id": "-P5WQoSdhHg",
+        "kind": "other",
+        "start": 851,
+        "end": 1054
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Gloriana Blues Radio | Full Radio Station (23 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:21.580Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Gloriana Blues Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/e66afbaa6d9c80da",
+      "playlistId": null,
+      "title": "Got My Mojo Working",
+      "artist": "Muddy Waters",
+      "youtube": {
+        "id": "-P5WQoSdhHg",
+        "kind": "other",
+        "start": 3789,
+        "end": 3956
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Gloriana Blues Radio | Full Radio Station (23 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:21.580Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Gloriana Blues Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/7cea267788bc3651",
+      "playlistId": null,
+      "title": "Didn't It Rain",
+      "artist": "Sister Rosetta Tharpe, Marie Knight, Sam Price Trio",
+      "youtube": {
+        "id": "-P5WQoSdhHg",
+        "kind": "other",
+        "start": 4739,
+        "end": 4899
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Gloriana Blues Radio | Full Radio Station (23 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:21.580Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Gloriana Blues Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/67e1f1eb51028968",
+      "playlistId": null,
+      "title": "Baby Scratch My Back",
+      "artist": "Slim Harpo",
+      "youtube": {
+        "id": "-P5WQoSdhHg",
+        "kind": "other",
+        "start": 1472,
+        "end": 1727
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Gloriana Blues Radio | Full Radio Station (23 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:21.580Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Gloriana Blues Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/e7a9c62bbf72a33c",
+      "playlistId": null,
+      "title": "Bright Lights, Big City",
+      "artist": "Keith Richards",
+      "youtube": {
+        "id": "-P5WQoSdhHg",
+        "kind": "other",
+        "start": 1950,
+        "end": 2279
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Gloriana Blues Radio | Full Radio Station (23 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:21.580Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Gloriana Blues Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/054199c3e3a002ed",
+      "playlistId": null,
+      "title": "Locked Up",
+      "artist": "Akon, Styles P",
+      "youtube": {
+        "id": "W_e5eUNgIqE",
+        "kind": "other",
+        "start": 4766,
+        "end": 5093
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Honey FM | Full Radio Station (55 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.103Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Honey FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/a852ee3638fb9785",
+      "playlistId": null,
+      "title": "Humpin' Around",
+      "artist": "Bobby Brown",
+      "youtube": {
+        "id": "W_e5eUNgIqE",
+        "kind": "other",
+        "start": 1011,
+        "end": 1376
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Honey FM | Full Radio Station (55 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.103Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Honey FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/1805e05ec51a762d",
+      "playlistId": null,
+      "title": "The Boy Is Mine",
+      "artist": "Brandy, Monica",
+      "youtube": {
+        "id": "W_e5eUNgIqE",
+        "kind": "other",
+        "start": 8519,
+        "end": 8832
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Honey FM | Full Radio Station (55 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.103Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Honey FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/e30fff0fa462e084",
+      "playlistId": null,
+      "title": "Pullin' Me Back",
+      "artist": "Chingy, Tyrese",
+      "youtube": {
+        "id": "W_e5eUNgIqE",
+        "kind": "other",
+        "start": 1708,
+        "end": 1980
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Honey FM | Full Radio Station (55 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.103Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Honey FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/8ad9ccaea4d73d21",
+      "playlistId": null,
+      "title": "Where The Party At ft. Nelly",
+      "artist": "Jagged Edge",
+      "youtube": {
+        "id": "W_e5eUNgIqE",
+        "kind": "other",
+        "start": 4543,
+        "end": 4766
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Honey FM | Full Radio Station (55 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.103Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Honey FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/aee8c9d196b4362c",
+      "playlistId": null,
+      "title": "Ride Wit U",
+      "artist": "Joe, G-Unit",
+      "youtube": {
+        "id": "W_e5eUNgIqE",
+        "kind": "other",
+        "start": 5890,
+        "end": 6142
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Honey FM | Full Radio Station (55 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.103Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Honey FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/a00af4be2620aadd",
+      "playlistId": null,
+      "title": "Get Your Number",
+      "artist": "Mariah Carey, Jermaine Dupri",
+      "youtube": {
+        "id": "W_e5eUNgIqE",
+        "kind": "other",
+        "start": 9380,
+        "end": 9641
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Honey FM | Full Radio Station (55 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.103Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Honey FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/0f94d5824792df85",
+      "playlistId": null,
+      "title": "You're Makin' Me High",
+      "artist": "Toni Braxton",
+      "youtube": {
+        "id": "W_e5eUNgIqE",
+        "kind": "other",
+        "start": 7253,
+        "end": 7511
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Honey FM | Full Radio Station (55 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.103Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Honey FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/46447accb72cd2e4",
+      "playlistId": null,
+      "title": "Hit The Freeway",
+      "artist": "Toni Braxton, Loon",
+      "youtube": {
+        "id": "W_e5eUNgIqE",
+        "kind": "other",
+        "start": 6955,
+        "end": 7253
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Honey FM | Full Radio Station (55 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.103Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Honey FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/053305189f07651f",
+      "playlistId": null,
+      "title": "Can't You See",
+      "artist": "Total, The Notorious B.I.G.",
+      "youtube": {
+        "id": "W_e5eUNgIqE",
+        "kind": "other",
+        "start": 5652,
+        "end": 5890
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Honey FM | Full Radio Station (55 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.103Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Honey FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/730cc8137cca4aaa",
+      "playlistId": null,
+      "title": "Say It Right",
+      "artist": "Alim Qasimov, Fargana Qasimova",
+      "youtube": {
+        "id": "vSgT06Fwrb4",
+        "kind": "other",
+        "start": 1078,
+        "end": 1317
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Kaleidoscope FM | Full Radio Station (18 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.576Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Kaleidoscope FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/f12d41cd6f717f98",
+      "playlistId": null,
+      "title": "Geburt einer Nation",
+      "artist": "Laibach",
+      "youtube": {
+        "id": "vSgT06Fwrb4",
+        "kind": "other",
+        "start": 2559,
+        "end": 2923
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Kaleidoscope FM | Full Radio Station (18 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.576Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Kaleidoscope FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/273f6fe7d444aa60",
+      "playlistId": null,
+      "title": "Rokkibaby",
+      "artist": "Rolf Bergström, Pyhimykset",
+      "youtube": {
+        "id": "vSgT06Fwrb4",
+        "kind": "other",
+        "start": 4543,
+        "end": 4758
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Kaleidoscope FM | Full Radio Station (18 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.576Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Kaleidoscope FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/81d9482aa4cb021a",
+      "playlistId": null,
+      "title": "Stupid Girl",
+      "artist": "Trevor M. Simpson, Hi Lo Singers",
+      "youtube": {
+        "id": "vSgT06Fwrb4",
+        "kind": "other",
+        "start": 3237,
+        "end": 3598
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Kaleidoscope FM | Full Radio Station (18 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:22.576Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Kaleidoscope FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/c15531fb5851024a",
+      "playlistId": null,
+      "title": "On My Way",
+      "artist": "The Kount, CARRTOONS",
+      "youtube": {
+        "id": "13V3vbCH4cw",
+        "kind": "other",
+        "start": 9317,
+        "end": 9475
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Leonida Jazz Radio | Full Radio Station (36 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.056Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Leonida Jazz Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/7a95bdd3e4237a1d",
+      "playlistId": null,
+      "title": "Sicily' Box",
+      "artist": "Venna, Yussef Dayes, Marco Bernardis, Rocco Palladino",
+      "youtube": {
+        "id": "13V3vbCH4cw",
+        "kind": "other",
+        "end": 235
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Leonida Jazz Radio | Full Radio Station (36 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.056Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Leonida Jazz Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/4e8ae4a7972312f3",
+      "playlistId": null,
+      "title": "Maputo",
+      "artist": "Bob James, David Sanborn",
+      "youtube": {
+        "id": "13V3vbCH4cw",
+        "kind": "other",
+        "start": 6517,
+        "end": 6883
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Leonida Jazz Radio | Full Radio Station (36 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.056Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Leonida Jazz Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/e61e11f9951c2866",
+      "playlistId": null,
+      "title": "Time Limit",
+      "artist": "Casiopea",
+      "youtube": {
+        "id": "13V3vbCH4cw",
+        "kind": "other",
+        "start": 4029,
+        "end": 4242
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Leonida Jazz Radio | Full Radio Station (36 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.056Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Leonida Jazz Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/07ca594a17b4f80f",
+      "playlistId": null,
+      "title": "Modaji",
+      "artist": "Dave Grusin",
+      "youtube": {
+        "id": "13V3vbCH4cw",
+        "kind": "other",
+        "start": 5782,
+        "end": 6240
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Leonida Jazz Radio | Full Radio Station (36 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.056Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Leonida Jazz Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/367b026a0b613130",
+      "playlistId": null,
+      "title": "Friends and Strangers",
+      "artist": "Dave Grusin",
+      "youtube": {
+        "id": "13V3vbCH4cw",
+        "kind": "other",
+        "start": 1938,
+        "end": 2262
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Leonida Jazz Radio | Full Radio Station (36 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.056Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Leonida Jazz Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/cf65978008bc8ae0",
+      "playlistId": null,
+      "title": "Mr. Groove",
+      "artist": "Euge Groove",
+      "youtube": {
+        "id": "13V3vbCH4cw",
+        "kind": "other",
+        "start": 9475,
+        "end": 9794
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Leonida Jazz Radio | Full Radio Station (36 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.056Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Leonida Jazz Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/3d7a3f560909a8dc",
+      "playlistId": null,
+      "title": "Humpty Dumpty",
+      "artist": "Placebo",
+      "youtube": {
+        "id": "13V3vbCH4cw",
+        "kind": "other",
+        "start": 2652,
+        "end": 2871
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Leonida Jazz Radio | Full Radio Station (36 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.056Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Leonida Jazz Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/a2fafbf4204fdccf",
+      "playlistId": null,
+      "title": "Wild Dog",
+      "artist": "Stanley Clarke, George Duke",
+      "youtube": {
+        "id": "13V3vbCH4cw",
+        "kind": "other",
+        "start": 9794,
+        "end": 10100
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Leonida Jazz Radio | Full Radio Station (36 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.056Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Leonida Jazz Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/c8fd2a3b7bc4025c",
+      "playlistId": null,
+      "title": "Birdland",
+      "artist": "Weather Report",
+      "youtube": {
+        "id": "13V3vbCH4cw",
+        "kind": "other",
+        "start": 8683,
+        "end": 9056
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Leonida Jazz Radio | Full Radio Station (36 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.056Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Leonida Jazz Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/9ed5e150a54322ff",
+      "playlistId": null,
+      "title": "Blowin' Smoke",
+      "artist": "BADBADNOTGOOD, Randy Brecker",
+      "youtube": {
+        "id": "13V3vbCH4cw",
+        "kind": "other",
+        "start": 5126,
+        "end": 5360
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Leonida Jazz Radio | Full Radio Station (36 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.056Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Leonida Jazz Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/3a702e6b470468e4",
+      "playlistId": null,
+      "title": "Hotel Alphonso",
+      "artist": "Joe Armon-Jones",
+      "youtube": {
+        "id": "13V3vbCH4cw",
+        "kind": "other",
+        "start": 994,
+        "end": 1289
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Leonida Jazz Radio | Full Radio Station (36 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.056Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Leonida Jazz Radio game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/0fc22ed7b15e5569",
+      "playlistId": null,
+      "title": "Que Viva Chango",
+      "artist": "Albita Rodríguez & Willy Chirino",
+      "youtube": {
+        "id": "GqLYAUj9Gco",
+        "kind": "other",
+        "start": 1190,
+        "end": 1481
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Radio La Ola | Full Radio Station (25 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.507Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Radio La Ola game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/da2b312b0ea9e767",
+      "playlistId": null,
+      "title": "Que Bueno Baila Usted",
+      "artist": "Benny Moré",
+      "youtube": {
+        "id": "GqLYAUj9Gco",
+        "kind": "other",
+        "start": 488,
+        "end": 707
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Radio La Ola | Full Radio Station (25 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.507Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Radio La Ola game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/4a035912c6531bd4",
+      "playlistId": null,
+      "title": "Besito de coco",
+      "artist": "Celia Cruz, Justo Betancourt, Johnny Pacheco & Papo Lucca",
+      "youtube": {
+        "id": "GqLYAUj9Gco",
+        "kind": "other",
+        "start": 6664,
+        "end": 7003
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Radio La Ola | Full Radio Station (25 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.507Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Radio La Ola game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/3ad95963880605bf",
+      "playlistId": null,
+      "title": "Anacaona",
+      "artist": "Cheo Feliciano",
+      "youtube": {
+        "id": "GqLYAUj9Gco",
+        "kind": "other",
+        "start": 4797,
+        "end": 5058
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Radio La Ola | Full Radio Station (25 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.507Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Radio La Ola game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/e9e9b4d4b70cdcbb",
+      "playlistId": null,
+      "title": "Brujeria",
+      "artist": "El Gran Combo de Puerto Rico",
+      "youtube": {
+        "id": "GqLYAUj9Gco",
+        "kind": "other",
+        "start": 5367,
+        "end": 5672
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Radio La Ola | Full Radio Station (25 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.507Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Radio La Ola game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/f2f4db06b4af5ffc",
+      "playlistId": null,
+      "title": "No Hay Cama Pa' Tanta Gente",
+      "artist": "El Gran Combo de Puerto Rico",
+      "youtube": {
+        "id": "GqLYAUj9Gco",
+        "kind": "other",
+        "start": 2949,
+        "end": 3288
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Radio La Ola | Full Radio Station (25 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.507Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Radio La Ola game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/63d820bf979ac63e",
+      "playlistId": null,
+      "title": "La Cartera",
+      "artist": "Orquesta Harlow, Larry Harlow, Junior Gonzalez",
+      "youtube": {
+        "id": "GqLYAUj9Gco",
+        "kind": "other",
+        "start": 3799,
+        "end": 4205
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Radio La Ola | Full Radio Station (25 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.507Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Radio La Ola game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/6da114a232b368cb",
+      "playlistId": null,
+      "title": "Catalina la O",
+      "artist": "Pete “El Conde” Rodríguez",
+      "youtube": {
+        "id": "GqLYAUj9Gco",
+        "kind": "other",
+        "start": 6347,
+        "end": 6664
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Radio La Ola | Full Radio Station (25 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.507Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Radio La Ola game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/c7c7e9e07e52361d",
+      "playlistId": null,
+      "title": "Ligia Elena",
+      "artist": "Rubén Blades, Willie Colón",
+      "youtube": {
+        "id": "GqLYAUj9Gco",
+        "kind": "other",
+        "start": 7501,
+        "end": 7852
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Radio La Ola | Full Radio Station (25 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.507Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Radio La Ola game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/3de49691b8c45e8c",
+      "playlistId": null,
+      "title": "Pedro Navaja",
+      "artist": "Willie Colón, Rubén Blades",
+      "youtube": {
+        "id": "GqLYAUj9Gco",
+        "kind": "other",
+        "start": 1481,
+        "end": 1928
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Radio La Ola | Full Radio Station (25 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.507Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Radio La Ola game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/9928748d3f71bc66",
+      "playlistId": null,
+      "title": "Everything I Own",
+      "artist": "Ken Boothe",
+      "youtube": {
+        "id": "HCpVk2SHjTs",
+        "kind": "other",
+        "start": 890,
+        "end": 1060
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Radio On-U | Full Radio Station (16 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.957Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Radio On-U game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/0d0b6a2a6978e1f2",
+      "playlistId": null,
+      "title": "Black Panta",
+      "artist": "Lee Perry & The Upsetters",
+      "youtube": {
+        "id": "HCpVk2SHjTs",
+        "kind": "other",
+        "start": 1430,
+        "end": 1631
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Radio On-U | Full Radio Station (16 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:23.957Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Radio On-U game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/ae655e1000e4f1d2",
+      "playlistId": null,
+      "title": "Off The Grid",
+      "artist": "!!! ft. Meah Pace",
+      "youtube": {
+        "id": "kyaZvQSUF4k",
+        "kind": "other",
+        "start": 7115,
+        "end": 7341
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Stockyard FM | Full Radio Station (37 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.409Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Stockyard FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/f0a530c9a620bc92",
+      "playlistId": null,
+      "title": "Paradise",
+      "artist": "ANOTR",
+      "youtube": {
+        "id": "kyaZvQSUF4k",
+        "kind": "other",
+        "start": 4820,
+        "end": 5054
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Stockyard FM | Full Radio Station (37 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.409Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Stockyard FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/d68ef0e7af77bdce",
+      "playlistId": null,
+      "title": "Emerge",
+      "artist": "Fischerspooner",
+      "youtube": {
+        "id": "kyaZvQSUF4k",
+        "kind": "other",
+        "start": 1626,
+        "end": 1936
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Stockyard FM | Full Radio Station (37 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.409Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Stockyard FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/a0c5cbed1c2e3643",
+      "playlistId": null,
+      "title": "STORM I",
+      "artist": "GENER8ION, Yung Lean",
+      "youtube": {
+        "id": "kyaZvQSUF4k",
+        "kind": "other",
+        "start": 1206,
+        "end": 1429
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Stockyard FM | Full Radio Station (37 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.409Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Stockyard FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/cf1a532093b9c4d6",
+      "playlistId": null,
+      "title": "Afterimage",
+      "artist": "Justice ft. RIMON",
+      "youtube": {
+        "id": "kyaZvQSUF4k",
+        "kind": "other",
+        "start": 3769,
+        "end": 4100
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Stockyard FM | Full Radio Station (37 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.409Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Stockyard FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/4a74501209a79a1d",
+      "playlistId": null,
+      "title": "One Night/All Night",
+      "artist": "Justice, Tame Impala",
+      "youtube": {
+        "id": "kyaZvQSUF4k",
+        "kind": "other",
+        "start": 5802,
+        "end": 6072
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Stockyard FM | Full Radio Station (37 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.409Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Stockyard FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/62023225f435610a",
+      "playlistId": null,
+      "title": "Across That Fine Line",
+      "artist": "Nation of Language",
+      "youtube": {
+        "id": "kyaZvQSUF4k",
+        "kind": "other",
+        "start": 8980,
+        "end": 9287
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Stockyard FM | Full Radio Station (37 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.409Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Stockyard FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/7de4b3acc8dc9717",
+      "playlistId": null,
+      "title": "Even Angels Ghost",
+      "artist": "Overmono, Kindora",
+      "youtube": {
+        "id": "kyaZvQSUF4k",
+        "kind": "other",
+        "start": 6072,
+        "end": 6413
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Stockyard FM | Full Radio Station (37 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.409Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Stockyard FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/ddbdeed11b29b07f",
+      "playlistId": null,
+      "title": "MILLION DOLLAR BABY",
+      "artist": "Tommy Richman",
+      "youtube": {
+        "id": "kyaZvQSUF4k",
+        "kind": "other",
+        "start": 8215,
+        "end": 8381
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Stockyard FM | Full Radio Station (37 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.409Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Stockyard FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/14b5878d29c49f54",
+      "playlistId": null,
+      "title": "Abu Simbel",
+      "artist": "WhoMadeWho, Rampa",
+      "youtube": {
+        "id": "kyaZvQSUF4k",
+        "kind": "other",
+        "start": 7555,
+        "end": 7911
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Stockyard FM | Full Radio Station (37 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.409Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Stockyard FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/67077b00f3e551d5",
+      "playlistId": null,
+      "title": "What Love Is",
+      "artist": "Zimmer90",
+      "youtube": {
+        "id": "kyaZvQSUF4k",
+        "kind": "other",
+        "start": 5054,
+        "end": 5287
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Stockyard FM | Full Radio Station (37 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.409Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Stockyard FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/3d2cbfab6f8f4233",
+      "playlistId": null,
+      "title": "Only One",
+      "artist": "Fcukers",
+      "youtube": {
+        "id": "kyaZvQSUF4k",
+        "kind": "other",
+        "start": 1429,
+        "end": 1626
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Stockyard FM | Full Radio Station (37 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.409Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Stockyard FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/f4f7259c412510a5",
+      "playlistId": null,
+      "title": "Ou Paka Gangster",
+      "artist": "Barikad Crew",
+      "youtube": {
+        "id": "zYTQuZuzSqY",
+        "kind": "other",
+        "start": 946,
+        "end": 1024
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - The Sniper of La Perle | Full Mixtape (22 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.880Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the The Sniper of La Perle game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/d2b3e7d632b96b4b",
+      "playlistId": null,
+      "title": "Imma Zoe",
+      "artist": "Black Dada",
+      "youtube": {
+        "id": "zYTQuZuzSqY",
+        "kind": "other",
+        "end": 110
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - The Sniper of La Perle | Full Mixtape (22 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.880Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the The Sniper of La Perle game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/ac844584a226c2d8",
+      "playlistId": null,
+      "title": "La Familia",
+      "artist": "Djakout",
+      "youtube": {
+        "id": "zYTQuZuzSqY",
+        "kind": "other",
+        "start": 1689,
+        "end": 1783
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - The Sniper of La Perle | Full Mixtape (22 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:24.880Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the The Sniper of La Perle game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/33bf07ee739ab346",
+      "playlistId": null,
+      "title": "Shakedown",
+      "artist": "Bob Seger",
+      "youtube": {
+        "id": "-RwK09PE-lw",
+        "kind": "other",
+        "start": 5823,
+        "end": 6150
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - V-Rock | Full Radio Station (69 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.361Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the V-Rock game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/fa56dfe95ebdfc48",
+      "playlistId": null,
+      "title": "Ride Like the Wind",
+      "artist": "Christopher Cross",
+      "youtube": {
+        "id": "-RwK09PE-lw",
+        "kind": "other",
+        "start": 8161,
+        "end": 8426
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - V-Rock | Full Radio Station (69 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.361Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the V-Rock game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/d6ee0ea570f9ed58",
+      "playlistId": null,
+      "title": "Right Down the Line",
+      "artist": "Gerry Rafferty",
+      "youtube": {
+        "id": "-RwK09PE-lw",
+        "kind": "other",
+        "start": 14623,
+        "end": 14883
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - V-Rock | Full Radio Station (69 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.361Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the V-Rock game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/63f512bc88c1e0c9",
+      "playlistId": null,
+      "title": "Naughty Naughty",
+      "artist": "John Parr",
+      "youtube": {
+        "id": "-RwK09PE-lw",
+        "kind": "other",
+        "start": 1232,
+        "end": 1451
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - V-Rock | Full Radio Station (69 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.361Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the V-Rock game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/f928667b1190f99f",
+      "playlistId": null,
+      "title": "Love the One You're With",
+      "artist": "Stephen Stills",
+      "youtube": {
+        "id": "-RwK09PE-lw",
+        "kind": "other",
+        "start": 2399,
+        "end": 2588
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - V-Rock | Full Radio Station (69 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.361Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the V-Rock game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/8598036fa2db041e",
+      "playlistId": null,
+      "title": "Rooms on Fire",
+      "artist": "Stevie Nicks",
+      "youtube": {
+        "id": "-RwK09PE-lw",
+        "kind": "other",
+        "start": 12313,
+        "end": 12585
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - V-Rock | Full Radio Station (69 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.361Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the V-Rock game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/9007012f306a0768",
+      "playlistId": null,
+      "title": "Rock The Casbah",
+      "artist": "The Clash",
+      "youtube": {
+        "id": "-RwK09PE-lw",
+        "kind": "other",
+        "start": 11103,
+        "end": 11447
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - V-Rock | Full Radio Station (69 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.361Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the V-Rock game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/7ee97e1bdee76109",
+      "playlistId": null,
+      "title": "Emotional Rescue",
+      "artist": "The Rolling Stones",
+      "youtube": {
+        "id": "-RwK09PE-lw",
+        "kind": "other",
+        "start": 11447,
+        "end": 11762
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - V-Rock | Full Radio Station (69 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.361Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the V-Rock game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/2dfee09e260e5646",
+      "playlistId": null,
+      "title": "The Wild One, Forever",
+      "artist": "Tom Petty",
+      "youtube": {
+        "id": "-RwK09PE-lw",
+        "kind": "other",
+        "start": 6701,
+        "end": 6940
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - V-Rock | Full Radio Station (69 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.361Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the V-Rock game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/6f02fb9327a4e7f2",
+      "playlistId": null,
+      "title": "Wildflowers",
+      "artist": "Tom Petty",
+      "youtube": {
+        "id": "-RwK09PE-lw",
+        "kind": "other",
+        "start": 14438,
+        "end": 14623
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - V-Rock | Full Radio Station (69 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.361Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the V-Rock game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/c487a882e2351ff7",
+      "playlistId": null,
+      "title": "Between Two Worlds",
+      "artist": "Tom Petty",
+      "youtube": {
+        "id": "-RwK09PE-lw",
+        "kind": "other",
+        "start": 9770,
+        "end": 10142
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - V-Rock | Full Radio Station (69 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.361Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the V-Rock game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/068f4570d7de146d",
+      "playlistId": null,
+      "title": "Lawyers, Guns and Money",
+      "artist": "Warren Zevon",
+      "youtube": {
+        "id": "-RwK09PE-lw",
+        "kind": "other",
+        "start": 4564,
+        "end": 4763
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - V-Rock | Full Radio Station (69 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.361Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the V-Rock game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/0228df5471983dd5",
+      "playlistId": null,
+      "title": "Unforgettable",
+      "artist": "French Montana, Swae Lee",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 13153,
+        "end": 13406
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/38130c7c7fe83d27",
+      "playlistId": null,
+      "title": "Pound Town",
+      "artist": "Sexyy Red, Tay Keith",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 2919,
+        "end": 3039
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/3dbc0f0418ca7756",
+      "playlistId": null,
+      "title": "Rock N Roll",
+      "artist": "Central Cee",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 1573,
+        "end": 1688
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/26cb9f99d7922dd8",
+      "playlistId": null,
+      "title": "IKYFL",
+      "artist": "Tee Grizzley",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 3774,
+        "end": 3981
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/258237cdbfe96afc",
+      "playlistId": null,
+      "title": "RHYNO",
+      "artist": "Travis Scott",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 15944,
+        "end": 16107
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/cff0862c01f49c75",
+      "playlistId": null,
+      "title": "712PM",
+      "artist": "Future",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 14201,
+        "end": 14366
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/a2a79717e6fab852",
+      "playlistId": null,
+      "title": "Go Go Go",
+      "artist": "BunnaB",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 2777,
+        "end": 2919
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/cdccb72d301b41d1",
+      "playlistId": null,
+      "title": "Rake It Up",
+      "artist": "Yo Gotti, Nicki Minaj",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 14366,
+        "end": 14708
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/7b7755e924380e89",
+      "playlistId": null,
+      "title": "Maybach Coupe",
+      "artist": "Key Glock & Tay Keith",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 8750,
+        "end": 8900
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/c7825fbcf9467941",
+      "playlistId": null,
+      "title": "7.62 God",
+      "artist": "Pooh Shiesty",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 4549,
+        "end": 4714
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/2ae46828543b1cf2",
+      "playlistId": null,
+      "title": "Back On The Road",
+      "artist": "Icewear Vezzo",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 1476,
+        "end": 1573
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/d96e00470134d443",
+      "playlistId": null,
+      "title": "Blow a Check",
+      "artist": "Zoey Dollaz",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 9613,
+        "end": 9802
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/dbf374537dfa7cb1",
+      "playlistId": null,
+      "title": "Soak City",
+      "artist": "310babii ft. Mustard, Tyga, Blueface, OhGeesy & BlueBucksClan",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 574,
+        "end": 883
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/9749c7f451d4e9a7",
+      "playlistId": null,
+      "title": "Hoochie Coochie",
+      "artist": "Sexyy Red",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 7261,
+        "end": 7417
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/a3591345be0528c2",
+      "playlistId": null,
+      "title": "No Flockin’",
+      "artist": "Kodak Black",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 14044,
+        "end": 14201
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/fac6dfac230a3647",
+      "playlistId": null,
+      "title": "Bad and Boujee",
+      "artist": "Migos & Lil Uzi Vert",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 7652,
+        "end": 8061
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/99c7281a49e19af2",
+      "playlistId": null,
+      "title": "Dum, Dumb, and Dumber",
+      "artist": "Lil Baby, Young Thug, Future",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 2356,
+        "end": 2672
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/d12665c17315c579",
+      "playlistId": null,
+      "title": "Roll in Peace",
+      "artist": "Kodak Black, XXXTENTACION",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 9802,
+        "end": 10086
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/f71e555fecd8cdda",
+      "playlistId": null,
+      "title": "SkeeYee",
+      "artist": "Sexyy Red",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 3981,
+        "end": 4159
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:25.809Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City Rap Radio (VCRR) game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/3e14f1a32368ca3c",
+      "playlistId": null,
+      "title": "International Man",
+      "artist": "Champion, BAKEY, Jamakabi",
+      "youtube": {
+        "id": "5EEEOXYH4f4",
+        "kind": "other",
+        "start": 2372,
+        "end": 2487
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Worldwide FM | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.365Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Worldwide FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/bcfe9a32f11cae82",
+      "playlistId": null,
+      "title": "Yoppa Ratta",
+      "artist": "DONGURIZU",
+      "youtube": {
+        "id": "5EEEOXYH4f4",
+        "kind": "other",
+        "start": 977,
+        "end": 1160
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Worldwide FM | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.365Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Worldwide FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/b59e165c6c13fdee",
+      "playlistId": null,
+      "title": "Fanga",
+      "artist": "Narasimha",
+      "youtube": {
+        "id": "5EEEOXYH4f4",
+        "kind": "other",
+        "start": 1732,
+        "end": 1900
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Worldwide FM | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.365Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Worldwide FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/3d4bcbe0e7c71eda",
+      "playlistId": null,
+      "title": "Aaj Shanibar",
+      "artist": "Rupa",
+      "youtube": {
+        "id": "5EEEOXYH4f4",
+        "kind": "other",
+        "start": 1354,
+        "end": 1540
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Worldwide FM | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.365Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Worldwide FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/5ea641ccd95a3d94",
+      "playlistId": null,
+      "title": "Free As The Wind",
+      "artist": "The Crusaders",
+      "youtube": {
+        "id": "5EEEOXYH4f4",
+        "kind": "other",
+        "start": 479,
+        "end": 605
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Worldwide FM | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.365Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Worldwide FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/2496d66a61a6544d",
+      "playlistId": null,
+      "title": "NO ME BUSQUES",
+      "artist": "Omar Apollo",
+      "youtube": {
+        "id": "5EEEOXYH4f4",
+        "kind": "other",
+        "start": 2625,
+        "end": 2753
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Worldwide FM | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.365Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Worldwide FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/262c7de31493daef",
+      "playlistId": null,
+      "title": "Mine O' Mine",
+      "artist": "Aluna, Jayda G",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 9068,
+        "end": 9352
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/4d89c4fafff32430",
+      "playlistId": null,
+      "title": "Break Free",
+      "artist": "Ariana Grande, Zedd",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 10374,
+        "end": 10594
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/ada19536ceb7f808",
+      "playlistId": null,
+      "title": "Prove It To You",
+      "artist": "Brittany Howard",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 5513,
+        "end": 5707
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/beac0efdde47883a",
+      "playlistId": null,
+      "title": "Cola",
+      "artist": "CamelPhat, Elderbrook",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 6395,
+        "end": 6618
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/cd3a9000b3575ced",
+      "playlistId": null,
+      "title": "Love Sex Magic",
+      "artist": "Ciara, Justin Timberlake",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 12348,
+        "end": 12710
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/68bb173d4cac31a4",
+      "playlistId": null,
+      "title": "Around The World",
+      "artist": "Daft Punk",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 2111,
+        "end": 2347
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/fd49898ecf7b490e",
+      "playlistId": null,
+      "title": "Persuasive",
+      "artist": "Doechii, SZA",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 19545,
+        "end": 19714
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/e3293b87d1f8c35b",
+      "playlistId": null,
+      "title": "Hold On, We're Going Home",
+      "artist": "Drake, Majid Jordan",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "end": 202
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/3fa798205c68a8d7",
+      "playlistId": null,
+      "title": "DARE",
+      "artist": "Gorillaz, Shaun Ryder, Roses Gabor",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 16229,
+        "end": 16626
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/7a0b68f2512ab808",
+      "playlistId": null,
+      "title": "What You Waiting For?",
+      "artist": "Gwen Stefani",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 19241,
+        "end": 19545
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/775929fab7b91c9a",
+      "playlistId": null,
+      "title": "Rich Girl",
+      "artist": "Gwen Stefani, Eve",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 5707,
+        "end": 5925
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/6f0e455b0bf93bac",
+      "playlistId": null,
+      "title": "Wild Ones",
+      "artist": "Jessie Murph, Jelly Roll",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 2347,
+        "end": 2612
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/be90ec89ebb62a75",
+      "playlistId": null,
+      "title": "Friends",
+      "artist": "Justin Bieber, BloodPop®",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 6989,
+        "end": 7272
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/87bea63ab0bc2319",
+      "playlistId": null,
+      "title": "Gabriela",
+      "artist": "KATSEYE",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 3299,
+        "end": 3663
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/80cc803bb71183b6",
+      "playlistId": null,
+      "title": "Motivation",
+      "artist": "Kelly Rowland, Lil Wayne",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 11350,
+        "end": 11705
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/ad18637210041d97",
+      "playlistId": null,
+      "title": "Give Me All Your Luvin'",
+      "artist": "Madonna, Nicki Minaj, M.I.A.",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 8860,
+        "end": 9068
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/98ae658523e9e526",
+      "playlistId": null,
+      "title": "Lean On",
+      "artist": "Major Lazer, DJ Snake, MØ",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 2612,
+        "end": 2790
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/8b4f7ffada344083",
+      "playlistId": null,
+      "title": "Got Your Money",
+      "artist": "Ol' Dirty Bastard, Kelis",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 17491,
+        "end": 17730
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/05959386725b1907",
+      "playlistId": null,
+      "title": "Show Me Love",
+      "artist": "Robyn",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 20478,
+        "end": 20702
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/721f348b69aebde0",
+      "playlistId": null,
+      "title": "People Watching",
+      "artist": "Sam Fender",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 20175,
+        "end": 20478
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/6d6d83b7b395676b",
+      "playlistId": null,
+      "title": "HEAT",
+      "artist": "Tove Lo, SG Lewis",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 17279,
+        "end": 17491
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/2cd3d860771fd58f",
+      "playlistId": null,
+      "title": "Girls",
+      "artist": "TSHA, Rose Gray",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 12904,
+        "end": 13107
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/d645945923deaed8",
+      "playlistId": null,
+      "title": "DJ Got Us Fallin' In Love",
+      "artist": "Usher, Pitbull",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 3897,
+        "end": 4124
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/7de66ed4ac16da4e",
+      "playlistId": null,
+      "title": "Lazy",
+      "artist": "X-Press 2, David Byrne",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 4124,
+        "end": 4492
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/c04f1799cfe1f594",
+      "playlistId": null,
+      "title": "Go Easy",
+      "artist": "Dua Lipa",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 8660,
+        "end": 8860
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/0ad459fbe1a557c3",
+      "playlistId": null,
+      "title": "So Hot",
+      "artist": "Prospa ft. Halsey",
+      "youtube": {
+        "id": "Y_ELedvsw7U",
+        "kind": "other",
+        "start": 1391,
+        "end": 1556
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Flash FM | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:26.895Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Flash FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/46acb0e46b29be27",
+      "playlistId": null,
+      "title": "Vanity Kills",
+      "artist": "ABC",
+      "youtube": {
+        "id": "ZF_ae0Nyb5A",
+        "kind": "other",
+        "start": 19243,
+        "end": 19476
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Vice City FM | Full Radio Station (72 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:27.345Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/390a7dc442ee8294",
+      "playlistId": null,
+      "title": "Imagination",
+      "artist": "Belouis Some",
+      "youtube": {
+        "id": "ZF_ae0Nyb5A",
+        "kind": "other",
+        "start": 2605,
+        "end": 2925
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Vice City FM | Full Radio Station (72 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:27.345Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/83e2b3580918c6df",
+      "playlistId": null,
+      "title": "Loverboy",
+      "artist": "Billy Ocean",
+      "youtube": {
+        "id": "ZF_ae0Nyb5A",
+        "kind": "other",
+        "start": 13453,
+        "end": 13770
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Vice City FM | Full Radio Station (72 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:27.345Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/8baf1e1464621b90",
+      "playlistId": null,
+      "title": "A Good Heart",
+      "artist": "Feargal Sharkey",
+      "youtube": {
+        "id": "ZF_ae0Nyb5A",
+        "kind": "other",
+        "start": 12377,
+        "end": 12666
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Vice City FM | Full Radio Station (72 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:27.345Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/8922ae8f21a3dda1",
+      "playlistId": null,
+      "title": "Land Of Confusion",
+      "artist": "Genesis",
+      "youtube": {
+        "id": "ZF_ae0Nyb5A",
+        "kind": "other",
+        "start": 6520,
+        "end": 6904
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Vice City FM | Full Radio Station (72 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:27.345Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/e07e46162e1bbec3",
+      "playlistId": null,
+      "title": "Another Life",
+      "artist": "Kano",
+      "youtube": {
+        "id": "ZF_ae0Nyb5A",
+        "kind": "other",
+        "start": 20272,
+        "end": 20716
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Vice City FM | Full Radio Station (72 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:27.345Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/c69bee046ef745c7",
+      "playlistId": null,
+      "title": "I'm Alright",
+      "artist": "Kenny Loggins",
+      "youtube": {
+        "id": "ZF_ae0Nyb5A",
+        "kind": "other",
+        "start": 11445,
+        "end": 11749
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Vice City FM | Full Radio Station (72 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:27.345Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/4049bff1e0a503e7",
+      "playlistId": null,
+      "title": "Blow the House Down",
+      "artist": "Living In A Box",
+      "youtube": {
+        "id": "ZF_ae0Nyb5A",
+        "kind": "other",
+        "start": 14975,
+        "end": 15253
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Vice City FM | Full Radio Station (72 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:27.345Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/220b3348b087846d",
+      "playlistId": null,
+      "title": "Thieves Like Us",
+      "artist": "New Order",
+      "youtube": {
+        "id": "ZF_ae0Nyb5A",
+        "kind": "other",
+        "start": 1128,
+        "end": 1371
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Vice City FM | Full Radio Station (72 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:27.345Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/c14254fe2af7230b",
+      "playlistId": null,
+      "title": "Infatuation",
+      "artist": "Rod Stewart",
+      "youtube": {
+        "id": "ZF_ae0Nyb5A",
+        "kind": "other",
+        "start": 5951,
+        "end": 6253
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Vice City FM | Full Radio Station (72 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:27.345Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/b507d21baeb5f5d3",
+      "playlistId": null,
+      "title": "Passion",
+      "artist": "The Flirts",
+      "youtube": {
+        "id": "ZF_ae0Nyb5A",
+        "kind": "other",
+        "start": 11126,
+        "end": 11445
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Vice City FM | Full Radio Station (72 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:27.345Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    },
+    {
+      "recordingId": "recordings/bb07f46cc12d8183",
+      "playlistId": null,
+      "title": "This Is the Day",
+      "artist": "The The",
+      "youtube": {
+        "id": "ZF_ae0Nyb5A",
+        "kind": "other",
+        "start": 8581,
+        "end": 8932
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Vice City FM | Full Radio Station (72 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-11T20:11:27.345Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The standalone searches did not yield a confirmed link. This fallback is the matching chapter from the Vice City FM game mix, bounded by the indexed timestamps. Chapter index: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/gta-6.ts"
+    }
+  ]
+}

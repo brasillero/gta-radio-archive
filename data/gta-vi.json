@@ -5017,6 +5017,12 @@
       "media": {
         "spotify": {
           "id": "6GIS7ZcmRF994mnU0Fgi2O"
+        },
+        "youtube": {
+          "id": "gYU6LoX2MAw",
+          "kind": "other",
+          "start": 829,
+          "end": 1067
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -5193,6 +5199,11 @@
       "media": {
         "spotify": {
           "id": "0LtlZUDZ016cvT9Dp7J21j"
+        },
+        "youtube": {
+          "id": "gYU6LoX2MAw",
+          "kind": "other",
+          "end": 156
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -5285,6 +5296,12 @@
       "media": {
         "spotify": {
           "id": "1ydHBt9OC9Uq1CePkbdK6a"
+        },
+        "youtube": {
+          "id": "gYU6LoX2MAw",
+          "kind": "other",
+          "start": 6268,
+          "end": 6670
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -5390,7 +5407,14 @@
       "playlistId": "gta-vi/afrobank-fm/playlists/original-lineup",
       "recordingId": "recordings/0ad9deba8f31157b",
       "position": 29,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "gYU6LoX2MAw",
+          "kind": "other",
+          "start": 4207,
+          "end": 4447
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -5465,6 +5489,12 @@
       "media": {
         "spotify": {
           "id": "7EOVhRHqIg2DlPwb1f1Pml"
+        },
+        "youtube": {
+          "id": "Z_Kcq0-wmJ4",
+          "kind": "other",
+          "start": 2879,
+          "end": 3074
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -5541,6 +5571,12 @@
       "media": {
         "spotify": {
           "id": "7GIBwtwVahJvvpot8g4Z4V"
+        },
+        "youtube": {
+          "id": "Z_Kcq0-wmJ4",
+          "kind": "other",
+          "start": 2113,
+          "end": 2359
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -5601,6 +5637,12 @@
       "media": {
         "spotify": {
           "id": "2Cc2pcZcLpfgHnPMFs4tzh"
+        },
+        "youtube": {
+          "id": "Z_Kcq0-wmJ4",
+          "kind": "other",
+          "start": 4143,
+          "end": 4401
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -5625,6 +5667,12 @@
       "media": {
         "spotify": {
           "id": "50PU05RTGva8laKDwxED9Y"
+        },
+        "youtube": {
+          "id": "Z_Kcq0-wmJ4",
+          "kind": "other",
+          "start": 4764,
+          "end": 4904
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -5637,6 +5685,12 @@
       "media": {
         "spotify": {
           "id": "3JRk1Mcrgk5odqu3uZSfdy"
+        },
+        "youtube": {
+          "id": "Z_Kcq0-wmJ4",
+          "kind": "other",
+          "start": 3074,
+          "end": 3344
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -5761,6 +5815,12 @@
       "media": {
         "spotify": {
           "id": "2aRaNcTqICfwz9hvqaxr3Z"
+        },
+        "youtube": {
+          "id": "Z_Kcq0-wmJ4",
+          "kind": "other",
+          "start": 373,
+          "end": 534
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -5829,6 +5889,12 @@
       "media": {
         "spotify": {
           "id": "2v4NP088R6LUgFBDF9JqBg"
+        },
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 5144,
+          "end": 5374
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -5889,6 +5955,12 @@
       "media": {
         "spotify": {
           "id": "7AKaUvMxAw88jMdy9wXYFW"
+        },
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 1928,
+          "end": 2228
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -5930,7 +6002,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/7c5cf95e785393f4",
       "position": 11,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 1434,
+          "end": 1669
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -5938,7 +6017,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/a6ff47dd660103b5",
       "position": 12,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 4331,
+          "end": 4568
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -5946,7 +6032,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/f580a8e4a9428db3",
       "position": 13,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 192,
+          "end": 403
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": "GTA Wiki’s Spotify link resolves to a recording without the credited remix name."
     },
@@ -5954,7 +6047,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/756aa0bea3b8c4ff",
       "position": 14,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 2460,
+          "end": 2661
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -5962,7 +6062,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/e299665fa09d8e82",
       "position": 15,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 5596,
+          "end": 6035
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -5970,7 +6077,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/e8aa18e75a1cb41d",
       "position": 16,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 5374,
+          "end": 5596
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -5978,7 +6092,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/3166f0b31171825d",
       "position": 17,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 6253,
+          "end": 6444
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -5986,7 +6107,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/3994ca1516fab7c0",
       "position": 18,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 3332,
+          "end": 3649
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -6010,7 +6138,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/b3f90ee04e99e049",
       "position": 20,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 4568,
+          "end": 4763
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -6018,7 +6153,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/6253a322da9e2d2c",
       "position": 21,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 403,
+          "end": 620
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -6026,7 +6168,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/614f3b64db38e396",
       "position": 22,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 3649,
+          "end": 3879
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -6042,7 +6191,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/9e43da20db2c18f2",
       "position": 24,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 6035,
+          "end": 6253
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -6058,7 +6214,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/fed9a5f9ac4a63da",
       "position": 26,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 4105,
+          "end": 4331
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -6066,7 +6229,14 @@
       "playlistId": "gta-vi/circoloco-records-radio/playlists/original-lineup",
       "recordingId": "recordings/aaad8b0a9a7483c7",
       "position": 27,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Kvarw9q9Zh4",
+          "kind": "other",
+          "start": 1229,
+          "end": 1434
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -6077,6 +6247,12 @@
       "media": {
         "spotify": {
           "id": "1LiN0Z98FkR1t0m8KmLcAH"
+        },
+        "youtube": {
+          "id": "qtrFpZpj13g",
+          "kind": "other",
+          "start": 4615,
+          "end": 4815
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -6165,6 +6341,12 @@
       "media": {
         "spotify": {
           "id": "2I8R6q0jiDVPslenoohZL2"
+        },
+        "youtube": {
+          "id": "qtrFpZpj13g",
+          "kind": "other",
+          "start": 339,
+          "end": 568
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -6205,6 +6387,12 @@
       "media": {
         "spotify": {
           "id": "4zTSSrtsaVVjT3RZKQ1Gqn"
+        },
+        "youtube": {
+          "id": "qtrFpZpj13g",
+          "kind": "other",
+          "start": 4069,
+          "end": 4381
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -6281,6 +6469,12 @@
       "media": {
         "spotify": {
           "id": "2FSGUA0gFgGeQdprjtGM2M"
+        },
+        "youtube": {
+          "id": "qtrFpZpj13g",
+          "kind": "other",
+          "start": 3875,
+          "end": 4069
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -6341,6 +6535,12 @@
       "media": {
         "spotify": {
           "id": "6aP9dmJnNK8OPNsdBlxyu8"
+        },
+        "youtube": {
+          "id": "qtrFpZpj13g",
+          "kind": "other",
+          "start": 852,
+          "end": 1068
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -6413,6 +6613,12 @@
       "media": {
         "spotify": {
           "id": "7C4vU8eaEn0tfCQWZaIeoB"
+        },
+        "youtube": {
+          "id": "qtrFpZpj13g",
+          "kind": "other",
+          "start": 1613,
+          "end": 1850
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -6521,6 +6727,12 @@
       "media": {
         "spotify": {
           "id": "4Ox97hNeJSWFCZ8vp76vog"
+        },
+        "youtube": {
+          "id": "ZSCLM_kGzkU",
+          "kind": "other",
+          "start": 5277,
+          "end": 5523
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -6573,6 +6785,12 @@
       "media": {
         "spotify": {
           "id": "1kEp3Po9RUPm11N5ITOUWx"
+        },
+        "youtube": {
+          "id": "ZSCLM_kGzkU",
+          "kind": "other",
+          "start": 8120,
+          "end": 8402
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -6601,6 +6819,12 @@
       "media": {
         "spotify": {
           "id": "0FmCLEHfINGqwlyzvklNqy"
+        },
+        "youtube": {
+          "id": "ZSCLM_kGzkU",
+          "kind": "other",
+          "start": 5853,
+          "end": 6173
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -6613,6 +6837,12 @@
       "media": {
         "spotify": {
           "id": "73oaAjfHAtUJDtul0QFlfs"
+        },
+        "youtube": {
+          "id": "ZSCLM_kGzkU",
+          "kind": "other",
+          "start": 6724,
+          "end": 6994
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -6733,6 +6963,12 @@
       "media": {
         "spotify": {
           "id": "0hzamRAPFezrDRkq61WIdS"
+        },
+        "youtube": {
+          "id": "ZSCLM_kGzkU",
+          "kind": "other",
+          "start": 10251,
+          "end": 10453
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -6777,6 +7013,11 @@
       "media": {
         "spotify": {
           "id": "22uZ8sPzkovoQG4Cu39Pqe"
+        },
+        "youtube": {
+          "id": "ZSCLM_kGzkU",
+          "kind": "other",
+          "end": 265
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -6789,6 +7030,12 @@
       "media": {
         "spotify": {
           "id": "0jkeRqlWciqKxU3iHQfdWj"
+        },
+        "youtube": {
+          "id": "ZSCLM_kGzkU",
+          "kind": "other",
+          "start": 4718,
+          "end": 5008
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -7049,6 +7296,12 @@
       "media": {
         "spotify": {
           "id": "5Sw4NiI7SniktcUwPweTvs"
+        },
+        "youtube": {
+          "id": "ZSCLM_kGzkU",
+          "kind": "other",
+          "start": 7623,
+          "end": 7882
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -7077,6 +7330,12 @@
       "media": {
         "spotify": {
           "id": "05Sgj1Hx03ZXc57gsV1kfX"
+        },
+        "youtube": {
+          "id": "ZSCLM_kGzkU",
+          "kind": "other",
+          "start": 4207,
+          "end": 4454
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -7369,6 +7628,12 @@
       "media": {
         "spotify": {
           "id": "5Djof0IgvGDl5RN0TZnNgT"
+        },
+        "youtube": {
+          "id": "Hr4UgN6UbSw",
+          "kind": "other",
+          "start": 8996,
+          "end": 9534
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -7521,6 +7786,12 @@
       "media": {
         "spotify": {
           "id": "1E6caAhjKnBEGcO4tgoVJ0"
+        },
+        "youtube": {
+          "id": "Hr4UgN6UbSw",
+          "kind": "other",
+          "start": 2941,
+          "end": 3342
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -7641,6 +7912,12 @@
       "media": {
         "spotify": {
           "id": "5ZPqHW450bjKLNqSBT9YlA"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 9068,
+          "end": 9352
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -7653,6 +7930,12 @@
       "media": {
         "spotify": {
           "id": "12KUFSHFgT0XCoiSlvdQi4"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 10374,
+          "end": 10594
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -7697,6 +7980,12 @@
       "media": {
         "spotify": {
           "id": "4Z7kVvEhQ3jqhskvmcrgfW"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 5513,
+          "end": 5707
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -7721,6 +8010,12 @@
       "media": {
         "spotify": {
           "id": "0aL5jEWqfIwNDB3tdzyzH4"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 6395,
+          "end": 6618
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -7797,6 +8092,12 @@
       "media": {
         "spotify": {
           "id": "7mpphDB37X6Vu8Wk00Q4Im"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 12348,
+          "end": 12710
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -7822,7 +8123,14 @@
       "playlistId": "gta-vi/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/68bb173d4cac31a4",
       "position": 15,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 2111,
+          "end": 2347
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": "This is the radio edit. GTA Wiki also links a radio edit. The credits do not identify the broadcast edit."
     },
@@ -7849,6 +8157,12 @@
       "media": {
         "spotify": {
           "id": "67v2UHujFruxWrDmjPYxD6"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 19545,
+          "end": 19714
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -7861,6 +8175,11 @@
       "media": {
         "spotify": {
           "id": "6jdOi5U5LBzQrc4c1VT983"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "end": 202
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8001,6 +8320,12 @@
       "media": {
         "spotify": {
           "id": "4Hff1IjRbLGeLgFgxvHflk"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 16229,
+          "end": 16626
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8013,6 +8338,12 @@
       "media": {
         "spotify": {
           "id": "7bZsx7Zif6FIhrcZrh0LVm"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 19241,
+          "end": 19545
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8025,6 +8356,12 @@
       "media": {
         "spotify": {
           "id": "2Y2q7PkD7lvuWr8YaZfWuv"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 5707,
+          "end": 5925
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8053,6 +8390,12 @@
       "media": {
         "spotify": {
           "id": "2kE2HFBFkJ0VMw3igxYohz"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 2347,
+          "end": 2612
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8097,6 +8440,12 @@
       "media": {
         "spotify": {
           "id": "7iNIg7XDEaYECfWD5dJ9Va"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 6989,
+          "end": 7272
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8109,6 +8458,12 @@
       "media": {
         "spotify": {
           "id": "1xOqGUkyxGQRdCvGpvWKmL"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 3299,
+          "end": 3663
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8137,6 +8492,12 @@
       "media": {
         "spotify": {
           "id": "2KwsQT0rz6Itdt4g2v3TXz"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 11350,
+          "end": 11705
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8229,6 +8590,12 @@
       "media": {
         "spotify": {
           "id": "3OamQk7ujdrVlMzmx06Kyi"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 8860,
+          "end": 9068
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8241,6 +8608,12 @@
       "media": {
         "spotify": {
           "id": "01aTsQoKoeXofSTvKuunzv"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 2612,
+          "end": 2790
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8329,6 +8702,12 @@
       "media": {
         "spotify": {
           "id": "6YYd5MLpu45J0uLrMdivF7"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 17491,
+          "end": 17730
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8370,7 +8749,14 @@
       "playlistId": "gta-vi/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/05959386725b1907",
       "position": 53,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 20478,
+          "end": 20702
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": "This is the radio version. The credits do not identify the broadcast edit."
     },
@@ -8397,6 +8783,12 @@
       "media": {
         "spotify": {
           "id": "6gBjUipB0ZxHd1BvwdJTDQ"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 20175,
+          "end": 20478
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8521,6 +8913,12 @@
       "media": {
         "spotify": {
           "id": "3Du9k9oZz7DJCMZviju2lD"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 17279,
+          "end": 17491
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8533,6 +8931,12 @@
       "media": {
         "spotify": {
           "id": "5XWwqKNVlQO07sdngDh8iL"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 12904,
+          "end": 13107
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8561,6 +8965,12 @@
       "media": {
         "spotify": {
           "id": "4356Typ82hUiFAynbLYbPn"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 3897,
+          "end": 4124
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8589,6 +8999,12 @@
       "media": {
         "spotify": {
           "id": "1aHHLS0UHnRHGVlEvZrWB9"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 4124,
+          "end": 4492
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8633,6 +9049,12 @@
       "media": {
         "spotify": {
           "id": "3SLoSFMLOb9jcMsdgyQnOJ"
+        },
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 8660,
+          "end": 8860
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8702,7 +9124,14 @@
       "playlistId": "gta-vi/flash-fm/playlists/original-lineup",
       "recordingId": "recordings/0ad459fbe1a557c3",
       "position": 76,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Y_ELedvsw7U",
+          "kind": "other",
+          "start": 1391,
+          "end": 1556
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -8921,6 +9350,12 @@
       "media": {
         "spotify": {
           "id": "2HUZVffVPXvqnrml0gXggp"
+        },
+        "youtube": {
+          "id": "-P5WQoSdhHg",
+          "kind": "other",
+          "start": 221,
+          "end": 404
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -8933,6 +9368,12 @@
       "media": {
         "spotify": {
           "id": "5MU3vcXv3EUpW6Ig2Lwsvs"
+        },
+        "youtube": {
+          "id": "-P5WQoSdhHg",
+          "kind": "other",
+          "start": 2279,
+          "end": 2540
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9021,6 +9462,12 @@
       "media": {
         "spotify": {
           "id": "6oR89LkoK2vJZvg5uOWLsz"
+        },
+        "youtube": {
+          "id": "-P5WQoSdhHg",
+          "kind": "other",
+          "start": 851,
+          "end": 1054
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9045,6 +9492,12 @@
       "media": {
         "spotify": {
           "id": "18n0zch7bRo453Iwq98xYf"
+        },
+        "youtube": {
+          "id": "-P5WQoSdhHg",
+          "kind": "other",
+          "start": 3789,
+          "end": 3956
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9057,6 +9510,12 @@
       "media": {
         "spotify": {
           "id": "3MxAT7MRx7V0CL3tVtJby1"
+        },
+        "youtube": {
+          "id": "-P5WQoSdhHg",
+          "kind": "other",
+          "start": 4739,
+          "end": 4899
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9069,6 +9528,12 @@
       "media": {
         "spotify": {
           "id": "2IygpAGpJMr45ngOGHaTsJ"
+        },
+        "youtube": {
+          "id": "-P5WQoSdhHg",
+          "kind": "other",
+          "start": 1472,
+          "end": 1727
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9097,6 +9562,12 @@
       "media": {
         "spotify": {
           "id": "2X67K1KTLBg9EU2dMUQC42"
+        },
+        "youtube": {
+          "id": "-P5WQoSdhHg",
+          "kind": "other",
+          "start": 1950,
+          "end": 2279
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9121,6 +9592,12 @@
       "media": {
         "spotify": {
           "id": "20p0zLM8245xqgmMotPGA9"
+        },
+        "youtube": {
+          "id": "W_e5eUNgIqE",
+          "kind": "other",
+          "start": 4766,
+          "end": 5093
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9165,6 +9642,12 @@
       "media": {
         "spotify": {
           "id": "36tOpYpo1omPwIab8ebEkW"
+        },
+        "youtube": {
+          "id": "W_e5eUNgIqE",
+          "kind": "other",
+          "start": 1011,
+          "end": 1376
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9193,6 +9676,12 @@
       "media": {
         "spotify": {
           "id": "6sHsXIJoEN5JpdkGMQDJxt"
+        },
+        "youtube": {
+          "id": "W_e5eUNgIqE",
+          "kind": "other",
+          "start": 8519,
+          "end": 8832
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9205,6 +9694,12 @@
       "media": {
         "spotify": {
           "id": "5hF2LnbkpnXCkksMSeWcxZ"
+        },
+        "youtube": {
+          "id": "W_e5eUNgIqE",
+          "kind": "other",
+          "start": 1708,
+          "end": 1980
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9281,6 +9776,12 @@
       "media": {
         "spotify": {
           "id": "5mNV8Mz59bzyuQ53gTw0c0"
+        },
+        "youtube": {
+          "id": "W_e5eUNgIqE",
+          "kind": "other",
+          "start": 4543,
+          "end": 4766
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9325,6 +9826,12 @@
       "media": {
         "spotify": {
           "id": "6EhWEvgOrOfqMcnuwIkbiL"
+        },
+        "youtube": {
+          "id": "W_e5eUNgIqE",
+          "kind": "other",
+          "start": 5890,
+          "end": 6142
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9353,6 +9860,12 @@
       "media": {
         "spotify": {
           "id": "69lC45tadXSDUoxkqMqhmS"
+        },
+        "youtube": {
+          "id": "W_e5eUNgIqE",
+          "kind": "other",
+          "start": 9380,
+          "end": 9641
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9509,6 +10022,12 @@
       "media": {
         "spotify": {
           "id": "5bJ796cOnGBzSN5bm4mwMj"
+        },
+        "youtube": {
+          "id": "W_e5eUNgIqE",
+          "kind": "other",
+          "start": 7253,
+          "end": 7511
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9521,6 +10040,12 @@
       "media": {
         "spotify": {
           "id": "183rFHy125HinXrxjTMx0b"
+        },
+        "youtube": {
+          "id": "W_e5eUNgIqE",
+          "kind": "other",
+          "start": 6955,
+          "end": 7253
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9549,6 +10074,12 @@
       "media": {
         "spotify": {
           "id": "6UvtZfguvJBwxU6wXsG21R"
+        },
+        "youtube": {
+          "id": "W_e5eUNgIqE",
+          "kind": "other",
+          "start": 5652,
+          "end": 5890
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -9950,7 +10481,14 @@
       "playlistId": "gta-vi/kaleidoscope-fm/playlists/original-lineup",
       "recordingId": "recordings/730cc8137cca4aaa",
       "position": 1,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "vSgT06Fwrb4",
+          "kind": "other",
+          "start": 1078,
+          "end": 1317
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -10069,6 +10607,12 @@
       "media": {
         "spotify": {
           "id": "2PTW4LHwGnHyyoaY43Ky5b"
+        },
+        "youtube": {
+          "id": "vSgT06Fwrb4",
+          "kind": "other",
+          "start": 2559,
+          "end": 2923
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10129,6 +10673,12 @@
       "media": {
         "spotify": {
           "id": "5QSVpE681VhS2IE53oX4GW"
+        },
+        "youtube": {
+          "id": "vSgT06Fwrb4",
+          "kind": "other",
+          "start": 4543,
+          "end": 4758
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10183,7 +10733,14 @@
       "playlistId": "gta-vi/kaleidoscope-fm/playlists/original-lineup",
       "recordingId": "recordings/81d9482aa4cb021a",
       "position": 17,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "vSgT06Fwrb4",
+          "kind": "other",
+          "start": 3237,
+          "end": 3598
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -10287,6 +10844,12 @@
       "media": {
         "spotify": {
           "id": "284dZP2uHiNlX2NitwREww"
+        },
+        "youtube": {
+          "id": "13V3vbCH4cw",
+          "kind": "other",
+          "start": 9317,
+          "end": 9475
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10315,6 +10878,11 @@
       "media": {
         "spotify": {
           "id": "7EdQ9Z80HAKiISr1MZABpZ"
+        },
+        "youtube": {
+          "id": "13V3vbCH4cw",
+          "kind": "other",
+          "end": 235
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10375,6 +10943,12 @@
       "media": {
         "spotify": {
           "id": "0QM8IOYgFzvWcBYn0oi0Cs"
+        },
+        "youtube": {
+          "id": "13V3vbCH4cw",
+          "kind": "other",
+          "start": 6517,
+          "end": 6883
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10403,6 +10977,12 @@
       "media": {
         "spotify": {
           "id": "0MaM0yE9EdQEJwDfs6EAZ9"
+        },
+        "youtube": {
+          "id": "13V3vbCH4cw",
+          "kind": "other",
+          "start": 4029,
+          "end": 4242
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10415,6 +10995,12 @@
       "media": {
         "spotify": {
           "id": "6zHhmNqcs0XvAOXJAUHWOg"
+        },
+        "youtube": {
+          "id": "13V3vbCH4cw",
+          "kind": "other",
+          "start": 5782,
+          "end": 6240
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10424,7 +11010,14 @@
       "playlistId": "gta-vi/leonida-jazz-radio/playlists/original-lineup",
       "recordingId": "recordings/367b026a0b613130",
       "position": 16,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "13V3vbCH4cw",
+          "kind": "other",
+          "start": 1938,
+          "end": 2262
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": "GTA Wiki’s Spotify target reported the recording unavailable in the public embed."
     },
@@ -10467,6 +11060,12 @@
       "media": {
         "spotify": {
           "id": "16hiBwYiCd0crSiBtCXsMN"
+        },
+        "youtube": {
+          "id": "13V3vbCH4cw",
+          "kind": "other",
+          "start": 9475,
+          "end": 9794
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10572,6 +11171,12 @@
       "media": {
         "spotify": {
           "id": "6Pay1MRTDwHol3hrnZ3vti"
+        },
+        "youtube": {
+          "id": "13V3vbCH4cw",
+          "kind": "other",
+          "start": 2652,
+          "end": 2871
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10632,6 +11237,12 @@
       "media": {
         "spotify": {
           "id": "0Qljs40KuiXwB0ZAZzqUXX"
+        },
+        "youtube": {
+          "id": "13V3vbCH4cw",
+          "kind": "other",
+          "start": 9794,
+          "end": 10100
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10676,6 +11287,12 @@
       "media": {
         "spotify": {
           "id": "19vVghIuHm3IAfN4xpRF3q"
+        },
+        "youtube": {
+          "id": "13V3vbCH4cw",
+          "kind": "other",
+          "start": 8683,
+          "end": 9056
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10685,7 +11302,14 @@
       "playlistId": "gta-vi/leonida-jazz-radio/playlists/original-lineup",
       "recordingId": "recordings/9ed5e150a54322ff",
       "position": 34,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "13V3vbCH4cw",
+          "kind": "other",
+          "start": 5126,
+          "end": 5360
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -10696,6 +11320,12 @@
       "media": {
         "spotify": {
           "id": "7a1n0Ywe4SpXdpF84Jsa0T"
+        },
+        "youtube": {
+          "id": "13V3vbCH4cw",
+          "kind": "other",
+          "start": 994,
+          "end": 1289
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10724,6 +11354,12 @@
       "media": {
         "spotify": {
           "id": "0YP93THuleQuYZdSCdkFtC"
+        },
+        "youtube": {
+          "id": "GqLYAUj9Gco",
+          "kind": "other",
+          "start": 1190,
+          "end": 1481
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10748,6 +11384,12 @@
       "media": {
         "spotify": {
           "id": "0O8Gf1dTGNbEaSYSGk1pcS"
+        },
+        "youtube": {
+          "id": "GqLYAUj9Gco",
+          "kind": "other",
+          "start": 488,
+          "end": 707
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10792,6 +11434,12 @@
       "media": {
         "spotify": {
           "id": "7H7YcUZaz37ZqY0CsyqN8M"
+        },
+        "youtube": {
+          "id": "GqLYAUj9Gco",
+          "kind": "other",
+          "start": 6664,
+          "end": 7003
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10820,6 +11468,12 @@
       "media": {
         "spotify": {
           "id": "15IdUJipLDBKq0jtI33oWA"
+        },
+        "youtube": {
+          "id": "GqLYAUj9Gco",
+          "kind": "other",
+          "start": 4797,
+          "end": 5058
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10832,6 +11486,12 @@
       "media": {
         "spotify": {
           "id": "0k1hbeZodoEw34FAdbh8xM"
+        },
+        "youtube": {
+          "id": "GqLYAUj9Gco",
+          "kind": "other",
+          "start": 5367,
+          "end": 5672
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10844,6 +11504,12 @@
       "media": {
         "spotify": {
           "id": "6InAsgddPjAcuF7mSHDT8K"
+        },
+        "youtube": {
+          "id": "GqLYAUj9Gco",
+          "kind": "other",
+          "start": 2949,
+          "end": 3288
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10968,6 +11634,12 @@
       "media": {
         "spotify": {
           "id": "1mpKcP8f2gQrInkh2FLb1N"
+        },
+        "youtube": {
+          "id": "GqLYAUj9Gco",
+          "kind": "other",
+          "start": 3799,
+          "end": 4205
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -10996,6 +11668,12 @@
       "media": {
         "spotify": {
           "id": "5Rhiq6p1Eddnr70X0ICMb4"
+        },
+        "youtube": {
+          "id": "GqLYAUj9Gco",
+          "kind": "other",
+          "start": 6347,
+          "end": 6664
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11024,6 +11702,12 @@
       "media": {
         "spotify": {
           "id": "38UKG3bIB4gT3EzQqE3eEm"
+        },
+        "youtube": {
+          "id": "GqLYAUj9Gco",
+          "kind": "other",
+          "start": 7501,
+          "end": 7852
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11052,6 +11736,12 @@
       "media": {
         "spotify": {
           "id": "7aKs8kWKKau0SDgaeyZMAX"
+        },
+        "youtube": {
+          "id": "GqLYAUj9Gco",
+          "kind": "other",
+          "start": 1481,
+          "end": 1928
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11224,6 +11914,12 @@
       "media": {
         "spotify": {
           "id": "3yGdLMObhf3IbmzfLohAAh"
+        },
+        "youtube": {
+          "id": "HCpVk2SHjTs",
+          "kind": "other",
+          "start": 890,
+          "end": 1060
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11236,6 +11932,12 @@
       "media": {
         "spotify": {
           "id": "6VFDjkFPpdraFPiCBTTBS5"
+        },
+        "youtube": {
+          "id": "HCpVk2SHjTs",
+          "kind": "other",
+          "start": 1430,
+          "end": 1631
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11337,6 +12039,12 @@
       "media": {
         "spotify": {
           "id": "4y2OemUjvs15S4oHui3Rv7"
+        },
+        "youtube": {
+          "id": "kyaZvQSUF4k",
+          "kind": "other",
+          "start": 7115,
+          "end": 7341
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11349,6 +12057,12 @@
       "media": {
         "spotify": {
           "id": "35zBE6B2fTGuYsFPfnLx1l"
+        },
+        "youtube": {
+          "id": "kyaZvQSUF4k",
+          "kind": "other",
+          "start": 4820,
+          "end": 5054
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11421,6 +12135,12 @@
       "media": {
         "spotify": {
           "id": "3bI1g9RRpYnrBzLvnaq2pl"
+        },
+        "youtube": {
+          "id": "kyaZvQSUF4k",
+          "kind": "other",
+          "start": 1626,
+          "end": 1936
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11433,6 +12153,12 @@
       "media": {
         "spotify": {
           "id": "75kRRY9tR1RsymoFSbTFJB"
+        },
+        "youtube": {
+          "id": "kyaZvQSUF4k",
+          "kind": "other",
+          "start": 1206,
+          "end": 1429
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11477,6 +12203,12 @@
       "media": {
         "spotify": {
           "id": "4IsbtqsROVspyi7kzh3Vkx"
+        },
+        "youtube": {
+          "id": "kyaZvQSUF4k",
+          "kind": "other",
+          "start": 3769,
+          "end": 4100
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11489,6 +12221,12 @@
       "media": {
         "spotify": {
           "id": "2Oidi4pAbR9X81PBaV71N8"
+        },
+        "youtube": {
+          "id": "kyaZvQSUF4k",
+          "kind": "other",
+          "start": 5802,
+          "end": 6072
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11565,6 +12303,12 @@
       "media": {
         "spotify": {
           "id": "0naG5PyrfwJQ0xtuQ1BGCM"
+        },
+        "youtube": {
+          "id": "kyaZvQSUF4k",
+          "kind": "other",
+          "start": 8980,
+          "end": 9287
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11593,6 +12337,12 @@
       "media": {
         "spotify": {
           "id": "428xFofpMSCCMl2PZvBN6q"
+        },
+        "youtube": {
+          "id": "kyaZvQSUF4k",
+          "kind": "other",
+          "start": 6072,
+          "end": 6413
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11685,6 +12435,12 @@
       "media": {
         "spotify": {
           "id": "5AJ9hqTS2wcFQCELCFRO7A"
+        },
+        "youtube": {
+          "id": "kyaZvQSUF4k",
+          "kind": "other",
+          "start": 8215,
+          "end": 8381
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11725,6 +12481,12 @@
       "media": {
         "spotify": {
           "id": "4WJ4jbkCbsgmeWPGRLJta6"
+        },
+        "youtube": {
+          "id": "kyaZvQSUF4k",
+          "kind": "other",
+          "start": 7555,
+          "end": 7911
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11737,6 +12499,12 @@
       "media": {
         "spotify": {
           "id": "6eF2psRQNVS3EbIZ1q5NV3"
+        },
+        "youtube": {
+          "id": "kyaZvQSUF4k",
+          "kind": "other",
+          "start": 5054,
+          "end": 5287
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -11777,6 +12545,12 @@
       "media": {
         "spotify": {
           "id": "2Df1qZun61Mrj4xo6ndtTy"
+        },
+        "youtube": {
+          "id": "kyaZvQSUF4k",
+          "kind": "other",
+          "start": 1429,
+          "end": 1626
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -12785,6 +13559,12 @@
       "media": {
         "spotify": {
           "id": "3B54sVLJ402zGa6Xm4YGNe"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 13153,
+          "end": 13406
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -12829,6 +13609,12 @@
       "media": {
         "spotify": {
           "id": "4KSRdah26ypIXVNZPHmzO3"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 2919,
+          "end": 3039
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -12883,7 +13669,14 @@
       "playlistId": "gta-vi/vice-city-rap-radio/playlists/original-lineup",
       "recordingId": "recordings/3dbc0f0418ca7756",
       "position": 11,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 1573,
+          "end": 1688
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -13038,6 +13831,12 @@
       "media": {
         "spotify": {
           "id": "3ZxGI5giGDjAT2CL2V9p8f"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 3774,
+          "end": 3981
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -13050,6 +13849,12 @@
       "media": {
         "spotify": {
           "id": "2NliF6CtlWolNA0Jzkw4ba"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 15944,
+          "end": 16107
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -13122,6 +13927,12 @@
       "media": {
         "spotify": {
           "id": "3rVMvWZ80QQUdZjbvJhNqy"
+        },
+        "youtube": {
+          "id": "ZF_ae0Nyb5A",
+          "kind": "other",
+          "start": 19243,
+          "end": 19476
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -13150,6 +13961,12 @@
       "media": {
         "spotify": {
           "id": "0DJFfzpoWz0wiaBzqcSeuh"
+        },
+        "youtube": {
+          "id": "ZF_ae0Nyb5A",
+          "kind": "other",
+          "start": 2605,
+          "end": 2925
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -13194,6 +14011,12 @@
       "media": {
         "spotify": {
           "id": "1rG2EZw9GJuBPleLhS64sn"
+        },
+        "youtube": {
+          "id": "ZF_ae0Nyb5A",
+          "kind": "other",
+          "start": 13453,
+          "end": 13770
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -13410,6 +14233,12 @@
       "media": {
         "spotify": {
           "id": "4umQbcdBF3YVsNBvvnFLiX"
+        },
+        "youtube": {
+          "id": "ZF_ae0Nyb5A",
+          "kind": "other",
+          "start": 12377,
+          "end": 12666
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -13454,6 +14283,12 @@
       "media": {
         "spotify": {
           "id": "1pykBtYMrfffioNp0RfZlu"
+        },
+        "youtube": {
+          "id": "ZF_ae0Nyb5A",
+          "kind": "other",
+          "start": 6520,
+          "end": 6904
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -13574,6 +14409,12 @@
       "media": {
         "spotify": {
           "id": "7ljCQ6dcWEfRuFHHxs1OCQ"
+        },
+        "youtube": {
+          "id": "ZF_ae0Nyb5A",
+          "kind": "other",
+          "start": 20272,
+          "end": 20716
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -13586,6 +14427,12 @@
       "media": {
         "spotify": {
           "id": "7vJnM5FUcOV3xAKJHSSUWj"
+        },
+        "youtube": {
+          "id": "ZF_ae0Nyb5A",
+          "kind": "other",
+          "start": 11445,
+          "end": 11749
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -13662,6 +14509,12 @@
       "media": {
         "spotify": {
           "id": "32gUZ2KVkmL7rae8z0AeoL"
+        },
+        "youtube": {
+          "id": "ZF_ae0Nyb5A",
+          "kind": "other",
+          "start": 14975,
+          "end": 15253
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -13722,6 +14575,12 @@
       "media": {
         "spotify": {
           "id": "0kQTkXqjtWSPCM2D14cGq3"
+        },
+        "youtube": {
+          "id": "ZF_ae0Nyb5A",
+          "kind": "other",
+          "start": 1128,
+          "end": 1371
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -13814,6 +14673,12 @@
       "media": {
         "spotify": {
           "id": "3ONQHqfJFlOqD5k0hQNmhH"
+        },
+        "youtube": {
+          "id": "ZF_ae0Nyb5A",
+          "kind": "other",
+          "start": 5951,
+          "end": 6253
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -14002,6 +14867,12 @@
       "media": {
         "spotify": {
           "id": "4PKvKkQ9nnU8BVcTqve2WB"
+        },
+        "youtube": {
+          "id": "ZF_ae0Nyb5A",
+          "kind": "other",
+          "start": 11126,
+          "end": 11445
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -14110,6 +14981,12 @@
       "media": {
         "spotify": {
           "id": "3FjYAj4hg5KiXpVAMjpLKq"
+        },
+        "youtube": {
+          "id": "ZF_ae0Nyb5A",
+          "kind": "other",
+          "start": 8581,
+          "end": 8932
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -14298,6 +15175,12 @@
       "media": {
         "spotify": {
           "id": "303oOLP2Jf6M4rke52qItM"
+        },
+        "youtube": {
+          "id": "-RwK09PE-lw",
+          "kind": "other",
+          "start": 5823,
+          "end": 6150
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -14326,6 +15209,12 @@
       "media": {
         "spotify": {
           "id": "2ibiJCDgb0N53RXRtYsDtg"
+        },
+        "youtube": {
+          "id": "-RwK09PE-lw",
+          "kind": "other",
+          "start": 8161,
+          "end": 8426
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -14498,6 +15387,12 @@
       "media": {
         "spotify": {
           "id": "2Xb6wJYGi0QXwURw5WWvI5"
+        },
+        "youtube": {
+          "id": "-RwK09PE-lw",
+          "kind": "other",
+          "start": 14623,
+          "end": 14883
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -14622,6 +15517,12 @@
       "media": {
         "spotify": {
           "id": "7dyaRJOrRnfobcE5jxZgZz"
+        },
+        "youtube": {
+          "id": "-RwK09PE-lw",
+          "kind": "other",
+          "start": 1232,
+          "end": 1451
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -14810,6 +15711,12 @@
       "media": {
         "spotify": {
           "id": "3NNkJwiHucP5QyUEAIMXra"
+        },
+        "youtube": {
+          "id": "-RwK09PE-lw",
+          "kind": "other",
+          "start": 2399,
+          "end": 2588
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -14838,6 +15745,12 @@
       "media": {
         "spotify": {
           "id": "0QVlQTzp10Tj4Xql9ZRJzo"
+        },
+        "youtube": {
+          "id": "-RwK09PE-lw",
+          "kind": "other",
+          "start": 12313,
+          "end": 12585
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -14882,6 +15795,12 @@
       "media": {
         "spotify": {
           "id": "56KqaFSGTb7ifpt16t5Y1N"
+        },
+        "youtube": {
+          "id": "-RwK09PE-lw",
+          "kind": "other",
+          "start": 11103,
+          "end": 11447
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -14942,6 +15861,12 @@
       "media": {
         "spotify": {
           "id": "7hM7Csj4aLKIkSGaYYeqNG"
+        },
+        "youtube": {
+          "id": "-RwK09PE-lw",
+          "kind": "other",
+          "start": 11447,
+          "end": 11762
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15082,6 +16007,12 @@
       "media": {
         "spotify": {
           "id": "6I3JRwx6jAF3wozmy6uiYW"
+        },
+        "youtube": {
+          "id": "-RwK09PE-lw",
+          "kind": "other",
+          "start": 6701,
+          "end": 6940
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15094,6 +16025,12 @@
       "media": {
         "spotify": {
           "id": "2Pr1nZpt8A8WP7QYpyq6L3"
+        },
+        "youtube": {
+          "id": "-RwK09PE-lw",
+          "kind": "other",
+          "start": 14438,
+          "end": 14623
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15106,6 +16043,12 @@
       "media": {
         "spotify": {
           "id": "7aSOQIbnPKwq3PE4oYKyjZ"
+        },
+        "youtube": {
+          "id": "-RwK09PE-lw",
+          "kind": "other",
+          "start": 9770,
+          "end": 10142
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15198,6 +16141,12 @@
       "media": {
         "spotify": {
           "id": "64dHj8ZxaI2Wj0brEehVMN"
+        },
+        "youtube": {
+          "id": "-RwK09PE-lw",
+          "kind": "other",
+          "start": 4564,
+          "end": 4763
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15334,6 +16283,12 @@
       "media": {
         "spotify": {
           "id": "6jWgK2vZf9sRbX6jxaZDot"
+        },
+        "youtube": {
+          "id": "5EEEOXYH4f4",
+          "kind": "other",
+          "start": 2372,
+          "end": 2487
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15398,6 +16353,12 @@
       "media": {
         "spotify": {
           "id": "117OGGbxlfymL40prwoRgZ"
+        },
+        "youtube": {
+          "id": "5EEEOXYH4f4",
+          "kind": "other",
+          "start": 977,
+          "end": 1160
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15651,6 +16612,12 @@
       "media": {
         "spotify": {
           "id": "2DykxprHbMOi4HlOGVXBo3"
+        },
+        "youtube": {
+          "id": "5EEEOXYH4f4",
+          "kind": "other",
+          "start": 1732,
+          "end": 1900
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15695,6 +16662,12 @@
       "media": {
         "spotify": {
           "id": "31KWQUc0jo0qjZeqduEovA"
+        },
+        "youtube": {
+          "id": "5EEEOXYH4f4",
+          "kind": "other",
+          "start": 1354,
+          "end": 1540
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15739,6 +16712,12 @@
       "media": {
         "spotify": {
           "id": "4Uvi0dLlajo5hz1Vsnu7Cc"
+        },
+        "youtube": {
+          "id": "5EEEOXYH4f4",
+          "kind": "other",
+          "start": 479,
+          "end": 605
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15807,6 +16786,12 @@
       "media": {
         "spotify": {
           "id": "4uJTuWY1iJmyXWUtBPEKKt"
+        },
+        "youtube": {
+          "id": "5EEEOXYH4f4",
+          "kind": "other",
+          "start": 2625,
+          "end": 2753
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15872,6 +16857,12 @@
       "media": {
         "spotify": {
           "id": "3FSwpQ9dBZBeBV6UdYHI2R"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 14201,
+          "end": 14366
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15881,7 +16872,14 @@
       "playlistId": "gta-vi/vice-city-rap-radio/playlists/bodega-the-dj",
       "recordingId": "recordings/a2a79717e6fab852",
       "position": 5,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 2777,
+          "end": 2919
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -15908,6 +16906,12 @@
       "media": {
         "spotify": {
           "id": "4knL4iPxPOZjQzTUlELGSY"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 14366,
+          "end": 14708
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15917,7 +16921,14 @@
       "playlistId": "gta-vi/vice-city-rap-radio/playlists/bodega-the-dj",
       "recordingId": "recordings/7b7755e924380e89",
       "position": 8,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 8750,
+          "end": 8900
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -15936,6 +16947,12 @@
       "media": {
         "spotify": {
           "id": "7w77k7yCaDOMe25fYxnzit"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 4549,
+          "end": 4714
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15948,6 +16965,12 @@
       "media": {
         "spotify": {
           "id": "3t28pPwRuFHYbjA6NRqlSi"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 1476,
+          "end": 1573
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -15960,6 +16983,12 @@
       "media": {
         "spotify": {
           "id": "3IKaK0z2lNVzX6gBH2ReDw"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 9613,
+          "end": 9802
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -16040,6 +17069,12 @@
       "media": {
         "spotify": {
           "id": "2EYdheS1WcwbBv8bRmbvvW"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 574,
+          "end": 883
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -16267,6 +17302,12 @@
       "media": {
         "spotify": {
           "id": "7ygjfxmmkgPN0nbyYOMD2T"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 7261,
+          "end": 7417
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -16318,6 +17359,12 @@
       "media": {
         "spotify": {
           "id": "34oWbFBfGEElvgO0a5c9V4"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 14044,
+          "end": 14201
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -16338,6 +17385,12 @@
       "media": {
         "spotify": {
           "id": "0M9ydKzuF3oZTfYYPfaGX1"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 7652,
+          "end": 8061
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -16511,6 +17564,12 @@
       "media": {
         "spotify": {
           "id": "4IKvw1OdeTJIN3g4zWE38f"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 2356,
+          "end": 2672
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -16587,6 +17646,12 @@
       "media": {
         "spotify": {
           "id": "40oKW22ZNNkEdZLJTScaQI"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 9802,
+          "end": 10086
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -16675,6 +17740,12 @@
       "media": {
         "spotify": {
           "id": "7icwQvajsokotDfM3tefW6"
+        },
+        "youtube": {
+          "id": "LxdLqlBJIV0",
+          "kind": "other",
+          "start": 3981,
+          "end": 4159
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -16776,6 +17847,12 @@
       "media": {
         "spotify": {
           "id": "4tmDzJIHYQj37Hyvv9HEce"
+        },
+        "youtube": {
+          "id": "zYTQuZuzSqY",
+          "kind": "other",
+          "start": 946,
+          "end": 1024
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
@@ -16801,7 +17878,13 @@
       "playlistId": "gta-vi/the-sniper-of-la-perle/playlists/unlockable-playlist",
       "recordingId": "recordings/d2b3e7d632b96b4b",
       "position": 5,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "zYTQuZuzSqY",
+          "kind": "other",
+          "end": 110
+        }
+      },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
       "notes": null
     },
@@ -16841,6 +17924,12 @@
       "media": {
         "spotify": {
           "id": "69p4ns3IPFjYEJ15MpwZYf"
+        },
+        "youtube": {
+          "id": "zYTQuZuzSqY",
+          "kind": "other",
+          "start": 1689,
+          "end": 1783
         }
       },
       "sourceUrl": "https://www.rockstargames.com/VI/credits#gta-media",
