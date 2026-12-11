@@ -3519,6 +3519,12 @@
       "media": {
         "spotify": {
           "id": "2OaDuNfF6tT6RJSgbfc5Dl"
+        },
+        "youtube": {
+          "id": "HC0-_v7oql4",
+          "kind": "other",
+          "start": 224,
+          "end": 484
         }
       },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
@@ -3624,6 +3630,12 @@
       "media": {
         "spotify": {
           "id": "21fQcgKqU6hdPJKlZVvGPF"
+        },
+        "youtube": {
+          "id": "HC0-_v7oql4",
+          "kind": "other",
+          "start": 1368,
+          "end": 1493
         }
       },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
@@ -3684,6 +3696,12 @@
       "media": {
         "spotify": {
           "id": "3BExnYCJuZdIwm2hPdjzDo"
+        },
+        "youtube": {
+          "id": "HC0-_v7oql4",
+          "kind": "other",
+          "start": 2096,
+          "end": 2271
         }
       },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Grand_Theft_Auto_IV",
@@ -3728,6 +3746,12 @@
       "media": {
         "spotify": {
           "id": "0Y9dxToE4XjLzQVrOrv7rr"
+        },
+        "youtube": {
+          "id": "HC0-_v7oql4",
+          "kind": "other",
+          "start": 2605,
+          "end": 2739
         }
       },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
@@ -3740,6 +3764,12 @@
       "media": {
         "spotify": {
           "id": "6WlkmR6nCyliMWDmUdAxlp"
+        },
+        "youtube": {
+          "id": "HC0-_v7oql4",
+          "kind": "other",
+          "start": 2739,
+          "end": 2831
         }
       },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
@@ -3873,6 +3903,12 @@
       "media": {
         "spotify": {
           "id": "6rvTQwMRAoNbO4LhWd3agl"
+        },
+        "youtube": {
+          "id": "HC0-_v7oql4",
+          "kind": "other",
+          "start": 3783,
+          "end": 3916
         }
       },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
@@ -4422,6 +4458,12 @@
       "media": {
         "spotify": {
           "id": "0aGvcIUEdMq9PelZIGJOBU"
+        },
+        "youtube": {
+          "id": "rJvoeLBVccw",
+          "kind": "other",
+          "start": 942,
+          "end": 1163
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Journey#Tracklist",
@@ -4607,6 +4649,12 @@
       "media": {
         "spotify": {
           "id": "6HTYCpsZU4uAaVibXydKTF"
+        },
+        "youtube": {
+          "id": "2FtTnv_hLmE",
+          "kind": "other",
+          "start": 4109,
+          "end": 4444
         }
       },
       "sourceUrl": "https://gta.wiki/w/K109_The_Studio#Grand_Theft_Auto_IV",
@@ -5063,6 +5111,12 @@
       "media": {
         "spotify": {
           "id": "0ETYq8WqqAzTcXfwqwD2iF"
+        },
+        "youtube": {
+          "id": "STobvX5-i9I",
+          "kind": "other",
+          "start": 1606,
+          "end": 1788
         }
       },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Grand_Theft_Auto_IV",
@@ -5107,6 +5161,12 @@
       "media": {
         "spotify": {
           "id": "3GeQrdOKBhoHmIat2ZMiqn"
+        },
+        "youtube": {
+          "id": "STobvX5-i9I",
+          "kind": "other",
+          "start": 1480,
+          "end": 1606
         }
       },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Grand_Theft_Auto_IV",
@@ -5151,6 +5211,12 @@
       "media": {
         "spotify": {
           "id": "2v74ik56b9FHNwdhoAEVOd"
+        },
+        "youtube": {
+          "id": "STobvX5-i9I",
+          "kind": "other",
+          "start": 2068,
+          "end": 2294
         }
       },
       "sourceUrl": "https://gta.wiki/w/L.C.H.C_-_Liberty_City_Hardcore#Episodes_from_Liberty_City",
@@ -6176,6 +6242,12 @@
       "media": {
         "spotify": {
           "id": "342QOw825NoAqOxK6daEL3"
+        },
+        "youtube": {
+          "id": "TjP8cGVqomo",
+          "kind": "other",
+          "start": 1601,
+          "end": 1722
         }
       },
       "sourceUrl": "https://gta.wiki/w/Massive_B_Soundsystem_96.9#Tracklist",
@@ -6220,6 +6292,12 @@
       "media": {
         "spotify": {
           "id": "46auX6BnTRuNXOqih9tnNt"
+        },
+        "youtube": {
+          "id": "FjoIk-C4brM",
+          "kind": "other",
+          "start": 7,
+          "end": 125
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
@@ -6277,7 +6355,14 @@
       "playlistId": "gta-iv/radio-broker/playlists/original-lineup",
       "recordingId": "recordings/a1e9487d981bc90c",
       "position": 6,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "FjoIk-C4brM",
+          "kind": "other",
+          "start": 11849,
+          "end": 12048
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Radio_Broker#Grand_Theft_Auto_IV",
       "notes": null
     },
@@ -6697,6 +6782,12 @@
       "media": {
         "spotify": {
           "id": "7e3TYHB4b9Zz1tib1YPzUf"
+        },
+        "youtube": {
+          "id": "TNPnzSJw9DE",
+          "kind": "other",
+          "start": 165,
+          "end": 397
         }
       },
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
@@ -7042,6 +7133,12 @@
       "media": {
         "spotify": {
           "id": "05cCqj5LEDwQvkZBAtWCJS"
+        },
+        "youtube": {
+          "id": "hB71o1Va_R8",
+          "kind": "other",
+          "start": 2678,
+          "end": 2849
         }
       },
       "sourceUrl": "https://gta.wiki/w/San_Juan_Sounds#Episodes_from_Liberty_City",
@@ -7118,6 +7215,12 @@
       "media": {
         "spotify": {
           "id": "6QlhejdyjN55Lh5KnvcSpW"
+        },
+        "youtube": {
+          "id": "IVGWMbjsAow",
+          "kind": "other",
+          "start": 1236,
+          "end": 1468
         }
       },
       "sourceUrl": "https://gta.wiki/w/Self-Actualization_FM#Tracklist",
@@ -7223,6 +7326,12 @@
       "media": {
         "spotify": {
           "id": "22wutvyWjsaS0nuEdJjL9D"
+        },
+        "youtube": {
+          "id": "IVGWMbjsAow",
+          "kind": "other",
+          "start": 1742,
+          "end": 1985
         }
       },
       "sourceUrl": "https://gta.wiki/w/Self-Actualization_FM#Tracklist",
@@ -7251,6 +7360,12 @@
       "media": {
         "spotify": {
           "id": "2AFJm70C2psT6i9IM5WF2U"
+        },
+        "youtube": {
+          "id": "MPKJd0lcolY",
+          "kind": "other",
+          "start": 1261,
+          "end": 1548
         }
       },
       "sourceUrl": "https://gta.wiki/w/Tuff_Gong_Radio#Tracklist",
@@ -7432,7 +7547,14 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/f761c49bcca56faa",
       "position": 4,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "0oATCfERMV0",
+          "kind": "other",
+          "start": 3222,
+          "end": 3448
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -7619,6 +7741,12 @@
       "media": {
         "spotify": {
           "id": "6IVZzwTkBuc2rXI4lqCCq9"
+        },
+        "youtube": {
+          "id": "0oATCfERMV0",
+          "kind": "other",
+          "start": 1243,
+          "end": 1537
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
@@ -7644,7 +7772,14 @@
       "playlistId": "gta-iv/the-vibe-98-8/playlists/original-lineup",
       "recordingId": "recordings/c9fd980bf7bcdc58",
       "position": 18,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "0oATCfERMV0",
+          "kind": "other",
+          "start": 2872,
+          "end": 3222
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Vibe_98.8#Tracklist",
       "notes": null
     },
@@ -7959,6 +8094,12 @@
       "media": {
         "spotify": {
           "id": "6NiHQZdBG5Kkj87x5yfPtU"
+        },
+        "youtube": {
+          "id": "JNQkffG6FZI",
+          "kind": "other",
+          "start": 1873,
+          "end": 2121
         }
       },
       "sourceUrl": "https://gta.wiki/w/Vice_City_FM#Episodes_from_Liberty_City_2",
@@ -8131,6 +8272,12 @@
       "media": {
         "spotify": {
           "id": "44BuVyAMmkIHHtq8mxlwhA"
+        },
+        "youtube": {
+          "id": "PWvpbK27bT0",
+          "kind": "other",
+          "start": 299,
+          "end": 503
         }
       },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
@@ -8175,6 +8322,12 @@
       "media": {
         "spotify": {
           "id": "42EqK5p4Xq87BINqTVKJJ7"
+        },
+        "youtube": {
+          "id": "PWvpbK27bT0",
+          "kind": "other",
+          "start": 1518,
+          "end": 1759
         }
       },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
@@ -8219,6 +8372,12 @@
       "media": {
         "spotify": {
           "id": "29R1X6eDfUUeAWIB0LuHPU"
+        },
+        "youtube": {
+          "id": "PWvpbK27bT0",
+          "kind": "other",
+          "start": 788,
+          "end": 1018
         }
       },
       "sourceUrl": "https://media-rockstargames-com.akamaized.net/rockstargames-newsite/img/manuals/en_uk/GTAIV_360_MANUAL_CRED18_ENG.pdf#page=13",
@@ -8289,7 +8448,14 @@
       "playlistId": "gta-iv/vladivostok-fm/playlists/original-lineup",
       "recordingId": "recordings/464febfefb615259",
       "position": 13,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "PWvpbK27bT0",
+          "kind": "other",
+          "start": 1018,
+          "end": 1349
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
       "notes": "Removed in the April 26, 2018 licensing update."
     },
@@ -8300,6 +8466,12 @@
       "media": {
         "spotify": {
           "id": "3kKjv8ULAn91823cU45nMJ"
+        },
+        "youtube": {
+          "id": "PWvpbK27bT0",
+          "kind": "other",
+          "start": 4908,
+          "end": 5197
         }
       },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
@@ -8328,6 +8500,12 @@
       "media": {
         "spotify": {
           "id": "124nlDd4EcG7dQgRmuWX0g"
+        },
+        "youtube": {
+          "id": "PWvpbK27bT0",
+          "kind": "other",
+          "start": 3690,
+          "end": 3952
         }
       },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
@@ -8356,6 +8534,12 @@
       "media": {
         "spotify": {
           "id": "3SDVz2McfZ504tMjkiKd9y"
+        },
+        "youtube": {
+          "id": "PWvpbK27bT0",
+          "kind": "other",
+          "start": 5650,
+          "end": 5880
         }
       },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
@@ -8368,6 +8552,12 @@
       "media": {
         "spotify": {
           "id": "4Mx08MVt1EmhQ5pV2Mwqxq"
+        },
+        "youtube": {
+          "id": "PWvpbK27bT0",
+          "kind": "other",
+          "start": 3478,
+          "end": 3690
         }
       },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
@@ -8380,6 +8570,12 @@
       "media": {
         "spotify": {
           "id": "6ZE9ZZwcUqgtlxYqMFYoR0"
+        },
+        "youtube": {
+          "id": "PWvpbK27bT0",
+          "kind": "other",
+          "start": 4414,
+          "end": 4673
         }
       },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
@@ -8424,6 +8620,12 @@
       "media": {
         "spotify": {
           "id": "6hJd9TMP2NfgvZaMsIjJzV"
+        },
+        "youtube": {
+          "id": "PWvpbK27bT0",
+          "kind": "other",
+          "start": 5414,
+          "end": 5650
         }
       },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Grand_Theft_Auto_IV",
@@ -8468,6 +8670,12 @@
       "media": {
         "spotify": {
           "id": "1kdpsGmXm5wpsX9mHKttww"
+        },
+        "youtube": {
+          "id": "PWvpbK27bT0",
+          "kind": "other",
+          "start": 6060,
+          "end": 6195
         }
       },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
@@ -8493,6 +8701,12 @@
       "media": {
         "spotify": {
           "id": "6Pvuy7Lsp3Oqh2HUw7406K"
+        },
+        "youtube": {
+          "id": "PWvpbK27bT0",
+          "kind": "other",
+          "start": 6330,
+          "end": 6503
         }
       },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",
@@ -8646,6 +8860,12 @@
       "media": {
         "spotify": {
           "id": "0noVd1VU93X8TEZMmpR3yN"
+        },
+        "youtube": {
+          "id": "PWvpbK27bT0",
+          "kind": "other",
+          "start": 8260,
+          "end": 8439
         }
       },
       "sourceUrl": "https://gta.wiki/w/Vladivostok_FM#Episodes_from_Liberty_City",

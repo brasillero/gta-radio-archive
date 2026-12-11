@@ -1,0 +1,726 @@
+{
+  "game": "gta-iv",
+  "generatedAt": "2026-12-11T20:18:54.873Z",
+  "entries": [
+    {
+      "recordingId": "recordings/2c376d1ed8735d8a",
+      "playlistId": null,
+      "title": "Группа крови [Gruppa Krovi / Blood Type]",
+      "artist": "Kino",
+      "youtube": {
+        "id": "PWvpbK27bT0",
+        "kind": "other",
+        "start": 299,
+        "end": 503
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Vladivostok FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.213Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 2 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/88f3656896196bbe",
+      "playlistId": null,
+      "title": "Король ринга [Korol Ringa / King Ring]",
+      "artist": "Seryoga",
+      "youtube": {
+        "id": "PWvpbK27bT0",
+        "kind": "other",
+        "start": 1518,
+        "end": 1759
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Vladivostok FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.213Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 7 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/c8ccc7573693ac7b",
+      "playlistId": null,
+      "title": "Никого не жалко [Nikogo ne Zhalko / A Pity for No One]",
+      "artist": "Leningrad",
+      "youtube": {
+        "id": "PWvpbK27bT0",
+        "kind": "other",
+        "start": 788,
+        "end": 1018
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Vladivostok FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.213Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 4 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/464febfefb615259",
+      "playlistId": null,
+      "title": "Зеленоглазое такси (Club Remix) [Zelenoglazoe Taksi / Green Eyed Taxi]",
+      "artist": "Oleg Kvasha",
+      "youtube": {
+        "id": "PWvpbK27bT0",
+        "kind": "other",
+        "start": 1018,
+        "end": 1349
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Vladivostok FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.213Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 5 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/833c9ea403305ef3",
+      "playlistId": null,
+      "title": "Я ненавижу караоке [YA Nenavizhu Karaoke / I Hate Karaoke]",
+      "artist": "Aleksey Bolshoy",
+      "youtube": {
+        "id": "PWvpbK27bT0",
+        "kind": "other",
+        "start": 4908,
+        "end": 5197
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Vladivostok FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.213Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 21 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/ef556b343e3a0c5d",
+      "playlistId": null,
+      "title": "Добавь скорость [Dobav' Skorost / Step on it]",
+      "artist": "Seryoga",
+      "youtube": {
+        "id": "PWvpbK27bT0",
+        "kind": "other",
+        "start": 3690,
+        "end": 3952
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Vladivostok FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.213Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 16 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/88c354b1397044e1",
+      "playlistId": null,
+      "title": "Горячее Лето [Goryacheye Leto / Hot Summer]",
+      "artist": "Delise",
+      "youtube": {
+        "id": "PWvpbK27bT0",
+        "kind": "other",
+        "start": 5650,
+        "end": 5880
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Vladivostok FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.213Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 24 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/2ca3a3d9780af441",
+      "playlistId": null,
+      "title": "Ночью [Noch'ju / Tonight]",
+      "artist": "Zhenya Fokin",
+      "youtube": {
+        "id": "PWvpbK27bT0",
+        "kind": "other",
+        "start": 3478,
+        "end": 3690
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Vladivostok FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.213Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 15 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/b6bb5d31fd3fb4f6",
+      "playlistId": null,
+      "title": "Гуляй, Славяне! [Gulyaj, Slavyane! / Have Fun, Slavs!]",
+      "artist": "Kievelektro feat. Alyona Vinnitskaya",
+      "youtube": {
+        "id": "PWvpbK27bT0",
+        "kind": "other",
+        "start": 4414,
+        "end": 4673
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Vladivostok FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.213Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 19 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/9817f6184943cd06",
+      "playlistId": null,
+      "title": "Андеграунд [Underground]",
+      "artist": "Ayvengo",
+      "youtube": {
+        "id": "PWvpbK27bT0",
+        "kind": "other",
+        "start": 5414,
+        "end": 5650
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Vladivostok FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.213Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 23 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/035a9cc629278b97",
+      "playlistId": null,
+      "title": "Lovin' You More (That Big Track) (Freemasons Vocal Club Mix)",
+      "artist": "Steve Mac vs. Mosquito",
+      "youtube": {
+        "id": "PWvpbK27bT0",
+        "kind": "other",
+        "start": 6060,
+        "end": 6195
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Vladivostok FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.213Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 26 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/a7670e74a6f4ee8a",
+      "playlistId": null,
+      "title": "Put 'Em High (JJ's Club Mix)",
+      "artist": "StoneBridge feat. Therese",
+      "youtube": {
+        "id": "PWvpbK27bT0",
+        "kind": "other",
+        "start": 6330,
+        "end": 6503
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Vladivostok FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.213Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 28 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/18f009b93f1d2d1f",
+      "playlistId": null,
+      "title": "Pjanoo (Club Mix)",
+      "artist": "Eric Prydz",
+      "youtube": {
+        "id": "PWvpbK27bT0",
+        "kind": "other",
+        "start": 8260,
+        "end": 8439
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Vladivostok FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.213Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 38 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/33cd5fc961c6dac7",
+      "playlistId": null,
+      "title": "The Devil In Us (Dub Version)",
+      "artist": "Black Devil Disco Club",
+      "youtube": {
+        "id": "HC0-_v7oql4",
+        "kind": "other",
+        "start": 224,
+        "end": 484
+      },
+      "evidence": {
+        "oembedTitle": "Electro-Choc [Grand Theft Auto IV]",
+        "channel": "Listen To This",
+        "checkedAt": "2026-12-11T20:18:51.530Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 2 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/93d964f06c98e504",
+      "playlistId": null,
+      "title": "Thought It Inside Out (Original Mix)",
+      "artist": "Chris Lake & Deadmau5",
+      "youtube": {
+        "id": "HC0-_v7oql4",
+        "kind": "other",
+        "start": 1368,
+        "end": 1493
+      },
+      "evidence": {
+        "oembedTitle": "Electro-Choc [Grand Theft Auto IV]",
+        "channel": "Listen To This",
+        "checkedAt": "2026-12-11T20:18:51.530Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 8 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/b230d26190ce2137",
+      "playlistId": null,
+      "title": "Make It Happen (Extended Dub Version)",
+      "artist": "Playgroup",
+      "youtube": {
+        "id": "HC0-_v7oql4",
+        "kind": "other",
+        "start": 2096,
+        "end": 2271
+      },
+      "evidence": {
+        "oembedTitle": "Electro-Choc [Grand Theft Auto IV]",
+        "channel": "Listen To This",
+        "checkedAt": "2026-12-11T20:18:51.530Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 12 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/87cf23c8104a825a",
+      "playlistId": null,
+      "title": "Kid Conga",
+      "artist": "Daniel Haaksman feat. MC Miltinho",
+      "youtube": {
+        "id": "HC0-_v7oql4",
+        "kind": "other",
+        "start": 2605,
+        "end": 2739
+      },
+      "evidence": {
+        "oembedTitle": "Electro-Choc [Grand Theft Auto IV]",
+        "channel": "Listen To This",
+        "checkedAt": "2026-12-11T20:18:51.530Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 15 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/76124d523e19423b",
+      "playlistId": null,
+      "title": "A City Under Siege",
+      "artist": "Boy 8-Bit",
+      "youtube": {
+        "id": "HC0-_v7oql4",
+        "kind": "other",
+        "start": 2739,
+        "end": 2831
+      },
+      "evidence": {
+        "oembedTitle": "Electro-Choc [Grand Theft Auto IV]",
+        "channel": "Listen To This",
+        "checkedAt": "2026-12-11T20:18:51.530Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 16 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/c7fc9547a4864cf0",
+      "playlistId": null,
+      "title": "Boom Da (Crookers Mix)",
+      "artist": "Mixhell feat. Jen Lasher & Oh Snap",
+      "youtube": {
+        "id": "HC0-_v7oql4",
+        "kind": "other",
+        "start": 3783,
+        "end": 3916
+      },
+      "evidence": {
+        "oembedTitle": "Electro-Choc [Grand Theft Auto IV]",
+        "channel": "Listen To This",
+        "checkedAt": "2026-12-11T20:18:51.530Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 26 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/fd9e19063c1802b1",
+      "playlistId": null,
+      "title": "A Rainbow in Curved Air",
+      "artist": "Terry Riley",
+      "youtube": {
+        "id": "rJvoeLBVccw",
+        "kind": "other",
+        "start": 942,
+        "end": 1163
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV — The Journey | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:51.783Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 6 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/9115c1217fe4c26a",
+      "playlistId": null,
+      "title": "No Fraid A",
+      "artist": "Munga",
+      "youtube": {
+        "id": "TjP8cGVqomo",
+        "kind": "other",
+        "start": 1601,
+        "end": 1722
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV — Massive B Soundsystem 96.9 | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:52.069Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 13 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/0844f1f64c26c3db",
+      "playlistId": null,
+      "title": "Concrete Jungle (The Unreleased Original Jamaican Version)",
+      "artist": "Bob Marley & The Wailers",
+      "youtube": {
+        "id": "MPKJd0lcolY",
+        "kind": "other",
+        "start": 1261,
+        "end": 1548
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV — Tuff Gong Radio | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:52.430Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 6 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/e353026568c93fbb",
+      "playlistId": null,
+      "title": "On a Journey (I Sing the Funkelectrik)",
+      "artist": "Electrik Funk",
+      "youtube": {
+        "id": "2FtTnv_hLmE",
+        "kind": "other",
+        "start": 4109,
+        "end": 4444
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — K109 The Studio | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:52.784Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 16 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/ae45b8c5ad1894e9",
+      "playlistId": null,
+      "title": "Just Can't Hate Enough (Live)",
+      "artist": "Sheer Terror",
+      "youtube": {
+        "id": "STobvX5-i9I",
+        "kind": "other",
+        "start": 1606,
+        "end": 1788
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Liberty City Hardcore | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:53.106Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 10 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/7cbb331e97649d58",
+      "playlistId": null,
+      "title": "Victim in Pain",
+      "artist": "Agnostic Front",
+      "youtube": {
+        "id": "STobvX5-i9I",
+        "kind": "other",
+        "start": 1480,
+        "end": 1606
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Liberty City Hardcore | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:53.106Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 9 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/2a0f5a5956dc0889",
+      "playlistId": null,
+      "title": "Call from the Grave",
+      "artist": "Bathory",
+      "youtube": {
+        "id": "STobvX5-i9I",
+        "kind": "other",
+        "start": 2068,
+        "end": 2294
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — Liberty City Hardcore | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:53.106Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 13 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/337b7bdd515f5de4",
+      "playlistId": null,
+      "title": "Cocaine",
+      "artist": "Cheeseburger",
+      "youtube": {
+        "id": "FjoIk-C4brM",
+        "kind": "other",
+        "start": 7,
+        "end": 125
+      },
+      "evidence": {
+        "oembedTitle": "Radio Broker | GTA IV & EFLC | + Beta Songs",
+        "channel": "DJ Xedy V",
+        "checkedAt": "2026-12-11T20:18:53.398Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 1 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/a1e9487d981bc90c",
+      "playlistId": null,
+      "title": "Inside the Cage (David Gilmour Girls remix)",
+      "artist": "Juliette and the Licks",
+      "youtube": {
+        "id": "FjoIk-C4brM",
+        "kind": "other",
+        "start": 11849,
+        "end": 12048
+      },
+      "evidence": {
+        "oembedTitle": "Radio Broker | GTA IV & EFLC | + Beta Songs",
+        "channel": "DJ Xedy V",
+        "checkedAt": "2026-12-11T20:18:53.398Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 47 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/ac6047dd8198e577",
+      "playlistId": null,
+      "title": "Outta Jamaica",
+      "artist": "Ini Kamoze",
+      "youtube": {
+        "id": "TNPnzSJw9DE",
+        "kind": "other",
+        "start": 165,
+        "end": 397
+      },
+      "evidence": {
+        "oembedTitle": "GTA EFLC — RamJam FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:53.632Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 2 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/9a4260c59bfa7030",
+      "playlistId": null,
+      "title": "Dime (Bachata Remix)",
+      "artist": "Ivy Queen",
+      "youtube": {
+        "id": "hB71o1Va_R8",
+        "kind": "other",
+        "start": 2678,
+        "end": 2849
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV & EFLC — San Juan Sounds | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:53.919Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 12 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/3cae97088192c697",
+      "playlistId": null,
+      "title": "A Huge Ever Growing Pulsating Brain That Rules From The Centre of the Ultraworld (Live Mix MK10)",
+      "artist": "The Orb",
+      "youtube": {
+        "id": "IVGWMbjsAow",
+        "kind": "other",
+        "start": 1236,
+        "end": 1468
+      },
+      "evidence": {
+        "oembedTitle": "GTA EFLC — Self-Actualization FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:54.241Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 6 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/822292128d2fcfff",
+      "playlistId": null,
+      "title": "Psychedelic Brunch, Pt. 5 (Version 8)",
+      "artist": "Pete Namlook and Klaus Schulze feat. Bill Laswell",
+      "youtube": {
+        "id": "IVGWMbjsAow",
+        "kind": "other",
+        "start": 1742,
+        "end": 1985
+      },
+      "evidence": {
+        "oembedTitle": "GTA EFLC — Self-Actualization FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:54.241Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 8 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/f761c49bcca56faa",
+      "playlistId": null,
+      "title": "Criticize (Edit)",
+      "artist": "Alexander O'Neal",
+      "youtube": {
+        "id": "0oATCfERMV0",
+        "kind": "other",
+        "start": 3222,
+        "end": 3448
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV — The Vibe 98.8 | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:54.562Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 13 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/e24a524a4cb3343f",
+      "playlistId": null,
+      "title": "I Want You",
+      "artist": "C.J.",
+      "youtube": {
+        "id": "0oATCfERMV0",
+        "kind": "other",
+        "start": 1243,
+        "end": 1537
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV — The Vibe 98.8 | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:54.562Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 6 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/c9fd980bf7bcdc58",
+      "playlistId": null,
+      "title": "Pony (Extended Mix)",
+      "artist": "Ginuwine",
+      "youtube": {
+        "id": "0oATCfERMV0",
+        "kind": "other",
+        "start": 2872,
+        "end": 3222
+      },
+      "evidence": {
+        "oembedTitle": "GTA IV — The Vibe 98.8 | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:54.562Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 12 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    },
+    {
+      "recordingId": "recordings/97a7b1a3ff78cd41",
+      "playlistId": null,
+      "title": "The Politics of Dancing",
+      "artist": "Re-Flex",
+      "youtube": {
+        "id": "JNQkffG6FZI",
+        "kind": "other",
+        "start": 1873,
+        "end": 2121
+      },
+      "evidence": {
+        "oembedTitle": "GTA EFLC — Vice City FM | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "checkedAt": "2026-12-11T20:18:54.873Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter 9 from the game station recording. https://steamsolo.com/guide/grand-theft-auto-iv-the-complete-edition-86/"
+    }
+  ]
+}
