@@ -3444,7 +3444,12 @@
       "playlistId": "gta-iv/the-classics-104-1/playlists/original-lineup",
       "recordingId": "recordings/da63f97908225ca1",
       "position": 8,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "LqFpduGDzPg",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/The_Classics_104.1#Tracklist",
       "notes": null
     },
@@ -3827,6 +3832,10 @@
       "media": {
         "spotify": {
           "id": "56oDhnNPfq4omCtVIaBUe4"
+        },
+        "youtube": {
+          "id": "uJPCSsyGWQY",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Electro-Choc#Episodes_from_Liberty_City",
@@ -4302,6 +4311,10 @@
       "media": {
         "spotify": {
           "id": "0UZFhlhUMrYyzzyOHkylM3"
+        },
+        "youtube": {
+          "id": "2coQYvn72cA",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Jazz_Nation_Radio_108.5#Tracklist",
@@ -5841,6 +5854,10 @@
       "media": {
         "spotify": {
           "id": "2j0zExWFB0PowLOeoZosjK"
+        },
+        "youtube": {
+          "id": "GjCWmUt62YE",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Liberty_Rock_Radio_97.8#Episodes_from_Liberty_City",
@@ -5997,6 +6014,10 @@
       "media": {
         "spotify": {
           "id": "4eGHEHqoDMMejzPhRFTc7p"
+        },
+        "youtube": {
+          "id": "hjlNzuB-cNQ",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_IV#Other_Songs",
@@ -6790,6 +6811,10 @@
       "media": {
         "spotify": {
           "id": "0Q6Qq5bIHDMnOgGcIE0h7i"
+        },
+        "youtube": {
+          "id": "Dfvr7QrsoQA",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/RamJam_FM#Tracklist",
@@ -7510,6 +7535,10 @@
       "media": {
         "spotify": {
           "id": "1lRkDJ9hMuiE1GZOlbgkam"
+        },
+        "youtube": {
+          "id": "qQHElyGROAc",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_IV#Other_Songs",

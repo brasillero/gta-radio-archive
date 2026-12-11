@@ -1,0 +1,132 @@
+{
+  "game": "gta-iv",
+  "generatedAt": "2026-12-11T20:25:00.874Z",
+  "entries": [
+    {
+      "recordingId": "recordings/da63f97908225ca1",
+      "playlistId": null,
+      "title": "Go Stetsa I (12\" Remix)",
+      "artist": "Stetsasonic",
+      "youtube": {
+        "id": "LqFpduGDzPg",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Stetsasonic - Go Stetsa 1 (12\" Remix) (1986)",
+        "channel": "MONOLITHICHIPHOP",
+        "checkedAt": "2026-12-11T20:24:58.956Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The upload explicitly identifies the original 1986 12-inch remix."
+    },
+    {
+      "recordingId": "recordings/63a51b3466728e17",
+      "playlistId": null,
+      "title": "Animal (Crookers Remix)",
+      "artist": "Miike Snow & Crookers",
+      "youtube": {
+        "id": "uJPCSsyGWQY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Animal (Crookers Remix)",
+        "channel": "Miike Snow - Topic",
+        "checkedAt": "2026-12-11T20:24:59.253Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-supplied recording of the Crookers remix."
+    },
+    {
+      "recordingId": "recordings/a34e099d52693f4b",
+      "playlistId": null,
+      "title": "Let's Get Lost",
+      "artist": "Chet Baker",
+      "youtube": {
+        "id": "2coQYvn72cA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Let's Get Lost",
+        "channel": "Chet Baker - Topic",
+        "checkedAt": "2026-12-11T20:24:59.523Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Capitol’s 1955 studio release, Chet Baker Sings and Plays."
+    },
+    {
+      "recordingId": "recordings/d4e367fed4b6db47",
+      "playlistId": null,
+      "title": "Touch Too Much",
+      "artist": "AC/DC",
+      "youtube": {
+        "id": "GjCWmUt62YE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Touch Too Much",
+        "channel": "AC/DC - Topic",
+        "checkedAt": "2026-12-11T20:24:59.825Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "The Highway to Hell studio recording."
+    },
+    {
+      "recordingId": "recordings/f3d4f7a8d0330a8f",
+      "playlistId": null,
+      "title": "I Don't Wanna Be Me",
+      "artist": "Type O Negative",
+      "youtube": {
+        "id": "hjlNzuB-cNQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "I Don't Wanna Be Me",
+        "channel": "Type O Negative - Topic",
+        "checkedAt": "2026-12-11T20:25:00.178Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Roadrunner studio release from Life Is Killing Me."
+    },
+    {
+      "recordingId": "recordings/a9cdaab89a5a3146",
+      "playlistId": null,
+      "title": "Don't Fuss (aka Sweet Reggae Music)",
+      "artist": "Barrington Levy",
+      "youtube": {
+        "id": "Dfvr7QrsoQA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Don't Fuss Nor Fight",
+        "channel": "Barrington Levy - Topic",
+        "checkedAt": "2026-12-11T20:25:00.581Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Uses the title Don’t Fuss Nor Fight found on the Spotify reference and on the GTA IV station recording."
+    },
+    {
+      "recordingId": "recordings/621d3844ab645000",
+      "playlistId": null,
+      "title": "Exodus",
+      "artist": "Bob Marley & The Wailers",
+      "youtube": {
+        "id": "qQHElyGROAc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Exodus",
+        "channel": "Bob Marley - Topic",
+        "checkedAt": "2026-12-11T20:25:00.874Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "The 1977 UMG studio recording from Exodus."
+    }
+  ]
+}
