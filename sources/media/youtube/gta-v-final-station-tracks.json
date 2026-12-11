@@ -710,17 +710,17 @@
       "title": "MOTOMAMI",
       "artist": "ROSALÍA",
       "youtube": {
-        "id": "OqoNLbQkX04",
-        "kind": "official-video"
+        "id": "WoRJ7HJKeCk",
+        "kind": "art-track"
       },
       "evidence": {
-        "oembedTitle": "ROSALÍA - MOTOMAMI (Official Audio)",
-        "channel": "RosaliaVEVO",
-        "embeddable": true,
-        "checkedAt": "2026-12-11T21:55:36.339Z"
+        "oembedTitle": "MOTOMAMI",
+        "channel": "ROSALÍA - Topic",
+        "checkedAt": "2026-12-11T22:01:58.210Z",
+        "embeddable": true
       },
       "confidence": "high",
-      "notes": "Official artist-channel audio."
+      "notes": "Label-supplied Art Track for the credited recording."
     },
     {
       "recordingId": "recordings/4ec1bf3f68b31d88",

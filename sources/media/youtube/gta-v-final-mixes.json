@@ -315,7 +315,7 @@
       "artist": "Moodymann",
       "youtube": {
         "id": "edkmTelgeME",
-        "kind": "other"
+        "kind": "official-video"
       },
       "evidence": {
         "oembedTitle": "“1988” by Moodymann",
@@ -323,8 +323,8 @@
         "embeddable": true,
         "checkedAt": "2026-12-11T22:00:39.346Z"
       },
-      "confidence": "medium",
-      "notes": "Standalone upload of the Cayo Perico soundtrack recording by Moodymann."
+      "confidence": "high",
+      "notes": "Official Rockstar Games upload of Moodymann’s Cayo Perico soundtrack recording."
     },
     {
       "recordingId": "recordings/409d320a38ff33e0",
@@ -823,6 +823,46 @@
       },
       "confidence": "medium",
       "notes": "The CLR Launch Party edit blends Reverie with Laser Lass. This link plays the game blend."
+    },
+    {
+      "recordingId": "recordings/879850fcc163b52e",
+      "playlistId": null,
+      "title": "Caught In A Wave (&ME Remix)",
+      "artist": "Simian Mobile Disco feat. Deep Throat Choir",
+      "youtube": {
+        "id": "IJ_GoVqSkek",
+        "kind": "other",
+        "start": 5910,
+        "end": 6170
+      },
+      "evidence": {
+        "oembedTitle": "Keinemusik (Adam Port, &ME, Rampa) live at Music Locker Los Santos",
+        "channel": "keinemusik",
+        "checkedAt": "2026-12-11T22:01:58.426Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The &ME remix in Keinemusik’s official in-game set. Bounds corroborated by the timestamped set indexes. https://tracklistfinder.com/playlist/IJ_GoVqSkek"
+    },
+    {
+      "recordingId": "recordings/f4b2d3c497184f7f",
+      "playlistId": null,
+      "title": "We Almost Lost Detroit (Kon Rework)",
+      "artist": "Gil Scott-Heron",
+      "youtube": {
+        "id": "Aya0Zkgm6ng",
+        "kind": "other",
+        "start": 5081,
+        "end": 5231
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online: Music Locker - Moodymann In Game Full DJ Set [PC 60fps]",
+        "channel": "FrezZy",
+        "checkedAt": "2026-12-11T22:01:58.645Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed Gil Scott-Heron chapter in Moodymann’s in-game set. The game tracklist identifies it as the Kon Rework. https://thegta.wiki/wiki/music-locker-radio/tracklist/"
     }
   ]
 }

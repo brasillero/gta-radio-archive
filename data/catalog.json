@@ -18136,6 +18136,12 @@
       "media": {
         "spotify": {
           "id": "3x9uellEL1QrQRibCK3Pap"
+        },
+        "youtube": {
+          "id": "Aya0Zkgm6ng",
+          "kind": "other",
+          "start": 5081,
+          "end": 5231
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18416,7 +18422,7 @@
         },
         "youtube": {
           "id": "edkmTelgeME",
-          "kind": "other"
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -19160,6 +19166,12 @@
       "media": {
         "spotify": {
           "id": "4xPPyqUTkaUH88WyZV1MlP"
+        },
+        "youtube": {
+          "id": "IJ_GoVqSkek",
+          "kind": "other",
+          "start": 5910,
+          "end": 6170
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -20208,8 +20220,8 @@
           "id": "6ygEPi8EtVkUO0Xarcgs63"
         },
         "youtube": {
-          "id": "OqoNLbQkX04",
-          "kind": "official-video"
+          "id": "WoRJ7HJKeCk",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_Online#Other_Songs",
