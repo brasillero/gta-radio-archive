@@ -1,0 +1,1860 @@
+{
+  "game": "gta-san-andreas",
+  "generatedAt": "2026-12-11T20:06:47.664Z",
+  "entries": [
+    {
+      "recordingId": "recordings/a5788943e4d74ce1",
+      "playlistId": null,
+      "title": "Warm It Up, Kane",
+      "artist": "Big Daddy Kane",
+      "youtube": {
+        "id": "HHBfYgVlhLw",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Playback FM | Big Daddy Kane - \"Warm It Up, Kane\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:32.425Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/0784a378462bff39",
+      "playlistId": null,
+      "title": "The Godfather",
+      "artist": "Spoonie Gee",
+      "youtube": {
+        "id": "LewC0JxnkZk",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Playback FM | Spoonie Gee - \"The Godfather\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:32.628Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/7ca3f6ecd8e6fed0",
+      "playlistId": null,
+      "title": "Me and the Biz",
+      "artist": "Masta Ace",
+      "youtube": {
+        "id": "kp1LsgSxGNI",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Playback FM | Masta Ace - \"Me and the Biz\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:32.852Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/62aaef26c4d7bcce",
+      "playlistId": null,
+      "title": "Children's Story",
+      "artist": "Slick Rick",
+      "youtube": {
+        "id": "012TmX9i0tM",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Playback FM | Slick Rick - \"Children's Story\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:33.062Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/8cc64322ac4cf7a2",
+      "playlistId": null,
+      "title": "Rebel Without a Pause",
+      "artist": "Public Enemy",
+      "youtube": {
+        "id": "fjNJYUHbx0I",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Playback FM | Public Enemy - \"Rebel Without a Pause\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:33.271Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/efe08ccad94bef4c",
+      "playlistId": null,
+      "title": "I Know You Got Soul",
+      "artist": "Eric B. & Rakim",
+      "youtube": {
+        "id": "P7vy85MtjlA",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Playback FM | Eric B. & Rakim - \"I Know You Got Soul\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:33.473Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/f10927bb15e3d79f",
+      "playlistId": null,
+      "title": "It Takes Two",
+      "artist": "Rob Base and DJ E-Z Rock",
+      "youtube": {
+        "id": "YboeFsv_xVM",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Playback FM | Rob Base and DJ E-Z Rock - \"It Takes Two\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:33.674Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/136949db554f3f88",
+      "playlistId": null,
+      "title": "B.Y.S.",
+      "artist": "Gang Starr",
+      "youtube": {
+        "id": "yUZpmgsDGAA",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Playback FM | Gang Starr - \"B.Y.S.\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:33.954Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/a10e05b99a8ea916",
+      "playlistId": null,
+      "title": "Brand Nubian",
+      "artist": "Brand Nubian",
+      "youtube": {
+        "id": "p8JPzDbF1hM",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Playback FM | Brand Nubian - \"Brand Nubian\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:34.257Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/3f98f695e318da0b",
+      "playlistId": null,
+      "title": "Critical Beatdown",
+      "artist": "Ultramagnetic MCs",
+      "youtube": {
+        "id": "BN9dHcdtQ8A",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Playback FM | Ultramagnetic MCs - \"Critical Beatdown\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:34.306Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/87fbdd074440aeae",
+      "playlistId": null,
+      "title": "Amos Moses",
+      "artist": "Jerry Reed",
+      "youtube": {
+        "id": "RlhgGDvYCQg",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | Jerry Reed - \"Amos Moses\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:34.526Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/ef896793153f9bbd",
+      "playlistId": null,
+      "title": "Louisiana Woman, Mississippi Man",
+      "artist": "Conway Twitty and Loretta Lynn",
+      "youtube": {
+        "id": "AI4uED1iHy4",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | Conway Twitty and Loretta Lynn - \"Louisiana Woman, Mississippi Man\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:34.727Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/308c252cf2bc5a9e",
+      "playlistId": null,
+      "title": "Hey Good Lookin'",
+      "artist": "Hank Williams",
+      "youtube": {
+        "id": "LcgXAigMDyY",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | Hank Williams - \"Hey Good Lookin' \"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:34.955Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/8c08a425a782acb7",
+      "playlistId": null,
+      "title": "Queen of Hearts",
+      "artist": "Juice Newton",
+      "youtube": {
+        "id": "z88YCDYCvG4",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | Juice Newton - \"Queen of Hearts\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:35.273Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/8c08f473d0a9dbe7",
+      "playlistId": null,
+      "title": "New York City",
+      "artist": "The Statler Brothers",
+      "youtube": {
+        "id": "homBsac4Wvo",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | Statler Brothers - \"New York City\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:35.373Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/a02b52393b43fa91",
+      "playlistId": null,
+      "title": "The Letter That Johnny Walker Read",
+      "artist": "Asleep At The Wheel",
+      "youtube": {
+        "id": "w-5puiAVYJs",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | Asleep At The Wheel - \"The Letter That Johnny Walker Read\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:35.576Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/fb63788b26624e27",
+      "playlistId": null,
+      "title": "One Step Forward",
+      "artist": "The Desert Rose Band",
+      "youtube": {
+        "id": "gf48EN9lNa8",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | The Desert Rose Band - \"One Step Forward\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:35.780Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/4e8a5119a7123421",
+      "playlistId": null,
+      "title": "Three Cigarettes in an Ashtray",
+      "artist": "Patsy Cline",
+      "youtube": {
+        "id": "0u2Pb4v7YjQ",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | Patsy Cline - \"Three Cigarettes in an Ashtray\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:36.022Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/27721a24ffd333ea",
+      "playlistId": null,
+      "title": "Bed of Roses",
+      "artist": "The Statler Brothers",
+      "youtube": {
+        "id": "gyfaVKAIuKs",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | Statler Brothers - \"Bed of Rose's\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:36.216Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/f6826fbece9da3da",
+      "playlistId": null,
+      "title": "Make the World Go Away",
+      "artist": "Mickey Gilley",
+      "youtube": {
+        "id": "FxnQXRrGLPY",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | Mickey Gilley - \"Make the World Go Away\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:36.426Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/111f185c128d149a",
+      "playlistId": null,
+      "title": "Mammas Don't Let Your Babies Grow Up to Be Cowboys",
+      "artist": "Ed Bruce",
+      "youtube": {
+        "id": "NpElxH9p0Nc",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | Ed Bruce - \"Mammas Don't Let Your Babies Grow Up to Be Cowboys\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:36.628Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/3d890893077c5305",
+      "playlistId": null,
+      "title": "All My Ex's Live in Texas",
+      "artist": "Whitey Shafer",
+      "youtube": {
+        "id": "LCSLIF6GQ3o",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | Whitey Shafer - \"All My Ex's Live in Texas\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:36.873Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/cbefd996a67b14c7",
+      "playlistId": null,
+      "title": "Slow Ride",
+      "artist": "Foghat",
+      "youtube": {
+        "id": "JpU_wdHDw8A",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Foghat - \"Slow Ride\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:37.083Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/6cfb846247c4f093",
+      "playlistId": null,
+      "title": "Green River",
+      "artist": "Creedence Clearwater Revival",
+      "youtube": {
+        "id": "hS-vGb0EOBs",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Creedence Clearwater Revival - \"Green River\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:37.309Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/f8080646c023d0fd",
+      "playlistId": null,
+      "title": "Barracuda",
+      "artist": "Heart",
+      "youtube": {
+        "id": "9A9gS2h835U",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Heart - \"Barracuda\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:37.558Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/bc1051bcb6f27b18",
+      "playlistId": null,
+      "title": "Strutter",
+      "artist": "Kiss",
+      "youtube": {
+        "id": "yHxUs1VFywo",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Kiss - \"Strutter\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:37.732Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/03e9379018e3016b",
+      "playlistId": null,
+      "title": "Hold the Line",
+      "artist": "Toto",
+      "youtube": {
+        "id": "FFAjy9yrPL8",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Toto - \"Hold the Line\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:37.940Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/68709119f44a4ffe",
+      "playlistId": null,
+      "title": "Young Turks",
+      "artist": "Rod Stewart",
+      "youtube": {
+        "id": "Xjn60rfGPYE",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Rod Stewart - \"Young Turks\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:38.169Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/79895dc752291d31",
+      "playlistId": null,
+      "title": "Runnin' Down a Dream",
+      "artist": "Tom Petty",
+      "youtube": {
+        "id": "AvOm1_hoy6Y",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Tom Petty - \"Runnin' Down a Dream\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:38.389Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/f81b563263ed0c58",
+      "playlistId": null,
+      "title": "Woman to Woman",
+      "artist": "Joe Cocker",
+      "youtube": {
+        "id": "c9jEO4doDPY",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Joe Cocker - \"Woman to Woman\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:38.569Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/b2c2e6c4108d5f7c",
+      "playlistId": null,
+      "title": "Get Down to It",
+      "artist": "Humble Pie",
+      "youtube": {
+        "id": "g6CoAyvG8W4",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Humble Pie - \"Get Down to It\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:38.785Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/cd5eb356b79fffa4",
+      "playlistId": null,
+      "title": "Some Kind of Wonderful",
+      "artist": "Grand Funk Railroad",
+      "youtube": {
+        "id": "0ay_-5i4jGM",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Grand Funk Railroad - \"Some Kind of Wonderful\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:38.993Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/f0ddb80f26f8d534",
+      "playlistId": null,
+      "title": "Free Bird",
+      "artist": "Lynyrd Skynyrd",
+      "youtube": {
+        "id": "xFgMaM1rYoI",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Lynyrd Skynyrd - \"Free Bird\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:39.365Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/11d998b2a3dec8be",
+      "playlistId": null,
+      "title": "A Horse with No Name",
+      "artist": "America",
+      "youtube": {
+        "id": "LqYVcZu2Z9I",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | America - \"A Horse with No Name\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:39.433Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/802797a5887c98d9",
+      "playlistId": null,
+      "title": "Eminence Front",
+      "artist": "The Who",
+      "youtube": {
+        "id": "0EfGaPjUVXM",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | The Who - \"Eminence Front\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:39.639Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/8b4ad3035708eb17",
+      "playlistId": null,
+      "title": "Smokin'",
+      "artist": "Boston",
+      "youtube": {
+        "id": "VPYa782bmgs",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Boston - \"Smokin' \"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:39.839Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/5f0c3ca6e0814c81",
+      "playlistId": null,
+      "title": "Somebody Up There Likes Me",
+      "artist": "David Bowie",
+      "youtube": {
+        "id": "ryURvOsDUAg",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | David Bowie - \"Somebody Up There Likes Me\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:40.259Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/5b934b88247d89bb",
+      "playlistId": null,
+      "title": "Two Tickets to Paradise",
+      "artist": "Eddie Money",
+      "youtube": {
+        "id": "R4GI4NdHy5c",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Eddie Money - \"Two Tickets to Paradise\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:40.502Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/bb4fce987dbe71ba",
+      "playlistId": null,
+      "title": "White Wedding",
+      "artist": "Billy Idol",
+      "youtube": {
+        "id": "BOfEabZLrt0",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-DST | Billy Idol - \"White Wedding\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:40.698Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/175f4ab35fbd152e",
+      "playlistId": null,
+      "title": "Let It Whip",
+      "artist": "Dazz Band",
+      "youtube": {
+        "id": "q1FcwsNLKBk",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Bounce FM | Dazz Band - \"Let It Whip\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:40.884Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/1a1cb2bbee5ca0e3",
+      "playlistId": null,
+      "title": "Yum Yum (Gimme Some)",
+      "artist": "Fatback Band",
+      "youtube": {
+        "id": "CZMPA5GMQy0",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Bounce FM | Fatback Band - \"Yum Yum (Gimme Some)\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:41.092Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/cdea887ee965acb0",
+      "playlistId": null,
+      "title": "You Dropped a Bomb on Me",
+      "artist": "The Gap Band",
+      "youtube": {
+        "id": "45xqFpC55jY",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Bounce FM | Gap Band - \"You Dropped a Bomb on Me\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:41.326Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/13f30881aa920092",
+      "playlistId": null,
+      "title": "Hollywood Swinging",
+      "artist": "Kool & the Gang",
+      "youtube": {
+        "id": "QWfW8xEWCL8",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Bounce FM | Kool & the Gang - \"Hollywood Swinging\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:41.570Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/c872507cb17508d7",
+      "playlistId": null,
+      "title": "Candy",
+      "artist": "Cameo",
+      "youtube": {
+        "id": "8VrBG8ShoFs",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Bounce FM | Cameo - \"Candy\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:42.193Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/b69957a71d3e96f5",
+      "playlistId": null,
+      "title": "Running Away",
+      "artist": "Roy Ayers",
+      "youtube": {
+        "id": "EQ3_j4MTZl8",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Bounce FM | Roy Ayers - \"Running Away\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:42.417Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/fa6241b90099fa2f",
+      "playlistId": null,
+      "title": "Fantastic Voyage",
+      "artist": "Lakeside",
+      "youtube": {
+        "id": "mLDHks1gtUg",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Bounce FM | Lakeside - \"Fantastic Voyage\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:42.611Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/8459310b91270a7c",
+      "playlistId": null,
+      "title": "Break 4 Love",
+      "artist": "Raze",
+      "youtube": {
+        "id": "osT2UcAZb9o",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - SF-UR | Raze - \"Break 4 Love\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:42.853Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/1f926dcad1da456c",
+      "playlistId": null,
+      "title": "Let The Music Use You",
+      "artist": "Nightwriters",
+      "youtube": {
+        "id": "PvFnpEa2iZ4",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - SF-UR | Nightwriters - \"Let The Music Use You\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:43.205Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/f70245b26a83e109",
+      "playlistId": null,
+      "title": "This Is Acid (A New Dance Craze) (K & T Mix)",
+      "artist": "Maurice",
+      "youtube": {
+        "id": "bDi3KBapTgM",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - SF-UR | Maurice - \"This Is Acid (A New Dance Craze) (K & T Mix)\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:43.282Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/6f98eb9e4688a3d1",
+      "playlistId": null,
+      "title": "I Need A Rhythm",
+      "artist": "The 28th Street Crew",
+      "youtube": {
+        "id": "1xXE3PI9tCA",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - SF-UR | The 28th Street Crew - \"I Need A Rhythm\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:43.541Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/8a359cef9e3c430d",
+      "playlistId": null,
+      "title": "Alwayz into Somethin'",
+      "artist": "N.W.A. feat. Admiral Dancehall",
+      "youtube": {
+        "id": "wLfvAQqY2Vs",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Radio Los Santos | N.W.A. - \"Alwayz into Somethin' \"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:43.702Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/7e706dbcd8eb7327",
+      "playlistId": null,
+      "title": "It's Funky Enough",
+      "artist": "The D.O.C.",
+      "youtube": {
+        "id": "uRXs1JGsVSs",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Radio Los Santos | The D.O.C. - \"It's Funky Enough\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:43.887Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/53817f82fff73323",
+      "playlistId": null,
+      "title": "Deep Cover",
+      "artist": "Dr. Dre feat. Snoop Dogg",
+      "youtube": {
+        "id": "sEdy5kk1CUk",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Radio Los Santos | Dr. Dre (feat. Snoop Dogg) - \"Deep Cover\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:44.126Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/114a65bf5d366170",
+      "playlistId": null,
+      "title": "Personal Jesus",
+      "artist": "Depeche Mode",
+      "youtube": {
+        "id": "XDHYUbw1iFg",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Radio X | Depeche Mode - \"Personal Jesus\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:44.319Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/30d37c93ab56a4f7",
+      "playlistId": null,
+      "title": "Midlife Crisis",
+      "artist": "Faith No More",
+      "youtube": {
+        "id": "BBxR4dLMYuQ",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Radio X | Faith No More - \"Midlife Crisis\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:44.519Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/ec24634bfac4ce13",
+      "playlistId": null,
+      "title": "Mother",
+      "artist": "Danzig",
+      "youtube": {
+        "id": "WQDvVO6PQj0",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Radio X | Danzig - \"Mother\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:44.732Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/b9379a7bdfa84d67",
+      "playlistId": null,
+      "title": "Been Caught Stealing",
+      "artist": "Jane's Addiction",
+      "youtube": {
+        "id": "aWe4FNrJLTU",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Radio X | Jane's Addiction - \"Been Caught Stealing\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:44.935Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/adf2a3b620bd35d2",
+      "playlistId": null,
+      "title": "Fools Gold",
+      "artist": "The Stone Roses",
+      "youtube": {
+        "id": "2Csa__j2-H8",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Radio X | The Stone Roses - \"Fools Gold\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:45.167Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/fc6b2ce33442208a",
+      "playlistId": null,
+      "title": "Them Bones",
+      "artist": "Alice in Chains",
+      "youtube": {
+        "id": "i0F-QKCUtgI",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Radio X | Alice in Chains - \"Them Bones\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:45.360Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/9f42a287fb5ce138",
+      "playlistId": null,
+      "title": "Plush",
+      "artist": "Stone Temple Pilots",
+      "youtube": {
+        "id": "YLPQxmzKZGA",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Radio X | Stone Temple Pilots - \"Plush\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:45.552Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/654dd6c42974f1b1",
+      "playlistId": null,
+      "title": "I'm So Into You",
+      "artist": "SWV",
+      "youtube": {
+        "id": "z-w_ikJg69g",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - CSR 103.9 | SWV - \"I'm So Into You\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:45.782Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/65a8e712b0d11b2e",
+      "playlistId": null,
+      "title": "Keep On Movin'",
+      "artist": "Soul II Soul",
+      "youtube": {
+        "id": "S9AjJjKbRa8",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - CSR 103.9 | Soul II Soul - \"Keep On Movin' \"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:45.991Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/6a81666eec42cf1d",
+      "playlistId": null,
+      "title": "So You Like What You See",
+      "artist": "Samuelle",
+      "youtube": {
+        "id": "SP-zoynwBDs",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - CSR 103.9 | Samuelle - \"So You Like What You See\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:46.219Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/dfb2a65378033eb9",
+      "playlistId": null,
+      "title": "Rub You the Right Way",
+      "artist": "Johnny Gill",
+      "youtube": {
+        "id": "hAvwzp4uApQ",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - CSR 103.9 | Johnny Gill - \"Rub You the Right Way\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:46.447Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/e088067b69cb5b51",
+      "playlistId": null,
+      "title": "Sensitivity",
+      "artist": "Ralph Tresvant",
+      "youtube": {
+        "id": "rJSuH01H98k",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - CSR 103.9 | Ralph Tresvant - \"Sensitivity\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:46.607Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/8c9fa9f86d33682f",
+      "playlistId": null,
+      "title": "Groove Me",
+      "artist": "Guy",
+      "youtube": {
+        "id": "aJgBJ1UNbK8",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - CSR 103.9 | Guy - \"Groove Me\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:46.840Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/cfa14d9074d4828f",
+      "playlistId": null,
+      "title": "Don't Be Afraid",
+      "artist": "Aaron Hall",
+      "youtube": {
+        "id": "KzelPhXm810",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - CSR 103.9 | Aaron Hall - \"Don't Be Afraid\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:47.037Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/6a8132e007403859",
+      "playlistId": null,
+      "title": "Motownphilly",
+      "artist": "Boyz II Men",
+      "youtube": {
+        "id": "3yqctyBCfLo",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - CSR 103.9 | Boyz II Men - \"Motownphilly\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:47.264Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/b87c2a6e60a16c6f",
+      "playlistId": null,
+      "title": "Poison",
+      "artist": "Bell Biv DeVoe",
+      "youtube": {
+        "id": "U2abTjl7VTY",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - CSR 103.9 | Bell Biv DeVoe - \"Poison\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:47.463Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/f000cc4e3880b85d",
+      "playlistId": null,
+      "title": "I Got the Feeling",
+      "artist": "Today",
+      "youtube": {
+        "id": "p1HWTehXdO0",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - CSR 103.9 | Today - \"I Got the Feeling\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:47.686Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/8e37847c863d086d",
+      "playlistId": null,
+      "title": "New Jack Swing",
+      "artist": "Wreckx-n-Effect",
+      "youtube": {
+        "id": "rINxcd03Skk",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - CSR 103.9 | Wreckx-n-Effect - \"New Jack Swing\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:47.906Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/864c317fd298f37e",
+      "playlistId": null,
+      "title": "Don't Be Cruel",
+      "artist": "Bobby Brown",
+      "youtube": {
+        "id": "VuoFZPdhHNg",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - CSR 103.9 | Bobby Brown - \"Don't Be Cruel\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:48.232Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/212a78308a9963da",
+      "playlistId": null,
+      "title": "My Lovin' (You're Never Gonna Get It)",
+      "artist": "En Vogue",
+      "youtube": {
+        "id": "JeyYCq_TsP4",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - CSR 103.9 | En Vogue - \"My Lovin' (You're Never Gonna Get It)\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:48.458Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/26374c8b3c5e3b19",
+      "playlistId": null,
+      "title": "Don't Let It Go to Your Head",
+      "artist": "Black Harmony",
+      "youtube": {
+        "id": "f6g7i9HEYYQ",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Black Harmony - \"Don't Let It Go to Your Head\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:48.671Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/d5283cddac5396aa",
+      "playlistId": null,
+      "title": "Ring My Bell",
+      "artist": "Blood Sisters",
+      "youtube": {
+        "id": "P0CXKK9Q2a4",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Blood Sisters - \"Ring My Bell\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:48.866Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/9e6d782d8afbf458",
+      "playlistId": null,
+      "title": "Wicked Inna Bed",
+      "artist": "Shabba Ranks",
+      "youtube": {
+        "id": "-f-uQ9YE2VA",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Shabba Ranks - \"Wicked Inna Bed\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:49.074Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/c37dfa29d0330de2",
+      "playlistId": null,
+      "title": "Batty Rider",
+      "artist": "Buju Banton",
+      "youtube": {
+        "id": "Rbew596h_d0",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Buju Banton - \"Batty Rider\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:49.274Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/dd81a392e8e45231",
+      "playlistId": null,
+      "title": "King Tubby Meets Rockers Uptown",
+      "artist": "Augustus Pablo",
+      "youtube": {
+        "id": "Wmw4Vfj8Do0",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Augustus Pablo - \"King Tubby Meets Rockers Uptown\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:49.497Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/d112a89c09ec1203",
+      "playlistId": null,
+      "title": "Revolution",
+      "artist": "Dennis Brown",
+      "youtube": {
+        "id": "5zIcPX11O_w",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Dennis Brown - \"Revolution\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:49.750Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/2f0183906db136d2",
+      "playlistId": null,
+      "title": "Armagideon Time",
+      "artist": "Willi Williams",
+      "youtube": {
+        "id": "FtN2yF_27vk",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Willi Williams - \"Armagideon Time\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:49.914Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/221ada8d959bfcde",
+      "playlistId": null,
+      "title": "Sidewalk Killer",
+      "artist": "I-Roy",
+      "youtube": {
+        "id": "_a1XQjSfOxA",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | I-Roy - \"Sidewalk Killer\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:50.121Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/98c409efd9762f6e",
+      "playlistId": null,
+      "title": "Funky Kingston",
+      "artist": "Toots & The Maytals",
+      "youtube": {
+        "id": "3n0L-E55kJs",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Toots & The Maytals - \"Funky Kingston\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:50.347Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/c0cd15595e2253c1",
+      "playlistId": null,
+      "title": "Cokane in My Brain",
+      "artist": "Dillinger",
+      "youtube": {
+        "id": "yvXXoqttuR0",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Dillinger - \"Cokane In My Brain\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:50.560Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/1d8bd29fc26b1b4a",
+      "playlistId": null,
+      "title": "Pressure Drop",
+      "artist": "Toots & The Maytals",
+      "youtube": {
+        "id": "jC-zEUQmR4M",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Toots & The Maytals - \"Pressure Drop\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:50.766Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/64ef3114525b5b86",
+      "playlistId": null,
+      "title": "Bam Bam",
+      "artist": "Pliers",
+      "youtube": {
+        "id": "iR2pY7euNWU",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Pliers - \"Bam Bam\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:50.966Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/d6739cdd48cc4399",
+      "playlistId": null,
+      "title": "Here I Come",
+      "artist": "Barrington Levy",
+      "youtube": {
+        "id": "jbWh9HT3DQQ",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Barrington Levy - \"Here I Come\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:51.254Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/3fff1d132ba489f1",
+      "playlistId": null,
+      "title": "Drum Pan Sound",
+      "artist": "Reggie Stepper",
+      "youtube": {
+        "id": "U-U_ZTZ0c9M",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Reggie Stepper - \"Drum Pan Sound\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:51.397Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/c44bd0f5c5def707",
+      "playlistId": null,
+      "title": "Great Train Robbery",
+      "artist": "Black Uhuru",
+      "youtube": {
+        "id": "h8nSmTv2xXU",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Black Uhuru - \"Great Train Robbery\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:51.640Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/026f7d30aec50e1b",
+      "playlistId": null,
+      "title": "Chase The Devil",
+      "artist": "Max Romeo & The Upsetters",
+      "youtube": {
+        "id": "B2i9-WXsZ6M",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-JAH West | Max Romeo & The Upsetters - \"Chase The Devil\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:51.869Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/897bef27d28fb80b",
+      "playlistId": null,
+      "title": "Cross The Tracks (We Better Go Back)",
+      "artist": "Maceo & The Macks",
+      "youtube": {
+        "id": "85dufOouXmA",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | Maceo & The Macks - \"Cross The Tracks (We Better Go Back)\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:52.039Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/514e3f8ca0d595ea",
+      "playlistId": null,
+      "title": "Smokin' Cheeba Cheeba",
+      "artist": "Harlem Underground Band",
+      "youtube": {
+        "id": "c_vTBpL9Vf4",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | Harlem Underground Band - \"Smokin' Cheeba Cheeba\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:52.280Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/d279fd4d72724ae3",
+      "playlistId": null,
+      "title": "Jungle Fever",
+      "artist": "The Chakachas",
+      "youtube": {
+        "id": "ohDHkhQM2ZA",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | The Chakachas - \"Jungle Fever\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:52.445Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/bf852adbe35bfcdb",
+      "playlistId": null,
+      "title": "Nautilus",
+      "artist": "Bob James",
+      "youtube": {
+        "id": "Nwhg7Fdn8Qo",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | Bob James - \"Nautilus\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:52.669Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/fcd783fd1bbb054e",
+      "playlistId": null,
+      "title": "Green Onions",
+      "artist": "Booker T. & the MG's",
+      "youtube": {
+        "id": "BE-Kw8fHqRI",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | Booker T. & the MG's - \"Green Onions\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:52.875Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/3e82998494b6ce45",
+      "playlistId": null,
+      "title": "Rock Creek Park",
+      "artist": "The Blackbyrds",
+      "youtube": {
+        "id": "RaNKOIggJ3Y",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | The Blackbyrds - \"Rock Creek Park\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:53.106Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/c2a6fae90106f189",
+      "playlistId": null,
+      "title": "Rock Me Again And Again",
+      "artist": "Lyn Collins",
+      "youtube": {
+        "id": "uhsvh3l2Otw",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | Lyn Collins - \"Rock Me Again And Again\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:53.290Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/229f9199f562dd39",
+      "playlistId": null,
+      "title": "Soul Power '74",
+      "artist": "Maceo & The Macks",
+      "youtube": {
+        "id": "gKUwZ9nsO00",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | Maceo & The Macks - \"Soul Power' 74\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:54.029Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/ad342c0ce23f902b",
+      "playlistId": null,
+      "title": "I Know You Got Soul",
+      "artist": "Bobby Byrd",
+      "youtube": {
+        "id": "l7u_x3_AcFM",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | Bobby Byrd - \"I Know You Got Soul\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:54.269Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/032af495e22217df",
+      "playlistId": null,
+      "title": "The Payback",
+      "artist": "James Brown",
+      "youtube": {
+        "id": "gYMQxJwAzxM",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | James Brown - \"The Payback\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:54.458Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/a31d5bb8e3a98170",
+      "playlistId": null,
+      "title": "Think (About It)",
+      "artist": "Lyn Collins",
+      "youtube": {
+        "id": "c8IPobThjtA",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | Lyn Collins - \"Think (About It)\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:54.680Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/5c8c98f5d88a7738",
+      "playlistId": null,
+      "title": "The Grunt",
+      "artist": "The JB's",
+      "youtube": {
+        "id": "Fj7A_OK6SeI",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | The JB's - \"The Grunt\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:54.870Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/466d90d33eaa2580",
+      "playlistId": null,
+      "title": "Low Rider",
+      "artist": "War",
+      "youtube": {
+        "id": "2u_T2zCpHZ0",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | War - \"Low Rider\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:55.073Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    },
+    {
+      "recordingId": "recordings/f40a4cb56b50a164",
+      "playlistId": null,
+      "title": "Tainted Love",
+      "artist": "Gloria Jones",
+      "youtube": {
+        "id": "ysiiQt9knpI",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | Gloria Jones - \"Tainted Love\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:05:55.295Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed track and standalone video both identify the artist and recording. Candidate source: https://github.com/ykapf/GTAV-Radio/blob/1571e0c0d614625b32b592a2bd107358a422eab8/src/app/lib/tracks/san-andreas.ts"
+    }
+  ]
+}
