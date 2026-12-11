@@ -6115,7 +6115,12 @@
       "playlistId": "gta-v/blaine-county-radio/playlists/bless-your-heart-5a5379f0",
       "recordingId": "recordings/b7b309981a5c6456",
       "position": 1,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Mvz2hLSGUFs",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://thegta.wiki/wiki/i-like-things-just-the-way-they-are/",
       "notes": "Performed in character during the talk show."
     },
@@ -6485,6 +6490,10 @@
       "media": {
         "spotify": {
           "id": "2lyjTGijiJ6XXJLoUtBGBE"
+        },
+        "youtube": {
+          "id": "k4P6IxXuHqw",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Blonded_Los_Santos_97.8_FM#Tracklist",
@@ -6587,6 +6596,10 @@
       "media": {
         "spotify": {
           "id": "1F15dMN0vjZnkAi8kKFJHn"
+        },
+        "youtube": {
+          "id": "-gZQfRye8os",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Blonded_Los_Santos_97.8_FM#Tracklist",
@@ -6599,6 +6612,10 @@
       "media": {
         "spotify": {
           "id": "17yrCsl1Ai6CZLBmGj6d6p"
+        },
+        "youtube": {
+          "id": "dOTUAmNNeio",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Blonded_Los_Santos_97.8_FM#Tracklist",
@@ -6723,6 +6740,10 @@
       "media": {
         "spotify": {
           "id": "6aiEz7VcFWKbmpL0Q8nxYC"
+        },
+        "youtube": {
+          "id": "Bl49Oautfhs",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Blue_Ark#Tracklist",
@@ -6735,6 +6756,10 @@
       "media": {
         "spotify": {
           "id": "6vX22fwRmM4bI0WpWtAvuJ"
+        },
+        "youtube": {
+          "id": "FozJo5Yr_3Y",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Blue_Ark#Tracklist",
@@ -6779,6 +6804,10 @@
       "media": {
         "spotify": {
           "id": "5MO9WDRmKG78hffS435uY0"
+        },
+        "youtube": {
+          "id": "fwsfT9mQuCU",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Blue_Ark#Tracklist",
@@ -7223,6 +7252,10 @@
       "media": {
         "spotify": {
           "id": "5JpgbkT60Xl7RxHhZqnYVm"
+        },
+        "youtube": {
+          "id": "X_SiurU19Gs",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/East_Los_FM#Tracklist",
@@ -7235,6 +7268,10 @@
       "media": {
         "spotify": {
           "id": "7xmGMLRtaMWPzOSgq6HEiT"
+        },
+        "youtube": {
+          "id": "oDmINJmpLmc",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/East_Los_FM#Tracklist",
@@ -7244,7 +7281,12 @@
       "playlistId": "gta-v/east-los-fm/playlists/2013-lineup-ae8b8f72",
       "recordingId": "recordings/ca875d09d1b57408",
       "position": 3,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "z3t5AGwsouE",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/East_Los_FM#Tracklist",
       "notes": "Spotify links to a different version."
     },
@@ -7335,6 +7377,10 @@
       "media": {
         "spotify": {
           "id": "5ovYwJmYcFvSvn6nRQOPyL"
+        },
+        "youtube": {
+          "id": "VRgoLYYXn48",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/East_Los_FM#Tracklist",
@@ -7533,6 +7579,12 @@
       "media": {
         "spotify": {
           "id": "3PovGredRP1qYTZZME7DDR"
+        },
+        "youtube": {
+          "id": "e9ZP7_5liOU",
+          "kind": "other",
+          "start": 472,
+          "end": 562
         }
       },
       "sourceUrl": "https://gta.wiki/w/FlyLo_FM#Tracklist",
@@ -7805,7 +7857,12 @@
       "playlistId": "gta-v/flylo-fm/playlists/enhanced-edition-43fd7ce2",
       "recordingId": "recordings/d549031b1ef24bf6",
       "position": 4,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "kmQxwZnSb1o",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/FlyLo_FM#Tracklist",
       "notes": null
     },
@@ -7829,7 +7886,14 @@
       "playlistId": "gta-v/flylo-fm/playlists/enhanced-edition-43fd7ce2",
       "recordingId": "recordings/10eaab19f950dc04",
       "position": 6,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "e9ZP7_5liOU",
+          "kind": "other",
+          "start": 3010,
+          "end": 3177
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/FlyLo_FM#Tracklist",
       "notes": null
     },
@@ -8133,6 +8197,12 @@
       "media": {
         "spotify": {
           "id": "4pch5w4k7seC5eAkjRddim"
+        },
+        "youtube": {
+          "id": "e9ZP7_5liOU",
+          "kind": "other",
+          "start": 5526,
+          "end": 5647
         }
       },
       "sourceUrl": "https://gta.wiki/w/FlyLo_FM#Tracklist",
@@ -8280,6 +8350,10 @@
       "media": {
         "spotify": {
           "id": "5o9xRcKTgpXnoLj1UY46yJ"
+        },
+        "youtube": {
+          "id": "OzDZ99dIFsc",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/FlyLo_FM#Tracklist",
@@ -8328,6 +8402,10 @@
       "media": {
         "spotify": {
           "id": "5Ahcvq8xtnJxCfm9jtpURO"
+        },
+        "youtube": {
+          "id": "qqKRLaU2fsc",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/FlyLo_FM#Tracklist",
@@ -8581,6 +8659,10 @@
       "media": {
         "spotify": {
           "id": "3nG784YlxS4VQOF0qiHKVP"
+        },
+        "youtube": {
+          "id": "S-9dxYcH7sg",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/IFruit_Radio#Tracklist",
@@ -8930,6 +9012,10 @@
       "media": {
         "spotify": {
           "id": "5J9sCTakcfbaO3Ez4ykjQJ"
+        },
+        "youtube": {
+          "id": "AffLdombeOk",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Los_Santos_Rock_Radio#Tracklist",
@@ -8990,6 +9076,10 @@
       "media": {
         "spotify": {
           "id": "1nQRg9q9uwALGzouOX5OyQ"
+        },
+        "youtube": {
+          "id": "g9L-hOwKcHQ",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Los_Santos_Rock_Radio#Tracklist",
@@ -10140,6 +10230,10 @@
       "media": {
         "spotify": {
           "id": "1gJqvMNCRZXJALyC8G7aRr"
+        },
+        "youtube": {
+          "id": "tJl_ySzwhL8",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Los_Santos_Underground_Radio#Tracklist",
@@ -12768,6 +12862,10 @@
       "media": {
         "spotify": {
           "id": "33xkDP7Dvneo7AqXDtpuBV"
+        },
+        "youtube": {
+          "id": "4p3sMLwkVIQ",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Rebel_Radio#Tracklist",
@@ -13138,6 +13236,12 @@
       "media": {
         "spotify": {
           "id": "0OsDEplDRzotekxoi2NAz4"
+        },
+        "youtube": {
+          "id": "Gdc30RjmqKc",
+          "kind": "other",
+          "start": 1150,
+          "end": 1263
         }
       },
       "sourceUrl": "https://gta.wiki/w/Soulwax_FM#Tracklist",
@@ -13182,6 +13286,12 @@
       "media": {
         "spotify": {
           "id": "1gpAKa0iXMWfJU6WiMoAcH"
+        },
+        "youtube": {
+          "id": "Gdc30RjmqKc",
+          "kind": "other",
+          "start": 1491,
+          "end": 1644
         }
       },
       "sourceUrl": "https://gta.wiki/w/Soulwax_FM#Tracklist",
@@ -13280,6 +13390,10 @@
       "media": {
         "spotify": {
           "id": "2utZKtvgklEpRly1Twczxh"
+        },
+        "youtube": {
+          "id": "iufIPxnOra0",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Soulwax_FM#Tracklist",
@@ -13356,6 +13470,10 @@
       "media": {
         "spotify": {
           "id": "0ukyc3KJiRiuyWZh7W4Efl"
+        },
+        "youtube": {
+          "id": "XjOum_wVfJA",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Space_103.2#Tracklist",
@@ -13496,6 +13614,10 @@
       "media": {
         "spotify": {
           "id": "2IaMIzFatsVn9L3uOeTtQh"
+        },
+        "youtube": {
+          "id": "Kb5prFV7scY",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Space_103.2#Tracklist",
@@ -13524,6 +13646,10 @@
       "media": {
         "spotify": {
           "id": "5r2OXBrMdXIBk3BQemVUGJ"
+        },
+        "youtube": {
+          "id": "hfW0t7zrj5M",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Space_103.2#Tracklist",
@@ -13936,6 +14062,10 @@
       "media": {
         "spotify": {
           "id": "0XIemdDLdO9ujIcF5PRcg4"
+        },
+        "youtube": {
+          "id": "huJAEe0pqFk",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Lowdown_91.1#Tracklist",
@@ -14012,6 +14142,10 @@
       "media": {
         "spotify": {
           "id": "1c0ShGrrj3m04rrOWrWFEH"
+        },
+        "youtube": {
+          "id": "e38C_bUY0zg",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Lowdown_91.1#Tracklist",
@@ -14136,6 +14270,10 @@
       "media": {
         "spotify": {
           "id": "6QtiAYvcOTFkxtpgnojTOw"
+        },
+        "youtube": {
+          "id": "wgHvxnTN4Nk",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/The_Lowdown_91.1#Tracklist",
@@ -14148,6 +14286,10 @@
       "media": {
         "spotify": {
           "id": "7Kszjzps0xbQXyo1pO4KfE"
+        },
+        "youtube": {
+          "id": "RAYQTfFh4xk",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_V#Other_Songs",
@@ -14480,6 +14622,10 @@
       "media": {
         "spotify": {
           "id": "3dOAXUx7I1qnzWzxdnsyB8"
+        },
+        "youtube": {
+          "id": "9DYPfItb2fk",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_V#Other_Songs",
@@ -14524,6 +14670,10 @@
       "media": {
         "spotify": {
           "id": "1mpEZyihc9aOyae4CUOK7C"
+        },
+        "youtube": {
+          "id": "x8Y3qoIPMZA",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/West_Coast_Classics#Tracklist",
@@ -14954,6 +15104,10 @@
       "media": {
         "spotify": {
           "id": "3ia3dJETSOllPsv3LJkE35"
+        },
+        "youtube": {
+          "id": "J7_bMdYfSws",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/West_Coast_Classics#Tracklist",
@@ -15234,6 +15388,10 @@
       "media": {
         "spotify": {
           "id": "36jSIOSE72neBbKntCthqw"
+        },
+        "youtube": {
+          "id": "R828TTSXWQw",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/West_Coast_Classics#Tracklist",
@@ -15374,6 +15532,12 @@
       "media": {
         "spotify": {
           "id": "4E79Q9ljBF895zpQoLdxAl"
+        },
+        "youtube": {
+          "id": "OxuhVv6Ldss",
+          "kind": "other",
+          "start": 1599,
+          "end": 1827
         }
       },
       "sourceUrl": "https://gta.wiki/w/WorldWide_FM#Tracklist",
@@ -15498,6 +15662,10 @@
       "media": {
         "spotify": {
           "id": "4QYv1VRd9CWNxZAUaKLI9j"
+        },
+        "youtube": {
+          "id": "j2ciOPgj8RE",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/WorldWide_FM#Tracklist",
@@ -16232,6 +16400,10 @@
       "media": {
         "spotify": {
           "id": "6HOLZtVDh5EgvPnW4z23n2"
+        },
+        "youtube": {
+          "id": "cJJJbArjVNg",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/WorldWide_FM#Tracklist",
@@ -16415,6 +16587,12 @@
       "media": {
         "spotify": {
           "id": "3e3X90atMD33z0FwAbnN22"
+        },
+        "youtube": {
+          "id": "OxuhVv6Ldss",
+          "kind": "other",
+          "start": 14030,
+          "end": 14178
         }
       },
       "sourceUrl": "https://gta.wiki/w/WorldWide_FM#Tracklist",
@@ -16745,6 +16923,10 @@
       "media": {
         "spotify": {
           "id": "6qV3qmPLadcWfnCWHQJNa6"
+        },
+        "youtube": {
+          "id": "KWXLS7-Y-TE",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Kult_FM#Tracklist",
@@ -16837,6 +17019,10 @@
       "media": {
         "spotify": {
           "id": "1o6DclZHw0HomxXEQR1ijX"
+        },
+        "youtube": {
+          "id": "hBg46WkOZNI",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Kult_FM#Tracklist",
@@ -16929,6 +17115,10 @@
       "media": {
         "spotify": {
           "id": "2ZLELmJhahwETUUmXoYEcz"
+        },
+        "youtube": {
+          "id": "J1yG7SwTPX4",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Kult_FM#Tracklist",
@@ -17198,6 +17388,12 @@
       "media": {
         "spotify": {
           "id": "45d3Y5gWQCaTRCrXJK5LBP"
+        },
+        "youtube": {
+          "id": "yZivvQMsgXI",
+          "kind": "other",
+          "start": 838,
+          "end": 961
         }
       },
       "sourceUrl": "https://gta.wiki/w/Still_Slipping_Los_Santos#Tracklist",
@@ -17283,6 +17479,12 @@
       "media": {
         "spotify": {
           "id": "0MjSe6Eruxym8p7RAHMFJM"
+        },
+        "youtube": {
+          "id": "yZivvQMsgXI",
+          "kind": "other",
+          "start": 1548,
+          "end": 1745
         }
       },
       "sourceUrl": "https://gta.wiki/w/Still_Slipping_Los_Santos#Tracklist",
@@ -17358,6 +17560,10 @@
       "media": {
         "spotify": {
           "id": "0UMXfAj9qFIXKQrqJuQ5pn"
+        },
+        "youtube": {
+          "id": "kIlCqnLrUjU",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Still_Slipping_Los_Santos#Tracklist",
@@ -17370,6 +17576,10 @@
       "media": {
         "spotify": {
           "id": "30JF6JYAfWxmzIjcE1BrKl"
+        },
+        "youtube": {
+          "id": "SyBnmXnSBqc",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Still_Slipping_Los_Santos#Tracklist",
@@ -17430,6 +17640,12 @@
       "media": {
         "spotify": {
           "id": "6Dnye1EewpBEnkAxqMB72E"
+        },
+        "youtube": {
+          "id": "yZivvQMsgXI",
+          "kind": "other",
+          "start": 3076,
+          "end": 3133
         }
       },
       "sourceUrl": "https://gta.wiki/w/Still_Slipping_Los_Santos#Tracklist",
@@ -19444,6 +19660,12 @@
       "media": {
         "spotify": {
           "id": "1E8hMeQvfgvQPjN3BZ2viF"
+        },
+        "youtube": {
+          "id": "JEdYzSA84BU",
+          "kind": "other",
+          "start": 1148,
+          "end": 1581
         }
       },
       "sourceUrl": "https://gta.wiki/w/MOTOMAMI_Los_Santos#Tracklist",
@@ -19798,6 +20020,10 @@
       "media": {
         "spotify": {
           "id": "4xyNcxidva9gwX8A0eXbai"
+        },
+        "youtube": {
+          "id": "jTRaWgUbp5A",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/MOTOMAMI_Los_Santos#Tracklist",
@@ -19810,6 +20036,10 @@
       "media": {
         "spotify": {
           "id": "6ygEPi8EtVkUO0Xarcgs63"
+        },
+        "youtube": {
+          "id": "OqoNLbQkX04",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Radio_Stations_in_GTA_Online#Other_Songs",

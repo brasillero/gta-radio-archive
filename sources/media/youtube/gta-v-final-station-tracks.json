@@ -1,0 +1,946 @@
+{
+  "game": "gta-v",
+  "generatedAt": "2026-12-11T21:57:07.380Z",
+  "entries": [
+    {
+      "recordingId": "recordings/4c0fe16efd04b4a5",
+      "playlistId": null,
+      "title": "FBG",
+      "artist": "Suspect OTB",
+      "youtube": {
+        "id": "k4P6IxXuHqw",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Fbg",
+        "channel": "Suspect OTB - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:32.926Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/f31e8f5a2853d05b",
+      "playlistId": null,
+      "title": "Master",
+      "artist": "Alex G",
+      "youtube": {
+        "id": "-gZQfRye8os",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Master",
+        "channel": "Alex G - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:32.936Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/7b9e278b87a09bb0",
+      "playlistId": null,
+      "title": "Pretty Sweet",
+      "artist": "Frank Ocean",
+      "youtube": {
+        "id": "dOTUAmNNeio",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Pretty Sweet",
+        "channel": "Frank Ocean - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:33.117Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/e3f577dab6041455",
+      "playlistId": null,
+      "title": "I Am A Madman",
+      "artist": "Lee Perry & The Upsetters",
+      "youtube": {
+        "id": "Bl49Oautfhs",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "I Am a Madman",
+        "channel": "Lee \"Scratch\" Perry - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:33.141Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/a65cb008a4f506a4",
+      "playlistId": null,
+      "title": "Disco Devil",
+      "artist": "Lee Perry & The Full Experience",
+      "youtube": {
+        "id": "FozJo5Yr_3Y",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Disco Devil - 12\" Version",
+        "channel": "Lee Perry & The Full Experience - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:33.363Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/a6794b78895ebe4c",
+      "playlistId": null,
+      "title": "We Never Fear Dem (So Bad Riddim)",
+      "artist": "Vybz Kartel feat. Popcaan",
+      "youtube": {
+        "id": "fwsfT9mQuCU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "We Never Fear Dem",
+        "channel": "Vybz Kartel - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:33.394Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/1ccecd82ebc021ab",
+      "playlistId": null,
+      "title": "El Cocaino",
+      "artist": "Los Buitres de Culiacan",
+      "youtube": {
+        "id": "X_SiurU19Gs",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "El Cocaino",
+        "channel": "Los Buitres De Culiacán Sinaloa - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:33.382Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/86f3fc316dfa04ac",
+      "playlistId": null,
+      "title": "Pachuco",
+      "artist": "Maldita Vecindad",
+      "youtube": {
+        "id": "VRgoLYYXn48",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Pachuco",
+        "channel": "Maldita Vecindad Y los Hijos Del 5to Patio - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:33.636Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/e069ad457a2654ae",
+      "playlistId": null,
+      "title": "In the Wake of Poseidon",
+      "artist": "King Crimson",
+      "youtube": {
+        "id": "qqKRLaU2fsc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "In The Wake Of Poseidon",
+        "channel": "King Crimson - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:34.153Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/3059047c0b007ce4",
+      "playlistId": null,
+      "title": "The Breakup Song (They Don't Write 'Em)",
+      "artist": "The Greg Kihn Band",
+      "youtube": {
+        "id": "AffLdombeOk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Breakup Song",
+        "channel": "Greg Kihn Band - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:34.136Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/61a38f6a20b56584",
+      "playlistId": null,
+      "title": "Radio Ga Ga",
+      "artist": "Queen",
+      "youtube": {
+        "id": "g9L-hOwKcHQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Radio Ga Ga",
+        "channel": "Queen - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:34.399Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/bb29a51ac427d75d",
+      "playlistId": null,
+      "title": "Get Out Of My Car",
+      "artist": "Hasil Adkins",
+      "youtube": {
+        "id": "4p3sMLwkVIQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Get Out Of My Car",
+        "channel": "Hasil Adkins - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:34.644Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/b5050742f2bb00e8",
+      "playlistId": null,
+      "title": "Can't Hold Back (Your Lovin')",
+      "artist": "Kano",
+      "youtube": {
+        "id": "XjOum_wVfJA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Can't Hold Back (Your Loving)",
+        "channel": "Kano - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:34.860Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/d48c9c6b0b938084",
+      "playlistId": null,
+      "title": "Nights (Feel Like Getting Down)",
+      "artist": "Billy Ocean",
+      "youtube": {
+        "id": "Kb5prFV7scY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Nights (Feel Like Gettin' Down)",
+        "channel": "Billy Ocean - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:34.856Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/22a92f529e7e9508",
+      "playlistId": null,
+      "title": "Walking Into Sunshine (Larry Levan Mix)",
+      "artist": "Central Line",
+      "youtube": {
+        "id": "hfW0t7zrj5M",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Walking Into Sunshine (Original Larry Levan 12\" Mix)",
+        "channel": "Central Line - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:34.857Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/ca0ebe6d0a79d652",
+      "playlistId": null,
+      "title": "Ready or Not Here I Come (Can't Hide from Love)",
+      "artist": "The Delfonics",
+      "youtube": {
+        "id": "huJAEe0pqFk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Ready or Not Here I Come (Can't Hide from Love)",
+        "channel": "The Delfonics - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:35.080Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/dbe7683267ca9d27",
+      "playlistId": null,
+      "title": "The Cisco Kid",
+      "artist": "War",
+      "youtube": {
+        "id": "e38C_bUY0zg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Cisco Kid",
+        "channel": "War - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:35.128Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/c7dfd85cd1a55a3b",
+      "playlistId": null,
+      "title": "Magic Mountain",
+      "artist": "Eric Burdon & War",
+      "youtube": {
+        "id": "wgHvxnTN4Nk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Magic Mountain",
+        "channel": "Eric Burdon - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:35.082Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/64aedf9bcd51d9b2",
+      "playlistId": null,
+      "title": "Le Freak",
+      "artist": "Chic",
+      "youtube": {
+        "id": "RAYQTfFh4xk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Le Freak",
+        "channel": "Chic - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:35.379Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/1ef9aa8fd4a863f0",
+      "playlistId": null,
+      "title": "Lonely Boy",
+      "artist": "The Black Keys",
+      "youtube": {
+        "id": "9DYPfItb2fk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Lonely Boy",
+        "channel": "The Black Keys - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:35.354Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/acf27f86b8d950b7",
+      "playlistId": null,
+      "title": "Dollaz & Sense",
+      "artist": "DJ Quik",
+      "youtube": {
+        "id": "x8Y3qoIPMZA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Dollaz + Sense",
+        "channel": "DJ Quik - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:35.336Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/d8c2844f1c87a11d",
+      "playlistId": null,
+      "title": "California Love (Single Version)",
+      "artist": "2Pac feat. Roger Troutman & Dr. Dre",
+      "youtube": {
+        "id": "J7_bMdYfSws",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "California Love (Original Version)",
+        "channel": "2Pac - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:35.587Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/05c014c9a27a59b3",
+      "playlistId": null,
+      "title": "Addictive",
+      "artist": "Truth Hurts feat. Rakim",
+      "youtube": {
+        "id": "R828TTSXWQw",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Addictive",
+        "channel": "Truth Hurts - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:35.595Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/73ad7f5f1d2457d5",
+      "playlistId": null,
+      "title": "THE CHOCOLATE CONQUISTADORS",
+      "artist": "BadBadNotGood Feat. MF Doom",
+      "youtube": {
+        "id": "cJJJbArjVNg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Chocolate Conquistadors (From Grand Theft Auto Online: The Cayo Perico Heist)",
+        "channel": "BADBADNOTGOOD - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:35.603Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/98844bb0f7e1a45a",
+      "playlistId": null,
+      "title": "Faceless",
+      "artist": "A Certain Ratio",
+      "youtube": {
+        "id": "KWXLS7-Y-TE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Faceless (The Graveyard)",
+        "channel": "A Certain Ratio - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:35.838Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/19c3def67dbec47d",
+      "playlistId": null,
+      "title": "Rock and Roll",
+      "artist": "The Velvet Underground",
+      "youtube": {
+        "id": "hBg46WkOZNI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Rock and Roll",
+        "channel": "The Velvet Underground - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:35.838Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/0661f3d7ebdf7307",
+      "playlistId": null,
+      "title": "Raga Madhuvanti",
+      "artist": "Charanjit Singh",
+      "youtube": {
+        "id": "J1yG7SwTPX4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Madhuvanti",
+        "channel": "Charanjit Singh - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:36.084Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/eb9cb56ca6fc11fd",
+      "playlistId": null,
+      "title": "Operation",
+      "artist": "Instinct",
+      "youtube": {
+        "id": "kIlCqnLrUjU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Operation (Original Mix)",
+        "channel": "Instinct (UK) - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:36.110Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/27a33d9528f2fe51",
+      "playlistId": null,
+      "title": "Snap And Roll",
+      "artist": "Soulja Boy",
+      "youtube": {
+        "id": "jTRaWgUbp5A",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Snap And Roll",
+        "channel": "Soulja Boy - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:36.351Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/b7b309981a5c6456",
+      "playlistId": null,
+      "title": "I Like Things Just the Way They Are",
+      "artist": "Samantha Muldoon",
+      "youtube": {
+        "id": "Mvz2hLSGUFs",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA V - I Like Things Just The Way They Are: Samantha Muldoon",
+        "channel": "Silverduuude",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:32.882Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone recording of the Blaine County Radio song."
+    },
+    {
+      "recordingId": "recordings/768808b18670308d",
+      "playlistId": null,
+      "title": "Es-Toy",
+      "artist": "Mexican Institute of Sound",
+      "youtube": {
+        "id": "oDmINJmpLmc",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Instituto Mexicano del Sonido - Es-Toy",
+        "channel": "MexicanInstituteofSound",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:33.609Z"
+      },
+      "confidence": "high",
+      "notes": "Artist-channel recording."
+    },
+    {
+      "recordingId": "recordings/ca875d09d1b57408",
+      "playlistId": null,
+      "title": "Criminal Sound (El Hijo De La Cumbia Remix)",
+      "artist": "Niña Dioz",
+      "youtube": {
+        "id": "z3t5AGwsouE",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA V (GTA 5) - East Los FM | Niña Dioz - \"Criminal Sound\" (El Hijo De La Cumbia Remix)",
+        "channel": "GTA Soundtracks",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:33.627Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone radio rip labeled with the El Hijo De La Cumbia remix."
+    },
+    {
+      "recordingId": "recordings/d549031b1ef24bf6",
+      "playlistId": null,
+      "title": "Medication Meditation",
+      "artist": "Flying Lotus feat. Krayzie Bone",
+      "youtube": {
+        "id": "kmQxwZnSb1o",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Flying Lotus - Medication Meditation (feat. Krayzie Bone) [GTA V FlyLo FM Radio Soundtrack]",
+        "channel": "penny docs",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:33.887Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone game soundtrack upload of the collaboration with Krayzie Bone."
+    },
+    {
+      "recordingId": "recordings/071fe6878b3bdd8d",
+      "playlistId": null,
+      "title": "itkanbe[sonice]",
+      "artist": "Knxwledge & NxWorries",
+      "youtube": {
+        "id": "OzDZ99dIFsc",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Knxwledge - Itckanbe[sonice] (feat. Anderson .Paak, NxWorries)",
+        "channel": "Stones Throw",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:33.872Z"
+      },
+      "confidence": "high",
+      "notes": "Stones Throw official upload; channel spelling of the title varies."
+    },
+    {
+      "recordingId": "recordings/cc18e58cb86e1bac",
+      "playlistId": null,
+      "title": "Greaze Mode",
+      "artist": "Skepta & Nafe Smallz",
+      "youtube": {
+        "id": "S-9dxYcH7sg",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Skepta - 'Greaze Mode' ft. Nafe Smallz (Official Audio)",
+        "channel": "SKEPTA",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:34.139Z"
+      },
+      "confidence": "high",
+      "notes": "Official audio with Nafe Smallz."
+    },
+    {
+      "recordingId": "recordings/c71dfd83caf461bd",
+      "playlistId": null,
+      "title": "Reach Out Your Hand (Erol Alkan Rework – GTA Edit)",
+      "artist": "Tuff City Kids feat. Joe Goddard",
+      "youtube": {
+        "id": "tJl_ySzwhL8",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA V Soundtrack:TCK ft JG - \"Reach Out Your Hands (Erol Alkan Remix)\"",
+        "channel": "Grand Theft Auto Legacy Radio",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:34.400Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone in-game edit of the Erol Alkan rework."
+    },
+    {
+      "recordingId": "recordings/c7c3aefe01cea77b",
+      "playlistId": null,
+      "title": "After You (Soulwax Remix)",
+      "artist": "Pulp",
+      "youtube": {
+        "id": "iufIPxnOra0",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "PULP VS SOULWAX - AFTER YOU",
+        "channel": "Rough Trade Records",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:34.857Z"
+      },
+      "confidence": "high",
+      "notes": "Rough Trade official Soulwax version."
+    },
+    {
+      "recordingId": "recordings/49f540d3b49fe813",
+      "playlistId": null,
+      "title": "Lovery (Slow Cuban Vibe Mix)",
+      "artist": "Tuccillo & Kiko Navarro feat. Amor",
+      "youtube": {
+        "id": "j2ciOPgj8RE",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Tucillo & Kiko Navarro feat. Amor - Lovery  (Slow Cuban Vibe Mix) | WorldWide FM (GTA V OST)",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:35.605Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone upload of the station’s Slow Cuban Vibe Mix."
+    },
+    {
+      "recordingId": "recordings/1e32573b9e857701",
+      "playlistId": null,
+      "title": "Whip (Acapella)",
+      "artist": "KO",
+      "youtube": {
+        "id": "SyBnmXnSBqc",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "KO- Whip (Acapella) |Still Slipping Radio|",
+        "channel": "i999i",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:36.095Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone Still Slipping Los Santos radio acapella."
+    },
+    {
+      "recordingId": "recordings/3c0ab5a2dbe43825",
+      "playlistId": null,
+      "title": "MOTOMAMI",
+      "artist": "ROSALÍA",
+      "youtube": {
+        "id": "OqoNLbQkX04",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "ROSALÍA - MOTOMAMI (Official Audio)",
+        "channel": "RosaliaVEVO",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:55:36.339Z"
+      },
+      "confidence": "high",
+      "notes": "Official artist-channel audio."
+    },
+    {
+      "recordingId": "recordings/4ec1bf3f68b31d88",
+      "playlistId": null,
+      "title": "Computer Face Remix",
+      "artist": "Flying Lotus",
+      "youtube": {
+        "id": "e9ZP7_5liOU",
+        "kind": "other",
+        "start": 472,
+        "end": 562
+      },
+      "evidence": {
+        "oembedTitle": "GTA V & GTA Online — FlyLo FM | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:06.478Z"
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter for the catalogued version in the indexed game station recording."
+    },
+    {
+      "recordingId": "recordings/10eaab19f950dc04",
+      "playlistId": null,
+      "title": "What We Want",
+      "artist": "XXYYXX",
+      "youtube": {
+        "id": "e9ZP7_5liOU",
+        "kind": "other",
+        "start": 3010,
+        "end": 3177
+      },
+      "evidence": {
+        "oembedTitle": "GTA V & GTA Online — FlyLo FM | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:06.478Z"
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter for the catalogued version in the indexed game station recording."
+    },
+    {
+      "recordingId": "recordings/f34af586152fe6f7",
+      "playlistId": null,
+      "title": "Glomerulonephropathy",
+      "artist": "Syunsuke Ono",
+      "youtube": {
+        "id": "e9ZP7_5liOU",
+        "kind": "other",
+        "start": 5526,
+        "end": 5647
+      },
+      "evidence": {
+        "oembedTitle": "GTA V & GTA Online — FlyLo FM | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:06.478Z"
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter for the catalogued version in the indexed game station recording."
+    },
+    {
+      "recordingId": "recordings/c3742602e8b9185a",
+      "playlistId": null,
+      "title": "Body Music (Original Mix)",
+      "artist": "Daniel Maloso",
+      "youtube": {
+        "id": "Gdc30RjmqKc",
+        "kind": "other",
+        "start": 1150,
+        "end": 1263
+      },
+      "evidence": {
+        "oembedTitle": "GTA V & GTA Online — Soulwax FM | Full radio station [Original]",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:06.706Z"
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter for the catalogued version in the indexed game station recording."
+    },
+    {
+      "recordingId": "recordings/c21ac76dc4d0d386",
+      "playlistId": null,
+      "title": "Nothing But Pleasure (Boys Noize Pressure Fix)",
+      "artist": "Tom Rowlands",
+      "youtube": {
+        "id": "Gdc30RjmqKc",
+        "kind": "other",
+        "start": 1491,
+        "end": 1644
+      },
+      "evidence": {
+        "oembedTitle": "GTA V & GTA Online — Soulwax FM | Full radio station [Original]",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:06.706Z"
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter for the catalogued version in the indexed game station recording."
+    },
+    {
+      "recordingId": "recordings/663409eecab6cbb7",
+      "playlistId": null,
+      "title": "Thousand Finger Man (1979 version)",
+      "artist": "Cándido",
+      "youtube": {
+        "id": "OxuhVv6Ldss",
+        "kind": "other",
+        "start": 1599,
+        "end": 1827
+      },
+      "evidence": {
+        "oembedTitle": "GTA V & GTA Online — Worldwide FM | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:06.931Z"
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter for the catalogued version in the indexed game station recording."
+    },
+    {
+      "recordingId": "recordings/bf2c553e6e704784",
+      "playlistId": null,
+      "title": "Ascending",
+      "artist": "Jonny Faith",
+      "youtube": {
+        "id": "OxuhVv6Ldss",
+        "kind": "other",
+        "start": 14030,
+        "end": 14178
+      },
+      "evidence": {
+        "oembedTitle": "GTA V & GTA Online — Worldwide FM | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:06.931Z"
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter for the catalogued version in the indexed game station recording."
+    },
+    {
+      "recordingId": "recordings/72143bd80f47f12a",
+      "playlistId": null,
+      "title": "Hi Press (Dub)",
+      "artist": "Robert Fleck",
+      "youtube": {
+        "id": "yZivvQMsgXI",
+        "kind": "other",
+        "start": 838,
+        "end": 961
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online — Still Slipping Los Santos | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:07.160Z"
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter for the catalogued version in the indexed game station recording."
+    },
+    {
+      "recordingId": "recordings/50420848f4dc1d33",
+      "playlistId": null,
+      "title": "Trimmers (Instinct Remix)",
+      "artist": "Frankel & Harper",
+      "youtube": {
+        "id": "yZivvQMsgXI",
+        "kind": "other",
+        "start": 1548,
+        "end": 1745
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online — Still Slipping Los Santos | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:07.160Z"
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter for the catalogued version in the indexed game station recording."
+    },
+    {
+      "recordingId": "recordings/c6a9087a350b2edc",
+      "playlistId": null,
+      "title": "Joyride (Instrumental)",
+      "artist": "Spooky Bizzle",
+      "youtube": {
+        "id": "yZivvQMsgXI",
+        "kind": "other",
+        "start": 3076,
+        "end": 3133
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online — Still Slipping Los Santos | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:07.160Z"
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter for the catalogued version in the indexed game station recording."
+    },
+    {
+      "recordingId": "recordings/2c61b26bcc13562f",
+      "playlistId": null,
+      "title": "Mystery of Love (Instrumental)",
+      "artist": "Mr. Fingers",
+      "youtube": {
+        "id": "JEdYzSA84BU",
+        "kind": "other",
+        "start": 1148,
+        "end": 1581
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online — MOTOMAMI Los Santos | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:07.380Z"
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter for the catalogued version in the indexed game station recording."
+    }
+  ]
+}
