@@ -7270,8 +7270,8 @@
           "id": "7xmGMLRtaMWPzOSgq6HEiT"
         },
         "youtube": {
-          "id": "oDmINJmpLmc",
-          "kind": "official-video"
+          "id": "DSKJTg5X9JE",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/East_Los_FM#Tracklist",
@@ -18169,7 +18169,14 @@
       "playlistId": "gta-v/music-locker-radio/playlists/moodymann-b9a747df",
       "recordingId": "recordings/27680eaaf5207a8b",
       "position": 23,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "kIgsiyO6hmQ",
+          "kind": "other",
+          "start": 1680,
+          "end": 1736
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
       "notes": null
     },
@@ -18177,7 +18184,14 @@
       "playlistId": "gta-v/music-locker-radio/playlists/moodymann-b9a747df",
       "recordingId": "recordings/ca19a6c308cddfaa",
       "position": 24,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "kIgsiyO6hmQ",
+          "kind": "other",
+          "start": 1736,
+          "end": 1909
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
       "notes": null
     },

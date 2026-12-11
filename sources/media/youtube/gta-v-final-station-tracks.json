@@ -548,17 +548,17 @@
       "title": "Es-Toy",
       "artist": "Mexican Institute of Sound",
       "youtube": {
-        "id": "oDmINJmpLmc",
-        "kind": "official-video"
+        "id": "DSKJTg5X9JE",
+        "kind": "art-track"
       },
       "evidence": {
-        "oembedTitle": "Instituto Mexicano del Sonido - Es-Toy",
-        "channel": "MexicanInstituteofSound",
-        "embeddable": true,
-        "checkedAt": "2026-12-11T21:55:33.609Z"
+        "oembedTitle": "Es-Toy",
+        "channel": "Camilo Lara - Topic",
+        "checkedAt": "2026-12-11T22:02:45.782Z",
+        "embeddable": true
       },
       "confidence": "high",
-      "notes": "Artist-channel recording."
+      "notes": "Label Art Track under Camilo Lara’s artist credit for Mexican Institute of Sound."
     },
     {
       "recordingId": "recordings/ca875d09d1b57408",
