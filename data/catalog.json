@@ -8153,7 +8153,12 @@
       "playlistId": "gta-v/flylo-fm/playlists/flying-lotus-cayo-perico-mix-946517af",
       "recordingId": "recordings/77ff3d15608cba53",
       "position": 8,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "3c7kocU0tuw",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/FlyLo_FM#Tracklist",
       "notes": null
     },
@@ -9674,6 +9679,12 @@
       "media": {
         "spotify": {
           "id": "1JD81Q2bXKQt8kSvs5DoBv"
+        },
+        "youtube": {
+          "id": "I2Xjuz-mnN0",
+          "kind": "other",
+          "start": 3451,
+          "end": 3697
         }
       },
       "sourceUrl": "https://gta.wiki/w/Los_Santos_Underground_Radio#Tracklist",
@@ -10202,6 +10213,12 @@
       "media": {
         "spotify": {
           "id": "7GteOp8G98W5u6wdZwBLBA"
+        },
+        "youtube": {
+          "id": "08sG6SvW330",
+          "kind": "other",
+          "start": 2911,
+          "end": 3128
         }
       },
       "sourceUrl": "https://gta.wiki/w/Los_Santos_Underground_Radio#Tracklist",
@@ -17844,7 +17861,12 @@
       "playlistId": "gta-v/music-locker-radio/playlists/moodymann-b9a747df",
       "recordingId": "recordings/86a75a8b84a77bb6",
       "position": 4,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "MEMbry3cYsU",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
       "notes": null
     },
@@ -18019,6 +18041,10 @@
       "media": {
         "spotify": {
           "id": "67do51JLVgOHkbuqo0vDGO"
+        },
+        "youtube": {
+          "id": "7MEh9BXTLww",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18094,7 +18120,12 @@
       "playlistId": "gta-v/music-locker-radio/playlists/moodymann-b9a747df",
       "recordingId": "recordings/778598e3ff3e9364",
       "position": 20,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "PmJ-LuDqIXA",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
       "notes": null
     },
@@ -18148,7 +18179,12 @@
       "playlistId": "gta-v/music-locker-radio/playlists/moodymann-b9a747df",
       "recordingId": "recordings/b2ba48208a68549f",
       "position": 25,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "hadUj4_pGn8",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
       "notes": null
     },
@@ -18156,7 +18192,12 @@
       "playlistId": "gta-v/music-locker-radio/playlists/moodymann-b9a747df",
       "recordingId": "recordings/8867c481ffeacf4b",
       "position": 26,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "Ha78fGzI7fw",
+          "kind": "other"
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
       "notes": null
     },
@@ -18272,6 +18313,10 @@
       "media": {
         "spotify": {
           "id": "0itpumaKtzLKwO5qWig0H4"
+        },
+        "youtube": {
+          "id": "gEegsYFMYbI",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18368,6 +18413,10 @@
       "media": {
         "spotify": {
           "id": "3tsNrLJC2Jylql6nLtSMLO"
+        },
+        "youtube": {
+          "id": "edkmTelgeME",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18541,6 +18590,10 @@
       "media": {
         "spotify": {
           "id": "0DKQaHFB7YfA00ws72MYEO"
+        },
+        "youtube": {
+          "id": "7S7J_IpmyyA",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18553,6 +18606,10 @@
       "media": {
         "spotify": {
           "id": "1U45uttCKvOuxFeJiQke0t"
+        },
+        "youtube": {
+          "id": "W_X49cZcJ74",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18565,6 +18622,10 @@
       "media": {
         "spotify": {
           "id": "6fZ9jS0g7vJp0gWbaLaU6T"
+        },
+        "youtube": {
+          "id": "Yu4-upHwZVw",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18574,7 +18635,14 @@
       "playlistId": "gta-v/music-locker-radio/playlists/palms-trax-49c393bf",
       "recordingId": "recordings/867eebea706f6d8d",
       "position": 13,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "WKNGwzh9-8A",
+          "kind": "other",
+          "start": 2268,
+          "end": 2461
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
       "notes": null
     },
@@ -18585,6 +18653,12 @@
       "media": {
         "spotify": {
           "id": "23EpPIi4OawOBJYZNJyxDL"
+        },
+        "youtube": {
+          "id": "WKNGwzh9-8A",
+          "kind": "other",
+          "start": 2461,
+          "end": 2627
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18597,6 +18671,12 @@
       "media": {
         "spotify": {
           "id": "1AyydmQGwFfldxLhJSf7Al"
+        },
+        "youtube": {
+          "id": "WKNGwzh9-8A",
+          "kind": "other",
+          "start": 2627,
+          "end": 2758
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18609,6 +18689,10 @@
       "media": {
         "spotify": {
           "id": "6EA10BfBf5FcyMz47lgy2v"
+        },
+        "youtube": {
+          "id": "x6Vd3QAWPsk",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18621,6 +18705,12 @@
       "media": {
         "spotify": {
           "id": "5mT2XmB5yuXxNI5K2vrFyH"
+        },
+        "youtube": {
+          "id": "WKNGwzh9-8A",
+          "kind": "other",
+          "start": 2882,
+          "end": 3166
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18633,6 +18723,12 @@
       "media": {
         "spotify": {
           "id": "7hRUSbO0q6DkRoP7fHQXVd"
+        },
+        "youtube": {
+          "id": "WKNGwzh9-8A",
+          "kind": "other",
+          "start": 3166,
+          "end": 3343
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18645,6 +18741,10 @@
       "media": {
         "spotify": {
           "id": "7G79QBUkjIpMftzz8IKvKZ"
+        },
+        "youtube": {
+          "id": "jq-CotSQwVA",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18657,6 +18757,10 @@
       "media": {
         "spotify": {
           "id": "4xLRVwJ2hDzoaWijzbY6T1"
+        },
+        "youtube": {
+          "id": "7tZKe9hSyQQ",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18669,6 +18773,10 @@
       "media": {
         "spotify": {
           "id": "7kfKNssKH2ZXmkY3v867lh"
+        },
+        "youtube": {
+          "id": "xxckBdl_Goo",
+          "kind": "other"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18681,6 +18789,10 @@
       "media": {
         "spotify": {
           "id": "0it8q7IFs7B4hZbYARK9PG"
+        },
+        "youtube": {
+          "id": "accgYcXdvuY",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18693,6 +18805,10 @@
       "media": {
         "spotify": {
           "id": "6IbeA8wE7pnyUCPEtF4QEY"
+        },
+        "youtube": {
+          "id": "w1CxKwwKwPU",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18866,6 +18982,10 @@
       "media": {
         "spotify": {
           "id": "2MDEXLuGUrUU8zPKOCrzmy"
+        },
+        "youtube": {
+          "id": "P_4J2lFKpAc",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18878,6 +18998,10 @@
       "media": {
         "spotify": {
           "id": "0gXQS59sTHLx5UVZuuHI3V"
+        },
+        "youtube": {
+          "id": "LRlXg9EY1UU",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18890,6 +19014,10 @@
       "media": {
         "spotify": {
           "id": "1hXkBiE5cYT3JT9J343NdO"
+        },
+        "youtube": {
+          "id": "fh6WovzEY7o",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18902,6 +19030,12 @@
       "media": {
         "spotify": {
           "id": "4Nkqr387bkoRn8omFcjQnS"
+        },
+        "youtube": {
+          "id": "IJ_GoVqSkek",
+          "kind": "other",
+          "start": 3675,
+          "end": 3915
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18914,6 +19048,10 @@
       "media": {
         "spotify": {
           "id": "6pHeq7pnd8LPeopCkYQQDw"
+        },
+        "youtube": {
+          "id": "_AIN4fJUMow",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18926,6 +19064,10 @@
       "media": {
         "spotify": {
           "id": "2BlIp6Qo26Cocrz9sk1ORt"
+        },
+        "youtube": {
+          "id": "9APswGA0kTg",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18938,6 +19080,10 @@
       "media": {
         "spotify": {
           "id": "0jMhSBaZ4vvfY4EpcqbbnK"
+        },
+        "youtube": {
+          "id": "OtnFpLRK_nQ",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18950,6 +19096,10 @@
       "media": {
         "spotify": {
           "id": "6ucvqqz22FxhiodmbhW8dQ"
+        },
+        "youtube": {
+          "id": "cTsCD0WZl-M",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18962,6 +19112,10 @@
       "media": {
         "spotify": {
           "id": "60sVtP64olfBZlWqKc1nmm"
+        },
+        "youtube": {
+          "id": "HP61NsCipB8",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18974,6 +19128,10 @@
       "media": {
         "spotify": {
           "id": "7vK2PNTZ015kXQ1k1yGdZc"
+        },
+        "youtube": {
+          "id": "90VKnJd1HL0",
+          "kind": "official-video"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -18986,6 +19144,10 @@
       "media": {
         "spotify": {
           "id": "3lLU3v9aMA7iblsH5T037r"
+        },
+        "youtube": {
+          "id": "FedxFumCy6c",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -19010,6 +19172,10 @@
       "media": {
         "spotify": {
           "id": "6ILgZZZnxyXRSvzSlpuNIz"
+        },
+        "youtube": {
+          "id": "FgVUozsxFQE",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -19022,6 +19188,10 @@
       "media": {
         "spotify": {
           "id": "6D8LWa91HRTIL6eosLMS2s"
+        },
+        "youtube": {
+          "id": "O9rAawjJre8",
+          "kind": "art-track"
         }
       },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
@@ -20574,6 +20744,12 @@
       "media": {
         "spotify": {
           "id": "63mByg1VMIuQBzeeG5gmzE"
+        },
+        "youtube": {
+          "id": "rMV-d217jEU",
+          "kind": "other",
+          "start": 8493,
+          "end": 8668
         }
       },
       "sourceUrl": "https://gta.wiki/w/Media_Player#Tracklist",
@@ -20586,6 +20762,12 @@
       "media": {
         "spotify": {
           "id": "6jgkrq0qyHz1sJfpY6SFvE"
+        },
+        "youtube": {
+          "id": "GUi4P6MQxgY",
+          "kind": "other",
+          "start": 611,
+          "end": 818
         }
       },
       "sourceUrl": "https://gta.wiki/w/Media_Player#Tracklist",
@@ -20616,6 +20798,12 @@
       "media": {
         "spotify": {
           "id": "3Ikvh6asZpJbP03pyLuBP6"
+        },
+        "youtube": {
+          "id": "rMV-d217jEU",
+          "kind": "other",
+          "start": 8668,
+          "end": 9013
         }
       },
       "sourceUrl": "https://gta.wiki/w/Media_Player#Tracklist",
@@ -20628,6 +20816,12 @@
       "media": {
         "spotify": {
           "id": "2Pc744GTIafPnZrNGNdPUJ"
+        },
+        "youtube": {
+          "id": "rMV-d217jEU",
+          "kind": "other",
+          "start": 9013,
+          "end": 9121
         }
       },
       "sourceUrl": "https://gta.wiki/w/Media_Player#Tracklist",
@@ -20640,6 +20834,12 @@
       "media": {
         "spotify": {
           "id": "7pTOkdWEmSu6PPPWykVupz"
+        },
+        "youtube": {
+          "id": "rMV-d217jEU",
+          "kind": "other",
+          "start": 9013,
+          "end": 9121
         }
       },
       "sourceUrl": "https://gta.wiki/w/Media_Player#Tracklist",
@@ -20706,6 +20906,12 @@
       "media": {
         "spotify": {
           "id": "4XwKweWkOkGrXAJks0B7j2"
+        },
+        "youtube": {
+          "id": "rMV-d217jEU",
+          "kind": "other",
+          "start": 10622,
+          "end": 10719
         }
       },
       "sourceUrl": "https://gta.wiki/w/Media_Player#Tracklist",
@@ -20718,6 +20924,12 @@
       "media": {
         "spotify": {
           "id": "05oEkQ7eKwPU3bsl5jrBku"
+        },
+        "youtube": {
+          "id": "rMV-d217jEU",
+          "kind": "other",
+          "start": 10622,
+          "end": 10719
         }
       },
       "sourceUrl": "https://gta.wiki/w/Media_Player#Tracklist",
