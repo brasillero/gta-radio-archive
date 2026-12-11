@@ -863,6 +863,26 @@
       },
       "confidence": "medium",
       "notes": "The indexed Gil Scott-Heron chapter in Moodymann’s in-game set. The game tracklist identifies it as the Kon Rework. https://thegta.wiki/wiki/music-locker-radio/tracklist/"
+    },
+    {
+      "recordingId": "recordings/4278e3c12c19e487",
+      "playlistId": null,
+      "title": "Cybonix Groove",
+      "artist": "Cybonix",
+      "youtube": {
+        "id": "L6VtOjkWeR8",
+        "kind": "other",
+        "start": 3126,
+        "end": 3251
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online: Moodymann at The Music Locker, Los Santos",
+        "channel": "Resident Advisor",
+        "checkedAt": "2026-12-11T22:07:07.797Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded D-Bass Cybonix Groove chapter in the Resident Advisor recording of Moodymann’s GTA Online set. SetDigger indexes this exact video at 52:06, followed by Rectify at 54:11. https://www.setdigger.com/setlists/gta-online"
     }
   ]
 }

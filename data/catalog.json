@@ -17928,7 +17928,14 @@
       "playlistId": "gta-v/music-locker-radio/playlists/moodymann-b9a747df",
       "recordingId": "recordings/4278e3c12c19e487",
       "position": 8,
-      "media": {},
+      "media": {
+        "youtube": {
+          "id": "L6VtOjkWeR8",
+          "kind": "other",
+          "start": 3126,
+          "end": 3251
+        }
+      },
       "sourceUrl": "https://gta.wiki/w/Music_Locker_Radio#Tracklist",
       "notes": null
     },
