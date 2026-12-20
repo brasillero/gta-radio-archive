@@ -1,0 +1,1268 @@
+{
+  "game": "gta-vi",
+  "generatedAt": "2026-12-12T23:09:06.109Z",
+  "entries": [
+    {
+      "recordingId": "recordings/b51882ccf43a002d",
+      "playlistId": null,
+      "title": "Isaka (6am)",
+      "artist": "Ciza, Jazzwrld, Thukuthela",
+      "youtube": {
+        "id": "nNFazJAPkT8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Isaka (6am)",
+        "channel": "Ciza - Topic",
+        "checkedAt": "2026-12-12T23:09:06.242Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (The Orchard Enterprises / CIZARIO / LVRN) crediting Ciza, JazzWrld, and Thukuthela."
+    },
+    {
+      "recordingId": "recordings/8e2b85b0299f6627",
+      "playlistId": null,
+      "title": "Milandu Bhe (Dr Moruti Remix)",
+      "artist": "Penny Penny",
+      "youtube": {
+        "id": "_VJqWJMs6ps",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Milandu Bhe (Dr Moruti Remix)",
+        "channel": "Penny Penny Na Mingeswikoti Magaza - Topic",
+        "checkedAt": "2026-12-12T23:09:06.806Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Awesome Tapes From Africa) for the credited Dr Moruti Remix."
+    },
+    {
+      "recordingId": "recordings/de5b79352ca7a381",
+      "playlistId": null,
+      "title": "From London to Lagos (Bayaka Remix)",
+      "artist": "Eparapo, Dele Sosimi, Bayaka (IT)",
+      "youtube": {
+        "id": "sfmy2op7CUw",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "From London to Lagos (Bayaka Remix) (feat. Dele Sosimi)",
+        "channel": "Eparapo - Topic",
+        "checkedAt": "2026-12-12T23:09:07.021Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Wah Wah 45s / KudosRecords) crediting Eparapo, Dele Sosimi, and Bayaka (IT) for the Bayaka Remix."
+    },
+    {
+      "recordingId": "recordings/7dc226340a9b6c47",
+      "playlistId": null,
+      "title": "Don't Come Home A-Drinkin' (With Lovin' On Your Mind)",
+      "artist": "Loretta Lynn",
+      "youtube": {
+        "id": "Y40H3OoY3Io",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Don't Come Home A-Drinkin' (With Lovin' On Your Mind) (Single Version)",
+        "channel": "Loretta Lynn - Topic",
+        "checkedAt": "2026-12-12T23:09:07.260Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Universal Music Group, 1966 original single version) for Loretta Lynn."
+    },
+    {
+      "recordingId": "recordings/6b4d8ce448dfcc64",
+      "playlistId": null,
+      "title": "Thanks To The Cathouse (I'm In The Doghouse With You)",
+      "artist": "Waylon Jennings",
+      "youtube": {
+        "id": "Z_Kcq0-wmJ4",
+        "kind": "other",
+        "start": 4904,
+        "end": 5064
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Back Country Radio | Full Radio Station (24 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-12T23:09:07.514Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "No label Art Track or official upload exists for Waylon Jennings's recording (Topic results are Johnny Paycheck's version). Bounded Back Country Radio chapter (1:21:44–1:24:24) from GTA 6 Radio."
+    },
+    {
+      "recordingId": "recordings/5c4f14f199e995e2",
+      "playlistId": null,
+      "title": "Body Rock FM",
+      "artist": "PAWSA & Fast Eddie",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 4763,
+        "end": 4924
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-12T23:09:07.780Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Unreleased GTA VI exclusive. Bounded CircoLoco Records Radio chapter (1:19:23–1:22:04) from GTA 6 Radio."
+    },
+    {
+      "recordingId": "recordings/45960bc777316c17",
+      "playlistId": null,
+      "title": "The Church (DJ Lag & Palms Trax Remix)",
+      "artist": "Rampa",
+      "youtube": {
+        "id": "Kvarw9q9Zh4",
+        "kind": "other",
+        "start": 938,
+        "end": 1229
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Circoloco Records Radio | Full Radio Station (27 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-12T23:09:08.079Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Unreleased GTA VI remix. Bounded CircoLoco Records Radio chapter (15:38–20:29) for Rampa — The Church (DJ Lag & Palms Trax Remix) from GTA 6 Radio."
+    },
+    {
+      "recordingId": "recordings/d945ef319392aa9f",
+      "playlistId": null,
+      "title": "Si Es Trucho Es Trucho (Remix)",
+      "artist": "Axel Rulay ft. Farruko & El Alfa",
+      "youtube": {
+        "id": "u_ZvaksuHe8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Si Es Trucho Es Trucho (Remix)",
+        "channel": "Axel Rulay - Topic",
+        "checkedAt": "2026-12-12T23:09:08.303Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (The Orchard Enterprises) crediting Axel Rulay, Farruko, and El Alfa for the Remix."
+    },
+    {
+      "recordingId": "recordings/668d07989bd9bd03",
+      "playlistId": null,
+      "title": "Se Me Nota (Agarrame) (Prod by B-One)",
+      "artist": "Chimbala, Omega",
+      "youtube": {
+        "id": "-uj9b1qcf0Y",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Se Me Nota (Agarrame)",
+        "channel": "Omega - Topic",
+        "checkedAt": "2026-12-12T23:09:08.560Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (OmegaStar / Omega Entertainment) crediting Omega and Chimbala; Art Track title omits the producer tag."
+    },
+    {
+      "recordingId": "recordings/59a43e73b6ce2c14",
+      "playlistId": null,
+      "title": "MOJABI GHOST",
+      "artist": "Tainy, Bad Bunny",
+      "youtube": {
+        "id": "O1wUdB7MQbI",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "MOJABI GHOST - Tainy, Bad Bunny",
+        "channel": "Tainy",
+        "checkedAt": "2026-12-12T23:09:08.865Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official upload on Tainy's Official Artist Channel for the DATA album recording with Bad Bunny."
+    },
+    {
+      "recordingId": "recordings/c0e838dc707af117",
+      "playlistId": null,
+      "title": "Still Ballin' (Nitty Remix)",
+      "artist": "2Pac, Trick Daddy",
+      "youtube": {
+        "id": "ZwdzeVVEiQQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Still Ballin' (Nitty Remix)",
+        "channel": "2Pac - Topic",
+        "checkedAt": "2026-12-12T23:09:09.129Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Universal Music Group / Interscope, Better Dayz) crediting 2Pac and Trick Daddy for the Nitty Remix."
+    },
+    {
+      "recordingId": "recordings/5b9ef74da50746c0",
+      "playlistId": null,
+      "title": "#1 Stunna",
+      "artist": "Big Tymers, Juvenile, Lil Wayne",
+      "youtube": {
+        "id": "_rKDWcv_Lqc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "#1 Stunna",
+        "channel": "Big Tymers - Topic",
+        "checkedAt": "2026-12-12T23:09:09.342Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Universal Music Group / Cash Money Records, I Got That Work) crediting Big Tymers, Juvenile, and Lil Wayne."
+    },
+    {
+      "recordingId": "recordings/ba8b96e83fec7684",
+      "playlistId": null,
+      "title": "Born N Raised",
+      "artist": "DJ Khaled, Trick Daddy, Rick Ross, Pitbull",
+      "youtube": {
+        "id": "7lOthFpn9os",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Born N Raised",
+        "channel": "Pitbull - Topic",
+        "checkedAt": "2026-12-12T23:09:09.591Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (The Orchard Enterprises, Pitbull's El Mariel, 2006) for the dual-released 2006 DJ Khaled / Pitbull / Trick Daddy / Rick Ross recording (explicit version)."
+    },
+    {
+      "recordingId": "recordings/ef4ce338f6d1f696",
+      "playlistId": null,
+      "title": "Slow Motion",
+      "artist": "Juvenile, Soulja Slim",
+      "youtube": {
+        "id": "bFnnkP-t3TA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Slow Motion",
+        "channel": "Juvenile - Topic",
+        "checkedAt": "2026-12-12T23:09:09.799Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Universal Music Group / Cash Money Records) crediting Juvenile and Soulja Slim."
+    },
+    {
+      "recordingId": "recordings/aa16c499771fe4d4",
+      "playlistId": null,
+      "title": "Hard Out Here for a Pimp",
+      "artist": "Three 6 Mafia, Paula Campbell",
+      "youtube": {
+        "id": "jPUhxaNs5gY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Hard Out Here for a Pimp (Explicit)",
+        "channel": "Three 6 Mafia - Topic",
+        "checkedAt": "2026-12-12T23:09:10.009Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Hypnotize Minds / Columbia, Most Known Unknown, Explicit) crediting Three 6 Mafia and Paula Campbell. Covers both Dirty South Classics and Thrillbilly Mud Club Radio appearances."
+    },
+    {
+      "recordingId": "recordings/7db972c4b1e0f057",
+      "playlistId": null,
+      "title": "Hard to Say I'm Sorry / Get Away",
+      "artist": "Chicago",
+      "youtube": {
+        "id": "ci_SZnNUlOs",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Hard to Say I'm Sorry / Get Away",
+        "channel": "Chicago - Topic",
+        "checkedAt": "2026-12-12T23:09:10.217Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Rhino / Warner Records, 1982) for the full Hard to Say I'm Sorry / Get Away recording."
+    },
+    {
+      "recordingId": "recordings/e48af521efb5c0ca",
+      "playlistId": null,
+      "title": "The Captain of Her Heart",
+      "artist": "Double",
+      "youtube": {
+        "id": "WvVv8R--6TQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Captain of Her Heart",
+        "channel": "DoUble - Topic",
+        "checkedAt": "2026-12-12T23:09:10.417Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (DoubleCity / Z-Music GmbH, Blue album version) for Double."
+    },
+    {
+      "recordingId": "recordings/cbd34779337712f4",
+      "playlistId": null,
+      "title": "On My Own",
+      "artist": "Patti Labelle, Michael McDonald",
+      "youtube": {
+        "id": "xO3evHaepgM",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "On My Own (Single Version)",
+        "channel": "Patti LaBelle - Topic",
+        "checkedAt": "2026-12-12T23:09:10.624Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Universal Music Group, 1986 Single Version) crediting Patti LaBelle and Michael McDonald."
+    },
+    {
+      "recordingId": "recordings/52e6688fc61c9780",
+      "playlistId": null,
+      "title": "Stop Draggin' My Heart Around",
+      "artist": "Stevie Nicks, Tom Petty and the Heartbreakers",
+      "youtube": {
+        "id": "XeyjEWIDJ5Q",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Stop Draggin' My Heart Around (with Tom Petty and The Heartbreakers)",
+        "channel": "Stevie Nicks - Topic",
+        "checkedAt": "2026-12-12T23:09:10.855Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Rhino Atlantic / Modern Records, 1981) crediting Stevie Nicks with Tom Petty and The Heartbreakers."
+    },
+    {
+      "recordingId": "recordings/33eea0a4d23ec378",
+      "playlistId": null,
+      "title": "Feels",
+      "artist": "Calvin Harris, Pharrell Williams, Katy Perry, Big Sean",
+      "youtube": {
+        "id": "fqqcXP1D0Fw",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Feels",
+        "channel": "Calvin Harris - Topic",
+        "checkedAt": "2026-12-12T23:09:11.056Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Columbia / Sony Music UK, Funk Wav Bounces Vol. 1) crediting Calvin Harris, Pharrell Williams, Katy Perry, and Big Sean."
+    },
+    {
+      "recordingId": "recordings/8e7e2afe4c4adfda",
+      "playlistId": null,
+      "title": "Unwritten",
+      "artist": "Natasha Bedingfield",
+      "youtube": {
+        "id": "iKejQrGq04w",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Unwritten",
+        "channel": "Natasha Bedingfield - Topic",
+        "checkedAt": "2026-12-12T23:09:11.257Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Sony Music CG, Unwritten, 2004) for Natasha Bedingfield."
+    },
+    {
+      "recordingId": "recordings/79d3acc8c02221fe",
+      "playlistId": null,
+      "title": "Sexy Magic",
+      "artist": "CA7RIEL & Paco Amoroso, PinkPantheress, Fred again.., Etienne de Crécy",
+      "youtube": {
+        "id": "BATqDX-_JV8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Sexy Magic",
+        "channel": "CA7RIEL & Paco Amoroso - Topic",
+        "checkedAt": "2026-12-12T23:09:11.457Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Atlantic Records, Grand Theft Auto VI: The Album) crediting CA7RIEL & Paco Amoroso, PinkPantheress, Fred again.., and Etienne De Crécy."
+    },
+    {
+      "recordingId": "recordings/3b0a152b6762405f",
+      "playlistId": null,
+      "title": "Feels So Good #1",
+      "artist": "Junior Kimbrough",
+      "youtube": {
+        "id": "YxaBCmGOdBM",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Feels so Good #1",
+        "channel": "Junior Kimbrough and the Soul Blues Boys - Topic",
+        "checkedAt": "2026-12-12T23:09:11.660Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (The Orchard Enterprises / Big Legal Mess Records, First Recordings) for Junior Kimbrough."
+    },
+    {
+      "recordingId": "recordings/22770438f8b74eea",
+      "playlistId": null,
+      "title": "Me and My Chauffeur Blues",
+      "artist": "Little Walter, Memphis Minnie",
+      "youtube": {
+        "id": "ZERigaD0hYk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Me And My Chauffeur Blues",
+        "channel": "Memphis Minnie - Topic",
+        "checkedAt": "2026-12-12T23:09:11.889Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Universal Music Group / The Chess Story 1947-1956) crediting Memphis Minnie and Little Walter."
+    },
+    {
+      "recordingId": "recordings/c0e00274d3263855",
+      "playlistId": null,
+      "title": "Dance With Me",
+      "artist": "112",
+      "youtube": {
+        "id": "HdmtGbJb94I",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Dance with Me",
+        "channel": "112 - Topic",
+        "checkedAt": "2026-12-12T23:09:12.180Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Warner Music Group - X5 Music Group) for 112."
+    },
+    {
+      "recordingId": "recordings/4beb5df54edc986b",
+      "playlistId": null,
+      "title": "Buy U a Drank (Shawty Snappin')",
+      "artist": "T-Pain, Yung Joc",
+      "youtube": {
+        "id": "cSnywL5WEcc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Buy U a Drank (Shawty Snappin')",
+        "channel": "T-Pain - Topic",
+        "checkedAt": "2026-12-12T23:09:12.381Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Jive/Legacy, Epiphany, 2007) crediting T-Pain and Yung Joc."
+    },
+    {
+      "recordingId": "recordings/b843e343bb81a697",
+      "playlistId": null,
+      "title": "I'm N Luv (Wit a Stripper)",
+      "artist": "T-Pain, Mike Jones",
+      "youtube": {
+        "id": "DCM1by07aGg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "I'm N Luv (Wit a Stripper)",
+        "channel": "T-Pain - Topic",
+        "checkedAt": "2026-12-12T23:09:12.584Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Nappy Boy/Konvict Muzik/RCA Records, 2005) crediting T-Pain and Mike Jones."
+    },
+    {
+      "recordingId": "recordings/dcde0511a842e57c",
+      "playlistId": null,
+      "title": "Ola Afta Pou Fovamai",
+      "artist": "Alkistis Protopsalti",
+      "youtube": {
+        "id": "v7dwJSB8TU0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Ola Afta Pou Fovamai",
+        "channel": "Alkistis Protopsalti - Topic",
+        "checkedAt": "2026-12-12T23:09:12.859Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Heaven Music SA, Na Se Vlepo Na Gelas, 2005) for Alkistis Protopsalti."
+    },
+    {
+      "recordingId": "recordings/722aaab38849b177",
+      "playlistId": null,
+      "title": "Sopa de Caracol (Original Caribe Mix)",
+      "artist": "Banda Blanca",
+      "youtube": {
+        "id": "Lx2GC0ZgR4s",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Sopa de Caracol",
+        "channel": "Banda Blanca - Topic",
+        "checkedAt": "2026-12-12T23:09:13.148Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Label-provided Art Track (SongCast / Great Touch Music-POW, 1995, 4:49) matching the credited 4:49 Caribe/radio recording duration; Art Track title omits the '(Original Caribe Mix)' subtitle."
+    },
+    {
+      "recordingId": "recordings/fb1bec1b36e26c80",
+      "playlistId": null,
+      "title": "All U Writers",
+      "artist": "!!!",
+      "youtube": {
+        "id": "vrha6SlOH6k",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "All U Writers",
+        "channel": "!!! - Topic",
+        "checkedAt": "2026-12-12T23:09:13.351Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Warp Records / IIP-DDS, 4:53 single release) for !!!."
+    },
+    {
+      "recordingId": "recordings/735234733cf57ee8",
+      "playlistId": null,
+      "title": "Inner Light",
+      "artist": "Elderbrook, Bob Moses",
+      "youtube": {
+        "id": "hJDBRYCDKo4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Inner Light",
+        "channel": "Elderbrook - Topic",
+        "checkedAt": "2026-12-12T23:09:13.597Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Parlophone UK, 2021) crediting Elderbrook and Bob Moses."
+    },
+    {
+      "recordingId": "recordings/c9453912c557c879",
+      "playlistId": null,
+      "title": "mangetout (The Dare Remix)",
+      "artist": "Wet Leg, The Dare",
+      "youtube": {
+        "id": "g6NRfltNCW4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "mangetout (The Dare remix)",
+        "channel": "Wet Leg - Topic",
+        "checkedAt": "2026-12-12T23:09:13.827Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Domino Recording Co., 2026) crediting Wet Leg and The Dare for the credited remix."
+    },
+    {
+      "recordingId": "recordings/907665137701153f",
+      "playlistId": null,
+      "title": "Playa Rosa Theme",
+      "artist": "Alex Frankel",
+      "youtube": {
+        "id": "teBcbyMRpaI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Playa Rosa",
+        "channel": "Alex Frankel - Topic",
+        "checkedAt": "2026-12-12T23:09:14.119Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Atlantic Records, Grand Theft Auto VI: The Album) for Alex Frankel; soundtrack release uses the title 'Playa Rosa'."
+    },
+    {
+      "recordingId": "recordings/d98a7cf8e4d3961f",
+      "playlistId": null,
+      "title": "Bring Me Down",
+      "artist": "Fred Jesse",
+      "youtube": {
+        "id": "kyaZvQSUF4k",
+        "kind": "other",
+        "start": 6413,
+        "end": 6619
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Stockyard FM | Full Radio Station (37 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-12T23:09:14.346Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Unreleased GTA VI exclusive (Fred again.. & Jesse Rutherford credited as Fred Jesse). Bounded Stockyard FM chapter (1:46:53–1:50:19) from GTA 6 Radio."
+    },
+    {
+      "recordingId": "recordings/5c5d7d1e48e2eea4",
+      "playlistId": null,
+      "title": "Rej",
+      "artist": "Âme",
+      "youtube": {
+        "id": "1MHKcmWKqZ0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Rej",
+        "channel": "A*M*E - Topic",
+        "checkedAt": "2026-12-12T23:09:14.603Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (MTN Muting The Noise / Innervisions, Rej EP) for Âme."
+    },
+    {
+      "recordingId": "recordings/fe159a921b616619",
+      "playlistId": null,
+      "title": "Armed",
+      "artist": "Pryda",
+      "youtube": {
+        "id": "oPUyhypHWDk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Armed",
+        "channel": "Eric Prydz - Topic",
+        "checkedAt": "2026-12-12T23:09:14.895Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Pryda Recordings / Emubands, RYMD / Armed, 2007) for Pryda."
+    },
+    {
+      "recordingId": "recordings/158a84550ba75368",
+      "playlistId": null,
+      "title": "E Samba 2018",
+      "artist": "Junior Jack, Tube & Berger",
+      "youtube": {
+        "id": "aIHfrRjEcC4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "E Samba 2018 (Original Mix)",
+        "channel": "Junior Jack - Topic",
+        "checkedAt": "2026-12-12T23:09:15.278Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Kittball Records / Kontor New Media, E Samba 2018 Original Mix) crediting Junior Jack & Tube & Berger."
+    },
+    {
+      "recordingId": "recordings/16669ae5467a9bb1",
+      "playlistId": null,
+      "title": "Damn",
+      "artist": "Dom Dolla & Solomun",
+      "youtube": {
+        "id": "HVbZj601_YA",
+        "kind": "other",
+        "start": 2949,
+        "end": 3274
+      },
+      "evidence": {
+        "oembedTitle": "The Vault Radio – Full Station | GTA 6 Radio | Best Quality",
+        "channel": "GTA Radio Wheel",
+        "checkedAt": "2026-12-12T23:09:15.513Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Unreleased GTA VI exclusive. Bounded The Vault Radio chapter (49:09–54:34) from GTA Radio Wheel, matching Track 15 timestamps in GTA 6 Radio's GHQk-Ju5mME."
+    },
+    {
+      "recordingId": "recordings/ed6f1b663df5365c",
+      "playlistId": null,
+      "title": "Bismuth",
+      "artist": "Renato Cohen",
+      "youtube": {
+        "id": "MVAPt-X2pfA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Bismuth (Original Mix)",
+        "channel": "Renato Cohen - Topic",
+        "checkedAt": "2026-12-12T23:09:15.767Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Pets Recordings / Label Worx, Lone Ranger EP) for Renato Cohen."
+    },
+    {
+      "recordingId": "recordings/1f119da8a7ceed46",
+      "playlistId": null,
+      "title": "Wishing (If I Had a Photograph of You)",
+      "artist": "A Flock Of Seagulls",
+      "youtube": {
+        "id": "V8LQCOBf_3I",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Wishing (If I Had a Photograph of You)",
+        "channel": "A Flock Of Seagulls - Topic",
+        "checkedAt": "2026-12-12T23:09:16.059Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (BMG Rights Management UK, Listen, 1982 original studio version) for A Flock Of Seagulls."
+    },
+    {
+      "recordingId": "recordings/8b789ad834d9ca2f",
+      "playlistId": null,
+      "title": "Crime Pays",
+      "artist": "Daryl Hall & John Oates",
+      "youtube": {
+        "id": "DWvbaDSNVTE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Crime Pays",
+        "channel": "Hall & Oates - Topic",
+        "checkedAt": "2026-12-12T23:09:16.279Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (RCA/Legacy, H2O, 1982) for Daryl Hall & John Oates."
+    },
+    {
+      "recordingId": "recordings/7807cd0c3b13d5f5",
+      "playlistId": null,
+      "title": "Dr. Beat",
+      "artist": "Miami Sound Machine",
+      "youtube": {
+        "id": "O9_vrdfkUps",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Dr. Beat",
+        "channel": "Miami Sound Machine - Topic",
+        "checkedAt": "2026-12-12T23:09:16.544Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Epic Records, Eyes of Innocence, 1984) for Miami Sound Machine."
+    },
+    {
+      "recordingId": "recordings/d3c0bc0a995e5608",
+      "playlistId": null,
+      "title": "Skhaftin' Saka Fonque",
+      "artist": "Atmos Blaq",
+      "youtube": {
+        "id": "V7em0vWXK1M",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Skhaftin Saka Fonque",
+        "channel": "Atmos Blaq - Topic",
+        "checkedAt": "2026-12-12T23:09:16.834Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Stay True Sounds, 2024) for Atmos Blaq; release omits the apostrophe in 'Skhaftin'."
+    },
+    {
+      "recordingId": "recordings/c5200ed45950a90a",
+      "playlistId": null,
+      "title": "Glad To Know You (Todd Terje Re-Edit)",
+      "artist": "Chaz Jankel",
+      "youtube": {
+        "id": "p58jUcpt7g0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Glad To Know You (Todd Terje Edit)",
+        "channel": "Chaz Jankel - Topic",
+        "checkedAt": "2026-12-12T23:09:17.128Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Tirk / Symphonic Distribution, 2009) crediting Chaz Jankel & Todd Terje; release uses 'Todd Terje Edit' rather than 'Re-Edit'."
+    },
+    {
+      "recordingId": "recordings/8d133aae2565f112",
+      "playlistId": null,
+      "title": "Moral Tem Hora (Ray Mang Edit)",
+      "artist": "Cristina Camargo",
+      "youtube": {
+        "id": "7GtoY-tROBs",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Ray Mang - CC Amor (Barefoot Beats 04 - Side B)",
+        "channel": "MAREH MUSIC",
+        "checkedAt": "2026-12-12T23:09:17.376Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Official vinyl preview on MAREH MUSIC for Barefoot Beats 04 Side B ('Ray Mang - CC Amor'), the released title of Ray Mang's edit of Cristina Camargo's 'Moral Tem Hora'."
+    },
+    {
+      "recordingId": "recordings/00e2705b9395f1cc",
+      "playlistId": null,
+      "title": "Love From The Sun (Louie Vega's We Out Here Edit)",
+      "artist": "Elements Of Life ft. Rahsaan Patterson & Cindy Mizelle",
+      "youtube": {
+        "id": "10hl7uLJ2aQ",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Elements of Life ft. Rahsaan Patterson & Cindy Mizelle - Love From The Sun (Worldwide FM)",
+        "channel": "Lincoln Holt",
+        "checkedAt": "2026-12-12T23:09:17.589Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "No official YouTube Art Track exists for the vinyl-only Brownswood Remix Editions 011 edit; standalone Worldwide FM GTA VI game-audio upload."
+    },
+    {
+      "recordingId": "recordings/08133a11952e4a5c",
+      "playlistId": null,
+      "title": "Brasil da Capoeira",
+      "artist": "fejao & Samtheman",
+      "youtube": {
+        "id": "xsuUZOfvwlU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Brasil da Capoeira",
+        "channel": "fejao - Topic",
+        "checkedAt": "2026-12-12T23:09:17.789Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Brownswood Recordings / Brighter Days Family, 2026) crediting fejao and Samtheman."
+    },
+    {
+      "recordingId": "recordings/72e02e2d4391d9ef",
+      "playlistId": null,
+      "title": "REBIRTH OF SLICK (COOL LIKE DAT)",
+      "artist": "Kassa Overall",
+      "youtube": {
+        "id": "9L-NUeMudcs",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "REBIRTH OF SLICK (COOL LIKE DAT)",
+        "channel": "Kassa Overall - Topic",
+        "checkedAt": "2026-12-12T23:09:18.019Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Warp Records / IIP-DDS) for Kassa Overall."
+    },
+    {
+      "recordingId": "recordings/857b6d59f1e78e12",
+      "playlistId": null,
+      "title": "Yu Done Know (Jingle)",
+      "artist": "Klash & Brown",
+      "youtube": {
+        "id": "QfMVu9YAygw",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Klash & Brown - Yu Done Know (Worldwide FM)",
+        "channel": "Lincoln Holt",
+        "checkedAt": "2026-12-12T23:09:18.263Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Standalone Worldwide FM GTA VI game-audio upload for Klash & Brown — Yu Done Know; no official release or named station chapter exists."
+    },
+    {
+      "recordingId": "recordings/622e73be2868c874",
+      "playlistId": null,
+      "title": "Lion",
+      "artist": "Lil Simz & Obongjayar",
+      "youtube": {
+        "id": "6KiGnxlxLQg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Lion",
+        "channel": "Little Simz - Topic",
+        "checkedAt": "2026-12-12T23:09:18.468Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (The Orchard / AWAL, Lotus, 2025) crediting Little Simz and Obongjayar."
+    },
+    {
+      "recordingId": "recordings/4588cf18dd2151b6",
+      "playlistId": null,
+      "title": "If There Are Health Food Stores, Then What Is Everything Else",
+      "artist": "Food Courts",
+      "youtube": {
+        "id": "5EEEOXYH4f4",
+        "kind": "other",
+        "start": 4114,
+        "end": 4286
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Worldwide FM | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-12T23:09:18.677Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Unreleased GTA VI track (Food Courts / André 3000). Bounded Worldwide FM chapter (1:08:34–1:11:26) from GTA 6 Radio."
+    },
+    {
+      "recordingId": "recordings/07788bda468fc321",
+      "playlistId": null,
+      "title": "McDonalds Drug Money",
+      "artist": "Roy Ayers, Thundercat, Om'Mas Keith",
+      "youtube": {
+        "id": "5EEEOXYH4f4",
+        "kind": "other",
+        "start": 13,
+        "end": 203
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - Worldwide FM | Full Radio Station (39 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-12T23:09:18.902Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Unreleased GTA VI track. Bounded Worldwide FM chapter (0:13–3:23) crediting Roy Ayers, Thundercat, and Om'Mas Keith from GTA 6 Radio."
+    },
+    {
+      "recordingId": "recordings/6ddbd7e658328842",
+      "playlistId": null,
+      "title": "ROBOCOP",
+      "artist": "Moreno ITF",
+      "youtube": {
+        "id": "RlRC-UEisuo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "ROBOCOP",
+        "channel": "Moreno ITF - Topic",
+        "checkedAt": "2026-12-12T23:09:19.103Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Universal Music Group / Interface Music, GANGOSO WORLD, 2022) for Moreno ITF."
+    },
+    {
+      "recordingId": "recordings/ef1162d4e555b901",
+      "playlistId": null,
+      "title": "WHATCHU KNOW ABOUT ME",
+      "artist": "GloRilla, Sexyy Red",
+      "youtube": {
+        "id": "wyzSmQPuCJ0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "WHATCHU KNO ABOUT ME",
+        "channel": "GloRilla - Topic",
+        "checkedAt": "2026-12-12T23:09:19.309Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (CMG/Interscope / UMG, GLORIOUS, 2024, explicit) crediting GloRilla and Sexyy Red; release spells the title 'WHATCHU KNO ABOUT ME'."
+    },
+    {
+      "recordingId": "recordings/e4e2395f8b8ac79d",
+      "playlistId": null,
+      "title": "Wipe Me Down (Remix)",
+      "artist": "Boosie Badazz ft. Foxx, Webbie & Lil Boosie",
+      "youtube": {
+        "id": "0dol6oNbcMo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Wipe Me Down (feat. Foxx, Webbie & Boosie Badazz) (Remix)",
+        "channel": "Trill Family - Topic",
+        "checkedAt": "2026-12-12T23:09:19.513Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Foundation Media / Trill Entertainment, Survival Of The Fittest, 2007, explicit) crediting Trill Family, Foxx, Webbie, and Boosie Badazz for the Remix."
+    },
+    {
+      "recordingId": "recordings/fce0def812cebefa",
+      "playlistId": null,
+      "title": "Boss Shit",
+      "artist": "RushDee, ATL Jacob, Big Boss Vette",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 12034,
+        "end": 12170
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-12T23:09:19.727Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Unreleased GTA VI track. Bounded VCRR chapter (3:20:34–3:22:50) crediting ATL Jacob, Big Boss Vette, and RushDee from GTA 6 Radio."
+    },
+    {
+      "recordingId": "recordings/f470ce25f4dce5f7",
+      "playlistId": null,
+      "title": "Bitcoin",
+      "artist": "Liro 100",
+      "youtube": {
+        "id": "A_A8PB8DDYA",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "BITCOIN",
+        "channel": "100",
+        "checkedAt": "2026-12-12T23:09:19.949Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official upload on Liro 100's Official Artist Channel ('100') for BITCOIN."
+    },
+    {
+      "recordingId": "recordings/ff55c7a55d2569c4",
+      "playlistId": null,
+      "title": "Can’t Fuck wit Me",
+      "artist": "Trick Daddy",
+      "youtube": {
+        "id": "Pw2Yd_EmvJ0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Can't Fuck wit Me",
+        "channel": "Trick Daddy - Topic",
+        "checkedAt": "2026-12-12T23:09:20.154Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Atlantic / Slip-N-Slide Records, Thugs Are Us, 2001) for Trick Daddy."
+    },
+    {
+      "recordingId": "recordings/ed15b7ec2c248ed7",
+      "playlistId": null,
+      "title": "FE!N",
+      "artist": "Travis Scott, Playboi Carti",
+      "youtube": {
+        "id": "2nR1zrNzgcY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "FE!N",
+        "channel": "Travis Scott - Topic",
+        "checkedAt": "2026-12-12T23:09:20.378Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Cactus Jack / Epic, UTOPIA, 2023, explicit) crediting Travis Scott and Playboi Carti."
+    },
+    {
+      "recordingId": "recordings/5647def0813e958b",
+      "playlistId": null,
+      "title": "Faneto",
+      "artist": "Chief Keef",
+      "youtube": {
+        "id": "zwKTB_-5gtE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Faneto",
+        "channel": "Chief Keef - Topic",
+        "checkedAt": "2026-12-12T23:09:20.590Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (RBC Records / DIGIGLO, Back from the Dead 2, 2015) for Chief Keef."
+    },
+    {
+      "recordingId": "recordings/f383232fa8968e1a",
+      "playlistId": null,
+      "title": "I'm A Monster",
+      "artist": "ATL Jacob",
+      "youtube": {
+        "id": "yiiISnGUfr8",
+        "kind": "other",
+        "start": 1396,
+        "end": 1526
+      },
+      "evidence": {
+        "oembedTitle": "GTA VI (GTA 6) | VCRR (DJ Stevie J) - Full Radio",
+        "channel": "milklover",
+        "checkedAt": "2026-12-12T23:09:20.807Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Unreleased GTA VI track (removed from GTA 6 Radio's LxdLqlBJIV0 due to YouTube block). Bounded DJ Stevie J VCRR chapter (23:16–25:26) from milklover."
+    },
+    {
+      "recordingId": "recordings/cb3f67365033395a",
+      "playlistId": null,
+      "title": "Love Me",
+      "artist": "Lil Wayne, Drake, Future",
+      "youtube": {
+        "id": "NajmHZ6kcUg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Love Me",
+        "channel": "Lil Wayne - Topic",
+        "checkedAt": "2026-12-12T23:09:21.022Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Universal Music Group / Cash Money Records, I Am Not A Human Being II, 2013) crediting Lil Wayne, Drake, and Future."
+    },
+    {
+      "recordingId": "recordings/6c7405828c4fbdff",
+      "playlistId": null,
+      "title": "DUMMY (Prod. Tay Keith)",
+      "artist": "Key Glock",
+      "youtube": {
+        "id": "qvDIybkX3NM",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "DUMMY",
+        "channel": "Key Glock - Topic",
+        "checkedAt": "2026-12-12T23:09:21.225Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Virgin Music Group / Paper Route Empire, PROJECT X, 2026) for Key Glock; release title omits the '(Prod. Tay Keith)' tag."
+    },
+    {
+      "recordingId": "recordings/178e62581ca23eaa",
+      "playlistId": null,
+      "title": "OFF MY CHEST",
+      "artist": "Stevie J",
+      "youtube": {
+        "id": "LxdLqlBJIV0",
+        "kind": "other",
+        "start": 883,
+        "end": 968
+      },
+      "evidence": {
+        "oembedTitle": "GTA 6 - VCRR | Full Radio Station (80 Songs)",
+        "channel": "GTA 6 Radio",
+        "checkedAt": "2026-12-12T23:09:21.440Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Unreleased GTA VI track. Bounded VCRR chapter (14:43–16:08) for DJ Stevie J — Off My Chest from GTA 6 Radio."
+    },
+    {
+      "recordingId": "recordings/39faa57bdff60254",
+      "playlistId": null,
+      "title": "Fried (She a Vibe)",
+      "artist": "Future, Metro Boomin",
+      "youtube": {
+        "id": "4YdiLugQ-G4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Fried (She a Vibe)",
+        "channel": "Future - Topic",
+        "checkedAt": "2026-12-12T23:09:21.646Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Wilburn Holding / Boominati / Epic / Republic, WE DON'T TRUST YOU, 2024, explicit) crediting Future and Metro Boomin."
+    },
+    {
+      "recordingId": "recordings/260ebf699d857f6c",
+      "playlistId": null,
+      "title": "Dreams and Nightmares",
+      "artist": "Meek Mill",
+      "youtube": {
+        "id": "c4iQR8Onifw",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Dreams and Nightmares",
+        "channel": "Meek Mill - Topic",
+        "checkedAt": "2026-12-12T23:09:21.862Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (MMG / Warner Records, Dreams and Nightmares, 2012) for Meek Mill."
+    },
+    {
+      "recordingId": "recordings/01a8c1acb3406128",
+      "playlistId": null,
+      "title": "Jessica",
+      "artist": "Michaël Brun w/ J Balvin, SAINt JHN, Charly Black & J Perry",
+      "youtube": {
+        "id": "3u8ebVpIOZU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Jessica",
+        "channel": "Michaël Brun - Topic",
+        "checkedAt": "2026-12-12T23:09:22.074Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Universal Music Group / BAYO MIZIK, 2023) crediting Michaël Brun, J Balvin, SAINt JHN, Charly Black, and J Perry."
+    },
+    {
+      "recordingId": "recordings/60cbf1bfd5ea79da",
+      "playlistId": null,
+      "title": "Magic Gouyad #6",
+      "artist": "R Dydy",
+      "youtube": {
+        "id": "dGApJAeBvpU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Magic Gouyad #6",
+        "channel": "RDYDY - Topic",
+        "checkedAt": "2026-12-12T23:09:22.288Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (TuneCore / RDYDY MUSIC, 2022) for R Dydy."
+    },
+    {
+      "recordingId": "recordings/01fae4e0038e4b82",
+      "playlistId": "gta-vi/thrillbilly-mud-club-radio/playlists/local-lineup",
+      "title": "It's Goin' Down",
+      "artist": "Yung Joc, Nitti",
+      "youtube": {
+        "id": "1zoBpYfo9WU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "It's Goin' Down (feat. Nitti)",
+        "channel": "Yung Joc - Topic",
+        "checkedAt": "2026-12-12T23:09:22.491Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-provided Art Track (Bad Boy Records, New Joc City, explicit) crediting Yung Joc and Nitti. Scoped to Thrillbilly Mud Club Radio because Dirty South Classics already has a playlist-specific chapter entry in gta-vi-station-chapters.json."
+    }
+  ]
+}
