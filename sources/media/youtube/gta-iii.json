@@ -1,0 +1,978 @@
+{
+  "game": "gta-iii",
+  "generatedAt": "2026-12-09T19:15:00.000Z",
+  "entries": [
+    {
+      "recordingId": "recordings/a2a01f59bb944249",
+      "playlistId": null,
+      "title": "Stripe Summer",
+      "artist": "Dil-Don't",
+      "youtube": {
+        "id": "tqJPi1AMj_4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Stripe Summer",
+        "channel": "Dil Don't - Topic",
+        "checkedAt": "2026-12-09T19:14:18.279Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track."
+    },
+    {
+      "recordingId": "recordings/57e8d7d2f67fe7e3",
+      "playlistId": null,
+      "title": "Good Thing",
+      "artist": "Whatever",
+      "youtube": {
+        "id": "lKdIkqqVJ40",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Good Thing",
+        "channel": "Whatever - Topic",
+        "checkedAt": "2026-12-09T19:14:18.764Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track."
+    },
+    {
+      "recordingId": "recordings/a460e3b48ebe2e1d",
+      "playlistId": null,
+      "title": "Fade Away",
+      "artist": "Craig Gray",
+      "youtube": {
+        "id": "_1qngXH5htU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Fade Away",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:14:18.994Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track on Release - Topic; search snippet confirmed Stuart Ross / GTA III soundtrack release."
+    },
+    {
+      "recordingId": "recordings/d755c433542252b5",
+      "playlistId": null,
+      "title": "Change",
+      "artist": "Conor & Jay",
+      "youtube": {
+        "id": "tk8ynDToI5I",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Change",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:14:19.226Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track on Release - Topic; search snippet confirmed Craig Conner & Julie Wemyss / Head Radio release."
+    },
+    {
+      "recordingId": "recordings/8b4bc1ef59af84db",
+      "playlistId": null,
+      "title": "See Through You",
+      "artist": "Frankie Fame",
+      "youtube": {
+        "id": "bQ13G6T1vOo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "See Through You",
+        "channel": "Frankie Fame - Topic",
+        "checkedAt": "2026-12-09T19:14:19.511Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track."
+    },
+    {
+      "recordingId": "recordings/f1180bb4b4de5ca1",
+      "playlistId": null,
+      "title": "Electronic Go Go",
+      "artist": "Scatwerk",
+      "youtube": {
+        "id": "gn9F_xMdxEc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Electronic Go Go",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:14:19.746Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track on Release - Topic; search snippet confirmed Stuart Ross / Head Radio release."
+    },
+    {
+      "recordingId": "recordings/a6094c056061c5fd",
+      "playlistId": null,
+      "title": "Life Is But A Mere Supply",
+      "artist": "Dezma",
+      "youtube": {
+        "id": "P4zNG7q0JsM",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Life Is But A Mere Supply",
+        "channel": "Dezma - Topic",
+        "checkedAt": "2026-12-09T19:14:19.976Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track."
+    },
+    {
+      "recordingId": "recordings/7aa431cea7668749",
+      "playlistId": null,
+      "title": "Le Nozze di Figaro: Non più andrai farfallone amoroso",
+      "artist": "Wolfgang Amadeus Mozart; performed by Orchestra e Coro di Roma della RAI, Zubin Mehta, Sesto Bruscantini and Teresa Berganza",
+      "youtube": {
+        "id": "jd3idcM8w5o",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Mozart: Le Nozze di Figaro: Non piu andrai, farfallone amoroso (Act One)",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:14:20.209Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Exact 1968 RAI Rome recording (Zubin Mehta, Sesto Bruscantini) matching Spotify oEmbed title."
+    },
+    {
+      "recordingId": "recordings/978bfbdb644acd55",
+      "playlistId": null,
+      "title": "Gianni Schicchi: O mio babbino caro",
+      "artist": "Giacomo Puccini; performed by Orchestra Sinfonica e Coro di Milano della RAI, Massimo Pradella and Cecilia Fusco",
+      "youtube": {
+        "id": "bR_kvObCPOY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Gianni Schicchi: O mio babbino caro (Live, September 19, 1963)",
+        "channel": "Tito Gobbi - Topic",
+        "checkedAt": "2026-12-09T19:14:20.438Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Exact Sep 19, 1963 RAI Milan live broadcast (Opera d'Oro / The Orchard) featuring Cecilia Fusco & Massimo Pradella, matching Spotify."
+    },
+    {
+      "recordingId": "recordings/9f32fed977397e76",
+      "playlistId": null,
+      "title": "La traviata: Libiamo ne' lieti calici",
+      "artist": "Giuseppe Verdi; performed by Nino Verchi, Renata Scotto, José Carreras and Sesto Bruscantini",
+      "youtube": {
+        "id": "29-fokWcq8M",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "La Traviata: Act I, \"Libiamo ne'lieti calici\" (Alfredo, Chorus, Violetta)",
+        "channel": "Renata Scotto - Topic",
+        "checkedAt": "2026-12-09T19:14:20.678Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Exact Renata Scotto / José Carreras / Nino Verchi recording matching Spotify oEmbed title."
+    },
+    {
+      "recordingId": "recordings/1ffbb8c2a09c538c",
+      "playlistId": null,
+      "title": "Lucia di Lammermoor: Chi mi frena in tal momento",
+      "artist": "Gaetano Donizetti; performed by Orchestra Sinfonica e Coro di Torino della RAI, Francesco Molinari-Pradelli, Renata Scotto, Luciano Pavarotti and Piero Cappuccilli",
+      "youtube": {
+        "id": "ONAxQVB9a0E",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Donizetti: Lucia di Lammermoor, Act II: Chi mi frena in tal momento (Live in Turin, 1967)",
+        "channel": "Luciano Pavarotti - Topic",
+        "checkedAt": "2026-12-09T19:14:20.913Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Exact June 30, 1967 RAI Turin live recording (Molinari-Pradelli, Scotto, Pavarotti, Cappuccilli) matching Spotify."
+    },
+    {
+      "recordingId": "recordings/22df57226a52e851",
+      "playlistId": null,
+      "title": "Rigoletto: La donna è mobile",
+      "artist": "Giuseppe Verdi; performed by Orchestra and Chorus of Teatro Comunale of Florence, Carlo Maria Giulini, Luciano Pavarotti and Renata Scotto",
+      "youtube": {
+        "id": "-xUmze8Z2HA",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA III (GTA 3) - Double Clef FM | Giuseppe Verdi - \"La donna è mobile\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-09T19:18:23.772Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Upload of the GTA III Double Clef FM cut. The previously considered UMG Art Track (DhANY2EUqbo) credits the Rome Opera orchestra, while the game tracklist credits the Florence orchestra. La Scala's Rigoletto discography lists two separate 1966 Giulini performances."
+    },
+    {
+      "recordingId": "recordings/97bc6ec1c9ec4336",
+      "playlistId": null,
+      "title": "Don Giovanni: Finch'han del vino",
+      "artist": "Wolfgang Amadeus Mozart; performed by Orchestra e Coro di Roma della RAI, Carlo Maria Giulini, Sesto Bruscantini, Nicolai Ghiaurov and Alfredo Kraus",
+      "youtube": {
+        "id": "Yc5OurOBDu0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Don Giovanni, Act I: Finch'Han Dal Vino (Live Rome, 1970)",
+        "channel": "Nicolai Ghiaurov - Topic",
+        "checkedAt": "2026-12-09T19:14:21.407Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Exact May 5, 1970 RAI Rome live broadcast (Giulini, Ghiaurov, Bruscantini, Kraus) matching Spotify."
+    },
+    {
+      "recordingId": "recordings/d1ca96c8d06c1110",
+      "playlistId": null,
+      "title": "Dance of the Vampires",
+      "artist": "Scientist",
+      "youtube": {
+        "id": "mswVkpgX8EU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Dance of the Vampires",
+        "channel": "Scientist - Topic",
+        "checkedAt": "2026-12-09T19:14:21.639Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Greensleeves Records art-track from Scientist Rids the World of the Evil Curse of the Vampires."
+    },
+    {
+      "recordingId": "recordings/b6b258a451699482",
+      "playlistId": null,
+      "title": "Your Teeth In My Neck",
+      "artist": "Scientist",
+      "youtube": {
+        "id": "gRoJfhcBhJA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Your Teeth in My Neck",
+        "channel": "Scientist - Topic",
+        "checkedAt": "2026-12-09T19:14:21.877Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Greensleeves Records art-track from Scientist Rids the World of the Evil Curse of the Vampires."
+    },
+    {
+      "recordingId": "recordings/26dbad698cd36d55",
+      "playlistId": null,
+      "title": "The Corpse Rises",
+      "artist": "Scientist",
+      "youtube": {
+        "id": "buQJx64pTK8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Corpse Rises",
+        "channel": "Roots Radics - Topic",
+        "checkedAt": "2026-12-09T19:14:22.119Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Greensleeves Records art-track from the 1981 album; YouTube Music credits backing band Roots Radics - Topic."
+    },
+    {
+      "recordingId": "recordings/9533faca50a32540",
+      "playlistId": null,
+      "title": "The Mummy's Shroud",
+      "artist": "Scientist",
+      "youtube": {
+        "id": "CwFvYckgvZ8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Mummy's Shroud",
+        "channel": "Scientist - Topic",
+        "checkedAt": "2026-12-09T19:14:22.353Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Greensleeves Records art-track from Scientist Rids the World of the Evil Curse of the Vampires."
+    },
+    {
+      "recordingId": "recordings/e7cb2a359044ea55",
+      "playlistId": null,
+      "title": "Plague of Zombies",
+      "artist": "Scientist",
+      "youtube": {
+        "id": "zdvNBAAOC2Y",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Plague Of Zombies",
+        "channel": "Roots Radics - Topic",
+        "checkedAt": "2026-12-09T19:14:22.602Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Greensleeves Records art-track from the 1981 album; YouTube Music credits backing band Roots Radics - Topic."
+    },
+    {
+      "recordingId": "recordings/0b1edd74290356ba",
+      "playlistId": null,
+      "title": "Shake (Revolt Clogrock Remix)",
+      "artist": "Chris Walsh & Dave Beran",
+      "youtube": {
+        "id": "YS5k9cJYL2M",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Chris Walsh & Dave Beran - Shake (Revolt Clogrock Remix) (12\" Vinyl HD)",
+        "channel": "Heftfield",
+        "checkedAt": "2026-12-09T19:14:22.835Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Not on Spotify or official YouTube Topic; 12\" vinyl rip of the exact Revolt Clogrock Remix."
+    },
+    {
+      "recordingId": "recordings/7b4078a148d5f162",
+      "playlistId": null,
+      "title": "Deep Time",
+      "artist": "Shiver",
+      "youtube": {
+        "id": "_b-fICcXk3M",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Shiver - Deep Time",
+        "channel": "Progressive Dance Music",
+        "checkedAt": "2026-12-09T19:14:23.070Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Not on Spotify or official YouTube Topic; clean fan upload of the 2000 Generation Records release."
+    },
+    {
+      "recordingId": "recordings/31fb0118f1474b3d",
+      "playlistId": null,
+      "title": "Innerbattle",
+      "artist": "R.R.D.S.",
+      "youtube": {
+        "id": "FMfo1CRo9OA",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA III - \"Innerbattle\" - R.R.D.S. & Terry Donovan (Rise FM)",
+        "channel": "RockStar Games Music",
+        "checkedAt": "2026-12-09T19:14:23.301Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Rise FM mix track not on Spotify or official YouTube Topic; fan upload of the GTA III soundtrack recording."
+    },
+    {
+      "recordingId": "recordings/81b0e573b9842789",
+      "playlistId": null,
+      "title": "Score (Original Mix)",
+      "artist": "Slyder",
+      "youtube": {
+        "id": "AvdsNitqUXU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Pounding Music Culture",
+        "channel": "Raving Loonatics - Topic",
+        "checkedAt": "2026-12-09T19:14:23.532Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Official YouTube Music art-track matching the Spotify release, which credits this recording to Raving Loonatics as \"Pounding Music Culture\"."
+    },
+    {
+      "recordingId": "recordings/0638c3b9dd9a66f7",
+      "playlistId": null,
+      "title": "Neo (The One)",
+      "artist": "Slyder",
+      "youtube": {
+        "id": "XogmgfJ1WX0",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Rise FM | Slyder + Terry Donovan - Neo (The One) - GTA 3 OST",
+        "channel": "Soundtracks of Time",
+        "checkedAt": "2026-12-09T19:14:23.769Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Spotify/Topic only carries a different version by Raving Loonatics (\"The One\"); fan upload of the exact GTA III Rise FM recording."
+    },
+    {
+      "recordingId": "recordings/4deb08fdc9ad43a1",
+      "playlistId": null,
+      "title": "Wash Him Off",
+      "artist": "Marydancin",
+      "youtube": {
+        "id": "PCoTFSD01IU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Wash Him Off",
+        "channel": "Marydancin - Topic",
+        "checkedAt": "2026-12-09T19:14:24.006Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track."
+    },
+    {
+      "recordingId": "recordings/803f669a3eb66ad1",
+      "playlistId": null,
+      "title": "Bump To The Music",
+      "artist": "Fatamarse",
+      "youtube": {
+        "id": "wqfoot41Rjc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Bump to the Music",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:14:24.263Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track on Release - Topic; search confirmed Fatamarse / Lips 106 release."
+    },
+    {
+      "recordingId": "recordings/61006e66ccd2b3cf",
+      "playlistId": null,
+      "title": "Feels Like I Just Can't Take No More",
+      "artist": "April's In Paris",
+      "youtube": {
+        "id": "jTbJ_U1IAes",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Feels Like I Just Can't Take No More",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:14:24.490Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track on Release - Topic; search confirmed April's In Paris."
+    },
+    {
+      "recordingId": "recordings/dd2e54217d84e4d7",
+      "playlistId": null,
+      "title": "Forever",
+      "artist": "Lucy",
+      "youtube": {
+        "id": "iXbsmbd-0tE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Forever",
+        "channel": "Lucy - Topic",
+        "checkedAt": "2026-12-09T19:14:24.724Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track."
+    },
+    {
+      "recordingId": "recordings/c062553312c415f6",
+      "playlistId": null,
+      "title": "Pray It Goes Ok?",
+      "artist": "Boyz 2 Girlz",
+      "youtube": {
+        "id": "A7vTtYHSO6A",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Pray It Goes Ok?",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:14:24.956Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track on Release - Topic; search confirmed Boyz 2 Girlz / Lips 106."
+    },
+    {
+      "recordingId": "recordings/8fcb2f6295795b43",
+      "playlistId": null,
+      "title": "Grand Theft Auto",
+      "artist": "Da Shootaz",
+      "youtube": {
+        "id": "Vjvkp57CIdA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Grand Theft Auto",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:14:25.188Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track on Release - Topic; search confirmed Da Shootaz / Lips 106."
+    },
+    {
+      "recordingId": "recordings/47601227928e0375",
+      "playlistId": null,
+      "title": "Rubber Tip",
+      "artist": "Funky BJs",
+      "youtube": {
+        "id": "1hkelecryXI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Rubber Tip",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:14:25.446Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track on Release - Topic; search confirmed Funky BJs / Lips 106."
+    },
+    {
+      "recordingId": "recordings/e0f37f665a908fa5",
+      "playlistId": null,
+      "title": "We're Live (Danger)",
+      "artist": "Royce Da 5'9\"",
+      "youtube": {
+        "id": "MN9_zgK3ors",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "We Live (Danger) (Explicit Album Version)",
+        "channel": "Royce Da 5'9'' - Topic",
+        "checkedAt": "2026-12-09T19:14:25.680Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia / Sony Music art-track; album & Spotify title is \"We Live (Danger) (Explicit Album Version)\"."
+    },
+    {
+      "recordingId": "recordings/120a0932fcc83744",
+      "playlistId": null,
+      "title": "Nature Freestyle",
+      "artist": "Nature",
+      "youtube": {
+        "id": "zOdiu0mVUp8",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA III - \"Nature Freestyle\" - Nature (Game Radio)",
+        "channel": "RockStar Games Music",
+        "checkedAt": "2026-12-09T19:14:25.913Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "GTA III exclusive Game Radio freestyle not on Spotify or official YouTube Topic; fan upload of the game soundtrack recording."
+    },
+    {
+      "recordingId": "recordings/acc18ff6ea8431cb",
+      "playlistId": null,
+      "title": "JoJo Pellegrino Freestyle",
+      "artist": "JoJo Pellegrino",
+      "youtube": {
+        "id": "iKjlAnPCyEE",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Game FM | JoJo Pellegrino  - JoJo Pellegrino Freestyle - GTA 3 OST",
+        "channel": "Soundtracks of Time",
+        "checkedAt": "2026-12-09T19:14:26.504Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "GTA III exclusive Game Radio freestyle not on Spotify or official YouTube Topic; fan upload of the game soundtrack recording."
+    },
+    {
+      "recordingId": "recordings/9f292fc8a8022fbf",
+      "playlistId": null,
+      "title": "Spit Game",
+      "artist": "Royce Da 5'9\" & Pretty Ugly",
+      "youtube": {
+        "id": "oV3Umnzbxsg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Spit Game",
+        "channel": "Pretty Ugly - Topic",
+        "checkedAt": "2026-12-09T19:14:26.749Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official The Orchard Enterprises art-track from Game Tight."
+    },
+    {
+      "recordingId": "recordings/3839109a5575e477",
+      "playlistId": null,
+      "title": "I'm the King",
+      "artist": "Royce Da 5'9\"",
+      "youtube": {
+        "id": "vXK2n6QfHgg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "I'm the King",
+        "channel": "Royce Da 5'9'' - Topic",
+        "checkedAt": "2026-12-09T19:14:26.983Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official The Orchard Enterprises art-track."
+    },
+    {
+      "recordingId": "recordings/9447ee16b8d71841",
+      "playlistId": null,
+      "title": "By a Stranger",
+      "artist": "Black Rob",
+      "youtube": {
+        "id": "_NxIhlsmXuY",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Black Rob, Labba, & Ilacoin - By a Stranger [EXPLICIT]",
+        "channel": "four0one",
+        "checkedAt": "2026-12-09T19:14:27.217Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Not on Spotify or official YouTube Topic; fan upload of the explicit Game Recordings studio cut featuring Labba & Ilacoin."
+    },
+    {
+      "recordingId": "recordings/6ecf4a7bd6fa6b8a",
+      "playlistId": null,
+      "title": "Rising to the Top",
+      "artist": "Agallah & Sean Price",
+      "youtube": {
+        "id": "M8cxRouyMMY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Rising To The Top",
+        "channel": "Agallah - Topic",
+        "checkedAt": "2026-12-09T19:14:27.435Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official art-track matching Spotify title \"Rising To The Top\" (also exists on Sean Price - Topic as ZEy-g9gE2D0)."
+    },
+    {
+      "recordingId": "recordings/393a92d9280cd2f9",
+      "playlistId": null,
+      "title": "Quagmire",
+      "artist": "Calyx",
+      "youtube": {
+        "id": "I3g6VpQpDtQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Quagmire",
+        "channel": "Calyx - Topic",
+        "checkedAt": "2026-12-09T19:14:27.669Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Moving Shadow / IDOL standalone art-track (Spotify links the Moving Shadow 01.1 mixed cut)."
+    },
+    {
+      "recordingId": "recordings/fa7ec6b72e933460",
+      "playlistId": null,
+      "title": "Get Wild",
+      "artist": "Rascal & Klone",
+      "youtube": {
+        "id": "HolJZhtF5ys",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Get Wild",
+        "channel": "Rascal & Klone - Topic",
+        "checkedAt": "2026-12-09T19:14:27.903Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Moving Shadow / IDOL standalone art-track (Spotify links the Moving Shadow 01.1 mixed cut)."
+    },
+    {
+      "recordingId": "recordings/513c5bb2a2100fca",
+      "playlistId": null,
+      "title": "Judgement Day",
+      "artist": "Ryme Tyme",
+      "youtube": {
+        "id": "4CHfCz6VVkk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Judgement Day",
+        "channel": "Ryme Tyme - Topic",
+        "checkedAt": "2026-12-09T19:14:28.140Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Moving Shadow / IDOL standalone art-track (Moving Shadow 01.1 mixed cut also exists as rKBCwVceg-U)."
+    },
+    {
+      "recordingId": "recordings/1a41fcb60d5649a8",
+      "playlistId": null,
+      "title": "Force",
+      "artist": "Hex",
+      "youtube": {
+        "id": "p1qyC7W0NtY",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Hex: Force | ASHADOW25LP3-B | Moving Shadow",
+        "channel": "Moving Shadow HQ",
+        "checkedAt": "2026-12-09T19:14:28.375Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Moving Shadow HQ label channel audio upload; no - Topic art-track found."
+    },
+    {
+      "recordingId": "recordings/6dab867052ebb895",
+      "playlistId": null,
+      "title": "First Contact",
+      "artist": "Omni Trio",
+      "youtube": {
+        "id": "xGeUIuj8ohM",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "First Contact",
+        "channel": "Omni Trio - Topic",
+        "checkedAt": "2026-12-09T19:14:28.609Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Moving Shadow / IDOL standalone art-track (Spotify links the Moving Shadow 01.1 mixed cut)."
+    },
+    {
+      "recordingId": "recordings/347a8a44b082e981",
+      "playlistId": null,
+      "title": "Spectre",
+      "artist": "Aquasky",
+      "youtube": {
+        "id": "oIaPUEAEd20",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Spectre",
+        "channel": "Aquasky - Topic",
+        "checkedAt": "2026-12-09T19:14:28.844Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Moving Shadow / IDOL standalone art-track (Spotify links the Moving Shadow 01.1 mixed cut)."
+    },
+    {
+      "recordingId": "recordings/610b805355593308",
+      "playlistId": null,
+      "title": "Winner Takes All",
+      "artist": "Rascal & Klone",
+      "youtube": {
+        "id": "LFb8w3PlGEY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Winner Takes All (Mixed)",
+        "channel": "Rascal & Klone - Topic",
+        "checkedAt": "2026-12-09T19:14:29.076Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Moving Shadow / IDOL art-track (Moving Shadow 01.1 mixed cut, matching Spotify; unmixed upload also on Moving Shadow HQ as BZKGrYL7Pn0)."
+    },
+    {
+      "recordingId": "recordings/b2f39c4d95afa874",
+      "playlistId": null,
+      "title": "T Minus",
+      "artist": "Ryme Tyme",
+      "youtube": {
+        "id": "x2U1fBmYwfI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "T Minus",
+        "channel": "Ryme Tyme - Topic",
+        "checkedAt": "2026-12-09T19:14:29.306Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Moving Shadow / IDOL standalone art-track (Spotify links the Moving Shadow 01.1 mixed cut)."
+    },
+    {
+      "recordingId": "recordings/46f316eac70aa772",
+      "playlistId": null,
+      "title": "Spasm",
+      "artist": "nCode",
+      "youtube": {
+        "id": "Y6VF10IxQgg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Spasm",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:14:29.556Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Official Moving Shadow / IDOL art-track on Release - Topic (generic channel name, confirmed via search snippet; label channel upload also exists as zzCFvrnETuI)."
+    },
+    {
+      "recordingId": "recordings/5c4b9092a0cb92de",
+      "playlistId": null,
+      "title": "Monolith",
+      "artist": "D. Kay",
+      "youtube": {
+        "id": "XZ9HIvl0DNA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Monolith",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:14:29.793Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Official Moving Shadow / IDOL art-track on Release - Topic (generic channel name, confirmed via Killa Bites snippet; label channel upload also exists as AD7mF6ahUWs)."
+    },
+    {
+      "recordingId": "recordings/bbbf44346dc0b074",
+      "playlistId": null,
+      "title": "Iceberg",
+      "artist": "Dom & Ryme Tyme",
+      "youtube": {
+        "id": "wnsMTUzH35I",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Iceberg",
+        "channel": "Dom & Roland - Topic",
+        "checkedAt": "2026-12-09T19:14:30.024Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Moving Shadow / IDOL standalone art-track on Dom & Roland - Topic (Moving Shadow 01.1 mixed cut also exists as dMow-EL5yRo)."
+    },
+    {
+      "recordingId": "recordings/f5e03403c9360168",
+      "playlistId": null,
+      "title": "Agent 007",
+      "artist": "TJ Rizing",
+      "youtube": {
+        "id": "bCyEwZsx2yU",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "TJ Rizing: Agent 007 | ASHADOW25LP3-F | Moving Shadow",
+        "channel": "Moving Shadow HQ",
+        "checkedAt": "2026-12-09T19:14:30.262Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Moving Shadow HQ label channel audio upload; no - Topic art-track found."
+    },
+    {
+      "recordingId": "recordings/656b1d80ec8518f4",
+      "playlistId": null,
+      "title": "Rush Rush",
+      "artist": "Debbie Harry",
+      "youtube": {
+        "id": "Yi9Dhp-BlqQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Rush Rush",
+        "channel": "Debbie Harry - Topic",
+        "checkedAt": "2026-12-09T19:14:30.538Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Back Lot Music / Scarface soundtrack art-track."
+    },
+    {
+      "recordingId": "recordings/e8ce468d8fe8f244",
+      "playlistId": null,
+      "title": "Shake It Up",
+      "artist": "Elizabeth Daily",
+      "youtube": {
+        "id": "Lz7CXAZTERo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Shake It Up",
+        "channel": "E.G. Daily - Topic",
+        "checkedAt": "2026-12-09T19:14:30.809Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Back Lot Music / Scarface soundtrack art-track."
+    },
+    {
+      "recordingId": "recordings/886db9da4c4c7eb2",
+      "playlistId": null,
+      "title": "Scarface (Push It to the Limit)",
+      "artist": "Paul Engemann",
+      "youtube": {
+        "id": "VrlKfUKC7Vk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Scarface (Push It To The Limit)",
+        "channel": "Paul Engemann - Topic",
+        "checkedAt": "2026-12-09T19:14:31.040Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Back Lot Music / Universal Music Group Scarface soundtrack art-track."
+    },
+    {
+      "recordingId": "recordings/a9d67f9edcea1093",
+      "playlistId": null,
+      "title": "She's On Fire",
+      "artist": "Amy Holland",
+      "youtube": {
+        "id": "TVKTR7ZaLIg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "She's On Fire",
+        "channel": "Amy Holland - Topic",
+        "checkedAt": "2026-12-09T19:14:31.280Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Back Lot Music / Scarface soundtrack art-track."
+    },
+    {
+      "recordingId": "recordings/7fe9fc979fa63384",
+      "playlistId": null,
+      "title": "I'm Hot Tonight",
+      "artist": "Elizabeth Daily",
+      "youtube": {
+        "id": "sYyD2XL6Ta4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "I'm Hot Tonight (From \"Scarface\" Soundtrack)",
+        "channel": "E.G. Daily - Topic",
+        "checkedAt": "2026-12-09T19:14:31.512Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Back Lot Music / Scarface soundtrack art-track."
+    }
+  ]
+}

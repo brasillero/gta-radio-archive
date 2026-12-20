@@ -4,10 +4,22 @@ const text = z.string().trim().min(1);
 const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 export const CatalogIdSchema = z.string().regex(/^[a-z0-9-]+(?:\/[a-z0-9-]+)*$/);
 export const SourceUrlSchema = z.url({ protocol: /^https?$/ });
-export const SpotifyTrackUrlSchema = z.url().regex(
-  /^https:\/\/open\.spotify\.com\/track\/[a-zA-Z0-9]{22}(?:[?#].*)?$/,
-  "Expected a direct Spotify track URL",
-);
+export const SpotifyMediaSchema = z.strictObject({
+  id: z.string().regex(/^[A-Za-z0-9]{22}$/, "Expected a 22-character Spotify track ID"),
+});
+export const YouTubeMediaSchema = z.strictObject({
+  id: z.string().regex(/^[A-Za-z0-9_-]{11}$/, "Expected an 11-character YouTube video ID"),
+  kind: z.enum(["art-track", "official-video", "other"]),
+  start: z.int().positive().optional(),
+  end: z.int().positive().optional(),
+}).refine((v) => v.end === undefined || v.end > (v.start ?? 0), {
+  path: ["end"],
+  message: "end must be greater than start",
+});
+export const AppearanceMediaSchema = z.strictObject({
+  spotify: SpotifyMediaSchema.optional(),
+  youtube: YouTubeMediaSchema.optional(),
+});
 
 const gameModeIds = z.array(slug).nonempty();
 const sourceUrls = z.array(SourceUrlSchema).nonempty();
@@ -60,7 +72,7 @@ export const AppearanceSchema = z.strictObject({
   playlistId: CatalogIdSchema,
   recordingId: CatalogIdSchema,
   position: z.int().positive(),
-  spotifyUrl: SpotifyTrackUrlSchema.nullable(),
+  media: AppearanceMediaSchema,
   sourceUrl: SourceUrlSchema,
   notes: text.nullable(),
 });
@@ -105,7 +117,7 @@ function checkModeIds(
 }
 
 export const CatalogSchema = z.strictObject({
-  schemaVersion: z.literal(1),
+  schemaVersion: z.literal(2),
   games: z.array(GameSchema),
   stations: z.array(StationSchema),
   releases: z.array(ReleaseSchema),
@@ -195,6 +207,31 @@ export const CatalogSchema = z.strictObject({
   });
 });
 
+export function catalogWarnings(catalog: Catalog): string[] {
+  const recordings = new Map(catalog.recordings.map((recording) => [recording.id, recording]));
+  const spotifyByRecording = new Map<string, { withSpotify: number; withoutSpotify: number }>();
+  for (const appearance of catalog.appearances) {
+    const counts = spotifyByRecording.get(appearance.recordingId) ?? { withSpotify: 0, withoutSpotify: 0 };
+    if (appearance.media.spotify) counts.withSpotify += 1;
+    else counts.withoutSpotify += 1;
+    spotifyByRecording.set(appearance.recordingId, counts);
+  }
+  const warnings: string[] = [];
+  for (const [recordingId, counts] of spotifyByRecording) {
+    if (counts.withSpotify > 0 && counts.withoutSpotify > 0) {
+      const recording = recordings.get(recordingId);
+      const label = recording ? `${recording.title} — ${recording.artistCredit} (${recordingId})` : recordingId;
+      warnings.push(
+        `Recording ${label} has a Spotify link on ${counts.withSpotify} appearance(s) and none on ${counts.withoutSpotify}.`,
+      );
+    }
+  }
+  return warnings;
+}
+
+export type SpotifyMedia = z.infer<typeof SpotifyMediaSchema>;
+export type YouTubeMedia = z.infer<typeof YouTubeMediaSchema>;
+export type AppearanceMedia = z.infer<typeof AppearanceMediaSchema>;
 export type Game = z.infer<typeof GameSchema>;
 export type Station = z.infer<typeof StationSchema>;
 export type Release = z.infer<typeof ReleaseSchema>;

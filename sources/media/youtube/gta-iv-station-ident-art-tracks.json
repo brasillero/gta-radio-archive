@@ -1,0 +1,96 @@
+{
+  "game": "gta-iv",
+  "generatedAt": "2026-12-11T20:23:15.660Z",
+  "entries": [
+    {
+      "recordingId": "recordings/d71d165ce5d2e41f",
+      "playlistId": null,
+      "title": "That's the Way (I Like It)",
+      "artist": "KC and the Sunshine Band",
+      "youtube": {
+        "id": "2UB8P0UImzw",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "That's the Way (I Like It)",
+        "channel": "KC and the Sunshine Band - Topic",
+        "checkedAt": "2026-12-11T20:23:14.554Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/375e2c36a55c4147",
+      "playlistId": null,
+      "title": "Dead in Hollywood",
+      "artist": "Murderdolls",
+      "youtube": {
+        "id": "54CEQY-gCa4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Dead in Hollywood",
+        "channel": "Murderdolls - Topic",
+        "checkedAt": "2026-12-11T20:23:14.859Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/f700ee738e17e595",
+      "playlistId": null,
+      "title": "No Way",
+      "artist": "Korn",
+      "youtube": {
+        "id": "OXgOSyLSydk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "No Way",
+        "channel": "Korn - Topic",
+        "checkedAt": "2026-12-11T20:23:15.097Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/9fe94a47dcfafe1a",
+      "playlistId": null,
+      "title": "Strength Beyond Strength",
+      "artist": "Pantera",
+      "youtube": {
+        "id": "yRxg8yVhbQY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Strength Beyond Strength",
+        "channel": "PANTERA - Topic",
+        "checkedAt": "2026-12-11T20:23:15.370Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    },
+    {
+      "recordingId": "recordings/d9fe9ca6038dc7a5",
+      "playlistId": null,
+      "title": "Evil Has No Boundaries",
+      "artist": "Slayer",
+      "youtube": {
+        "id": "vzD9ePNGXjA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Evil Has No Boundaries",
+        "channel": "Slayer - Topic",
+        "checkedAt": "2026-12-11T20:23:15.660Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track for the credited recording."
+    }
+  ]
+}

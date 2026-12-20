@@ -18,9 +18,11 @@ Radio stations, playlists, and music across the Grand Theft Auto series. Each ga
 | Releases | Launches, edition updates, and playlist rollouts with dates and sources |
 | Playlists | A station's edition lineup or mix and the release that introduced it |
 | Recordings | Song titles with their credited artists |
-| Appearances | A recording in a particular playlist, with a position, Spotify URL, notes, and source |
+| Appearances | A recording in a particular playlist, with a position, media links, notes, and source |
 
 The collections link by ID. For example, a recording can appear first on the Media Player and later on Radio Los Santos. Each appearance resolves to its playlist’s release date. Playlist positions follow the order in the source, which may differ from playback order. A null date marks an unconfirmed first appearance.
+
+In schema version 2, each appearance stores provider links in `media` (`{}` when no links are recorded), keyed by provider: `spotify` holds a 22-character track `{ id }`, and `youtube` holds an 11-character video `{ id, kind, start?, end? }`.
 
 [src/catalog.ts](src/catalog.ts) exports the Zod schemas and their inferred TypeScript types. Parse a game’s JSON with `CatalogSchema.parse(data)` to obtain a typed catalog. Validation checks record shapes, referenced IDs, game and mode relationships, and playlist positions. Give each new game its own catalog file, game ID, and game-scoped station IDs. Recording IDs can match across games when the title and artist credit match exactly.
 

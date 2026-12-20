@@ -1,0 +1,46 @@
+{
+  "game": "gta-v",
+  "generatedAt": "2026-12-11T22:02:45.554Z",
+  "entries": [
+    {
+      "recordingId": "recordings/27680eaaf5207a8b",
+      "playlistId": null,
+      "title": "Shhhh",
+      "artist": "EGB",
+      "youtube": {
+        "id": "kIgsiyO6hmQ",
+        "kind": "other",
+        "start": 1680,
+        "end": 1736
+      },
+      "evidence": {
+        "oembedTitle": "GTA 5 Online - The Music Locker🎵🎵🎶 | 1 Hour Radio Playlist 🎵🎵🎶 Moodymann 🎵🎵🎶 19 Tracks in Total 🎵🎵🎶",
+        "channel": "Purunesh",
+        "checkedAt": "2026-12-11T22:02:45.553Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Indexed EGB chapter in the Moodymann Music Locker radio recording. Cross-checked with GTA Tracker’s station tracklist."
+    },
+    {
+      "recordingId": "recordings/ca19a6c308cddfaa",
+      "playlistId": null,
+      "title": "Clout",
+      "artist": "EGB",
+      "youtube": {
+        "id": "kIgsiyO6hmQ",
+        "kind": "other",
+        "start": 1736,
+        "end": 1909
+      },
+      "evidence": {
+        "oembedTitle": "GTA 5 Online - The Music Locker🎵🎵🎶 | 1 Hour Radio Playlist 🎵🎵🎶 Moodymann 🎵🎵🎶 19 Tracks in Total 🎵🎵🎶",
+        "channel": "Purunesh",
+        "checkedAt": "2026-12-11T22:02:45.553Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Indexed EGB chapter in the Moodymann Music Locker radio recording. Cross-checked with GTA Tracker’s station tracklist."
+    }
+  ]
+}

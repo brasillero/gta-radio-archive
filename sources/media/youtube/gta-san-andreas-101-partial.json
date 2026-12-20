@@ -1,0 +1,708 @@
+{
+  "game": "gta-san-andreas",
+  "generatedAt": "2026-12-09T22:00:21.624Z",
+  "entries": [
+    {
+      "recordingId": "recordings/c64adc874abc9371",
+      "playlistId": null,
+      "title": "Love Rollercoaster",
+      "artist": "Ohio Players",
+      "youtube": {
+        "id": "DIfjheWQdVc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Love Rollercoaster",
+        "channel": "Ohio Players - Topic",
+        "checkedAt": "2026-12-09T22:00:13.608Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/aa9f785175067932",
+      "playlistId": null,
+      "title": "Between The Sheets",
+      "artist": "The Isley Brothers",
+      "youtube": {
+        "id": "yxGc1VLyjBM",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Between The Sheets (Album Version)",
+        "channel": "The Isley Brothers - Topic",
+        "checkedAt": "2026-12-09T22:00:13.600Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/81825a0bd181cfd5",
+      "playlistId": null,
+      "title": "I Can Make You Dance",
+      "artist": "Zapp",
+      "youtube": {
+        "id": "r5wskl5NyCE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "I Can Make You Dance",
+        "channel": "Zapp & Roger - Topic",
+        "checkedAt": "2026-12-09T22:00:13.645Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/cc709934fb03981a",
+      "playlistId": null,
+      "title": "Cold Blooded",
+      "artist": "Rick James",
+      "youtube": {
+        "id": "DSaqyM6L3C4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Cold Blooded",
+        "channel": "Rick James - Topic",
+        "checkedAt": "2026-12-09T22:00:14.396Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/61f126c34f482cce",
+      "playlistId": null,
+      "title": "West Coast Poplock",
+      "artist": "Ronnie Hudson and The Street People",
+      "youtube": {
+        "id": "-Cx25ZGsMwU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "West Coast Poplock",
+        "channel": "Ronnie Hudson - Topic",
+        "checkedAt": "2026-12-09T22:00:14.384Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/3aa84e009b9a8716",
+      "playlistId": null,
+      "title": "Loopzilla",
+      "artist": "George Clinton",
+      "youtube": {
+        "id": "-bMGNlavT_8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Loopzilla (Broadcast Version; 2000 Digital Remaster)",
+        "channel": "George Clinton - Topic",
+        "checkedAt": "2026-12-09T22:00:14.396Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Spotify metadata also identifies the broadcast version."
+    },
+    {
+      "recordingId": "recordings/4fab55c289f09145",
+      "playlistId": null,
+      "title": "Funky Worm",
+      "artist": "Ohio Players",
+      "youtube": {
+        "id": "wWiBJJ2dvBg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Funky Worm",
+        "channel": "Ohio Players - Topic",
+        "checkedAt": "2026-12-09T22:00:15.141Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/fd5f0ae562da82e5",
+      "playlistId": null,
+      "title": "Twilight",
+      "artist": "Maze",
+      "youtube": {
+        "id": "zdkXOIEWDnM",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Twilight",
+        "channel": "Maze - Topic",
+        "checkedAt": "2026-12-09T22:00:15.146Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/6749f3f698f4552d",
+      "playlistId": null,
+      "title": "Promised Land (Club Mix)",
+      "artist": "Joe Smooth feat. Anthony Thomas",
+      "youtube": {
+        "id": "8lylie2XMkk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Promised Land",
+        "channel": "Joe Smooth - Topic",
+        "checkedAt": "2026-12-09T22:00:15.162Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Matches the linked Spotify release title Promised Land; an explicitly extended version was excluded."
+    },
+    {
+      "recordingId": "recordings/5d046b0ef45cebb3",
+      "playlistId": null,
+      "title": "Pacific 202",
+      "artist": "808 State",
+      "youtube": {
+        "id": "cHqyAUhhmiU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Pacific 202",
+        "channel": "808 State - Topic",
+        "checkedAt": "2026-12-09T22:00:15.908Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/9107f590a5f76111",
+      "playlistId": null,
+      "title": "Voodoo Ray (Original Mix)",
+      "artist": "A Guy Called Gerald",
+      "youtube": {
+        "id": "4w3EislUpqo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Voodoo Ray",
+        "channel": "A Guy Called Gerald - Topic",
+        "checkedAt": "2026-12-09T22:00:15.910Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Matches the original studio upload title; an extended mix was excluded."
+    },
+    {
+      "recordingId": "recordings/aeae718262d48f6d",
+      "playlistId": null,
+      "title": "Your Love",
+      "artist": "Frankie Knuckles feat. Jamie Principle",
+      "youtube": {
+        "id": "ottFhv0zD_8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Your Love",
+        "channel": "Frankie Knuckles - Topic",
+        "checkedAt": "2026-12-09T22:00:15.938Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/61cd2070304d240b",
+      "playlistId": null,
+      "title": "Ma Foom Bey (Love Chant Version)",
+      "artist": "Cultural Vibe",
+      "youtube": {
+        "id": "FN6apRgGQc8",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Cultural Vibe – Ma Foom Bey (Love Chant Version)",
+        "channel": "Anthony Cetta",
+        "checkedAt": "2026-12-09T22:00:16.682Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The YouTube candidate identifies the same Love Chant Version as the game credits and Spotify. A later 2007 release was excluded."
+    },
+    {
+      "recordingId": "recordings/7ce2e6908d79b70b",
+      "playlistId": null,
+      "title": "Make My Body Rock (The Basic Mix)",
+      "artist": "Jomanda",
+      "youtube": {
+        "id": "laDz0nSVS0o",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Jomanda - Make My Body Rock (The Basic Mix) Big Beat Records 1988",
+        "channel": "iLoveHouseMusicTV",
+        "checkedAt": "2026-12-09T22:00:16.682Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Title identifies the 1988 Big Beat Basic Mix; the differently titled 1990 Topic release was excluded."
+    },
+    {
+      "recordingId": "recordings/f1fc919c48b02a77",
+      "playlistId": null,
+      "title": "Someday",
+      "artist": "CeCe Rogers",
+      "youtube": {
+        "id": "-zraH7HkcOk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Someday",
+        "channel": "Cece Rogers - Topic",
+        "checkedAt": "2026-12-09T22:00:16.686Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/96d199e06449dcbc",
+      "playlistId": null,
+      "title": "Can You Feel It? (Chuck D. Mix)",
+      "artist": "Mr. Fingers",
+      "youtube": {
+        "id": "ZyTRxPw-DdI",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Mr. Fingers - Can you feel it (Chuck D. Mix) - 1988 - Deep House",
+        "channel": "Vinyl 12''",
+        "checkedAt": "2026-12-09T22:00:17.446Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Title identifies the exact Chuck D. Mix."
+    },
+    {
+      "recordingId": "recordings/2533671bb91fe3f3",
+      "playlistId": null,
+      "title": "Move Your Body",
+      "artist": "Marshall Jefferson",
+      "youtube": {
+        "id": "4-WI_UkiUOI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Move Your Body",
+        "channel": "Marshall Jefferson - Topic",
+        "checkedAt": "2026-12-09T22:00:17.439Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/a1dcd36bb96c9663",
+      "playlistId": null,
+      "title": "Weekend",
+      "artist": "The Todd Terry Project",
+      "youtube": {
+        "id": "5okFqOQRzPQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Weekend (Radio Edit)",
+        "channel": "Todd Terry - Topic",
+        "checkedAt": "2026-12-09T22:00:17.443Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "The linked Spotify recording also identifies the Radio Edit."
+    },
+    {
+      "recordingId": "recordings/3484ff9ad95b53aa",
+      "playlistId": null,
+      "title": "The Morning After (Sunrise Mix)",
+      "artist": "Fallout",
+      "youtube": {
+        "id": "pW2Q1XFdmW0",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Fallout 'The Morning After' (Sunrise Mix)",
+        "channel": "4 To The Floor",
+        "checkedAt": "2026-12-09T22:00:16.534Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Label channel upload identifies the Sunrise Mix."
+    },
+    {
+      "recordingId": "recordings/2a2fc29b34f19168",
+      "playlistId": null,
+      "title": "I'll Be Your Friend (Original DEF Mix)",
+      "artist": "Robert Owens",
+      "youtube": {
+        "id": "o7k5UL8SKk8",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Robert Owens • I'll Be Your Friend (Original Def Mix) (1991)",
+        "channel": "Les Enfants Terribles",
+        "checkedAt": "2026-12-09T22:00:16.595Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Upload title identifies the Original DEF Mix, consistent with the linked Spotify DEF Mix."
+    },
+    {
+      "recordingId": "recordings/2a84b9f3f73b2d0b",
+      "playlistId": null,
+      "title": "I Don't Give a Fuck",
+      "artist": "2Pac feat. Pogo",
+      "youtube": {
+        "id": "Aqmftk1Bo50",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Tupac - I Don't Give A Fuck (2pacalypsenow - 1991)",
+        "channel": "SIRHC",
+        "checkedAt": "2026-12-09T22:00:16.549Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Upload title identifies the 1991 2Pacalypse Now album recording."
+    },
+    {
+      "recordingId": "recordings/86f4df881088febf",
+      "playlistId": null,
+      "title": "Hood Took Me Under",
+      "artist": "Compton's Most Wanted",
+      "youtube": {
+        "id": "cDOEJ5YKuQQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Hood Took Me Under",
+        "channel": "Compton's Most Wanted - Topic",
+        "checkedAt": "2026-12-09T22:00:17.349Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/b4f81848a8556dd9",
+      "playlistId": null,
+      "title": "Nuthin' But A 'G' Thang",
+      "artist": "Dr. Dre feat. Snoop Dogg",
+      "youtube": {
+        "id": "i4B5VcoaS9s",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Nuthin' But A \"G\" Thang",
+        "channel": "Dr. Dre - Topic",
+        "checkedAt": "2026-12-09T22:00:17.342Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/a2ba188b9a5d131e",
+      "playlistId": null,
+      "title": "The Ghetto",
+      "artist": "Too $hort",
+      "youtube": {
+        "id": "N93HvO2SAxI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Ghetto",
+        "channel": "Too $hort - Topic",
+        "checkedAt": "2026-12-09T22:00:17.348Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/d03120c77cb75a5f",
+      "playlistId": null,
+      "title": "La Raza",
+      "artist": "Kid Frost",
+      "youtube": {
+        "id": "9Q276UXtSW8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "La Raza",
+        "channel": "Kid Frost - Topic",
+        "checkedAt": "2026-12-09T22:00:18.103Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/b8278cc75c7be1a8",
+      "playlistId": null,
+      "title": "How I Could Just Kill a Man",
+      "artist": "Cypress Hill",
+      "youtube": {
+        "id": "VRvPHKH2Chw",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "How I Could Just Kill a Man",
+        "channel": "Cypress Hill - Topic",
+        "checkedAt": "2026-12-09T22:00:18.096Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/599570c0353bd825",
+      "playlistId": null,
+      "title": "Express Yourself",
+      "artist": "N.W.A.",
+      "youtube": {
+        "id": "md4ujXhHzLs",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Express Yourself",
+        "channel": "N.W.A. - Topic",
+        "checkedAt": "2026-12-09T22:00:18.096Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/5a783ff94568c218",
+      "playlistId": null,
+      "title": "It Was a Good Day",
+      "artist": "Ice Cube",
+      "youtube": {
+        "id": "LcF2KUJVdLE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "It Was A Good Day",
+        "channel": "Ice Cube - Topic",
+        "checkedAt": "2026-12-09T22:00:18.834Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/3dd7ac456abe2827",
+      "playlistId": null,
+      "title": "Eazy-Er Said Than Dunn",
+      "artist": "Eazy-E",
+      "youtube": {
+        "id": "KC8Uw-QSW14",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Eazy-er Said Than Dunn",
+        "channel": "Eazy-E - Topic",
+        "checkedAt": "2026-12-09T22:00:18.833Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/6447fd3f3095dc7b",
+      "playlistId": null,
+      "title": "Murder Rap",
+      "artist": "Above the Law",
+      "youtube": {
+        "id": "na6fsZawU1U",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Murder Rap",
+        "channel": "Above The Law - Topic",
+        "checkedAt": "2026-12-09T22:00:18.842Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/90d7177e4e6a7427",
+      "playlistId": null,
+      "title": "Guerillas in tha Mist",
+      "artist": "Da Lench Mob feat. Ice Cube",
+      "youtube": {
+        "id": "OhAOVTd_loo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Guerillas in Tha Mist",
+        "channel": "Da Lench Mob - Topic",
+        "checkedAt": "2026-12-09T22:00:19.580Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/61aa8c556e3abe1e",
+      "playlistId": null,
+      "title": "Unsung",
+      "artist": "Helmet",
+      "youtube": {
+        "id": "ZP657058PbQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Unsung",
+        "channel": "Helmet - Topic",
+        "checkedAt": "2026-12-09T22:00:19.571Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/2fbb744016701c29",
+      "playlistId": null,
+      "title": "Cult of Personality",
+      "artist": "Living Colour",
+      "youtube": {
+        "id": "d5VYBPb3d9c",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Cult of Personality (Remastered 2023)",
+        "channel": "Living Colour - Topic",
+        "checkedAt": "2026-12-09T22:00:19.600Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Matches the linked Spotify 2023 remaster; the live performance was excluded."
+    },
+    {
+      "recordingId": "recordings/6f8ffb4db078b7ce",
+      "playlistId": null,
+      "title": "Movin' on Up",
+      "artist": "Primal Scream",
+      "youtube": {
+        "id": "STt-yu2d3-k",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Movin' on Up",
+        "channel": "Primal Scream - Topic",
+        "checkedAt": "2026-12-09T22:00:20.349Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/8c5cf3459125fbbe",
+      "playlistId": null,
+      "title": "Welcome to the Jungle",
+      "artist": "Guns N' Roses",
+      "youtube": {
+        "id": "okuctlQZUC0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Welcome To The Jungle",
+        "channel": "Guns N' Roses - Topic",
+        "checkedAt": "2026-12-09T22:00:20.332Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/5c52928558ce6930",
+      "playlistId": null,
+      "title": "Pretend We're Dead",
+      "artist": "L7",
+      "youtube": {
+        "id": "J2gv39H-iZQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Pretend We're Dead",
+        "channel": "L7 - Topic",
+        "checkedAt": "2026-12-09T22:00:20.332Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/7d0153dfe827271e",
+      "playlistId": null,
+      "title": "Hellraiser",
+      "artist": "Ozzy Osbourne",
+      "youtube": {
+        "id": "3H7wlI23KLE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Hellraiser",
+        "channel": "Ozzy Osbourne - Topic",
+        "checkedAt": "2026-12-09T22:00:21.119Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    },
+    {
+      "recordingId": "recordings/15531c5ff861922e",
+      "playlistId": null,
+      "title": "Rusty Cage",
+      "artist": "Soundgarden",
+      "youtube": {
+        "id": "QaoO5yu3smI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Rusty Cage (Remastered 2016)",
+        "channel": "Soundgarden - Topic",
+        "checkedAt": "2026-12-09T22:00:21.077Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Matches the linked Spotify 2016 remaster."
+    },
+    {
+      "recordingId": "recordings/fd7e22271064ae95",
+      "playlistId": null,
+      "title": "Killing in the Name",
+      "artist": "Rage Against the Machine",
+      "youtube": {
+        "id": "xe4wj2kqOrw",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Killing in the Name",
+        "channel": "Rage Against The Machine - Topic",
+        "checkedAt": "2026-12-09T22:00:21.088Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Selected from saved Neon search candidates by matching the recording credits to the Topic upload."
+    }
+  ]
+}

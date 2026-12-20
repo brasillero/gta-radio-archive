@@ -1,0 +1,222 @@
+{
+  "game": "gta-san-andreas",
+  "generatedAt": "2026-12-11T20:09:19.385Z",
+  "entries": [
+    {
+      "recordingId": "recordings/e036ab65830ff501",
+      "playlistId": null,
+      "title": "Vapors",
+      "artist": "Biz Markie",
+      "youtube": {
+        "id": "1Mt-dQkL5S0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Vapors",
+        "channel": "Biz Markie - Topic",
+        "checkedAt": "2026-12-11T20:09:16.907Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Warner Music Group release of the Biz Markie recording."
+    },
+    {
+      "recordingId": "recordings/9af39aea2d01f47f",
+      "playlistId": null,
+      "title": "Crazy (1961 Demo)",
+      "artist": "Willie Nelson",
+      "youtube": {
+        "id": "_tfNPT39GbQ",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | Willie Nelson - \"Crazy\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:09:17.129Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Standalone K-Rose cut of the in-game Willie Nelson performance."
+    },
+    {
+      "recordingId": "recordings/47794cabf78b79cb",
+      "playlistId": null,
+      "title": "Always Wanting You (2004 Re-Record)",
+      "artist": "Merle Haggard",
+      "youtube": {
+        "id": "GlAoLhgKL7Y",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - K-Rose | Merle Haggard - \"Always Wanting You\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:09:17.342Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Standalone K-Rose cut; kept distinct from the soundtrack album's 1975 recording."
+    },
+    {
+      "recordingId": "recordings/7c943cb8cc50ce59",
+      "playlistId": null,
+      "title": "I Love a Rainy Night",
+      "artist": "The Hit Crew",
+      "youtube": {
+        "id": "oVcNX9bCMWo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "I Love a Rainy Night",
+        "channel": "The Hit Crew - Topic",
+        "checkedAt": "2026-12-11T20:09:17.580Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "The Orchard upload of The Hit Crew cover from the same Drew's Entertainment album as the linked Spotify track."
+    },
+    {
+      "recordingId": "recordings/f37c2d8615a6b12c",
+      "playlistId": null,
+      "title": "Love Is The Message (Love Groove Bonus)",
+      "artist": "MFSB feat. The Three Degrees",
+      "youtube": {
+        "id": "7b1umcmfaXY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Love Is the Message (Love Groove Bonus)",
+        "channel": "MFSB - Topic",
+        "checkedAt": "2026-12-11T20:09:17.823Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Sony Music upload naming the specific Love Groove Bonus mix."
+    },
+    {
+      "recordingId": "recordings/dae2947798b841e5",
+      "playlistId": null,
+      "title": "Odyssey (7\" Single)",
+      "artist": "Johnny Harris",
+      "youtube": {
+        "id": "X5Fjs3pr-Zc",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Bounce FM | Johnny Harris - \"Odyssey\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:09:18.046Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Standalone Bounce FM 7-inch cut; the 277-second game upload was used for the single version."
+    },
+    {
+      "recordingId": "recordings/fb16137fd502cc74",
+      "playlistId": null,
+      "title": "Check Yo Self (The Message Remix) (Clean Edit)",
+      "artist": "Ice Cube feat. Das EFX",
+      "youtube": {
+        "id": "HMGy5YZYi9w",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Radio Los Santos | Ice Cube (feat. Das EFX) - \"Check Yo Self (The Message Remix)\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:09:18.273Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Standalone Radio Los Santos cut of The Message Remix, sourced from the game for the clean edit."
+    },
+    {
+      "recordingId": "recordings/01e02bb7842812c6",
+      "playlistId": null,
+      "title": "Fuck wit Dre Day (And Everybody's Celebratin')",
+      "artist": "Dr. Dre feat. Snoop Dogg, RBX, Jewell",
+      "youtube": {
+        "id": "niqqZMkDXew",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Radio Los Santos | Dr. Dre (feat. Snoop Dogg & RBX) - \"Fuck wit Dre Day\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:09:18.500Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Standalone Radio Los Santos cut identifying the Dr. Dre recording."
+    },
+    {
+      "recordingId": "recordings/cb113e83b1eac495",
+      "playlistId": null,
+      "title": "Express Yourself",
+      "artist": "Charles Wright & the Watts 103rd Street Rhythm Band",
+      "youtube": {
+        "id": "7pfGybPLSCw",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | Charles Wright & the Watts 103rd St. - \"Express Yourself\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:09:18.732Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The Master Sounds 98.3 upload credits Charles Wright's band, distinct from the N.W.A. song on Radio Los Santos."
+    },
+    {
+      "recordingId": "recordings/99f5f490d0463b49",
+      "playlistId": null,
+      "title": "Hot Pants - I'm Coming, I'm Coming, I'm Coming",
+      "artist": "Bobby Byrd",
+      "youtube": {
+        "id": "6XcTb5ZEbog",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | Bobby Byrd - \"Hot Pants - I'm Coming, I'm Coming\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:09:18.958Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Master Sounds 98.3 upload identifies the Bobby Byrd recording."
+    },
+    {
+      "recordingId": "recordings/98ec18a831db2ae2",
+      "playlistId": null,
+      "title": "Funky President (People It's Bad)",
+      "artist": "James Brown",
+      "youtube": {
+        "id": "vIU63C8K7-8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Funky President (People It's Bad)",
+        "channel": "James Brown - Topic",
+        "checkedAt": "2026-12-11T20:09:19.162Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Universal Music Group release matches the title and James Brown credit."
+    },
+    {
+      "recordingId": "recordings/f489a63efc2df58f",
+      "playlistId": null,
+      "title": "(I Got) So Much Trouble In My Mind",
+      "artist": "Sir Joe Quarterman & Free Soul",
+      "youtube": {
+        "id": "h353YUMyfws",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA: San Andreas - Master Sounds 98.3 | Joe Quarterman & Free Soul - \"So Much Trouble In My Mind\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-11T20:09:19.385Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Standalone Master Sounds 98.3 upload identifies Joe Quarterman and Free Soul."
+    }
+  ]
+}

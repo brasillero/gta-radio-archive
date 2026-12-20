@@ -1,0 +1,780 @@
+{
+  "game": "gta-v",
+  "generatedAt": "2026-12-09T19:45:00.000Z",
+  "entries": [
+    {
+      "recordingId": "recordings/8fba8826e34686b6",
+      "playlistId": null,
+      "title": "Pure Shores",
+      "artist": "All Saints",
+      "youtube": {
+        "id": "exIgCPtZLnk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Pure Shores",
+        "channel": "All Saints - Topic",
+        "checkedAt": "2026-12-09T19:43:11.630Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Warner Music Group / Rhino art-track from Saints & Sinners."
+    },
+    {
+      "recordingId": "recordings/dc2199b2e00d89ac",
+      "playlistId": null,
+      "title": "1 Thing",
+      "artist": "Amerie",
+      "youtube": {
+        "id": "uhQwnqGtEXQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "1 Thing",
+        "channel": "Amerie - Topic",
+        "checkedAt": "2026-12-09T19:43:12.184Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia / Legacy Sony Music art-track."
+    },
+    {
+      "recordingId": "recordings/c9e8aa0c4659dab8",
+      "playlistId": null,
+      "title": "Gimme More",
+      "artist": "Britney Spears",
+      "youtube": {
+        "id": "by9ptjL5kBU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Gimme More",
+        "channel": "Britney Spears - Topic",
+        "checkedAt": "2026-12-09T19:43:12.493Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official RCA / Sony Music art-track from Blackout."
+    },
+    {
+      "recordingId": "recordings/e2984d22c3314e46",
+      "playlistId": null,
+      "title": "The Rhythm of the Night (Rapino Bros. 7\" Single)",
+      "artist": "Corona",
+      "youtube": {
+        "id": "RM--TQGsL_Q",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Rhythm of the Night (Rapino Bros 7)",
+        "channel": "Corona - Topic",
+        "checkedAt": "2026-12-09T19:43:12.726Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official art-track of the exact Rapino Bros. 7\" Single mix; matches Spotify title The Rhythm of the Night - Rapino Bros 7."
+    },
+    {
+      "recordingId": "recordings/c43c633f742d8594",
+      "playlistId": null,
+      "title": "Glamorous",
+      "artist": "Fergie feat. Ludacris",
+      "youtube": {
+        "id": "8SOftbnYR7w",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Glamorous",
+        "channel": "Fergie - Topic",
+        "checkedAt": "2026-12-09T19:43:13.052Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG art-track from The Dutchess."
+    },
+    {
+      "recordingId": "recordings/d766c86259dc7695",
+      "playlistId": null,
+      "title": "Adult Education",
+      "artist": "Hall & Oates",
+      "youtube": {
+        "id": "CWmCrQVFujk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Adult Education",
+        "channel": "Hall & Oates - Topic",
+        "checkedAt": "2026-12-09T19:43:13.301Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official RCA Records art-track from Rock 'n' Soul, Part 1."
+    },
+    {
+      "recordingId": "recordings/f1070bd8d301d4f7",
+      "playlistId": null,
+      "title": "Don't Wanna Fall In Love",
+      "artist": "Jane Child",
+      "youtube": {
+        "id": "LpHo4YjYWIs",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Don't Wanna Fall in Love",
+        "channel": "Jane Child - Topic",
+        "checkedAt": "2026-12-09T19:43:13.580Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rhino / Warner Records art-track."
+    },
+    {
+      "recordingId": "recordings/fb28837b0a6273df",
+      "playlistId": null,
+      "title": "Work (Freemasons Remix)",
+      "artist": "Kelly Rowland",
+      "youtube": {
+        "id": "vUj62L2fS1c",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Work (Freemasons Radio Edit)",
+        "channel": "Kelly Rowland - Topic",
+        "checkedAt": "2026-12-09T19:43:13.881Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia / Sony Music art-track of the Freemasons Radio Edit; matches Spotify title Work - Freemasons Radio Edit."
+    },
+    {
+      "recordingId": "recordings/1bc3a2128e09056c",
+      "playlistId": null,
+      "title": "Scandalous",
+      "artist": "Mis-Teeq",
+      "youtube": {
+        "id": "zLHA-TlVQDc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Scandalous (Stargate Radio Mix)",
+        "channel": "Mis-Teeq - Topic",
+        "checkedAt": "2026-12-09T19:43:14.132Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official art-track of the Stargate Radio Mix (U.S. Radio Edit); matches Spotify Scandalous - U.S. Radio Edit."
+    },
+    {
+      "recordingId": "recordings/38a32db385641c0f",
+      "playlistId": null,
+      "title": "Lady (Hear Me Tonight)",
+      "artist": "Modjo",
+      "youtube": {
+        "id": "35LrV-V-ORY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Lady (Hear Me Tonight)",
+        "channel": "Modjo - Topic",
+        "checkedAt": "2026-12-09T19:43:14.449Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Modjo Music art-track."
+    },
+    {
+      "recordingId": "recordings/6c524e6a48665141",
+      "playlistId": null,
+      "title": "Anthem",
+      "artist": "N-Joi",
+      "youtube": {
+        "id": "EIVcVPtrq3o",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "NJOI - Anthem (Official Audio)",
+        "channel": "NJoiVEVO",
+        "checkedAt": "2026-12-09T19:43:14.698Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official VEVO audio upload on NJoiVEVO (Sony Music / Deconstruction); no Topic art-track surfaced."
+    },
+    {
+      "recordingId": "recordings/ab70d337dd64fa8a",
+      "playlistId": null,
+      "title": "West End Girls",
+      "artist": "Pet Shop Boys",
+      "youtube": {
+        "id": "U-5A2ypuSLw",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "West End Girls (2018 Remaster)",
+        "channel": "Pet Shop Boys - Topic",
+        "checkedAt": "2026-12-09T19:43:14.925Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Parlophone UK art-track (2018 Remaster); matches Spotify West End Girls - 2018 Remaster."
+    },
+    {
+      "recordingId": "recordings/462d3b9308bf537e",
+      "playlistId": null,
+      "title": "Only Girl (In The World)",
+      "artist": "Rihanna",
+      "youtube": {
+        "id": "Xv9023cub0Y",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Only Girl (In The World)",
+        "channel": "Rihanna - Topic",
+        "checkedAt": "2026-12-09T19:43:15.153Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG / Def Jam art-track from Loud."
+    },
+    {
+      "recordingId": "recordings/ee0e8d84e9a23e75",
+      "playlistId": null,
+      "title": "With Every Heartbeat",
+      "artist": "Robyn & Kleerup",
+      "youtube": {
+        "id": "RvnSZgUQ51c",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "With Every Heartbeat",
+        "channel": "Robyn - Topic",
+        "checkedAt": "2026-12-09T19:43:15.385Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG / Konichiwa Records art-track."
+    },
+    {
+      "recordingId": "recordings/8f0c89115771151e",
+      "playlistId": null,
+      "title": "Music Sounds Better With You",
+      "artist": "Stardust",
+      "youtube": {
+        "id": "hRvrj_diWYQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Music Sounds Better With You (Radio Edit)",
+        "channel": "Stardust - Topic",
+        "checkedAt": "2026-12-09T19:43:15.675Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Roulé art-track of the Radio Edit; matches Spotify Music Sounds Better With You - Radio Edit."
+    },
+    {
+      "recordingId": "recordings/f0a02dbb3b2cfe02",
+      "playlistId": null,
+      "title": "Everything She Wants",
+      "artist": "Wham!",
+      "youtube": {
+        "id": "7clk5w5g6bE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Everything She Wants",
+        "channel": "Wham! - Topic",
+        "checkedAt": "2026-12-09T19:43:15.914Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia / Sony Music art-track from Make It Big."
+    },
+    {
+      "recordingId": "recordings/3183fe683a6b99d9",
+      "playlistId": null,
+      "title": "I Want It That Way",
+      "artist": "Backstreet Boys",
+      "youtube": {
+        "id": "pJAbtO58NpE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "I Want It That Way",
+        "channel": "Backstreet Boys - Topic",
+        "checkedAt": "2026-12-09T19:43:16.155Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Legacy Recordings / Sony Music art-track from Millennium."
+    },
+    {
+      "recordingId": "recordings/430381e0a2c537b2",
+      "playlistId": null,
+      "title": "Meet Me Halfway",
+      "artist": "The Black Eyed Peas",
+      "youtube": {
+        "id": "n02efead1C4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Meet Me Halfway",
+        "channel": "The Black Eyed Peas - Topic",
+        "checkedAt": "2026-12-09T19:43:16.397Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG / Interscope art-track from THE E.N.D."
+    },
+    {
+      "recordingId": "recordings/d8c1944ee89f1be7",
+      "playlistId": null,
+      "title": "On Our Own",
+      "artist": "Bobby Brown",
+      "youtube": {
+        "id": "hJLMKJoB_qQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "On Our Own (From \"Ghostbusters II\" Soundtrack)",
+        "channel": "Bobby Brown - Topic",
+        "checkedAt": "2026-12-09T19:43:16.630Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG art-track from the Ghostbusters II soundtrack."
+    },
+    {
+      "recordingId": "recordings/047a3ddfbc8517c5",
+      "playlistId": null,
+      "title": "Smalltown Boy",
+      "artist": "Bronski Beat",
+      "youtube": {
+        "id": "8PGppDW8kD0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Smalltown Boy",
+        "channel": "Bronski Beat - Topic",
+        "checkedAt": "2026-12-09T19:43:16.865Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official London Music Stream Ltd. art-track from The Age of Consent."
+    },
+    {
+      "recordingId": "recordings/1355f9b0d8332f87",
+      "playlistId": null,
+      "title": "Me & U",
+      "artist": "Cassie",
+      "youtube": {
+        "id": "de6tsYGmibI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Me & U",
+        "channel": "Cassie - Topic",
+        "checkedAt": "2026-12-09T19:43:17.136Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Bad Boy / Rhino Atlantic art-track."
+    },
+    {
+      "recordingId": "recordings/86e2f506799f905a",
+      "playlistId": null,
+      "title": "Days Go By",
+      "artist": "Dirty Vegas",
+      "youtube": {
+        "id": "uth2T56Moe4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Days Go By",
+        "channel": "Dirty Vegas - Topic",
+        "checkedAt": "2026-12-09T19:43:17.378Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official art-track on Dirty Vegas - Topic; matches Spotify Days Go By."
+    },
+    {
+      "recordingId": "recordings/a5db743be570330a",
+      "playlistId": null,
+      "title": "Wait",
+      "artist": "Robert Howard & Kym Mazelle",
+      "youtube": {
+        "id": "BNedKaFLZ6w",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Wait (feat. Kym Mazelle)",
+        "channel": "The Blow Monkeys - Topic",
+        "checkedAt": "2026-12-09T19:43:17.660Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official BMG / Sony art-track on The Blow Monkeys - Topic (Robert Howard / Dr. Robert featuring Kym Mazelle); matches Spotify Wait (feat. Kym Mazelle & Robert Howard)."
+    },
+    {
+      "recordingId": "recordings/c2ad128f3a4a5d9a",
+      "playlistId": null,
+      "title": "Feel Good Inc.",
+      "artist": "Gorillaz feat. De La Soul",
+      "youtube": {
+        "id": "NxxjLD2pmlk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Feel Good Inc.",
+        "channel": "Gorillaz - Topic",
+        "checkedAt": "2026-12-09T19:43:17.891Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Parlophone UK / Warner Music art-track from Demon Days."
+    },
+    {
+      "recordingId": "recordings/7436d6ac29f60e85",
+      "playlistId": null,
+      "title": "New Sensation",
+      "artist": "INXS",
+      "youtube": {
+        "id": "zagAprmQawo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "New Sensation",
+        "channel": "INXS - Topic",
+        "checkedAt": "2026-12-09T19:43:18.142Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG / Petrol Records art-track from Kick."
+    },
+    {
+      "recordingId": "recordings/a5eddf7e4f6783eb",
+      "playlistId": null,
+      "title": "Alright",
+      "artist": "Jamiroquai",
+      "youtube": {
+        "id": "5YbfGwuh570",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Alright (Remastered 2013)",
+        "channel": "Jamiroquai - Topic",
+        "checkedAt": "2026-12-09T19:43:18.402Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Sony Music UK art-track (Remastered 2013); matches Spotify Alright - Remastered 2013."
+    },
+    {
+      "recordingId": "recordings/1eb2e1c7677f1186",
+      "playlistId": null,
+      "title": "Applause",
+      "artist": "Lady Gaga",
+      "youtube": {
+        "id": "wYx18ngL_Ss",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Applause",
+        "channel": "Lady Gaga - Topic",
+        "checkedAt": "2026-12-09T19:43:18.640Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG / Interscope art-track from ARTPOP."
+    },
+    {
+      "recordingId": "recordings/6292273a9e189a7d",
+      "playlistId": null,
+      "title": "Living In A Box",
+      "artist": "Living In A Box",
+      "youtube": {
+        "id": "55WEiHW2TTY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Living in a Box",
+        "channel": "Living In A Box - Topic",
+        "checkedAt": "2026-12-09T19:43:18.877Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Chrysalis Records art-track."
+    },
+    {
+      "recordingId": "recordings/f528a87f307f2a6a",
+      "playlistId": null,
+      "title": "Tennis Court",
+      "artist": "Lorde",
+      "youtube": {
+        "id": "5SpFVrU7UKo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Tennis Court",
+        "channel": "Lorde - Topic",
+        "checkedAt": "2026-12-09T19:43:19.104Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG / Universal Music NZ art-track from Pure Heroine."
+    },
+    {
+      "recordingId": "recordings/feaee9ac11388400",
+      "playlistId": null,
+      "title": "Bad Girls",
+      "artist": "M.I.A.",
+      "youtube": {
+        "id": "SJ45s29n7Cw",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Bad Girls",
+        "channel": "M.I.A. - Topic",
+        "checkedAt": "2026-12-09T19:43:19.348Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG / Interscope art-track from Matangi."
+    },
+    {
+      "recordingId": "recordings/19a88c215632da77",
+      "playlistId": null,
+      "title": "Midnight City",
+      "artist": "M83",
+      "youtube": {
+        "id": "K8v_DaCcORQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Midnight City",
+        "channel": "M83 - Topic",
+        "checkedAt": "2026-12-09T19:43:19.574Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Preferred browser-tested official M83 - Topic art-track; matches exact Non-Stop-Pop FM recording."
+    },
+    {
+      "recordingId": "recordings/1677257bcaa91f81",
+      "playlistId": null,
+      "title": "Cooler Than Me",
+      "artist": "Mike Posner",
+      "youtube": {
+        "id": "eOJimp9oxIE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Cooler Than Me (Single Mix)",
+        "channel": "Mike Posner - Topic",
+        "checkedAt": "2026-12-09T19:43:19.810Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official RCA / Sony Music art-track of the Gigamesh Single Mix; matches Spotify Cooler Than Me - Single Mix."
+    },
+    {
+      "recordingId": "recordings/33a60f18cb24ae3c",
+      "playlistId": null,
+      "title": "The Time Is Now",
+      "artist": "Moloko",
+      "youtube": {
+        "id": "qHfsxYVq1FY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Time Is Now",
+        "channel": "Moloko - Topic",
+        "checkedAt": "2026-12-09T19:43:20.037Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Echo / BMG art-track from Things to Make and Do."
+    },
+    {
+      "recordingId": "recordings/4680cfaaf6623b57",
+      "playlistId": null,
+      "title": "Tape Loop (Shortcheeba Mix)",
+      "artist": "Morcheeba",
+      "youtube": {
+        "id": "i2_bLkH7xPc",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Morcheeba - Tape Loop (Shortcheeba Mix) | Non-Stop-Pop FM (GTA V OST)",
+        "channel": "GameSound HUB",
+        "checkedAt": "2026-12-09T19:43:20.277Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Exact Shortcheeba Mix cut from Non-Stop-Pop FM (corroborated GameSound HUB upload); no Shortcheeba Mix Topic art-track surfaced, kept distinct from the original album art-track TFyBpHv5tnQ."
+    },
+    {
+      "recordingId": "recordings/050dc39273435dbb",
+      "playlistId": null,
+      "title": "Tape Loop",
+      "artist": "Morcheeba",
+      "youtube": {
+        "id": "TFyBpHv5tnQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Tape Loop",
+        "channel": "Morcheeba - Topic",
+        "checkedAt": "2026-12-09T19:43:20.540Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official London Records art-track of the original Who Can You Trust? recording (distinct from the Shortcheeba Mix replacement)."
+    },
+    {
+      "recordingId": "recordings/93ba14ba15a50b78",
+      "playlistId": null,
+      "title": "Moves Like Jagger",
+      "artist": "Maroon 5 feat. Christina Aguilera",
+      "youtube": {
+        "id": "ugCKEwpYn74",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Moves Like Jagger (Studio Recording From \"The Voice\" Performance)",
+        "channel": "Maroon 5 - Topic",
+        "checkedAt": "2026-12-09T19:43:20.804Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG / A&M Octone art-track; matches Spotify Moves Like Jagger - Studio Recording From \"The Voice\" Performance."
+    },
+    {
+      "recordingId": "recordings/679b49ec7ef94a35",
+      "playlistId": null,
+      "title": "Promises, Promises",
+      "artist": "Naked Eyes",
+      "youtube": {
+        "id": "Ifzfr_EA-3M",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Promises, Promises (Single Edit)",
+        "channel": "Naked Eyes - Topic",
+        "checkedAt": "2026-12-09T19:43:21.046Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Chrysalis / Reservoir Media art-track of the Single Edit matching Spotify US Single Version (alternate ID QEhXw63qG6U returned HTTP 401 non-embeddable)."
+    },
+    {
+      "recordingId": "recordings/0b82a8b3e65027e9",
+      "playlistId": null,
+      "title": "Send Me an Angel '89",
+      "artist": "Real Life",
+      "youtube": {
+        "id": "73EmD4yMQOk",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA V (GTA 5) - Non-Stop-Pop FM | Real Life - \"Send Me An Angel '89\"",
+        "channel": "GTA Soundtracks",
+        "checkedAt": "2026-12-09T19:43:21.286Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Exact Non-Stop-Pop FM '89 radio cut uploaded by GTA Soundtracks; Topic channel only surfaced the 1983 original (JcROTsR-2l4) and the '89 Extended Mix (ydSnrUR_F4A)."
+    },
+    {
+      "recordingId": "recordings/7e2983ae8d36f4da",
+      "playlistId": null,
+      "title": "Kids",
+      "artist": "Robbie Williams & Kylie Minogue",
+      "youtube": {
+        "id": "4Zb9nT7SV-0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Kids",
+        "channel": "Robbie Williams - Topic",
+        "checkedAt": "2026-12-09T19:43:21.513Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG art-track from Sing When You're Winning (original 2000 recording, not the 2022 XXV re-recording)."
+    },
+    {
+      "recordingId": "recordings/6f0263d7bf2ed659",
+      "playlistId": null,
+      "title": "Something Got Me Started (Hurley's House Mix)",
+      "artist": "Simply Red",
+      "youtube": {
+        "id": "nD1tdKfjGJ4",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "GTA V [Non-Stop-Pop FM] Simply Red- Something Got Me Started (Hurley's House Mix) (1991)",
+        "channel": "GTA Forums FM",
+        "checkedAt": "2026-12-09T19:45:52.247Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "This upload identifies the 1991 Hurley's House Mix as the Non-Stop-Pop FM version. The previous match was the shorter Hurley's Single Mix from Rhino/Warner. The official House Mix upload returned 401 from oEmbed."
+    },
+    {
+      "recordingId": "recordings/1cfb027139823f8d",
+      "playlistId": null,
+      "title": "Let's Go All the Way",
+      "artist": "Sly Fox",
+      "youtube": {
+        "id": "85_FaBP3LvE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Let's Go All The Way",
+        "channel": "Sly Fox - Topic",
+        "checkedAt": "2026-12-09T19:43:21.984Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official UMG / Capitol Records art-track."
+    },
+    {
+      "recordingId": "recordings/9aecdb04ab174207",
+      "playlistId": null,
+      "title": "6 Underground",
+      "artist": "Sneaker Pimps",
+      "youtube": {
+        "id": "hbinckfixQI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Six Underground (Nellee Hooper Mix)",
+        "channel": "Sneaker Pimps - Topic",
+        "checkedAt": "2026-12-09T19:43:22.222Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official art-track of the Nellee Hooper Mix played on Non-Stop-Pop FM (titled Six Underground (Nellee Hooper Mix) on Sneaker Pimps - Topic; prioritized over the original album mix oHlo_c53IXo)."
+    },
+    {
+      "recordingId": "recordings/21238bb305796b6d",
+      "playlistId": null,
+      "title": "Tell It to My Heart",
+      "artist": "Taylor Dayne",
+      "youtube": {
+        "id": "TQEGZi7dEhs",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Tell It to My Heart",
+        "channel": "Taylor Dayne - Topic",
+        "checkedAt": "2026-12-09T19:43:22.471Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Arista / Legacy Recordings art-track."
+    }
+  ]
+}

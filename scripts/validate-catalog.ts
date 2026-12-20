@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { basename } from "node:path";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
-import { CatalogSchema } from "../src/catalog.ts";
+import { CatalogSchema, catalogWarnings } from "../src/catalog.ts";
 
 const requestedPath = process.argv[2];
 const catalogPaths = requestedPath ? [requestedPath] : [
@@ -29,4 +29,7 @@ for (const path of catalogPaths) {
       playlists.length + " playlists", recordings.length + " recordings",
       appearances.length + " appearances"].join(", "),
   );
+  for (const warning of catalogWarnings(validation.data)) {
+    console.warn(basename(path), "warning:", warning);
+  }
 }

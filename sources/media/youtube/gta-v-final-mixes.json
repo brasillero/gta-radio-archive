@@ -1,0 +1,888 @@
+{
+  "game": "gta-v",
+  "generatedAt": "2026-12-11T22:00:40.677Z",
+  "entries": [
+    {
+      "recordingId": "recordings/ca9ef1bd5a5789ec",
+      "playlistId": null,
+      "title": "Runaway (ft. Roberta Sweed)",
+      "artist": "Moodymann & Roberta Sweed",
+      "youtube": {
+        "id": "7MEh9BXTLww",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Runaway",
+        "channel": "moodymann - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:38.743Z"
+      },
+      "confidence": "high",
+      "notes": "Artist Art Track from the Roberta Sweed release."
+    },
+    {
+      "recordingId": "recordings/4d8543b50fb6061a",
+      "playlistId": null,
+      "title": "27 (Laser Mix)",
+      "artist": "Tobias Bernstrup",
+      "youtube": {
+        "id": "7S7J_IpmyyA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "27 (Laser Mix)",
+        "channel": "Tobias Bernstrup - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:39.536Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Laser Mix."
+    },
+    {
+      "recordingId": "recordings/a3c6557a2d57d17b",
+      "playlistId": null,
+      "title": "For The Same Man",
+      "artist": "B Beat Girls",
+      "youtube": {
+        "id": "x6Vd3QAWPsk",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "For The Same Man (Nasty Version)",
+        "channel": "B Beat Girls - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:39.813Z"
+      },
+      "confidence": "high",
+      "notes": "The Nasty Version is identified in the timestamped Palms Trax in-game set."
+    },
+    {
+      "recordingId": "recordings/78304ee0b2224925",
+      "playlistId": null,
+      "title": "Indaba Kabani",
+      "artist": "Kamazu",
+      "youtube": {
+        "id": "w1CxKwwKwPU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Indaba Kabani",
+        "channel": "Kamazu - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:40.609Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track of the original track by Kamazu."
+    },
+    {
+      "recordingId": "recordings/f75406df0ab39417",
+      "playlistId": null,
+      "title": "Woods",
+      "artist": "&ME",
+      "youtube": {
+        "id": "P_4J2lFKpAc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Woods",
+        "channel": "&ME - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:40.608Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track."
+    },
+    {
+      "recordingId": "recordings/a00e9156f6ea5eab",
+      "playlistId": null,
+      "title": "Connection (Reznik & Good Guy Mikesh Remix)",
+      "artist": "Télépopmusik feat. Young & Sick",
+      "youtube": {
+        "id": "LRlXg9EY1UU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Connection (Reznik & good guy mikesh Remix)",
+        "channel": "Release - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:40.604Z"
+      },
+      "confidence": "high",
+      "notes": "The label-generated release credits Télépopmusik and Young & Sick on the Reznik & Good Guy Mikesh remix."
+    },
+    {
+      "recordingId": "recordings/9168b68dd8fb588c",
+      "playlistId": null,
+      "title": "Thunda (Rampa Remix)",
+      "artist": "Honey Dijon & Tim K feat. John Mendelsohn",
+      "youtube": {
+        "id": "OtnFpLRK_nQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Thunda (Rampa Remix)",
+        "channel": "Honey Dijon - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:40.861Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Rampa remix."
+    },
+    {
+      "recordingId": "recordings/a4294278ba36b56b",
+      "playlistId": null,
+      "title": "Do You Still Think Of Me?",
+      "artist": "Adam Port",
+      "youtube": {
+        "id": "HP61NsCipB8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Do You Still Think of Me?",
+        "channel": "Adam Port - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:40.856Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track."
+    },
+    {
+      "recordingId": "recordings/e48535cca8904256",
+      "playlistId": null,
+      "title": "Purge",
+      "artist": "Rampa",
+      "youtube": {
+        "id": "FedxFumCy6c",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Purge",
+        "channel": "Rampa - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:41.126Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track."
+    },
+    {
+      "recordingId": "recordings/9ae0cda7584ef29e",
+      "playlistId": null,
+      "title": "Run Run Run (Adam Port Remix)",
+      "artist": "Yeah But No",
+      "youtube": {
+        "id": "FgVUozsxFQE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Run Run Run (Adam Port Remix)",
+        "channel": "Yeah But No - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:41.146Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Adam Port remix."
+    },
+    {
+      "recordingId": "recordings/763f3b049b5a36bf",
+      "playlistId": null,
+      "title": "528Hz",
+      "artist": "Rampa",
+      "youtube": {
+        "id": "O9rAawjJre8",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "528Hz",
+        "channel": "Rampa - Topic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:41.376Z"
+      },
+      "confidence": "high",
+      "notes": "Label-supplied Art Track."
+    },
+    {
+      "recordingId": "recordings/77ff3d15608cba53",
+      "playlistId": null,
+      "title": "Afterlife Currency",
+      "artist": "David Firth",
+      "youtube": {
+        "id": "3c7kocU0tuw",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "David Firth - Afterlife Currency (FlyLo FM)",
+        "channel": "Random Videos // Myquel Grant A. Hernando",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T22:00:39.104Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone upload of the FlyLo FM skit."
+    },
+    {
+      "recordingId": "recordings/86a75a8b84a77bb6",
+      "playlistId": null,
+      "title": "New for U (Live)",
+      "artist": "Andres",
+      "youtube": {
+        "id": "MEMbry3cYsU",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Andrés - New For U (Live)",
+        "channel": "Mallettino",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:38.676Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone recording explicitly labeled the Live version."
+    },
+    {
+      "recordingId": "recordings/778598e3ff3e9364",
+      "playlistId": null,
+      "title": "Over U",
+      "artist": "Amp Fiddler",
+      "youtube": {
+        "id": "PmJ-LuDqIXA",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "AMP DOG KNIGHTS - Over U | M​.​M​-​15",
+        "channel": "Desert_ Essence971",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:38.896Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone upload of the Mahogani Music release credited to Amp Dog Knights."
+    },
+    {
+      "recordingId": "recordings/b2ba48208a68549f",
+      "playlistId": null,
+      "title": "Sinner",
+      "artist": "Moodymann",
+      "youtube": {
+        "id": "hadUj4_pGn8",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Moodymann - Sinner",
+        "channel": "Basement Tracks",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:39.318Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone recording of the track heard in Moodymann’s set."
+    },
+    {
+      "recordingId": "recordings/8867c481ffeacf4b",
+      "playlistId": null,
+      "title": "Love",
+      "artist": "Pirahnahead & Diviniti",
+      "youtube": {
+        "id": "Ha78fGzI7fw",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Love - by Pirahnahead & Diviniti",
+        "channel": "SizzleSticks",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:39.326Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone upload of the Pirahnahead and Diviniti recording."
+    },
+    {
+      "recordingId": "recordings/a1dfdf820c1ba20c",
+      "playlistId": null,
+      "title": "I Get Moody Sometimes",
+      "artist": "Amp Fiddler feat. Moodymann",
+      "youtube": {
+        "id": "gEegsYFMYbI",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Amp Fiddler - I Get Moody Sometimes feat. Moodymann (Official Audio)",
+        "channel": "Amp Fiddler",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:39.319Z"
+      },
+      "confidence": "high",
+      "notes": "Artist supplied audio."
+    },
+    {
+      "recordingId": "recordings/817d1e5a2c90afd6",
+      "playlistId": null,
+      "title": "1988",
+      "artist": "Moodymann",
+      "youtube": {
+        "id": "edkmTelgeME",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "“1988” by Moodymann",
+        "channel": "Rockstar Games",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T22:00:39.346Z"
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games upload of Moodymann’s Cayo Perico soundtrack recording."
+    },
+    {
+      "recordingId": "recordings/409d320a38ff33e0",
+      "playlistId": null,
+      "title": "Happy Song (12\" Remix)",
+      "artist": "Baby’s Gang",
+      "youtube": {
+        "id": "W_X49cZcJ74",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "BABY'S GANG - \"Happy Song\" [12\"Version]",
+        "channel": "TOP DJ ROOM [ex Top DJ Mag]",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:39.576Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone 12-inch mix of the original recording, as linked in the set chronology."
+    },
+    {
+      "recordingId": "recordings/72c64740a8112a7a",
+      "playlistId": null,
+      "title": "New Dance",
+      "artist": "Masalo",
+      "youtube": {
+        "id": "Yu4-upHwZVw",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Masalo - New Dance",
+        "channel": "Rush Hour",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:39.556Z"
+      },
+      "confidence": "high",
+      "notes": "Rush Hour official upload."
+    },
+    {
+      "recordingId": "recordings/6f828b797f238f63",
+      "playlistId": null,
+      "title": "When Can I Call You (Tommy Musto & Frankie Bones British Telecom Mix)",
+      "artist": "Lisa Lee",
+      "youtube": {
+        "id": "jq-CotSQwVA",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Lisa Lee - When Can I Call You (Tommy Musto & Frankie Bones British Telecom Mix)",
+        "channel": "The Rave Music Archive",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:40.067Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone upload of the specific British Telecom mix."
+    },
+    {
+      "recordingId": "recordings/024ad506f8637f1a",
+      "playlistId": null,
+      "title": "Dream Girl (Ralphi Rosario Club Mix)",
+      "artist": "Pierre’s Pfantasy Club",
+      "youtube": {
+        "id": "7tZKe9hSyQQ",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Pierre's Pfantasy Club - Dream Girl (Ralph Rosario Mix)",
+        "channel": "dPs _",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:40.359Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone upload of the Ralphi Rosario mix."
+    },
+    {
+      "recordingId": "recordings/e5b6ec932dfdc32c",
+      "playlistId": null,
+      "title": "Show Me What You Got (Acid Mix - Part 1)",
+      "artist": "S.L.F.",
+      "youtube": {
+        "id": "xxckBdl_Goo",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "SLF - Show Me What You Got (Acid Mix Pt. 1) #acid house 1988 #house music 90s playlist",
+        "channel": "The Space Cadet-House and Techno ",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:40.370Z"
+      },
+      "confidence": "medium",
+      "notes": "Standalone Acid Mix Part 1."
+    },
+    {
+      "recordingId": "recordings/9af4492daed38b6d",
+      "playlistId": null,
+      "title": "String Free (12“ Club Leray Mix)",
+      "artist": "Phortune",
+      "youtube": {
+        "id": "accgYcXdvuY",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Phortune - String Free (Club LeRay Mix)",
+        "channel": "bbemusic",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:40.359Z"
+      },
+      "confidence": "high",
+      "notes": "BBE release identifies the Club LeRay mix."
+    },
+    {
+      "recordingId": "recordings/30e5223b775d61b8",
+      "playlistId": null,
+      "title": "Want You (Adam Port Remix)",
+      "artist": "Bell Towers",
+      "youtube": {
+        "id": "fh6WovzEY7o",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Bell Towers \"Want You (Need You)\" (Adam Port Remix)",
+        "channel": "Public Possession",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:40.599Z"
+      },
+      "confidence": "high",
+      "notes": "Public Possession official Adam Port remix."
+    },
+    {
+      "recordingId": "recordings/7d98a0bd6143a9b1",
+      "playlistId": null,
+      "title": "Bimma",
+      "artist": "Rampa",
+      "youtube": {
+        "id": "_AIN4fJUMow",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Rampa - Bimma",
+        "channel": "Rampa Keinemusik",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:40.582Z"
+      },
+      "confidence": "high",
+      "notes": "Rampa official upload."
+    },
+    {
+      "recordingId": "recordings/2f4361c8c163c4f2",
+      "playlistId": null,
+      "title": "Place",
+      "artist": "Adam Port & Stereo MCs",
+      "youtube": {
+        "id": "9APswGA0kTg",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "Adam Port & Stereo MC's - Place (Keinemusik KM025)",
+        "channel": "Adam",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:40.845Z"
+      },
+      "confidence": "high",
+      "notes": "Adam Port official upload, Keinemusik KM025."
+    },
+    {
+      "recordingId": "recordings/a73258ee69aba03a",
+      "playlistId": null,
+      "title": "Solaris",
+      "artist": "&ME",
+      "youtube": {
+        "id": "cTsCD0WZl-M",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "&ME - Solaris",
+        "channel": "keinemusik",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:40.870Z"
+      },
+      "confidence": "high",
+      "notes": "Keinemusik official upload."
+    },
+    {
+      "recordingId": "recordings/8fa5c32823859f53",
+      "playlistId": null,
+      "title": "Trilogy",
+      "artist": "&ME feat. Sabota",
+      "youtube": {
+        "id": "90VKnJd1HL0",
+        "kind": "official-video"
+      },
+      "evidence": {
+        "oembedTitle": "&ME - Trilogy feat. Sabota (KM028)",
+        "channel": "keinemusik",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:41.112Z"
+      },
+      "confidence": "high",
+      "notes": "Keinemusik official upload."
+    },
+    {
+      "recordingId": "recordings/876c9096c013780a",
+      "playlistId": null,
+      "title": "You're Mine (Clean Version)",
+      "artist": "Chris Lum",
+      "youtube": {
+        "id": "I2Xjuz-mnN0",
+        "kind": "other",
+        "start": 3451,
+        "end": 3697
+      },
+      "evidence": {
+        "oembedTitle": "GTA V & GTA Online — Los Santos Underground Radio | Full radio station",
+        "channel": "GTARadioSoundtracks",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T22:00:39.981Z"
+      },
+      "confidence": "medium",
+      "notes": "Clean version in the indexed Solomun mix. https://tracklistfinder.com/playlist/I2Xjuz-mnN0"
+    },
+    {
+      "recordingId": "recordings/ffbf74ea71b35809",
+      "playlistId": null,
+      "title": "Sharivari (Digital Original Aux 88 Mix)",
+      "artist": "AUX 88",
+      "youtube": {
+        "id": "08sG6SvW330",
+        "kind": "other",
+        "start": 2911,
+        "end": 3128
+      },
+      "evidence": {
+        "oembedTitle": "Los Santos Underground Radio (Dixon Mix)",
+        "channel": "Mr. Jawsum",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T22:00:40.222Z"
+      },
+      "confidence": "medium",
+      "notes": "Digital Original Aux 88 Mix in the indexed Dixon radio recording."
+    },
+    {
+      "recordingId": "recordings/867eebea706f6d8d",
+      "playlistId": null,
+      "title": "Get Up (Club Mix)",
+      "artist": "Diva",
+      "youtube": {
+        "id": "WKNGwzh9-8A",
+        "kind": "other",
+        "start": 2268,
+        "end": 2461
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax GTA V Full setlist performance - HD Video with live effects",
+        "channel": "Diego Sanchez",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T22:00:40.462Z"
+      },
+      "confidence": "medium",
+      "notes": "Chapter 13 in the full Palms Trax in-game set, identified by its position between New Dance and Can You Feel It."
+    },
+    {
+      "recordingId": "recordings/9d43ded5e66648b4",
+      "playlistId": null,
+      "title": "Can You Feel It (Jackin Up the Dub 12“Mix)",
+      "artist": "Mario Diaz feat. Mr Lee",
+      "youtube": {
+        "id": "WKNGwzh9-8A",
+        "kind": "other",
+        "start": 2461,
+        "end": 2627
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax GTA V Full setlist performance - HD Video with live effects",
+        "channel": "Diego Sanchez",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T22:00:40.462Z"
+      },
+      "confidence": "medium",
+      "notes": "Chapter 14 in the full Palms Trax in-game set. The uploader describes this as Bass It Up Mix, while the catalog lists Jackin Up the Dub. The link preserves the game audio."
+    },
+    {
+      "recordingId": "recordings/4f681f77da960675",
+      "playlistId": null,
+      "title": "Freeze (Limelight Mix)",
+      "artist": "Scrappy",
+      "youtube": {
+        "id": "WKNGwzh9-8A",
+        "kind": "other",
+        "start": 2627,
+        "end": 2758
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax GTA V Full setlist performance - HD Video with live effects",
+        "channel": "Diego Sanchez",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T22:00:40.462Z"
+      },
+      "confidence": "medium",
+      "notes": "Chapter 15 in the full Palms Trax in-game set, identified by its position between Can You Feel It and For The Same Man."
+    },
+    {
+      "recordingId": "recordings/67c5c0fb489add5e",
+      "playlistId": null,
+      "title": "Got U On My Mind",
+      "artist": "Greg Lee",
+      "youtube": {
+        "id": "WKNGwzh9-8A",
+        "kind": "other",
+        "start": 2882,
+        "end": 3166
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax GTA V Full setlist performance - HD Video with live effects",
+        "channel": "Diego Sanchez",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T22:00:40.462Z"
+      },
+      "confidence": "medium",
+      "notes": "Chapter 17 in the indexed Palms Trax in-game set."
+    },
+    {
+      "recordingId": "recordings/ec67208abc292def",
+      "playlistId": null,
+      "title": "Visions",
+      "artist": "Robert Owens",
+      "youtube": {
+        "id": "WKNGwzh9-8A",
+        "kind": "other",
+        "start": 3166,
+        "end": 3343
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax GTA V Full setlist performance - HD Video with live effects",
+        "channel": "Diego Sanchez",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T22:00:40.462Z"
+      },
+      "confidence": "medium",
+      "notes": "Chapter 18 in the indexed Palms Trax in-game set."
+    },
+    {
+      "recordingId": "recordings/7b230c701debfc29",
+      "playlistId": null,
+      "title": "Civilist",
+      "artist": "Keinemusik",
+      "youtube": {
+        "id": "IJ_GoVqSkek",
+        "kind": "other",
+        "start": 3675,
+        "end": 3915
+      },
+      "evidence": {
+        "oembedTitle": "Keinemusik (Adam Port, &ME, Rampa) live at Music Locker Los Santos",
+        "channel": "keinemusik",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T22:00:40.676Z"
+      },
+      "confidence": "medium",
+      "notes": "Civilist chapter in Keinemusik’s official game set. Equivalent timestamps are documented at https://tracklistfinder.com/playlist/IJ_GoVqSkek ."
+    },
+    {
+      "recordingId": "recordings/b45884b8d4946480",
+      "playlistId": "gta-v/media-player/playlists/clr-launch-party-seth-troxler-c754eeae",
+      "title": "You",
+      "artist": "Kerri Chandler",
+      "youtube": {
+        "id": "rMV-d217jEU",
+        "kind": "other",
+        "start": 8493,
+        "end": 8668
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online — Media Player | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:41.371Z"
+      },
+      "confidence": "medium",
+      "notes": "The only indexed appearance of this song in the CLR Launch Party mix is its blend with Mantra For Lizzie. This link plays the game blend."
+    },
+    {
+      "recordingId": "recordings/2b07d294f250a9d1",
+      "playlistId": null,
+      "title": "Mantra for Lizzie",
+      "artist": "Luciano",
+      "youtube": {
+        "id": "GUi4P6MQxgY",
+        "kind": "other",
+        "start": 611,
+        "end": 818
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online: Los Santos Tuners | Media Player Mix 2 (Seth Troxler's Launch Party)",
+        "channel": "Mr. Jawsum",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:41.411Z"
+      },
+      "confidence": "medium",
+      "notes": "Indexed chapter for Mantra For Lizzie in the CLR Launch Party mix. This interval mixes with You."
+    },
+    {
+      "recordingId": "recordings/6bc47d23c3a33ff1",
+      "playlistId": null,
+      "title": "Keep on Coming (Edited)",
+      "artist": "Moodymann feat. CD",
+      "youtube": {
+        "id": "rMV-d217jEU",
+        "kind": "other",
+        "start": 8668,
+        "end": 9013
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online — Media Player | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:41.371Z"
+      },
+      "confidence": "medium",
+      "notes": "The CLR Launch Party edit blends The Future with Keep On Coming. This link plays the game blend."
+    },
+    {
+      "recordingId": "recordings/68cc30bac0bc2ba7",
+      "playlistId": "gta-v/media-player/playlists/clr-launch-party-seth-troxler-c754eeae",
+      "title": "Nova Two",
+      "artist": "Tale Of Us",
+      "youtube": {
+        "id": "rMV-d217jEU",
+        "kind": "other",
+        "start": 9013,
+        "end": 9121
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online — Media Player | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:41.371Z"
+      },
+      "confidence": "medium",
+      "notes": "The CLR Launch Party edit blends Nova Two with Wishing Well. This link plays the game blend."
+    },
+    {
+      "recordingId": "recordings/f15f2b45fb54f9b9",
+      "playlistId": "gta-v/media-player/playlists/clr-launch-party-seth-troxler-c754eeae",
+      "title": "Wishing Well",
+      "artist": "Margaret Dygas",
+      "youtube": {
+        "id": "rMV-d217jEU",
+        "kind": "other",
+        "start": 9013,
+        "end": 9121
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online — Media Player | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:41.371Z"
+      },
+      "confidence": "medium",
+      "notes": "The CLR Launch Party edit blends Nova Two with Wishing Well. This link plays the game blend."
+    },
+    {
+      "recordingId": "recordings/2748061be28face1",
+      "playlistId": null,
+      "title": "Reverie",
+      "artist": "Sama’ Abdulhadi",
+      "youtube": {
+        "id": "rMV-d217jEU",
+        "kind": "other",
+        "start": 10622,
+        "end": 10719
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online — Media Player | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:41.371Z"
+      },
+      "confidence": "medium",
+      "notes": "The CLR Launch Party edit blends Reverie with Laser Lass. This link plays the game blend."
+    },
+    {
+      "recordingId": "recordings/e94780f9d2cde29b",
+      "playlistId": "gta-v/media-player/playlists/clr-launch-party-seth-troxler-c754eeae",
+      "title": "Laser Lass",
+      "artist": "Jamie Jones",
+      "youtube": {
+        "id": "rMV-d217jEU",
+        "kind": "other",
+        "start": 10622,
+        "end": 10719
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online — Media Player | Full radio station",
+        "channel": "GameSound HUB",
+        "embeddable": true,
+        "checkedAt": "2026-12-11T21:57:41.371Z"
+      },
+      "confidence": "medium",
+      "notes": "The CLR Launch Party edit blends Reverie with Laser Lass. This link plays the game blend."
+    },
+    {
+      "recordingId": "recordings/879850fcc163b52e",
+      "playlistId": null,
+      "title": "Caught In A Wave (&ME Remix)",
+      "artist": "Simian Mobile Disco feat. Deep Throat Choir",
+      "youtube": {
+        "id": "IJ_GoVqSkek",
+        "kind": "other",
+        "start": 5910,
+        "end": 6170
+      },
+      "evidence": {
+        "oembedTitle": "Keinemusik (Adam Port, &ME, Rampa) live at Music Locker Los Santos",
+        "channel": "keinemusik",
+        "checkedAt": "2026-12-11T22:01:58.426Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The &ME remix in Keinemusik’s official in-game set. Bounds corroborated by the timestamped set indexes. https://tracklistfinder.com/playlist/IJ_GoVqSkek"
+    },
+    {
+      "recordingId": "recordings/f4b2d3c497184f7f",
+      "playlistId": null,
+      "title": "We Almost Lost Detroit (Kon Rework)",
+      "artist": "Gil Scott-Heron",
+      "youtube": {
+        "id": "Aya0Zkgm6ng",
+        "kind": "other",
+        "start": 5081,
+        "end": 5231
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online: Music Locker - Moodymann In Game Full DJ Set [PC 60fps]",
+        "channel": "FrezZy",
+        "checkedAt": "2026-12-11T22:01:58.645Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "The indexed Gil Scott-Heron chapter in Moodymann’s in-game set. The game tracklist identifies it as the Kon Rework. https://thegta.wiki/wiki/music-locker-radio/tracklist/"
+    },
+    {
+      "recordingId": "recordings/4278e3c12c19e487",
+      "playlistId": null,
+      "title": "Cybonix Groove",
+      "artist": "Cybonix",
+      "youtube": {
+        "id": "L6VtOjkWeR8",
+        "kind": "other",
+        "start": 3126,
+        "end": 3251
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online: Moodymann at The Music Locker, Los Santos",
+        "channel": "Resident Advisor",
+        "checkedAt": "2026-12-11T22:07:07.797Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded D-Bass Cybonix Groove chapter in the Resident Advisor recording of Moodymann’s GTA Online set. SetDigger indexes this exact video at 52:06, followed by Rectify at 54:11. https://www.setdigger.com/setlists/gta-online"
+    }
+  ]
+}

@@ -1,0 +1,762 @@
+{
+  "game": "gta-vice-city",
+  "generatedAt": "2026-12-09T19:25:00.000Z",
+  "entries": [
+    {
+      "recordingId": "recordings/33363de9b202b387",
+      "playlistId": null,
+      "title": "A Gozar Con Mi Combo",
+      "artist": "Cachao",
+      "youtube": {
+        "id": "1ydV6UvqM5c",
+        "kind": "other"
+      },
+      "evidence": {
+        "oembedTitle": "Israel Lopez “Cachao” - A Gozar con Mi Combo - USA - 1994",
+        "channel": "M H",
+        "checkedAt": "2026-12-09T19:25:51.095Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Game uses Cachao's 1994 Master Sessions, Volume 1 recording (Crescent Moon/Epic), which is not on Spotify or an official Sony/Cachao Topic upload (Cachao Sounds - Topic D_KvTuQY8rs is a different Orchard release); clean fan upload of the 1994 USA recording."
+    },
+    {
+      "recordingId": "recordings/a975cb7fdf5d32dd",
+      "playlistId": null,
+      "title": "The Bull Is Wrong",
+      "artist": "Alpha Banditos",
+      "youtube": {
+        "id": "51K3As5OT2w",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Bull Is Wrong",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:25:51.532Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track on Release - Topic; search confirmed Alpha Banditos (Stuart Ross) / Radio Espantoso release."
+    },
+    {
+      "recordingId": "recordings/74b6c807781e6906",
+      "playlistId": null,
+      "title": "Yo Te Miré",
+      "artist": "Tres Apenas Como Eso",
+      "youtube": {
+        "id": "3LYVii3feVU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Yo Te Miré",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:25:51.792Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track on Release - Topic; search confirmed Tres Apenas como eso (Craig Conner) / Radio Espantoso release."
+    },
+    {
+      "recordingId": "recordings/f88bff5608f04d25",
+      "playlistId": null,
+      "title": "Latin Flute",
+      "artist": "Deodato",
+      "youtube": {
+        "id": "yuBmvHVa0Ok",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Latin Flute (Album Version)",
+        "channel": "Eumir Deodato - Topic",
+        "checkedAt": "2026-12-09T19:25:52.047Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Epic/Legacy art-track from Deodato 2 (1973); YouTube Music credits full name Eumir Deodato."
+    },
+    {
+      "recordingId": "recordings/f20ccf367a774b68",
+      "playlistId": null,
+      "title": "Mama Papa Tú",
+      "artist": "Mongo Santamaría",
+      "youtube": {
+        "id": "qwk6eKDgC4k",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Mama Papa Tu",
+        "channel": "Mongo Santamaría - Topic",
+        "checkedAt": "2026-12-09T19:25:52.288Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia/Legacy 1969 art-track matching Spotify oEmbed title \"Mama Papa Tu\" (diacritic omitted)."
+    },
+    {
+      "recordingId": "recordings/6e4477dcf15543af",
+      "playlistId": null,
+      "title": "Me and You Baby (Picao y Tostao)",
+      "artist": "Mongo Santamaría",
+      "youtube": {
+        "id": "QuygEsDTrgI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Me And You Baby (Picao Y Tostao)",
+        "channel": "Mongo Santamaría - Topic",
+        "checkedAt": "2026-12-09T19:25:52.532Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia/Legacy 1970 art-track (All Strung Out / Santa Maria) matching Spotify."
+    },
+    {
+      "recordingId": "recordings/b4600a5c268f081e",
+      "playlistId": null,
+      "title": "Mambo Mucho Mambo",
+      "artist": "Machito and his Afro-Cuban Orchestra",
+      "youtube": {
+        "id": "mUFI07hwqQA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Mambo Mucho Mambo",
+        "channel": "Machito And His Afro-Cuban Orchestra - Topic",
+        "checkedAt": "2026-12-09T19:25:52.766Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia/Legacy art-track from Mambo Mucho Mambo: The Complete Columbia Masters."
+    },
+    {
+      "recordingId": "recordings/8d2323cd89f7dd47",
+      "playlistId": null,
+      "title": "La Vida Es Una Lenteja",
+      "artist": "Unaesta",
+      "youtube": {
+        "id": "LwKesuz0e5c",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "La Vida Es Una Lenteja",
+        "channel": "Release - Topic",
+        "checkedAt": "2026-12-09T19:25:52.998Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Rockstar Games / IIP-DDS art-track on Release - Topic; search confirmed Unaesta (Craig Conner) / Radio Espantoso release."
+    },
+    {
+      "recordingId": "recordings/9edbbbcb9de04b79",
+      "playlistId": null,
+      "title": "Expansions",
+      "artist": "Lonnie Liston Smith",
+      "youtube": {
+        "id": "FS4fd6j0_50",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Expansions",
+        "channel": "Lonnie Liston Smith - Topic",
+        "checkedAt": "2026-12-09T19:25:53.262Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Flying Dutchman / Sony Music 1975 art-track from Expansions (with The Cosmic Echoes)."
+    },
+    {
+      "recordingId": "recordings/6f48072ba977fbbe",
+      "playlistId": null,
+      "title": "Añunga Ñunga",
+      "artist": "Irakere",
+      "youtube": {
+        "id": "4vdEkHw9TVQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Añunga Ñunga",
+        "channel": "Irakere - Topic",
+        "checkedAt": "2026-12-09T19:25:53.496Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Irakere / CD Baby art-track from The Best Of Irakere (1994), matching Spotify oEmbed (credited as \"Aguanile\" in the original game manual)."
+    },
+    {
+      "recordingId": "recordings/a853c9e3ff0e3ffa",
+      "playlistId": null,
+      "title": "Super Strut",
+      "artist": "Deodato",
+      "youtube": {
+        "id": "QdTne_STM-I",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Super Strut",
+        "channel": "Eumir Deodato - Topic",
+        "checkedAt": "2026-12-09T19:25:53.744Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Epic/Legacy art-track from Deodato 2 (1973); YouTube Music credits full name Eumir Deodato."
+    },
+    {
+      "recordingId": "recordings/e039895e37ac728b",
+      "playlistId": null,
+      "title": "Jamay",
+      "artist": "Xavier Cugat and his Orchestra",
+      "youtube": {
+        "id": "IOjWVXWSmIc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Jamay",
+        "channel": "Xavier Cugat - Topic",
+        "checkedAt": "2026-12-09T19:25:53.972Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia Records art-track from Mambo at the Waldorf (1952), matching the Columbia-licensed Vice City version; Topic channel credits Xavier Cugat."
+    },
+    {
+      "recordingId": "recordings/77d711071412d7a9",
+      "playlistId": null,
+      "title": "Maracaibo Oriental",
+      "artist": "Beny Moré",
+      "youtube": {
+        "id": "bh29_1mqRPU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Maracaibo Oriental",
+        "channel": "Beny More - Topic",
+        "checkedAt": "2026-12-09T19:25:54.210Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official RCA Victor / Sony Music Latin art-track from Paré... Que Llego el Bárbaro (1958)."
+    },
+    {
+      "recordingId": "recordings/f753fc6db32f58fc",
+      "playlistId": null,
+      "title": "Mambo Gozón",
+      "artist": "Tito Puente",
+      "youtube": {
+        "id": "tdrnAfgYfJg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Mambo Gozon",
+        "channel": "Tito Puente - Topic",
+        "checkedAt": "2026-12-09T19:25:54.445Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official RCA Victor / Sony Music Latin art-track from Dance Mania (1958), matching Spotify oEmbed title \"Mambo Gozon\" (diacritic omitted)."
+    },
+    {
+      "recordingId": "recordings/4102d967487a39cb",
+      "playlistId": null,
+      "title": "Waiting for a Girl Like You",
+      "artist": "Foreigner",
+      "youtube": {
+        "id": "BxxZUgiH-oo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Waiting for a Girl Like You",
+        "channel": "Foreigner - Topic",
+        "checkedAt": "2026-12-09T19:25:54.675Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Atlantic / Rhino / Warner Music Group art-track from 4 (1981), matching Spotify."
+    },
+    {
+      "recordingId": "recordings/91b3bb6a3180f140",
+      "playlistId": null,
+      "title": "Wow",
+      "artist": "Kate Bush",
+      "youtube": {
+        "id": "n_JDjHJOHZM",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Wow (2018 Remaster)",
+        "channel": "Kate Bush - Topic",
+        "checkedAt": "2026-12-09T19:25:54.935Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Parlophone / Rhino art-track of the 1978 Lionheart recording (2018 Remaster), matching Spotify oEmbed."
+    },
+    {
+      "recordingId": "recordings/d8a647a63b24fff4",
+      "playlistId": null,
+      "title": "Tempted",
+      "artist": "Squeeze",
+      "youtube": {
+        "id": "WWteW9MAzdo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Tempted",
+        "channel": "Squeeze - Topic",
+        "checkedAt": "2026-12-09T19:25:55.157Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Universal Music Group / A&M art-track of the 1981 East Side Story original recording (not the 1994 re-recording)."
+    },
+    {
+      "recordingId": "recordings/649e8223978b7c74",
+      "playlistId": null,
+      "title": "Keep On Loving You",
+      "artist": "REO Speedwagon",
+      "youtube": {
+        "id": "u-L_sGRyQHY",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Keep on Loving You",
+        "channel": "REO Speedwagon - Topic",
+        "checkedAt": "2026-12-09T19:25:55.391Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Epic/Legacy art-track from Hi Infidelity (1980)."
+    },
+    {
+      "recordingId": "recordings/0002bb6351d91461",
+      "playlistId": null,
+      "title": "(I Just) Died in Your Arms",
+      "artist": "Cutting Crew",
+      "youtube": {
+        "id": "luUBy_B7svQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "(I Just) Died In Your Arms",
+        "channel": "Cutting Crew - Topic",
+        "checkedAt": "2026-12-09T19:25:55.630Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Virgin / Universal Music Group art-track from Broadcast (1986)."
+    },
+    {
+      "recordingId": "recordings/870949e6b8015777",
+      "playlistId": null,
+      "title": "More Than This",
+      "artist": "Roxy Music",
+      "youtube": {
+        "id": "wwXtPu-iA4Q",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "More Than This",
+        "channel": "Roxy Music - Topic",
+        "checkedAt": "2026-12-09T19:25:55.867Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Virgin / Universal Music Group art-track from Avalon (1982)."
+    },
+    {
+      "recordingId": "recordings/24fbd46032fca997",
+      "playlistId": null,
+      "title": "Africa",
+      "artist": "Toto",
+      "youtube": {
+        "id": "LiAU9QlF7fA",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Africa",
+        "channel": "Toto - Topic",
+        "checkedAt": "2026-12-09T19:25:56.106Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Columbia/Legacy art-track from Toto IV (1982)."
+    },
+    {
+      "recordingId": "recordings/74673dacbbe95103",
+      "playlistId": null,
+      "title": "Broken Wings",
+      "artist": "Mr. Mister",
+      "youtube": {
+        "id": "3TrH_R3aTKw",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Broken Wings",
+        "channel": "Mr. Mister - Topic",
+        "checkedAt": "2026-12-09T19:25:56.347Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official RCA / Legacy Recordings art-track from Welcome to the Real World (1985), matching Spotify."
+    },
+    {
+      "recordingId": "recordings/1a21c77e48e9cdf6",
+      "playlistId": null,
+      "title": "Missing You",
+      "artist": "John Waite",
+      "youtube": {
+        "id": "Tg7vvmlrRzc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Missing You",
+        "channel": "John Waite - Topic",
+        "checkedAt": "2026-12-09T19:25:56.586Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Capitol / Universal Music Group art-track from No Brakes (1984)."
+    },
+    {
+      "recordingId": "recordings/aa37cf5426f4cc93",
+      "playlistId": null,
+      "title": "Crockett's Theme",
+      "artist": "Jan Hammer",
+      "youtube": {
+        "id": "QaDGFHK3K2Q",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Crockett's Theme",
+        "channel": "Jan Hammer - Topic",
+        "checkedAt": "2026-12-09T19:25:56.830Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Geffen / Universal Music Group art-track from Escape From Television."
+    },
+    {
+      "recordingId": "recordings/dd209d2697fc6d00",
+      "playlistId": null,
+      "title": "Sister Christian",
+      "artist": "Night Ranger",
+      "youtube": {
+        "id": "D7S2qCKb6XE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Sister Christian",
+        "channel": "Night Ranger - Topic",
+        "checkedAt": "2026-12-09T19:25:57.072Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official MCA / Universal Music Group art-track from Midnight Madness (1983)."
+    },
+    {
+      "recordingId": "recordings/e2ed41c52f82cf30",
+      "playlistId": null,
+      "title": "Never Too Much",
+      "artist": "Luther Vandross",
+      "youtube": {
+        "id": "86bFEosFg6E",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Never Too Much",
+        "channel": "Luther Vandross - Topic",
+        "checkedAt": "2026-12-09T19:25:57.317Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Epic / Sony Music art-track from Never Too Much (1981)."
+    },
+    {
+      "recordingId": "recordings/9b993f314bd38718",
+      "playlistId": null,
+      "title": "Two Tribes",
+      "artist": "Frankie Goes to Hollywood",
+      "youtube": {
+        "id": "0NBw9LohMKQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Two Tribes",
+        "channel": "Frankie Goes To Hollywood - Topic",
+        "checkedAt": "2026-12-09T19:25:57.562Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official ZTT / Universal Music Group art-track of the standard 1984 version used on Wave 103, matching Spotify."
+    },
+    {
+      "recordingId": "recordings/8576a60e79b01c4f",
+      "playlistId": null,
+      "title": "Love Missile F1-11",
+      "artist": "Sigue Sigue Sputnik",
+      "youtube": {
+        "id": "eG5U2Q-CL2A",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Love Missile F1-11",
+        "channel": "Sigue Sigue Sputnik - Topic",
+        "checkedAt": "2026-12-09T19:25:57.799Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Parlophone / Warner Music art-track of the 1986 Flaunt It studio recording matching Spotify (7\" Single Mix also exists as bcMna7cXN44)."
+    },
+    {
+      "recordingId": "recordings/09fee256b4dad619",
+      "playlistId": null,
+      "title": "Cars",
+      "artist": "Gary Numan",
+      "youtube": {
+        "id": "MkeO7ThL8yg",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Cars",
+        "channel": "Gary Numan - Topic",
+        "checkedAt": "2026-12-09T19:25:58.033Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Beggars Banquet / Beggars Group Digital art-track from The Pleasure Principle (1979)."
+    },
+    {
+      "recordingId": "recordings/7ead945849b9f2dc",
+      "playlistId": null,
+      "title": "(Keep Feeling) Fascination",
+      "artist": "The Human League",
+      "youtube": {
+        "id": "39OWUMtroGQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "(Keep Feeling) Fascination",
+        "channel": "The Human League - Topic",
+        "checkedAt": "2026-12-09T19:25:58.266Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Virgin / Universal Music Group art-track from 1983, matching Spotify."
+    },
+    {
+      "recordingId": "recordings/54a7ae215f38861a",
+      "playlistId": null,
+      "title": "Atomic",
+      "artist": "Blondie",
+      "youtube": {
+        "id": "zR40a7EhDR0",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Atomic",
+        "channel": "Blondie - Topic",
+        "checkedAt": "2026-12-09T19:25:58.501Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Capitol / Universal Music Group art-track from Eat to the Beat (1979), matching the full-length album version heard on Wave 103."
+    },
+    {
+      "recordingId": "recordings/fbb7e2be58596371",
+      "playlistId": null,
+      "title": "99 Luftballons",
+      "artist": "Nena",
+      "youtube": {
+        "id": "AT_0zXw2rRo",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "99 Luftballons",
+        "channel": "Nena - Topic",
+        "checkedAt": "2026-12-09T19:25:58.730Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official BMG Rights Management art-track of the original 1983 German recording from Nena."
+    },
+    {
+      "recordingId": "recordings/260749ad3de33fe1",
+      "playlistId": null,
+      "title": "Kids in America",
+      "artist": "Kim Wilde",
+      "youtube": {
+        "id": "TxVXnx5rA6s",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Kids In America",
+        "channel": "Kim Wilde - Topic",
+        "checkedAt": "2026-12-09T19:25:58.965Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Cherry Red / Warner Music Group art-track of the 1981 original recording."
+    },
+    {
+      "recordingId": "recordings/4114d3956971920a",
+      "playlistId": null,
+      "title": "Pale Shelter",
+      "artist": "Tears for Fears",
+      "youtube": {
+        "id": "Cb_7VFF1kFc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Pale Shelter (2nd Single Version)",
+        "channel": "Tears For Fears - Topic",
+        "checkedAt": "2026-12-09T19:25:59.201Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Mercury / Universal Music Group art-track of the 1983 re-recording (2nd Single Version / The Hurting era), matching Wave 103 and Spotify oEmbed."
+    },
+    {
+      "recordingId": "recordings/31f90db8d0f40688",
+      "playlistId": null,
+      "title": "Sunglasses at Night",
+      "artist": "Corey Hart",
+      "youtube": {
+        "id": "JjKTafF8HSM",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Sunglasses At Night",
+        "channel": "Corey Hart - Topic",
+        "checkedAt": "2026-12-09T19:25:59.475Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Capitol / Universal Music Group art-track from First Offense (1984)."
+    },
+    {
+      "recordingId": "recordings/160d7797df7749d6",
+      "playlistId": null,
+      "title": "Poison Arrow",
+      "artist": "ABC",
+      "youtube": {
+        "id": "2R0a3mCRSpU",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Poison Arrow",
+        "channel": "ABC - Topic",
+        "checkedAt": "2026-12-09T19:25:59.705Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Mercury / Universal Music Group art-track from The Lexicon of Love (1982)."
+    },
+    {
+      "recordingId": "recordings/1c4c249f26509d65",
+      "playlistId": null,
+      "title": "I Ran (So Far Away)",
+      "artist": "A Flock of Seagulls",
+      "youtube": {
+        "id": "YcvChkn0p6M",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "I Ran (So Far Away)",
+        "channel": "A Flock Of Seagulls - Topic",
+        "checkedAt": "2026-12-09T19:25:59.966Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official BMG Rights Management art-track from the 1982 self-titled debut album."
+    },
+    {
+      "recordingId": "recordings/216683e395ba50ca",
+      "playlistId": null,
+      "title": "Love My Way",
+      "artist": "The Psychedelic Furs",
+      "youtube": {
+        "id": "lY69Hs3qCQI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Love My Way",
+        "channel": "The Psychedelic Furs - Topic",
+        "checkedAt": "2026-12-09T19:26:00.213Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Legacy Recordings / Sony Music art-track from Forever Now (1982)."
+    },
+    {
+      "recordingId": "recordings/6740976eee42a810",
+      "playlistId": null,
+      "title": "Obsession",
+      "artist": "Animotion",
+      "youtube": {
+        "id": "VVyO_baQI-4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Obsession",
+        "channel": "Animotion - Topic",
+        "checkedAt": "2026-12-09T19:26:00.461Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Mercury / Universal Music Group art-track from Animotion (1984)."
+    },
+    {
+      "recordingId": "recordings/c01600049fe9f305",
+      "playlistId": null,
+      "title": "Gold",
+      "artist": "Spandau Ballet",
+      "youtube": {
+        "id": "3VYgLmHIbls",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Gold",
+        "channel": "Spandau Ballet - Topic",
+        "checkedAt": "2026-12-09T19:26:00.707Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Parlophone UK / Warner Music Group art-track from True (1983)."
+    },
+    {
+      "recordingId": "recordings/76e737336d3096c5",
+      "playlistId": null,
+      "title": "Hyperactive!",
+      "artist": "Thomas Dolby",
+      "youtube": {
+        "id": "XpFDkDdjA50",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Hyperactive! (2009 Remaster)",
+        "channel": "Thomas Dolby - Topic",
+        "checkedAt": "2026-12-09T19:26:00.938Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official BMG Rights Management / Echo art-track from The Flat Earth (1984; 2009 Remaster)."
+    },
+    {
+      "recordingId": "recordings/fb9f32b16d759f9e",
+      "playlistId": null,
+      "title": "Never Say Never",
+      "artist": "Romeo Void",
+      "youtube": {
+        "id": "jzWlm49-q8E",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Never Say Never",
+        "channel": "Romeo Void - Topic",
+        "checkedAt": "2026-12-09T19:26:01.178Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "Official Legacy Recordings / Sony Music art-track from Benefactor (1982)."
+    }
+  ]
+}

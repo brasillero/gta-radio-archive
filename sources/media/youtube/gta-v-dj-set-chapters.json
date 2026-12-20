@@ -1,0 +1,703 @@
+{
+  "game": "gta-v",
+  "generatedAt": "2026-12-11T20:23:11.125Z",
+  "entries": [
+    {
+      "recordingId": "recordings/74a76f550dec9739",
+      "playlistId": null,
+      "title": "I Can’t Kick This Feeling When It Hits",
+      "artist": "Moodymann",
+      "youtube": {
+        "id": "L6VtOjkWeR8",
+        "kind": "other",
+        "start": 265,
+        "end": 426
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online: Moodymann at The Music Locker, Los Santos",
+        "channel": "Resident Advisor",
+        "checkedAt": "2026-12-11T20:23:09.788Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65982/moodymann-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/b30fec83034289f9",
+      "playlistId": null,
+      "title": "Pornoviewer",
+      "artist": "Dopplereffekt",
+      "youtube": {
+        "id": "L6VtOjkWeR8",
+        "kind": "other",
+        "start": 426,
+        "end": 619
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online: Moodymann at The Music Locker, Los Santos",
+        "channel": "Resident Advisor",
+        "checkedAt": "2026-12-11T20:23:09.788Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65982/moodymann-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/f05b528643937c9e",
+      "playlistId": null,
+      "title": "I’ll Provide",
+      "artist": "Moodymann",
+      "youtube": {
+        "id": "L6VtOjkWeR8",
+        "kind": "other",
+        "start": 1211,
+        "end": 1389
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online: Moodymann at The Music Locker, Los Santos",
+        "channel": "Resident Advisor",
+        "checkedAt": "2026-12-11T20:23:09.788Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65982/moodymann-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/d9ec2dbd161ca388",
+      "playlistId": null,
+      "title": "Oscillator",
+      "artist": "Paperclip People",
+      "youtube": {
+        "id": "L6VtOjkWeR8",
+        "kind": "other",
+        "start": 619,
+        "end": 840
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online: Moodymann at The Music Locker, Los Santos",
+        "channel": "Resident Advisor",
+        "checkedAt": "2026-12-11T20:23:09.788Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65982/moodymann-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/30ce21dd412d3d3d",
+      "playlistId": null,
+      "title": "Power In Numbers",
+      "artist": "Waajeed",
+      "youtube": {
+        "id": "L6VtOjkWeR8",
+        "kind": "other",
+        "start": 1389,
+        "end": 1557
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online: Moodymann at The Music Locker, Los Santos",
+        "channel": "Resident Advisor",
+        "checkedAt": "2026-12-11T20:23:09.788Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65982/moodymann-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/be45aef6c81c8ba1",
+      "playlistId": null,
+      "title": "Get Back",
+      "artist": "Apollo Brown feat. Planet Asia",
+      "youtube": {
+        "id": "L6VtOjkWeR8",
+        "kind": "other",
+        "start": 152,
+        "end": 265
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online: Moodymann at The Music Locker, Los Santos",
+        "channel": "Resident Advisor",
+        "checkedAt": "2026-12-11T20:23:09.788Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65982/moodymann-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/b024236b48bf37e8",
+      "playlistId": null,
+      "title": "No",
+      "artist": "Moodymann",
+      "youtube": {
+        "id": "L6VtOjkWeR8",
+        "kind": "other",
+        "start": 840,
+        "end": 1017
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online: Moodymann at The Music Locker, Los Santos",
+        "channel": "Resident Advisor",
+        "checkedAt": "2026-12-11T20:23:09.788Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65982/moodymann-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/f5d25cf3eb8d7409",
+      "playlistId": null,
+      "title": "Professor 3",
+      "artist": "Professor Rhythm",
+      "youtube": {
+        "id": "gX-jYz67E8Y",
+        "kind": "other",
+        "end": 148
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax Live From Los Santos | GTA V",
+        "channel": "DJ Mag",
+        "checkedAt": "2026-12-11T20:23:10.031Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65986/palms-trax-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/25d98a2762b5b426",
+      "playlistId": null,
+      "title": "Petu (Dub Mix)",
+      "artist": "Palms Trax",
+      "youtube": {
+        "id": "gX-jYz67E8Y",
+        "kind": "other",
+        "start": 148,
+        "end": 420
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax Live From Los Santos | GTA V",
+        "channel": "DJ Mag",
+        "checkedAt": "2026-12-11T20:23:10.031Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65986/palms-trax-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/57f588187bd2b3c6",
+      "playlistId": null,
+      "title": "The MBO Theme (Single Version)",
+      "artist": "Klein & MBO",
+      "youtube": {
+        "id": "gX-jYz67E8Y",
+        "kind": "other",
+        "start": 420,
+        "end": 630
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax Live From Los Santos | GTA V",
+        "channel": "DJ Mag",
+        "checkedAt": "2026-12-11T20:23:10.031Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65986/palms-trax-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/8cc68502d87d240c",
+      "playlistId": null,
+      "title": "Baja Imperial (Maxi Version)",
+      "artist": "Plastic Mode",
+      "youtube": {
+        "id": "gX-jYz67E8Y",
+        "kind": "other",
+        "start": 630,
+        "end": 752
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax Live From Los Santos | GTA V",
+        "channel": "DJ Mag",
+        "checkedAt": "2026-12-11T20:23:10.031Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65986/palms-trax-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/d8fd57676df0cd5e",
+      "playlistId": null,
+      "title": "Let’s Make Love Tonight",
+      "artist": "L’Amour feat. Krystal",
+      "youtube": {
+        "id": "gX-jYz67E8Y",
+        "kind": "other",
+        "start": 752,
+        "end": 900
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax Live From Los Santos | GTA V",
+        "channel": "DJ Mag",
+        "checkedAt": "2026-12-11T20:23:10.031Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65986/palms-trax-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/fd50f601d31f4210",
+      "playlistId": null,
+      "title": "Heat You Up (Melt You Down Mix) (Instrumental)",
+      "artist": "Shirley Lites",
+      "youtube": {
+        "id": "gX-jYz67E8Y",
+        "kind": "other",
+        "start": 900,
+        "end": 1068
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax Live From Los Santos | GTA V",
+        "channel": "DJ Mag",
+        "checkedAt": "2026-12-11T20:23:10.031Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65986/palms-trax-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/30933dc2f3e79d7d",
+      "playlistId": null,
+      "title": "Let the Music Play (Dub Mix)",
+      "artist": "Shannon",
+      "youtube": {
+        "id": "gX-jYz67E8Y",
+        "kind": "other",
+        "start": 1068,
+        "end": 1242
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax Live From Los Santos | GTA V",
+        "channel": "DJ Mag",
+        "checkedAt": "2026-12-11T20:23:10.031Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65986/palms-trax-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/b288d7c506ca4560",
+      "playlistId": null,
+      "title": "Transdance (New York Disco Mix)",
+      "artist": "Night Moves",
+      "youtube": {
+        "id": "gX-jYz67E8Y",
+        "kind": "other",
+        "start": 1242,
+        "end": 1440
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax Live From Los Santos | GTA V",
+        "channel": "DJ Mag",
+        "checkedAt": "2026-12-11T20:23:10.031Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65986/palms-trax-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/06c19cae86afafae",
+      "playlistId": null,
+      "title": "The Rule To Survive (Prins Thomas Diskomiks)",
+      "artist": "N.O.I.A",
+      "youtube": {
+        "id": "gX-jYz67E8Y",
+        "kind": "other",
+        "start": 1440,
+        "end": 1768
+      },
+      "evidence": {
+        "oembedTitle": "Palms Trax Live From Los Santos | GTA V",
+        "channel": "DJ Mag",
+        "checkedAt": "2026-12-11T20:23:10.031Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65986/palms-trax-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/960cec757da651b5",
+      "playlistId": null,
+      "title": "White Noise Romantica",
+      "artist": "Adam Port",
+      "youtube": {
+        "id": "IJ_GoVqSkek",
+        "kind": "other",
+        "end": 360
+      },
+      "evidence": {
+        "oembedTitle": "Keinemusik (Adam Port, &ME, Rampa) live at Music Locker Los Santos",
+        "channel": "keinemusik",
+        "checkedAt": "2026-12-11T20:23:10.282Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65988/adam-port-rampa-me-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/f8f7a2a7bf80508a",
+      "playlistId": null,
+      "title": "Deep Musique (Rampa Remix)",
+      "artist": "Pastaboys feat. Osunlade",
+      "youtube": {
+        "id": "IJ_GoVqSkek",
+        "kind": "other",
+        "start": 360,
+        "end": 660
+      },
+      "evidence": {
+        "oembedTitle": "Keinemusik (Adam Port, &ME, Rampa) live at Music Locker Los Santos",
+        "channel": "keinemusik",
+        "checkedAt": "2026-12-11T20:23:10.282Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65988/adam-port-rampa-me-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/b289e5c1041250d5",
+      "playlistId": null,
+      "title": "After Dark",
+      "artist": "&ME",
+      "youtube": {
+        "id": "IJ_GoVqSkek",
+        "kind": "other",
+        "start": 660,
+        "end": 991
+      },
+      "evidence": {
+        "oembedTitle": "Keinemusik (Adam Port, &ME, Rampa) live at Music Locker Los Santos",
+        "channel": "keinemusik",
+        "checkedAt": "2026-12-11T20:23:10.282Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65988/adam-port-rampa-me-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/e3ce0cccf49dff20",
+      "playlistId": null,
+      "title": "It's Not You It's Me (Adam Port Remix)",
+      "artist": "Reznik & Good Guy Mikesh",
+      "youtube": {
+        "id": "IJ_GoVqSkek",
+        "kind": "other",
+        "start": 991,
+        "end": 1292
+      },
+      "evidence": {
+        "oembedTitle": "Keinemusik (Adam Port, &ME, Rampa) live at Music Locker Los Santos",
+        "channel": "keinemusik",
+        "checkedAt": "2026-12-11T20:23:10.282Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65988/adam-port-rampa-me-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/77b4ebfa58eacdd6",
+      "playlistId": null,
+      "title": "Shadows",
+      "artist": "&ME",
+      "youtube": {
+        "id": "IJ_GoVqSkek",
+        "kind": "other",
+        "start": 1292,
+        "end": 1647
+      },
+      "evidence": {
+        "oembedTitle": "Keinemusik (Adam Port, &ME, Rampa) live at Music Locker Los Santos",
+        "channel": "keinemusik",
+        "checkedAt": "2026-12-11T20:23:10.282Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65988/adam-port-rampa-me-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/36c1e416373b0fea",
+      "playlistId": null,
+      "title": "Enkidu (Adam Port Tulum By Night Edit)",
+      "artist": "Simple Symmetry",
+      "youtube": {
+        "id": "IJ_GoVqSkek",
+        "kind": "other",
+        "start": 1647,
+        "end": 1888
+      },
+      "evidence": {
+        "oembedTitle": "Keinemusik (Adam Port, &ME, Rampa) live at Music Locker Los Santos",
+        "channel": "keinemusik",
+        "checkedAt": "2026-12-11T20:23:10.282Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65988/adam-port-rampa-me-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/b6e70fc7b3728926",
+      "playlistId": null,
+      "title": "2000",
+      "artist": "Rampa",
+      "youtube": {
+        "id": "IJ_GoVqSkek",
+        "kind": "other",
+        "start": 1888,
+        "end": 2160
+      },
+      "evidence": {
+        "oembedTitle": "Keinemusik (Adam Port, &ME, Rampa) live at Music Locker Los Santos",
+        "channel": "keinemusik",
+        "checkedAt": "2026-12-11T20:23:10.282Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65988/adam-port-rampa-me-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/fa7f12cec24baf48",
+      "playlistId": null,
+      "title": "1995",
+      "artist": "&ME",
+      "youtube": {
+        "id": "IJ_GoVqSkek",
+        "kind": "other",
+        "start": 2160,
+        "end": 2432
+      },
+      "evidence": {
+        "oembedTitle": "Keinemusik (Adam Port, &ME, Rampa) live at Music Locker Los Santos",
+        "channel": "keinemusik",
+        "checkedAt": "2026-12-11T20:23:10.282Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65988/adam-port-rampa-me-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/dc3b43f00b85a7ca",
+      "playlistId": null,
+      "title": "Terrace",
+      "artist": "Rampa",
+      "youtube": {
+        "id": "IJ_GoVqSkek",
+        "kind": "other",
+        "start": 2432,
+        "end": 2718
+      },
+      "evidence": {
+        "oembedTitle": "Keinemusik (Adam Port, &ME, Rampa) live at Music Locker Los Santos",
+        "channel": "keinemusik",
+        "checkedAt": "2026-12-11T20:23:10.282Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/65988/adam-port-rampa-me-gta-online-the-music-locker"
+    },
+    {
+      "recordingId": "recordings/cd6847342d1adf69",
+      "playlistId": null,
+      "title": "Natural States (Edit)",
+      "artist": "Ara Koufax",
+      "youtube": {
+        "id": "iqa4vBgzUYI",
+        "kind": "other",
+        "start": 297,
+        "end": 619
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online - After Hours: Solomun full liveset (ingame capture)",
+        "channel": "metoxys",
+        "checkedAt": "2026-12-11T20:23:10.582Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/64096/solomun-gta-online-after-hours"
+    },
+    {
+      "recordingId": "recordings/4e2e3ef192996d11",
+      "playlistId": null,
+      "title": "In The Car Crash (Headgear 'Always Crashing In The Same Car' Mix)",
+      "artist": "Swayzak",
+      "youtube": {
+        "id": "iqa4vBgzUYI",
+        "kind": "other",
+        "start": 619,
+        "end": 975
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online - After Hours: Solomun full liveset (ingame capture)",
+        "channel": "metoxys",
+        "checkedAt": "2026-12-11T20:23:10.582Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/64096/solomun-gta-online-after-hours"
+    },
+    {
+      "recordingId": "recordings/ff4769c6f01b436c",
+      "playlistId": null,
+      "title": "Bitcoins (Original Mix)",
+      "artist": "D. Lynnwood",
+      "youtube": {
+        "id": "iqa4vBgzUYI",
+        "kind": "other",
+        "start": 975,
+        "end": 1161
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online - After Hours: Solomun full liveset (ingame capture)",
+        "channel": "metoxys",
+        "checkedAt": "2026-12-11T20:23:10.582Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/64096/solomun-gta-online-after-hours"
+    },
+    {
+      "recordingId": "recordings/c9102d1395352b0d",
+      "playlistId": null,
+      "title": "Sensation",
+      "artist": "Ron Hardy",
+      "youtube": {
+        "id": "Pjl6kdVjf-w",
+        "kind": "other",
+        "end": 201
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online - After Hours: The Black Madonna full liveset (ingame capture)",
+        "channel": "metoxys",
+        "checkedAt": "2026-12-11T20:23:10.877Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/64101/the-black-madonna-gta-online-after-hours"
+    },
+    {
+      "recordingId": "recordings/fdbc42ed0aef7c98",
+      "playlistId": null,
+      "title": "Beat Box (Diversion One)",
+      "artist": "Art of Noise",
+      "youtube": {
+        "id": "Pjl6kdVjf-w",
+        "kind": "other",
+        "start": 1164,
+        "end": 1555
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online - After Hours: The Black Madonna full liveset (ingame capture)",
+        "channel": "metoxys",
+        "checkedAt": "2026-12-11T20:23:10.877Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/64101/the-black-madonna-gta-online-after-hours"
+    },
+    {
+      "recordingId": "recordings/198879050e489462",
+      "playlistId": null,
+      "title": "The Atmospherian (Tornado Wallace Remix)",
+      "artist": "Warp Factor 9",
+      "youtube": {
+        "id": "lbblDS0WK94",
+        "kind": "other",
+        "start": 516,
+        "end": 808
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online - After Hours: Dixon full liveset (ingame capture)",
+        "channel": "metoxys",
+        "checkedAt": "2026-12-11T20:23:11.124Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/64106/dixon-gta-online-after-hours"
+    },
+    {
+      "recordingId": "recordings/b8baff1dc0e0eda9",
+      "playlistId": null,
+      "title": "Roman (Bas Ibellini Mix)",
+      "artist": "Mashrou' Leila",
+      "youtube": {
+        "id": "lbblDS0WK94",
+        "kind": "other",
+        "start": 808,
+        "end": 1000
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online - After Hours: Dixon full liveset (ingame capture)",
+        "channel": "metoxys",
+        "checkedAt": "2026-12-11T20:23:11.124Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/64106/dixon-gta-online-after-hours"
+    },
+    {
+      "recordingId": "recordings/2320a22471522c3d",
+      "playlistId": null,
+      "title": "Connection (I:Cube Rework)",
+      "artist": "Future Four",
+      "youtube": {
+        "id": "lbblDS0WK94",
+        "kind": "other",
+        "start": 1000,
+        "end": 1204
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online - After Hours: Dixon full liveset (ingame capture)",
+        "channel": "metoxys",
+        "checkedAt": "2026-12-11T20:23:11.124Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/64106/dixon-gta-online-after-hours"
+    },
+    {
+      "recordingId": "recordings/1231a20f67bb77a5",
+      "playlistId": null,
+      "title": "Electro Pharaoh (Instrumental)",
+      "artist": "The Egyptian Lover",
+      "youtube": {
+        "id": "lbblDS0WK94",
+        "kind": "other",
+        "start": 1408,
+        "end": 1568
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online - After Hours: Dixon full liveset (ingame capture)",
+        "channel": "metoxys",
+        "checkedAt": "2026-12-11T20:23:11.124Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/64106/dixon-gta-online-after-hours"
+    },
+    {
+      "recordingId": "recordings/6cc6cfdef54de7e4",
+      "playlistId": null,
+      "title": "Bring U Up (Deetron Edit)",
+      "artist": "Romanthony",
+      "youtube": {
+        "id": "lbblDS0WK94",
+        "kind": "other",
+        "start": 1879,
+        "end": 2142
+      },
+      "evidence": {
+        "oembedTitle": "GTA Online - After Hours: Dixon full liveset (ingame capture)",
+        "channel": "metoxys",
+        "checkedAt": "2026-12-11T20:23:11.124Z",
+        "embeddable": true
+      },
+      "confidence": "medium",
+      "notes": "Bounded chapter in the indexed recording of the in-game DJ set. https://www.livetracklist.com/tracklist/64106/dixon-gta-online-after-hours"
+    }
+  ]
+}

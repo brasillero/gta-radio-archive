@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 import { read, utils } from "xlsx";
 import type { CellObject, WorkBook } from "xlsx";
 import { CatalogSchema } from "../src/catalog.ts";
-import type { Catalog, Game, Playlist, Recording, Release, Station } from "../src/catalog.ts";
+import type { Appearance, Catalog, Game, Playlist, Recording, Release, Station, YouTubeMedia } from "../src/catalog.ts";
 
 const game: Game = {
   id: "gta-v",
@@ -83,6 +83,13 @@ function requiredLink(row: WorkbookRow, header: string): string {
   const link = readLink(row, header);
   assert(link, row.label + " is missing " + header);
   return link;
+}
+
+function spotifyTrackId(url: string | null, rowLabel: string): string | null {
+  if (url === null) return null;
+  const match = /^https:\/\/open\.spotify\.com\/track\/([A-Za-z0-9]{22})(?:[?#].*)?$/.exec(url);
+  assert(match, rowLabel + " has an invalid Spotify track URL: " + url);
+  return match[1];
 }
 
 function readDate(row: WorkbookRow, header: string): string | null {
@@ -209,15 +216,15 @@ async function importWorkbook(path: string): Promise<Catalog> {
 
     const position = (positions.get(playlistId) ?? 0) + 1;
     positions.set(playlistId, position);
-    const spotifyUrl = readLink(row, "Spotify");
+    const spotifyId = spotifyTrackId(readLink(row, "Spotify"), row.label);
     stationTrackCounts.set(stationName, (stationTrackCounts.get(stationName) ?? 0) + 1);
-    stationSpotifyCounts.set(stationName, (stationSpotifyCounts.get(stationName) ?? 0) + Number(spotifyUrl !== null));
+    stationSpotifyCounts.set(stationName, (stationSpotifyCounts.get(stationName) ?? 0) + Number(spotifyId !== null));
     releaseTrackCounts.set(release.id, (releaseTrackCounts.get(release.id) ?? 0) + 1);
     return {
       playlistId,
       recordingId,
       position,
-      spotifyUrl,
+      media: spotifyId ? { spotify: { id: spotifyId } } : {},
       notes: optionalText(row, "Notes"),
       sourceUrl: requiredLink(row, "Source"),
     };
@@ -233,7 +240,7 @@ async function importWorkbook(path: string): Promise<Catalog> {
   });
 
   return CatalogSchema.parse({
-    schemaVersion: 1,
+    schemaVersion: 2,
     games: [game],
     stations,
     releases,
@@ -266,6 +273,92 @@ function replaceRows<T>(
   return [...merged, ...remaining.values()];
 }
 
+function sameYouTubeMedia(a: YouTubeMedia | undefined, b: YouTubeMedia | undefined): boolean {
+  if (a === undefined || b === undefined) return a === b;
+  return a.id === b.id && a.kind === b.kind && a.start === b.start && a.end === b.end;
+}
+
+function samePlaylistTracklist(
+  existingRows: readonly Appearance[],
+  importedRows: readonly Appearance[],
+): boolean {
+  if (existingRows.length !== importedRows.length) return false;
+  const existingByPosition = new Map(existingRows.map((row) => [row.position, row.recordingId]));
+  return importedRows.every((row) => existingByPosition.get(row.position) === row.recordingId);
+}
+
+function preserveYouTubeMedia(
+  existingAppearances: readonly Appearance[],
+  importedAppearances: readonly Appearance[],
+): Appearance[] {
+  const scopeKey = (entry: Appearance) => `${entry.playlistId}\0${entry.recordingId}`;
+  const existingByScope = new Map<string, Appearance[]>();
+  const existingByPlaylist = new Map<string, Appearance[]>();
+  for (const entry of existingAppearances) {
+    const scope = scopeKey(entry);
+    const scopeRows = existingByScope.get(scope);
+    if (scopeRows) scopeRows.push(entry);
+    else existingByScope.set(scope, [entry]);
+
+    const playlistRows = existingByPlaylist.get(entry.playlistId);
+    if (playlistRows) playlistRows.push(entry);
+    else existingByPlaylist.set(entry.playlistId, [entry]);
+  }
+
+  const importedByScope = new Map<string, Appearance[]>();
+  const importedByPlaylist = new Map<string, Appearance[]>();
+  for (const entry of importedAppearances) {
+    const scope = scopeKey(entry);
+    const scopeRows = importedByScope.get(scope);
+    if (scopeRows) scopeRows.push(entry);
+    else importedByScope.set(scope, [entry]);
+
+    const playlistRows = importedByPlaylist.get(entry.playlistId);
+    if (playlistRows) playlistRows.push(entry);
+    else importedByPlaylist.set(entry.playlistId, [entry]);
+  }
+
+  const unchangedPlaylists = new Map<string, Map<number, Appearance>>();
+  for (const [playlistId, importedRows] of importedByPlaylist) {
+    const existingRows = existingByPlaylist.get(playlistId);
+    if (existingRows && samePlaylistTracklist(existingRows, importedRows)) {
+      unchangedPlaylists.set(playlistId, new Map(existingRows.map((row) => [row.position, row])));
+    }
+  }
+
+  return importedAppearances.map((entry) => {
+    const scope = scopeKey(entry);
+    const existingMatches = existingByScope.get(scope);
+    if (!existingMatches || existingMatches.length === 0) return entry;
+
+    const importedMatches = importedByScope.get(scope) ?? [];
+    let youtube: YouTubeMedia | undefined;
+
+    if (existingMatches.length === 1 && importedMatches.length === 1) {
+      youtube = existingMatches[0].media.youtube;
+    } else {
+      const exactPositionMatch = unchangedPlaylists.get(entry.playlistId)?.get(entry.position);
+      if (exactPositionMatch) {
+        youtube = exactPositionMatch.media.youtube;
+      } else if (
+        existingMatches.length === importedMatches.length
+        && existingMatches.every((row) => sameYouTubeMedia(row.media.youtube, existingMatches[0].media.youtube))
+      ) {
+        youtube = existingMatches[0].media.youtube;
+      }
+    }
+
+    if (!youtube) return entry;
+    return {
+      ...entry,
+      media: {
+        ...entry.media,
+        youtube: { ...youtube },
+      },
+    };
+  });
+}
+
 function mergeGame(catalog: Catalog, imported: Catalog): Catalog {
   const belongsToGame = (row: { gameId: string }) => row.gameId === game.id;
   const byId = (row: { id: string }) => row.id;
@@ -274,7 +367,9 @@ function mergeGame(catalog: Catalog, imported: Catalog): Catalog {
   const playlistIds = new Set(catalog.playlists.filter(usesGameStation).map(byId));
   const usesGamePlaylist = (entry: Catalog["appearances"][number]) => playlistIds.has(entry.playlistId);
   const appearanceKey = (entry: Catalog["appearances"][number]) => entry.playlistId + ":" + entry.position;
-  const removedRecordingIds = new Set(catalog.appearances.filter(usesGamePlaylist).map(({ recordingId }) => recordingId));
+  const existingGameAppearances = catalog.appearances.filter(usesGamePlaylist);
+  const mergedImportedAppearances = preserveYouTubeMedia(existingGameAppearances, imported.appearances);
+  const removedRecordingIds = new Set(existingGameAppearances.map(({ recordingId }) => recordingId));
   const retainedRecordingIds = new Set(catalog.appearances.filter((entry) => !usesGamePlaylist(entry)).map(({ recordingId }) => recordingId));
   const importedRecordingIds = new Set(imported.recordings.map(byId));
   const recordings = new Map(
@@ -289,13 +384,13 @@ function mergeGame(catalog: Catalog, imported: Catalog): Catalog {
   }
 
   return CatalogSchema.parse({
-    schemaVersion: 1,
+    schemaVersion: 2,
     games: replaceRows(catalog.games, imported.games, ({ id }) => id === game.id, byId),
     stations: replaceRows(catalog.stations, imported.stations, belongsToGame, byId),
     releases: replaceRows(catalog.releases, imported.releases, belongsToGame, byId),
     playlists: replaceRows(catalog.playlists, imported.playlists, usesGameStation, byId),
     recordings: [...recordings.values()],
-    appearances: replaceRows(catalog.appearances, imported.appearances, usesGamePlaylist, appearanceKey),
+    appearances: replaceRows(catalog.appearances, mergedImportedAppearances, usesGamePlaylist, appearanceKey),
   });
 }
 

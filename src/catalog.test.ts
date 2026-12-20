@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
-import { CatalogSchema } from "./catalog.ts";
+import { AppearanceMediaSchema, CatalogSchema, YouTubeMediaSchema, catalogWarnings } from "./catalog.ts";
 
 const catalog = CatalogSchema.parse(JSON.parse(await readFile(new URL("../data/catalog.json", import.meta.url), "utf8")));
 const gtaVi = CatalogSchema.parse(JSON.parse(await readFile(new URL("../data/gta-vi.json", import.meta.url), "utf8")));
@@ -41,15 +41,45 @@ test("invalid references and repeated positions produce validation issues", () =
   assert(paths.includes("playlists.0.releaseId"));
 });
 
-test("malformed dates and Spotify URLs are rejected", () => {
+test("malformed dates and media IDs are rejected", () => {
   const invalid = structuredClone(catalog);
   invalid.releases[0].date = "2014-02-30";
-  invalid.appearances[0].spotifyUrl = "invalid";
+  invalid.appearances[0].media = { spotify: { id: "invalid" } };
   const validation = CatalogSchema.safeParse(invalid);
   assert(!validation.success);
   const paths = validation.error.issues.map(({ path }) => path.join("."));
   assert(paths.includes("releases.0.date"));
-  assert(paths.includes("appearances.0.spotifyUrl"));
+  assert(paths.includes("appearances.0.media.spotify.id"));
+});
+
+test("media schemas reject bad IDs, invalid YouTube ranges, and unknown provider keys", () => {
+  assert(!AppearanceMediaSchema.safeParse({ spotify: { id: "too-short" } }).success);
+  assert(!AppearanceMediaSchema.safeParse({ youtube: { id: "bad", kind: "art-track" } }).success);
+  assert(!AppearanceMediaSchema.safeParse({ apple: { id: "1234567890" } }).success);
+
+  const validYoutube = YouTubeMediaSchema.safeParse({ id: "dQw4w9WgXcQ", kind: "official-video", start: 10, end: 90 });
+  assert(validYoutube.success);
+
+  const equalBounds = YouTubeMediaSchema.safeParse({ id: "dQw4w9WgXcQ", kind: "art-track", start: 30, end: 30 });
+  assert(!equalBounds.success);
+  assert(equalBounds.error.issues.some(({ path }) => path.join(".") === "end"));
+
+  const reversedBounds = YouTubeMediaSchema.safeParse({ id: "dQw4w9WgXcQ", kind: "other", start: 40, end: 20 });
+  assert(!reversedBounds.success);
+  assert(reversedBounds.error.issues.some(({ path }) => path.join(".") === "end"));
+});
+
+test("catalogWarnings flags recordings with inconsistent Spotify links", () => {
+  const sample = structuredClone(catalog);
+  const first = sample.appearances.find((appearance) => appearance.media.spotify);
+  assert(first);
+  sample.appearances.push({
+    ...structuredClone(first),
+    position: 999,
+    media: {},
+  });
+  const warnings = catalogWarnings(sample);
+  assert(warnings.some((warning) => warning.includes(first.recordingId)));
 });
 
 test("GTA VI talk stations have no setlists", () => {

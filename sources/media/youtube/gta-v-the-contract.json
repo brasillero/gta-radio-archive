@@ -1,0 +1,114 @@
+{
+  "game": "gta-v",
+  "generatedAt": "2026-12-11T20:23:14.204Z",
+  "entries": [
+    {
+      "recordingId": "recordings/98fc775056c3e016",
+      "playlistId": "gta-v/media-player/playlists/dr-dre-add8d6b2",
+      "title": "Black Privilege",
+      "artist": "Dr. Dre",
+      "youtube": {
+        "id": "Pts7DOZ5axc",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Black Privilege",
+        "channel": "Dr. Dre - Topic",
+        "checkedAt": "2026-12-11T20:23:11.980Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "The Contract studio release listed by Rockstar Games. https://www.rockstargames.com/newswire/article/39329ko7897a59/music-from-gta-online-the-contract-by-dr-dre-now-available"
+    },
+    {
+      "recordingId": "recordings/bf34419f15c64a76",
+      "playlistId": "gta-v/media-player/playlists/dr-dre-add8d6b2",
+      "title": "Diamond Mind",
+      "artist": "Dr. Dre feat. Nipsey Hustle & Ty Dolla Sign",
+      "youtube": {
+        "id": "fuKaIsi8VIQ",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Diamond Mind",
+        "channel": "Dr. Dre - Topic",
+        "checkedAt": "2026-12-11T20:23:12.282Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "The Contract studio release listed by Rockstar Games. https://www.rockstargames.com/newswire/article/39329ko7897a59/music-from-gta-online-the-contract-by-dr-dre-now-available"
+    },
+    {
+      "recordingId": "recordings/3966a1a4fd02f76e",
+      "playlistId": "gta-v/media-player/playlists/dr-dre-add8d6b2",
+      "title": "ETA",
+      "artist": "Dr. Dre feat. Anderson .Paak, Snoop Dogg & Busta Rhymes",
+      "youtube": {
+        "id": "pWDL-KbixaE",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "ETA",
+        "channel": "Dr. Dre - Topic",
+        "checkedAt": "2026-12-11T20:23:12.595Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "The Contract studio release listed by Rockstar Games. https://www.rockstargames.com/newswire/article/39329ko7897a59/music-from-gta-online-the-contract-by-dr-dre-now-available"
+    },
+    {
+      "recordingId": "recordings/f53484ed9e494bb1",
+      "playlistId": "gta-v/media-player/playlists/dr-dre-add8d6b2",
+      "title": "Fallin Up",
+      "artist": "Dr. Dre feat. THURZ & Cocoa Sarai",
+      "youtube": {
+        "id": "41BeQ7oLeHI",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Fallin Up",
+        "channel": "Dr. Dre - Topic",
+        "checkedAt": "2026-12-11T20:23:13.449Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "The Contract studio release listed by Rockstar Games. https://www.rockstargames.com/newswire/article/39329ko7897a59/music-from-gta-online-the-contract-by-dr-dre-now-available"
+    },
+    {
+      "recordingId": "recordings/bdf7b9648e458ee2",
+      "playlistId": "gta-v/media-player/playlists/dr-dre-add8d6b2",
+      "title": "The Scenic Route",
+      "artist": "Dr. Dre feat. Rick Ross & Anderson .Paak",
+      "youtube": {
+        "id": "2UBIN79T7m4",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "The Scenic Route",
+        "channel": "Dr. Dre - Topic",
+        "checkedAt": "2026-12-11T20:23:13.861Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "The Contract studio release listed by Rockstar Games. https://www.rockstargames.com/newswire/article/39329ko7897a59/music-from-gta-online-the-contract-by-dr-dre-now-available"
+    },
+    {
+      "recordingId": "recordings/fb39ce29d738a00b",
+      "playlistId": "gta-v/media-player/playlists/dr-dre-add8d6b2",
+      "title": "Gospel",
+      "artist": "Dr. Dre feat. Eminem",
+      "youtube": {
+        "id": "t-IYF3UnHbM",
+        "kind": "art-track"
+      },
+      "evidence": {
+        "oembedTitle": "Gospel",
+        "channel": "Dr. Dre - Topic",
+        "checkedAt": "2026-12-11T20:23:14.204Z",
+        "embeddable": true
+      },
+      "confidence": "high",
+      "notes": "The Contract studio release listed by Rockstar Games. https://www.rockstargames.com/newswire/article/39329ko7897a59/music-from-gta-online-the-contract-by-dr-dre-now-available"
+    }
+  ]
+}
