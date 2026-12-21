@@ -1,4 +1,5 @@
 const paths = {
+  coffee: <path d="M6 3v2m4-2v2m4-2v2M3 9h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zM17 9h2a3.5 3.5 0 0 1 0 7h-2"/>,
   radio: <><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4m8.4 0a6 6 0 0 0 0-8.4M5 5a10 10 0 0 0 0 14m14 0a10 10 0 0 0 0-14"/></>,
   games: <path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/>,
   search: <><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></>,
