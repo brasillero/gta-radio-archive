@@ -6,7 +6,7 @@ import { useEffect } from "react";
 import { homeHref, searchHref } from "@/lib/routes";
 import { BrandEmblem } from "./broadcast-graphics";
 import { Icon } from "./icon";
-import { SupportLink } from "./support-link";
+import { ProjectLinks } from "./project-links";
 
 export function ArchiveHeader({ currentGame, onSearchPage = false }: { currentGame?: string; onSearchPage?: boolean }) {
   useEffect(() => {
@@ -50,7 +50,7 @@ export function ArchiveHeader({ currentGame, onSearchPage = false }: { currentGa
           <Link href={searchHref()} aria-current={onSearchPage ? "page" : undefined} className="search-link js-only" aria-label="Find a track">
             <Icon name="search" /><span>Find a track</span>
           </Link>
-          <SupportLink />
+          <ProjectLinks />
         </div>
       </div>
     </header>

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { StructuredData } from "@/components/structured-data";
+import { gameLabel, pageMetadata } from "@/lib/seo";
 import { ArchiveHeader } from "@/components/archive-header";
 import { Dial } from "@/components/broadcast-graphics";
 import { RadioReceiver } from "@/components/radio-receiver";
@@ -24,22 +26,19 @@ export function generateStaticParams() {
   );
 }
 
-function stationSummary(station: StationView): string {
-  if (station.playlists.length > 0) {
-    return `${plural(station.playlists.length, "playlist")}, ${plural(station.trackCount, "track")}`;
-  }
-  if (station.station.kind === "custom") return "Plays music you add to the game";
-  return "No tracklist documented";
-}
-
 export async function generateMetadata({ params }: StationPageProps): Promise<Metadata> {
   const { game, station } = await params;
   const view = getStation(game, station);
   if (!view) return {};
-  return {
-    title: `${view.station.name}, ${view.game.game.name}`,
-    description: `${view.station.name} in ${view.game.game.name}: ${view.station.musicStyle}. ${stationSummary(view)}.`,
-  };
+  const { name, musicStyle, kind } = view.station;
+  const detail = view.trackCount
+    ? `Browse ${plural(view.trackCount, "track")} from ${plural(view.playlists.length, "playlist")}.`
+    : kind === "custom" ? "Play your own music in the game." : "Explore the station’s format and game modes.";
+  return pageMetadata(
+    view.href,
+    `${name}${view.trackCount ? " Tracklist" : ""} – ${gameLabel(view.game)}`,
+    `${name} in ${view.game.game.name}: ${musicStyle}. ${detail}`,
+  );
 }
 
 function navWhen(playlist: PlaylistView, multiMode: boolean): string {
@@ -185,6 +184,7 @@ export default async function StationPage({ params }: StationPageProps) {
 
   return (
     <>
+      <StructuredData trail={[{ name: game.game.name, href: game.href }, { name: station.name, href: view.href }]} />
       <ArchiveHeader currentGame={game.slug} />
       <main id="main" tabIndex={-1} className="page-wrap world-page world-page--station" data-game={game.slug}>
         <header className="world-banner world-banner--station">

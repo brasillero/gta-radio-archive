@@ -7,6 +7,7 @@ import type { StationLogo } from "@/lib/station-logo";
 import { getWorld } from "@/lib/worlds";
 import { plural } from "@/lib/format";
 import { Icon } from "./icon";
+import { ShareRadio } from "./share-radio";
 import { StationRail, gameName } from "./station-rail";
 import { TrackProgress } from "./track-progress";
 import { FRAGMENT_JUMP } from "./fragment-links";
@@ -496,6 +497,7 @@ export function Tuner({
                   aria-label="Up next" title="Up next" onClick={() => setQueueOpen(!queueOpen)}>
                   <Icon name="queue" size={23} />
                 </button>
+                <ShareRadio name={identity.name} href={identity.href} track={track} />
               </div>
             </div>
             {showVisualizer && <div className="visualizer-prompt">

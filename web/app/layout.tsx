@@ -5,8 +5,9 @@ import type { ReactNode } from "react";
 import { getArchive } from "@/lib/catalog.server";
 import { FragmentLinks } from "@/components/fragment-links";
 import { MediaPlayerHost, MediaPlayerProvider } from "@/components/media/media-session";
-import { SupportLink } from "@/components/support-link";
+import { ProjectLinks } from "@/components/project-links";
 import { searchHref } from "@/lib/routes";
+import { SITE_NAME } from "@/lib/seo";
 import { TAB_AUDIO_TEST } from "@/lib/tab-audio";
 import "./globals.css";
 import "./receiver.css";
@@ -24,9 +25,7 @@ const text = Instrument_Sans({
 });
 
 export const metadata: Metadata = {
-  title: { default: "GTA Radio Archive", template: "%s – GTA Radio Archive" },
-  description:
-    "Radio stations, playlists and tracklists from Grand Theft Auto III to Grand Theft Auto VI, with the edition changes each source documents.",
+  title: { default: SITE_NAME, template: `%s – ${SITE_NAME}` },
 };
 
 export const viewport: Viewport = {
@@ -68,7 +67,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                   Compiled from game manuals, Rockstar announcements and GTA Wiki. Every release and playlist links to its
                   sources. Not affiliated with Rockstar Games.
                 </p>
-                <SupportLink />
+                <div className="site-footer__actions">
+                  <ProjectLinks />
+                </div>
               </div>
               <nav aria-label="Footer" className="site-footer__nav">
                 <ul>
