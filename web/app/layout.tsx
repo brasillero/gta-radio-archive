@@ -5,6 +5,7 @@ import type { ReactNode } from "react";
 import { getArchive } from "@/lib/catalog.server";
 import { FragmentLinks } from "@/components/fragment-links";
 import { MediaPlayerHost, MediaPlayerProvider } from "@/components/media/media-session";
+import { SupportLink } from "@/components/support-link";
 import { searchHref } from "@/lib/routes";
 import { TAB_AUDIO_TEST } from "@/lib/tab-audio";
 import "./globals.css";
@@ -67,6 +68,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                   Compiled from game manuals, Rockstar announcements and GTA Wiki. Every release and playlist links to its
                   sources. Not affiliated with Rockstar Games.
                 </p>
+                <SupportLink />
               </div>
               <nav aria-label="Footer" className="site-footer__nav">
                 <ul>

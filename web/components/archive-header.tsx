@@ -6,6 +6,7 @@ import { useEffect } from "react";
 import { homeHref, searchHref } from "@/lib/routes";
 import { BrandEmblem } from "./broadcast-graphics";
 import { Icon } from "./icon";
+import { SupportLink } from "./support-link";
 
 export function ArchiveHeader({ currentGame, onSearchPage = false }: { currentGame?: string; onSearchPage?: boolean }) {
   useEffect(() => {
@@ -37,17 +38,20 @@ export function ArchiveHeader({ currentGame, onSearchPage = false }: { currentGa
             <Icon name="games" size={18} /> Games
           </Link>
         </nav>
-        {!onSearchPage && (
-          <Form action={searchHref()} className="quick-search js-only" role="search">
-            <button type="submit" aria-label="Find a track"><Icon name="search" /></button>
-            <input id="quick-search" name="q" type="search" aria-label="Track or artist"
-              placeholder="Search tracks or artists" autoComplete="off" spellCheck={false} />
-            <kbd>/</kbd>
-          </Form>
-        )}
-        <Link href={searchHref()} aria-current={onSearchPage ? "page" : undefined} className="search-link js-only" aria-label="Find a track">
-          <Icon name="search" /><span>Find a track</span>
-        </Link>
+        <div className="site-header__actions">
+          {!onSearchPage && (
+            <Form action={searchHref()} className="quick-search js-only" role="search">
+              <button type="submit" aria-label="Find a track"><Icon name="search" /></button>
+              <input id="quick-search" name="q" type="search" aria-label="Track or artist"
+                placeholder="Search tracks or artists" autoComplete="off" spellCheck={false} />
+              <kbd>/</kbd>
+            </Form>
+          )}
+          <Link href={searchHref()} aria-current={onSearchPage ? "page" : undefined} className="search-link js-only" aria-label="Find a track">
+            <Icon name="search" /><span>Find a track</span>
+          </Link>
+          <SupportLink />
+        </div>
       </div>
     </header>
   );
