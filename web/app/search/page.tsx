@@ -1,12 +1,10 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Suspense } from "react";
 import { ArchiveHeader } from "@/components/archive-header";
-import { FrequencyRule } from "@/components/broadcast-graphics";
 import { TrackSearch, type SearchGameOption } from "@/components/track-search";
 import { searchableSongCount, songCountForGame, songCountForMode } from "@/lib/search-index.server";
 import { getArchive } from "@/lib/catalog.server";
-import { plural } from "@/lib/format";
+import { BrowseGames } from "@/components/world-directory";
 
 export const metadata: Metadata = {
   title: "Find a track",
@@ -85,30 +83,18 @@ export default function SearchPage() {
     <>
       <ArchiveHeader onSearchPage />
       <main id="main" tabIndex={-1} className="page-wrap page--search">
-        {/*
-          Runs before the results area renders: with a query or filters in the address, room is
-          reserved for the results (and the Mode field a filter can add), so nothing below them
-          moves. A plain empty search reserves only the hint's height.
-        */}
+        {/* Match the mode selector in the static form to the game in the URL. */}
         <script
           dangerouslySetInnerHTML={{
-            __html:
-              'var p=new URLSearchParams(location.search),c=document.documentElement.classList;' +
-              'if(p.get("q")||p.get("game")||p.get("mode"))c.add("has-query");' +
-              `if(${JSON.stringify(gamesWithModes)}.indexOf(p.get("game"))>=0)c.add("has-mode");`,
+            __html: `if(${JSON.stringify(gamesWithModes)}.includes(new URLSearchParams(location.search).get("game")))document.documentElement.classList.add("has-mode");`,
           }}
         />
         <div className="page-banner page-banner--compact page-banner--search">
           <div className="shell page-intro page-intro--search">
             <h1 className="page-title">Find a track</h1>
             <p className="lede">
-              Look up any song by title or artist and see every station, edition and playlist that plays it.
+              Search by song or artist to find the station, game and edition.
             </p>
-          </div>
-          <div className="page-banner__rule">
-            <div className="shell">
-              <FrequencyRule />
-            </div>
           </div>
         </div>
         <div className="shell page">
@@ -118,31 +104,7 @@ export default function SearchPage() {
                 <TrackSearch games={options} recordingCount={recordingCount} />
               </Suspense>
             </div>
-            <nav aria-labelledby="browse-heading" className="split__side browse">
-              <h2 id="browse-heading" className="side-title">
-                Browse by game
-              </h2>
-              <ul>
-                {games.map((game, index) => (
-                  <li key={game.slug}>
-                    <Link href={game.href}>
-                      <span className="browse__index" aria-hidden="true">
-                        {index + 1}
-                      </span>
-                      <span className="browse__copy">
-                        <span className="browse__name">
-                          {game.title.series ? <span className="browse__series">{game.title.series} </span> : null}
-                          <span className="browse__distinct">{game.title.distinct}</span>
-                        </span>
-                        <span className="browse__meta">
-                          {game.launchYear}, {plural(game.stations.length, "station")}
-                        </span>
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </nav>
+            <BrowseGames games={games} />
           </div>
         </div>
       </main>

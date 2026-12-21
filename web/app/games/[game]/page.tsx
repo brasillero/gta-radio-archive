@@ -41,7 +41,7 @@ export default async function GamePage({ params }: GamePageProps) {
 
   return (
     <>
-      <ArchiveHeader currentGame={game.slug} onGamePage />
+      <ArchiveHeader currentGame={game.slug} />
       <main id="main" tabIndex={-1} className="page-wrap world-page" data-game={game.slug}>
         <header className="world-banner world-banner--game">
           <WorldScene world={game.slug} variant="hero" eager />
@@ -61,7 +61,7 @@ export default async function GamePage({ params }: GamePageProps) {
         <div className="shell world-content">
           <section aria-labelledby="stations-heading">
             <div className="world-section-heading">
-              <h2 id="stations-heading" className="section-title">Station presets</h2>
+              <h2 id="stations-heading" className="section-title">Radio stations</h2>
               {game.game.modes.length > 1 ? (
                 <nav className="world-modes" aria-label="Search by game mode">
                   {game.game.modes.map((mode) => (

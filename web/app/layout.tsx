@@ -1,14 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import {
-  Alfa_Slab_One,
-  Barlow_Condensed,
-  Bricolage_Grotesque,
-  Chakra_Petch,
-  Encode_Sans_Expanded,
-  Instrument_Sans,
-  JetBrains_Mono,
-  Righteous,
-} from "next/font/google";
+import { Barlow_Condensed, Instrument_Sans } from "next/font/google";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { getArchive } from "@/lib/catalog.server";
@@ -20,31 +11,15 @@ import "./globals.css";
 import "./receiver.css";
 import "./worlds.css";
 
-// Hold the size-adjusted fallback for the page view if a preloaded face misses first paint.
 const display = Barlow_Condensed({
-  weight: ["600", "700", "800"],
+  weight: ["700", "800"],
   subsets: ["latin", "latin-ext"],
-  display: "optional",
   variable: "--font-display",
 });
 
 const text = Instrument_Sans({
   subsets: ["latin", "latin-ext"],
-  display: "optional",
   variable: "--font-text",
-});
-
-const crt = Chakra_Petch({ weight: "700", subsets: ["latin"], display: "optional", variable: "--font-crt" });
-const cassette = Righteous({ weight: "400", subsets: ["latin"], display: "optional", variable: "--font-cassette" });
-const analog = Alfa_Slab_One({ weight: "400", subsets: ["latin"], display: "optional", variable: "--font-analog" });
-const lcd = JetBrains_Mono({ weight: "700", subsets: ["latin"], display: "optional", variable: "--font-lcd" });
-const hud = Bricolage_Grotesque({ subsets: ["latin"], display: "optional", variable: "--font-hud" });
-const leonida = Encode_Sans_Expanded({
-  weight: ["700", "800"],
-  // Latin only, like the other world faces: it is preloaded on every page, so it stays small.
-  subsets: ["latin"],
-  display: "optional",
-  variable: "--font-leonida",
 });
 
 export const metadata: Metadata = {
@@ -54,13 +29,13 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#171b24",
-  colorScheme: "light",
+  themeColor: "#101113",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   const { games } = getArchive();
-  const fonts = [display, text, crt, cassette, analog, lcd, hud, leonida].map((font) => font.variable).join(" ");
+  const fonts = [display, text].map((font) => font.variable).join(" ");
   return (
     <html lang="en" className={fonts} suppressHydrationWarning>
       <head>

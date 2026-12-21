@@ -1,63 +1,54 @@
+"use client";
+
+import Form from "next/form";
 import Link from "next/link";
-import { BrandEmblem } from "@/components/broadcast-graphics";
-import { getArchive } from "@/lib/catalog.server";
+import { useEffect } from "react";
 import { homeHref, searchHref } from "@/lib/routes";
+import { BrandEmblem } from "./broadcast-graphics";
+import { Icon } from "./icon";
 
-interface ArchiveHeaderProps {
-  /** Game whose preset is lit in the strip. */
-  currentGame?: string;
-  /** True on the game page itself, false on pages inside it. */
-  onGamePage?: boolean;
-  onSearchPage?: boolean;
-}
+export function ArchiveHeader({ currentGame, onSearchPage = false }: { currentGame?: string; onSearchPage?: boolean }) {
+  useEffect(() => {
+    function focusSearch(event: KeyboardEvent) {
+      if (event.key !== "/" || event.ctrlKey || event.metaKey || event.altKey || event.defaultPrevented) return;
+      if (event.target instanceof HTMLElement && event.target.closest("input, select, textarea, [contenteditable]")) return;
+      const field = document.querySelector<HTMLInputElement>(onSearchPage ? "#search-q" : "#quick-search");
+      if (field && field.clientWidth) {
+        event.preventDefault();
+        field.focus();
+      }
+    }
+    window.addEventListener("keydown", focusSearch);
+    return () => window.removeEventListener("keydown", focusSearch);
+  }, [onSearchPage]);
 
-/** Header for every page except the home page, which opens with the full preset bank instead. */
-export function ArchiveHeader({ currentGame, onGamePage = false, onSearchPage = false }: ArchiveHeaderProps) {
-  const { games } = getArchive();
   return (
     <header className="site-header">
       <div className="shell site-header__inner">
         <Link href={homeHref()} className="wordmark">
           <BrandEmblem />
-          <span>GTA Radio Archive</span>
+          <span>GTA Radio <span>Archive</span></span>
         </Link>
-        <nav aria-label="Games" className="preset-strip">
-          <ul>
-            {games.map((game) => {
-              const current = game.slug === currentGame;
-              return (
-                <li key={game.slug}>
-                  <Link
-                    href={game.href}
-                    className="preset-strip__key"
-                    data-game={game.slug}
-                    aria-current={current ? (onGamePage ? "page" : "true") : undefined}
-                    title={game.game.name}
-                  >
-                    {/* The full label; very narrow headers show the short one, keeping the full name for screen readers. */}
-                    <span className="preset-strip__long">{game.shortName}</span>
-                    <span className="preset-strip__short" aria-hidden="true">{shortKey(game.shortName)}</span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
+        <nav aria-label="Main">
+          <Link href={homeHref()} aria-current={!currentGame && !onSearchPage ? "page" : undefined}>
+            <Icon name="radio" /> Radio
+          </Link>
+          <Link href="/#games" aria-current={currentGame ? "true" : undefined}>
+            <Icon name="games" size={18} /> Games
+          </Link>
         </nav>
-        <Link
-          href={searchHref()}
-          className="site-header__search"
-          aria-current={onSearchPage ? "page" : undefined}
-        >
-          <span className="site-header__search-text">Find a track</span>
+        {!onSearchPage && (
+          <Form action={searchHref()} className="quick-search js-only" role="search">
+            <button type="submit" aria-label="Find a track"><Icon name="search" /></button>
+            <input id="quick-search" name="q" type="search" aria-label="Track or artist"
+              placeholder="Search tracks or artists" autoComplete="off" spellCheck={false} />
+            <kbd>/</kbd>
+          </Form>
+        )}
+        <Link href={searchHref()} aria-current={onSearchPage ? "page" : undefined} className="search-link js-only" aria-label="Find a track">
+          <Icon name="search" /><span>Find a track</span>
         </Link>
       </div>
     </header>
   );
-}
-
-/** "GTA III" → "III", "Vice City" → "VC", "San Andreas" → "SA". */
-function shortKey(name: string) {
-  if (name === "Vice City") return "VC";
-  if (name === "San Andreas") return "SA";
-  return name.replace(/^GTA /, "");
 }

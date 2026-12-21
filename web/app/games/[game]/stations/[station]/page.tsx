@@ -315,7 +315,7 @@ export default async function StationPage({ params }: StationPageProps) {
                     size="sm"
                     alt={station.name}
                   />
-                  Live setlist
+                  Tracklist
                 </h2>
               ) : null}
               {playlists.length === 0 ? (
