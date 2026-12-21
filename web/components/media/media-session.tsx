@@ -2,7 +2,6 @@
 
 import {
   createContext,
-  useCallback,
   useContext,
   useEffect,
   useRef,
@@ -11,6 +10,7 @@ import {
   type ReactNode,
   type RefObject,
 } from "react";
+import { Icon } from "../icon";
 import type { RadioTrack } from "@/lib/radio";
 import type { StationLogo } from "@/lib/station-logo";
 import {
@@ -83,7 +83,7 @@ function subscribeProvider(listener: () => void) {
 }
 
 export function noProviderTracks(label: string) {
-  return `${label} can’t play this station’s tracks, so the setlist moves on without sound.`;
+  return `No playable tracks on ${label}. Try another service or station.`;
 }
 
 function wrap(index: number, length: number) {
@@ -131,7 +131,7 @@ interface MediaSessionContextValue {
   ): RadioTrack | undefined;
   play(): void;
   pause(): void;
-  cueWithoutPlayback(stationHref: string, trackKey: string): void;
+  stop(): void;
   seek(seconds: number): void;
   selectProvider(nextId: ProviderId): void;
   syncStationTracks(stationHref: string, tracks: RadioTrack[]): void;
@@ -298,13 +298,13 @@ export function MediaPlayerProvider({ children }: { children: ReactNode }) {
     return selected;
   }
 
-  const cueWithoutPlayback = useCallback((stationHref: string, trackKey: string) => {
-    const active = sessionRef.current;
-    if (active?.stationHref !== stationHref) return;
-    const nextSession = { ...active, trackKey };
-    sessionRef.current = nextSession;
-    setSession(nextSession);
-  }, []);
+  function stop() {
+    player.destroy();
+    sessionRef.current = null;
+    setSession(null);
+    setStreamBlocked(false);
+    tell("");
+  }
 
   function play() {
     pausedRef.current = false;
@@ -384,7 +384,7 @@ export function MediaPlayerProvider({ children }: { children: ReactNode }) {
         selectInSession,
         play,
         pause,
-        cueWithoutPlayback,
+        stop,
         seek: player.seek,
         selectProvider,
         syncStationTracks,
@@ -402,7 +402,8 @@ export function useMediaSession(): MediaSessionContextValue {
 }
 
 export function MediaPlayerHost() {
-  const { provider, status, session, streamBlocked, slot } = useMediaSession();
+  const { provider, status, session, streamBlocked, slot, stop, pause, play, paused } = useMediaSession();
+  const [compact, setCompact] = useState(false);
   const mounted = status === "loading" || status === "ready";
   const activeTrack = session?.tracks.find((track) => track.id === session.trackKey);
   const externalHref = provider.id === "youtube"
@@ -420,11 +421,14 @@ export function MediaPlayerHost() {
       data-layout={provider.capabilities.layout}
       data-status={status}
       data-active={mounted && !streamBlocked}
+      data-compact={compact}
     >
       <div className="shell media-host__inner">
         <div className="media-host__head">
+          {compact && <button type="button" aria-label={paused ? "Resume playback" : "Pause playback"} onClick={paused ? play : pause}>
+            <Icon name={paused ? "play" : "pause"} size={18} />
+          </button>}
           <div className="media-host__meta">
-            <span className="media-host__label">{provider.label} player</span>
             <span className="media-host__now">
               {activeTrack && session
                 ? `${activeTrack.title} — ${activeTrack.artist} · ${session.stationName}`
@@ -433,11 +437,18 @@ export function MediaPlayerHost() {
                   : `Press Play in the radio to listen on ${provider.label}.`}
             </span>
           </div>
-          {externalHref ? (
-            <a className="media-host__link" href={externalHref} rel="external noreferrer">
+          {externalHref && !compact ? (
+            <a className="media-host__link" href={externalHref} target="_blank" rel="external noreferrer">
               {externalLabel}
             </a>
           ) : null}
+          <button type="button" aria-label={compact ? "Expand player" : "Minimize player"} title={compact ? "Expand player" : "Minimize player"}
+            onClick={() => setCompact(!compact)}>
+            <Icon name={compact ? "up" : "down"} size={18} />
+          </button>
+          <button type="button" aria-label="Stop and close player" title="Stop and close player" onClick={() => { setCompact(false); stop(); }}>
+            <Icon name="close" size={18} />
+          </button>
         </div>
         <div
           className="media-host__slot"

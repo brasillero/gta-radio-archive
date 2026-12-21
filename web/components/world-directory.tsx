@@ -8,8 +8,8 @@ import { TunePreset } from "./tune-preset";
 
 export function WorldDirectory({ games }: { games: GameView[] }) {
   return (
-    <section className="world-directory" aria-labelledby="preset-heading">
-      <h2 id="preset-heading" className="section-title">Explore the worlds</h2>
+    <section id="games" className="world-directory" aria-labelledby="preset-heading">
+      <h2 id="preset-heading" className="section-title">Browse by game</h2>
       <ul className="world-previews">
         {games.map((game) => {
           const { city, era } = getWorld(game.slug);
@@ -19,8 +19,8 @@ export function WorldDirectory({ games }: { games: GameView[] }) {
               <Link href={game.href} className="world-preview__portal">
                 <WorldScene world={game.slug} variant="card" />
                 <span className="world-preview__title">
-                  <strong>{city} <span>{era}</span></strong>
-                  <span>{game.shortName} · {plural(game.stations.length, "station")}</span>
+                  <strong>{game.shortName}</strong>
+                  <span>{city} · {era} · {plural(game.stations.length, "station")}</span>
                 </span>
               </Link>
               <ul className="world-preview__stations" aria-label={`Stations in ${game.shortName}`}>
@@ -60,5 +60,26 @@ export function WorldPresets({ game }: { game: GameView }) {
         </li>
       ))}
     </ul>
+  );
+}
+
+export function BrowseGames({ games }: { games: GameView[] }) {
+  return (
+    <nav aria-labelledby="browse-heading" className="browse">
+      <h2 id="browse-heading" className="side-title">Browse by game</h2>
+      <ul>
+        {games.map((game) => (
+          <li key={game.slug}>
+            <Link href={game.href}>
+              <WorldScene world={game.slug} variant="card" />
+              <span>
+                {game.shortName}
+                <span className="browse__meta">{game.launchYear} · {plural(game.stations.length, "station")}</span>
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
   );
 }

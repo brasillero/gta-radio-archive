@@ -1,3 +1,4 @@
+import { Icon } from "./icon";
 import Link from "next/link";
 import type { PlaylistView } from "@/lib/catalog.server";
 import { formatDate, formatList, keepPlatformsTogether, plural, UNDATED_LABEL } from "@/lib/format";
@@ -62,14 +63,14 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
               data-yt-end={youtube?.end}
             >
               <div className="track__position">
-                <button type="button" className="track__cue js-only" aria-label={`Cue ${recording.title} by ${recording.artistCredit}`}>
+                <button type="button" className="track__cue js-only" disabled={!youtube && !spotify} aria-label={`Play ${recording.title} by ${recording.artistCredit}`}>
                   <span aria-hidden="true">{appearance.position}</span>
-                  <span className="track__levels" aria-hidden="true"><i /><i /><i /></span>
+                  <Icon name="play" size={15} /><Icon name="pause" size={15} />
                 </button>
                 <noscript><span aria-hidden="true">{appearance.position}</span></noscript>
               </div>
               <div className="track__main">
-                <span className="track__on-air" aria-hidden="true">Current track</span>
+                <span className="track__feedback" role="status" />
                 <p className="track__title">
                   <span className="visually-hidden">{appearance.position}. </span>
                   {recording.title}
@@ -84,28 +85,20 @@ export function PlaylistSection({ view, showModes }: { view: PlaylistView; showM
                   <a
                     href={youtubeProvider.externalUrl(youtube)}
                     rel="external noreferrer"
-                    className="spotify-link"
+                    className="spotify-link" target="_blank"
                     aria-label={`Open on ${youtubeLabel}: ${recording.title} by ${recording.artistCredit}`}
                   >
-                    <svg className="spotify-link__icon" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false">
-                      <circle cx="10" cy="10" r="10" fill="currentColor" />
-                      <path d="M8 6.2v7.6L14 10z" fill="#FFFFFF" />
-                    </svg>
-                    <span>Open on {youtubeLabel}</span>
+                    <Icon name="youtube" /><span>YouTube</span>
                   </a>
                 ) : null}
                 {spotify ? (
                   <a
                     href={spotifyProvider.externalUrl(spotify)}
                     rel="external noreferrer"
-                    className="spotify-link"
+                    className="spotify-link" target="_blank"
                     aria-label={`Open on Spotify: ${recording.title} by ${recording.artistCredit}`}
                   >
-                    <svg className="spotify-link__icon" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false">
-                      <circle cx="10" cy="10" r="10" fill="currentColor" />
-                      <path d="M8 6.2v7.6L14 10z" fill="#FFFFFF" />
-                    </svg>
-                    <span>Open on Spotify</span>
+                    <Icon name="spotify" /><span>Spotify</span>
                   </a>
                 ) : null}
                 {!youtube && !spotify ? (

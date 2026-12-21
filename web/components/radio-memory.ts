@@ -2,7 +2,6 @@ interface RadioMemory {
   band: string;
   station: string;
   track: string | null;
-  paused: boolean;
 }
 
 const KEY = "archive-radio";
@@ -27,19 +26,17 @@ function isMemory(value: unknown): value is RadioMemory {
   return typeof value === "object" && value !== null
     && "band" in value && typeof value.band === "string"
     && "station" in value && typeof value.station === "string"
-    && "track" in value && (typeof value.track === "string" || value.track === null)
-    && "paused" in value && typeof value.paused === "boolean";
+    && "track" in value && (typeof value.track === "string" || value.track === null);
 }
 
 export function recallRadio(defaultBand: string, multi: boolean, currentHref?: string) {
   const entry: unknown = history.state?.archiveRadio;
-  const storedPause = read(`${KEY}:pause`);
-  if (isMemory(entry)) return { ...entry, paused: storedPause === null ? entry.paused : storedPause === "true" };
+  if (isMemory(entry)) return entry;
   try {
     const band = multi ? read(`${KEY}:home`) ?? defaultBand : defaultBand;
     const recent: unknown = JSON.parse(read(`${KEY}:${band}`) ?? "null");
     if (isMemory(recent) && (!currentHref || recent.station === currentHref)) {
-      return { ...recent, paused: read(`${KEY}:pause`) === "true" };
+      return recent;
     }
   } catch {
     // Ignore storage written by another build of the archive.
@@ -47,13 +44,8 @@ export function recallRadio(defaultBand: string, multi: boolean, currentHref?: s
   return null;
 }
 
-export function recallPause() {
-  return read(`${KEY}:pause`) === "true";
-}
-
 export function rememberRadio(memory: RadioMemory, multi: boolean) {
   history.replaceState({ ...history.state, archiveRadio: memory }, "");
   store(`${KEY}:${memory.band}`, JSON.stringify(memory));
-  store(`${KEY}:pause`, String(memory.paused));
   if (multi) store(`${KEY}:home`, memory.band);
 }

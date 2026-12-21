@@ -1,40 +1,7 @@
-/** Small geometric radio-tuner emblem paired with the wordmark. */
 export function BrandEmblem() {
   return (
-    <svg className="brand-emblem" viewBox="0 0 36 28" width="30" height="24" aria-hidden="true" focusable="false">
-      <rect x="1" y="2" width="34" height="24" rx="4" fill="#171b24" stroke="#FFDFAB" strokeWidth="2" />
-      <rect x="5" y="6" width="26" height="5" rx="1" fill="#55535d" />
-      <line x1="17" y1="5" x2="17" y2="12" stroke="#FFD17C" strokeWidth="2" />
-      <rect x="5" y="14" width="6" height="7" rx="1" fill="#FFD17C" />
-      <rect x="13" y="14" width="6" height="7" rx="1" fill="#FFD17C" />
-      <rect x="21" y="14" width="10" height="7" rx="1" fill="#55535d" />
-    </svg>
-  );
-}
-
-/** Crisp frequency ruler strip framing inner page banners. */
-export function FrequencyRule() {
-  const count = 48;
-  return (
-    <svg className="frequency-rule" viewBox="0 0 960 12" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-      {Array.from({ length: count + 1 }, (_, i) => {
-        const x = (i / count) * 960;
-        const tall = i % 6 === 0;
-        const med = i % 3 === 0 && !tall;
-        return (
-          <line
-            key={i}
-            x1={x}
-            y1={tall ? 0 : med ? 4 : 7}
-            x2={x}
-            y2="12"
-            stroke={tall ? "#F3C76A" : "#6F99CE"}
-            strokeWidth={tall ? 2 : 1}
-            opacity={tall ? 0.9 : 0.45}
-            vectorEffect="non-scaling-stroke"
-          />
-        );
-      })}
+    <svg className="brand-emblem" viewBox="0 0 38 34" width="38" height="34" aria-hidden="true">
+      <path d="M4 13v8m7-13v18m7-24v30m7-23v16m7-13v10" stroke="currentColor" strokeWidth="4.4" transform="translate(3) skewX(-9)" />
     </svg>
   );
 }

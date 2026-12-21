@@ -18,7 +18,7 @@ const SIZES: Readonly<Record<WorldSceneVariant, string>> = {
   hero: "100vw",
   station: "100vw",
   horizon: "100vw",
-  card: "(min-width: 670px) 50vw, 100vw",
+  card: "(min-width: 1101px) 30vw, (min-width: 651px) 50vw, 100vw",
 };
 
 /**

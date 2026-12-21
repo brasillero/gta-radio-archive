@@ -29,7 +29,7 @@ export function TunePreset({ href, name }: { href: string; name: string }) {
         tuner?.focus({ preventScroll: true });
       }}
     >
-      Tune
+      {selected ? "Tuned" : "Tune"}
     </button>
   );
 }

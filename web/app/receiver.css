@@ -1,2125 +1,360 @@
-:root {
-  --ice: #f3eee5;
-  --ink: #242635;
-  --slate: #51545f;
-  --blue: #31477a;
-  --blue-deep: #243561;
-  --blue-tint: #e9edf6;
-  --rule: #cdc7bc;
-  --rule-soft: #ded8cc;
-  --edge: #d0c8bc;
-  --lift: none;
-  --lift-raised: none;
-  --world: #ffbc6e;
-  --world-shade: #302638;
-  --world-ink: #633823;
-  --world-paper: #f8e5d1;
-  --case: #171b24;
-  --glass: #0b1015;
-  --engraving: #d4d3d1;
-  --readout-font: ui-monospace, "Courier New", monospace;
-}
-
-/* The masthead and the receiver share the same dashboard. */
-.home-hero,
-.page-banner,
-.site-header,
-.site-footer {
-  background: var(--case);
-  color: #f8f3e9;
-}
-
-
-/* The first screen: title, search and the receiver fill it exactly; the worlds start below. */
-.home-hero {
-  display: grid;
-  grid-template-rows: auto minmax(0, 1fr);
-  /*
-   * While the tab is shared, Chrome shows a bar that makes the viewport shorter; the tuner pins
-   * the hero to the height it had (--hero-pinned) so nothing inside reflows when the bar appears.
-   */
-  min-height: var(--hero-pinned, 100svh);
-  /* Viewport-relative sizes are rounded to whole pixels so the receiver lands on the pixel grid. */
-  padding-bottom: round(clamp(12px, 2.4svh, 32px), 1px);
-  border-bottom: 1px solid #7e786d;
-}
-
-
-.home-top__intro .lede,
-.quick-search__hint,
-.page-banner .lede {
-  color: #dfdde4;
-}
-
-.home-top .home-title {
-  --title-size: round(clamp(36px, 3.6vw, 68px), 1px);
-  font-size: var(--title-size);
-  letter-spacing: -0.02em;
-  line-height: round(calc(var(--title-size) * 0.95), 1px);
-  text-shadow: none;
-}
-
-/* The header's way to search matches the home search: a glass capsule with a magnifier, no gold bevel. */
-.site-header .site-header__search {
-  gap: 8px;
-  padding: 0 16px 0 14px;
-  color: #f2f3f5;
-  font-size: 14px;
-  background: rgb(14 20 28 / 0.42);
-  border: 1px solid rgb(255 255 255 / 0.16);
-  border-radius: 999px;
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.06);
-  transition: border-color 160ms ease, background-color 160ms ease;
-}
-
-.site-header .site-header__search::before {
+/* Station artwork and the game panorama share the same stage. */
+.tuner__stage { position: relative; isolation: isolate; }
+.home-horizon, .home-horizon::after { position: absolute; inset: 0; z-index: -1; }
+.home-horizon { overflow: hidden; }
+.home-horizon .world-scene { width: 72%; height: 100%; margin-left: 42%; }
+.home-horizon::after {
   content: "";
-  width: 16px;
-  height: 16px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none' stroke='%23aeb2b9' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='M11 11l3.5 3.5'/%3E%3C/svg%3E") no-repeat center;
-}
-
-.site-header .site-header__search:hover { filter: none; border-color: rgb(255 255 255 / 0.32); background: rgb(14 20 28 / 0.6); }
-
-.site-header .site-header__search[aria-current="page"] {
-  transform: none;
-  background: rgb(255 255 255 / 0.12);
-  border-color: rgb(255 255 255 / 0.4);
-  box-shadow: none;
-}
-
-/* Find a track: one glass capsule like the receiver's switches, with the field and its button inside. */
-
-.home-top .quick-search__row {
-  gap: 4px;
-  padding: 4px;
-  background: rgb(14 20 28 / 0.42);
-  border: 1px solid rgb(255 255 255 / 0.16);
-  border-radius: 999px;
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 10px 30px -18px rgb(0 0 0 / 0.7);
-  -webkit-backdrop-filter: blur(14px) saturate(1.2);
-  backdrop-filter: blur(14px) saturate(1.2);
-  transition: border-color 160ms ease, background-color 160ms ease;
-}
-
-.home-top .quick-search__row:hover { border-color: rgb(255 255 255 / 0.26); }
-
-.home-top .quick-search__row:focus-within {
-  background: rgb(14 20 28 / 0.6);
-  border-color: rgb(255 255 255 / 0.4);
-}
-
-.home-top .quick-search__row:has(.input:focus-visible) {
-  outline: 2px solid #fff;
-  outline-offset: 2px;
-}
-
-.home-top .quick-search__row .input {
-  min-height: 40px;
-  padding: 0 12px 0 38px;
-  color: #fff;
-  font-size: 15px;
-  background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none' stroke='%23aeb2b9' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='M11 11l3.5 3.5'/%3E%3C/svg%3E") no-repeat 14px center;
-  border: 0;
-  border-radius: 999px;
-  box-shadow: none;
-  cursor: text;
-  outline: none;
-}
-
-.home-top .quick-search__row .input::placeholder { color: #aeb2b9; }
-
-.home-top .quick-search__row .button {
-  min-height: 40px;
-  padding: 0 20px;
-  color: #10161d;
-  font-size: 14px;
-  background: #eef1f5;
-  border: 0;
-  border-radius: 999px;
-  box-shadow: none;
-  transition: background-color 160ms ease;
-}
-
-.home-top .quick-search__row .button:hover { filter: none; background: #fff; }
-.home-top .quick-search__row .button:active { transform: none; box-shadow: none; background: #d9dee5; }
-.home-top .quick-search__row .button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
-
-/* On a small phone the field gives its placeholder the room it needs to read in full. */
-@media (max-width: 419px) {
-  .home-top .quick-search__row .input { padding-inline: 34px 6px; font-size: 14px; background-position: 12px center; }
-  .home-top .quick-search__row .button { padding-inline: 14px; }
-}
-
-.quick-search {
-  padding: 0;
-  color: #f8f3e9;
-  align-self: end;
-  border: 0;
-  background: transparent;
-  box-shadow: none;
-  backdrop-filter: none;
-}
-.home-receiver {
-  display: flex;
-  flex-direction: column;
-  min-height: 0;
-}
-
-@media (max-width: 849px) {
-  .home-top {
-    gap: 12px;
-    padding-block: 14px 10px;
-  }
-
-  /* On a short phone the intro sentence gives its room to the receiver, so the first screen holds it. */
-  @media (max-height: 799px) {
-    .home-top__intro .lede { display: none; }
-  }
-
-  /* On a phone the field's placeholder says what the hint says; the first screen needs the room. */
-  .home-hero { padding-bottom: 12px; }
-  .quick-search__hint { display: none; }
-}
-
-
-.home-main {
-  padding-bottom: 34px;
-}
-
-.page-banner {
-  border-block: 1px solid #494857;
-}
-
-.receiver-layout {
-  display: grid;
-  gap: 16px;
-}
-
-.receiver-layout > * {
-  min-width: 0;
-}
-
-.receiver-layout .page-title {
-  font-size: clamp(36px, 5.1vw, 78px);
-  letter-spacing: -0.018em;
-}
-
-.receiver-layout .dial {
-  margin-top: 14px;
-  background: #11171e;
-  box-shadow: none;
-}
-
-.receiver-layout .breadcrumb a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-}
-
-.site-header {
-  border-bottom-color: #494857;
-}
-
-.site-header .wordmark {
-  min-width: 0;
-  white-space: normal;
-}
-
-.site-header .brand-emblem {
-  flex: none;
-}
-
-@media (max-width: 479px) {
-  .site-header__inner {
-    column-gap: 14px;
-  }
-
-  .site-header .wordmark {
-    line-height: 22px;
-  }
-}
-
-.site-footer {
-  border-top: 1px solid #494857;
-}
-
-.site-footer__inner {
-  padding-block: 20px;
-}
-
-/* Search and release records stay on paper with flat rules. */
-.page .side-card,
-.page .browse,
-.page .playlist,
-.page .station-nav,
-.page .playlist-nav,
-.page .directory-wrap,
-.page .search-form,
-.page .search-results,
-.page .empty-note,
-.page .station-about {
-  border-radius: 3px;
-  box-shadow: none;
-}
-
-.page .playlist__header,
-.page .playlist__sources,
-.page .track:nth-child(even):not(:target, [data-on-air]) {
-  background-color: #faf7f0;
-}
-
-.page .section-title {
-  letter-spacing: -0.01em;
-}
-
-.page .directory__head,
-.page .hit-head {
-  background: #34333c;
-}
-
-.page-banner--compact,
-.page-banner--off-air {
-  background: linear-gradient(100deg, #302638, #171b24 72%);
-}
-
-.page-banner--compact .page-banner__rule {
-  color: #e8b58c;
-}
-
-.page-banner--off-air .dial {
-  background: #100f15;
-}
-
-
-/*
- * The receiver. One component on every page: the home hero, beside a game title and in a
- * station page's header. It lays itself out from its own width (container "receiver"):
- *
- *   plate    world keys (or the deck's name) and the live visualizer switch
- *   screen   station | now playing | meter, then a control bar whose transport sits under the
- *            station column and whose Spotify slot sits under the now-playing column
- *   dial     every preset at its place on the scale, the needle and the station under it
- *
- * Every box that holds changing text has a fixed size, so tuning, track changes, Spotify
- * appearing and world switches never move anything.
- */
-
-/* Registered so a world switch can blend the receiver's skin instead of snapping it. */
-@property --world { syntax: "<color>"; inherits: true; initial-value: #ffbc6e; }
-@property --glass { syntax: "<color>"; inherits: true; initial-value: #0b1015; }
-@property --face-top { syntax: "<color>"; inherits: true; initial-value: #363945; }
-@property --face-bottom { syntax: "<color>"; inherits: true; initial-value: #1d2029; }
-@property --horizon-case { syntax: "<color>"; inherits: true; initial-value: #0d131a; }
-
-.tuner {
-  --tuner-text: #f5f2ec;
-  --tuner-muted: #c3c9cc;
-  --tuner-rule: color-mix(in srgb, var(--world) 20%, rgb(255 255 255 / 0.08));
-  --gutter: 14px;
-  --song-size: 24px;
-  --tile-w: 92px;
-  container: receiver / inline-size;
-  min-width: 0;
-  color: var(--tuner-text);
-  /*
-   * The case, faceplate and screen are tinted glass over a blur of what is behind the receiver,
-   * so the world's art glows through as colour and light while the text keeps its contrast.
-   */
-  --see-through: 0.26;
-  background: rgb(11 13 18 / 0.16);
-  -webkit-backdrop-filter: blur(16px) saturate(1.5);
-  backdrop-filter: blur(16px) saturate(1.5);
-  position: relative;
-  isolation: isolate;
-  padding: 4px;
-  border-radius: 18px;
-  /*
-   * Liquid glass: clear in the middle, denser and brighter towards the edges where the slab
-   * bends the light (the inner glow), with specular highlights on the top-left and bottom-right
-   * rims and a soft shadow underneath.
-   */
-  box-shadow:
-    inset 0 0 0 1px rgb(255 255 255 / 0.06),
-    0 1px 2px rgb(0 0 0 / 0.2),
-    0 24px 60px -24px rgb(0 0 0 / 0.6);
-}
-
-/*
- * ::before is the specular rim: a hairline that blazes at the top-left corner, fades along the
- * sides and flares again at the bottom-right. ::after is the gloss: a bright wash over the
- * top of the slab and a faint sweep of reflected light across it, under the controls.
- */
-.tuner::before,
-.tuner::after {
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  content: "";
-}
-
-.tuner::before {
   z-index: 1;
-  padding: 1px;
   background:
-    conic-gradient(from 210deg at 50% 50%,
-      rgb(255 255 255 / 0.04) 0deg,
-      rgb(255 255 255 / 0.38) 50deg,
-      rgb(255 255 255 / 0.06) 110deg,
-      rgb(255 255 255 / 0.03) 180deg,
-      rgb(255 255 255 / 0.18) 230deg,
-      rgb(255 255 255 / 0.04) 290deg,
-      rgb(255 255 255 / 0.04) 360deg);
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+    linear-gradient(0deg, var(--bg) 0%, #0d0e10cf 14%, transparent 55%),
+    linear-gradient(90deg, var(--bg) 42%, #0d0e10ba 52%, transparent 73%);
 }
-
-.tuner::after {
-  z-index: -1;
-  background:
-    linear-gradient(180deg, rgb(255 255 255 / 0.05) 0%, transparent 22%);
+.home-horizon .world-scene__img { object-position: 50% 32% !important; }
+.tuner__feature {
+  display: flex;
+  align-items: center;
+  gap: clamp(36px, 4vw, 82px);
+  min-height: clamp(350px, 43vh, 570px);
+  padding-block: clamp(30px, 3.9vh, 70px);
 }
-
-.tuner__face {
+.record {
   position: relative;
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr);
-  gap: 8px;
-  min-width: 0;
-  padding: 8px;
-  border-radius: 14px;
-  background: linear-gradient(color-mix(in srgb, var(--face-top) 18%, transparent), color-mix(in srgb, var(--face-bottom) 26%, transparent) 77%);
-}
-
-/* Plate: world keys on the left, the live visualizer switch on the right, one 44px row. */
-.tuner__plate {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  min-width: 0;
-  min-height: 44px;
-}
-
-.tuner__band,
-.tuner__status,
-.tuner__next-label {
-  font: 600 12px/16px var(--readout-font);
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.04em;
-}
-
-.tuner__band { padding-inline: 6px; color: #e6e4df; }
-
-/* The glass is see-through, so text on it carries a soft shadow to stay clear over bright art. */
-.tuner__screen,
-.tuner__dial,
-.tuner__plate { text-shadow: 0 1px 2px rgb(0 0 0 / 0.55); }
-
-/* The world keys: a segmented switch, each key with its world's lamp. */
-.tuner__presets {
-  display: flex;
-  min-width: 0;
-  padding: 3px;
-  border-radius: 999px;
-  /* A glass capsule, like the slab it sits on. */
-  background: rgb(255 255 255 / 0.06);
-  box-shadow:
-    inset 1px 1px 0 -0.5px rgb(255 255 255 / 0.4),
-    inset -1px -1px 0 -0.5px rgb(255 255 255 / 0.18),
-    inset 0 0 0 1px rgb(255 255 255 / 0.08),
-    0 4px 14px -6px rgb(0 0 0 / 0.45);
-}
-
-.tuner__presets button {
-  --lamp: #ccc;
-  display: inline-flex;
-  flex: 1 1 auto;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  position: relative;
-  block-size: 28px;
-  min-inline-size: 44px;
-  padding: 0 10px;
-  color: #cfd1d6;
-  background: transparent;
-  border: 0;
-  border-radius: 999px;
-  cursor: pointer;
-  font: 700 13px/16px var(--font-body);
-  white-space: nowrap;
-}
-
-/* The capsule is 34px tall like the visualizer switch; each key still takes presses over 44px. */
-.tuner__presets button::after {
-  position: absolute;
-  inset: -8px 0;
-  content: "";
-}
-
-/* A pill that slides to whichever key is under the pointer, set from --hx and --hw. */
-.tuner__presets { position: relative; isolation: isolate; }
-
-.tuner__presets::before {
-  position: absolute;
-  pointer-events: none;
-  content: "";
-  opacity: 0;
-}
-
-.tuner__presets::before {
-  z-index: -1;
-  top: 3px;
-  bottom: 3px;
-  left: 0;
-  width: var(--hw, 0px);
-  border-radius: 999px;
-  background: rgb(255 255 255 / 0.08);
-  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.1);
-  translate: var(--hx, 0px) 0;
-}
-
-.tuner__presets[data-hover="true"]::before { opacity: 1; }
-
-
-@media (prefers-reduced-motion: no-preference) {
-  .tuner__presets::before {
-    transition: translate 260ms cubic-bezier(0.3, 1.25, 0.5, 1), width 260ms cubic-bezier(0.3, 1.25, 0.5, 1), opacity 160ms ease;
-  }
-
-  .tuner__presets button { transition: color 160ms ease, background-color 260ms ease, box-shadow 260ms ease; }
-}
-
-.tuner__presets [data-world="gta-iii"] { --lamp: #82efb0; }
-.tuner__presets [data-world="gta-vice-city"] { --lamp: #ff9fdb; }
-.tuner__presets [data-world="gta-san-andreas"] { --lamp: #ffd17c; }
-.tuner__presets [data-world="gta-iv"] { --lamp: #b8e4fc; }
-.tuner__presets [data-world="gta-v"] { --lamp: #8bdaff; }
-.tuner__presets [data-world="gta-vi"] { --lamp: #ffc0a5; }
-
-.tuner__preset-led {
-  flex: none;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--lamp);
-  opacity: 0.4;
-}
-
-.tuner__preset-long { display: none; }
-
-.tuner__presets button:hover { color: #fff; }
-.tuner__presets button:hover .tuner__preset-led { opacity: 0.8; }
-
-.tuner__presets button[aria-pressed="true"] {
-  color: #fff;
-  background: color-mix(in srgb, var(--lamp) 22%, rgb(255 255 255 / 0.1));
-  box-shadow:
-    inset 1px 1px 0 -0.5px rgb(255 255 255 / 0.5),
-    inset 0 0 0 1px color-mix(in srgb, var(--lamp) 35%, transparent),
-    0 2px 8px -3px rgb(0 0 0 / 0.5);
-}
-
-.tuner__presets button[aria-pressed="true"] .tuner__preset-led {
-  opacity: 1;
-  box-shadow: 0 0 6px var(--lamp);
-}
-
-/*
- * The live visualizer switch only appears where the browser can share a tab's sound (the root
- * layout marks <html> with .tab-audio before first paint), so it never shifts the plate.
- */
-.tuner__live {
-  display: none;
-  flex: none;
-  align-items: center;
-  min-block-size: 44px;
-  margin-inline-start: auto;
-  padding: 0;
-  background: none;
-  border: 0;
-  border-radius: 999px;
-  cursor: pointer;
-}
-
-html.tab-audio .tuner__live { display: inline-flex; }
-
-/* The same glass capsule as the world keys; on, it lights like a selected key in the world's colour. */
-.tuner__live-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  block-size: 34px;
-  padding: 0 14px 0 13px;
-  white-space: nowrap;
-  color: #e6e7ea;
-  border-radius: 999px;
-  background: rgb(255 255 255 / 0.06);
-  box-shadow:
-    inset 1px 1px 0 -0.5px rgb(255 255 255 / 0.4),
-    inset -1px -1px 0 -0.5px rgb(255 255 255 / 0.18),
-    inset 0 0 0 1px rgb(255 255 255 / 0.08),
-    0 4px 14px -6px rgb(0 0 0 / 0.45);
-  font: 700 13px/16px var(--font-body);
-}
-
-/* What the meter is following, in small muted text on the label's baseline. */
-.tuner__live-text { line-height: 16px; }
-.tuner__live-icon { display: none; }
-.tuner__live-state { margin-inline-start: 3px; color: #aeb2b9; font-weight: 500; font-size: 12px; }
-.tuner__live[aria-pressed="true"] .tuner__live-state { color: color-mix(in srgb, var(--world) 70%, #fff); }
-
-.tuner__live-led {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: #ff5a4f;
-  opacity: 0.4;
-}
-
-.tuner__live:hover .tuner__live-chip { color: #fff; background: rgb(255 255 255 / 0.1); }
-.tuner__live:hover .tuner__live-led { opacity: 0.8; }
-.tuner__live:disabled { cursor: progress; }
-.tuner__live[data-state="starting"] .tuner__live-led { background: #ffb347; opacity: 1; }
-.tuner__live[aria-pressed="true"] .tuner__live-chip {
-  color: #fff;
-  background: color-mix(in srgb, var(--world) 22%, rgb(255 255 255 / 0.1));
-  box-shadow:
-    inset 1px 1px 0 -0.5px rgb(255 255 255 / 0.5),
-    inset 0 0 0 1px color-mix(in srgb, var(--world) 35%, transparent),
-    0 2px 8px -3px rgb(0 0 0 / 0.5);
-}
-.tuner__live[aria-pressed="true"] .tuner__live-led { opacity: 1; box-shadow: 0 0 6px #ff5a4f; }
-
-@media (prefers-reduced-motion: no-preference) {
-  .tuner__live-chip { transition: color 160ms ease, background-color 260ms ease, box-shadow 260ms ease; }
-}
-
-/* The display: everything the receiver shows sits behind this glass. */
-.tuner__glass {
-  position: relative;
+  place-items: center;
   isolation: isolate;
-  display: grid;
-  grid-template-rows: minmax(0, 1fr) auto;
-  overflow: clip;
-  min-width: 0;
-  color: var(--world);
-  background: var(--glass-texture, none), color-mix(in srgb, var(--glass) calc(var(--see-through) * 100%), transparent);
-  /* The screen sits into the faceplate: dark inner edge on top, a catch of light along the bottom. */
-  box-shadow:
-    inset 0 1px 3px rgb(0 0 0 / 0.35),
-    inset 0 -1px 0 rgb(255 255 255 / 0.08);
-  border-radius: 10px;
+  flex: none;
+  width: clamp(240px, min(19.5vw, 31vh), 430px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #09090b;
+  box-shadow: 0 16px 30px #0009, 0 0 0 1px #ffffff2e;
 }
-
-.tuner__glass::before,
-.tuner__glass::after {
-  position: absolute;
-  z-index: -1;
+.record::before, .record::after {
   content: "";
-  inset: 0;
-  pointer-events: none;
+  position: absolute;
   border-radius: inherit;
+  z-index: -1;
 }
-
-.tuner__glass::before {
+.record::before {
+  inset: 1%;
   background:
-    radial-gradient(ellipse at 18% 0, currentColor, transparent 62%),
-    radial-gradient(ellipse at 88% 110%, currentColor, transparent 50%);
-  opacity: 0.11;
+    repeating-radial-gradient(circle closest-side, #0003 0 .6px, #ffffff0d 1px, transparent 1.9px, #0006 2.6px),
+    repeating-conic-gradient(from -28deg, #09090c 0deg, #222224 18deg, #101012 38deg, #0a0a0c 70deg, #343538 123deg, #606166 130deg, #17181a 146deg, #09090c 180deg);
+  box-shadow: inset 0 0 0 1px #ffffff29;
+  animation: spin 18s linear infinite paused;
 }
-
-/*
- * Tuning interference: the screen's fine scan lines and broad vertical bands, drifting at
- * different speeds while the receiver searches. Each tune starts them at a random point
- * (--static-shift, set by the tuner), so no two sweeps look alike.
- */
-.tuner__glass::after {
-  opacity: 0;
-  background:
-    repeating-linear-gradient(0deg, transparent 0 2px, currentColor 2px 3px, transparent 3px 7px),
-    repeating-linear-gradient(92deg, transparent 0 11px, #212431 11px 29px, transparent 29px 48px);
+.record::after { inset: 19%; background: #101012; box-shadow: 0 0 0 1px #ffffff29, 0 0 0 7px #050507, 0 0 0 8px #ffffff2e; }
+.tuner[data-playing=true] .record::before { animation-play-state: running; }
+.record .station-logo {
+  width: 60%;
+  height: 60%;
+  padding: 5%;
+  border-radius: 50%;
+  box-shadow: none;
 }
+.record .station-logo[data-plate=dark] { background: #121214; }
+[data-station$="/gta-v/stations/radio-los-santos/"] .record .station-logo { padding: 0; background: black; }
+@keyframes spin { to { transform: rotate(1turn); } }
+@keyframes appear { from { opacity: .45; } }
+.home-horizon, .record .station-logo { animation: appear .35s ease-out; }
 
-.tuner[data-seeking="true"] .tuner__glass::after { opacity: 0.08; }
-
-/* The screen. On a phone: station and meter, then now playing, then the controls. */
-.tuner__screen {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 52px;
-  grid-template-areas:
-    "id meter"
-    "now now"
-    "ctl ctl";
-  gap: 16px 12px;
-  min-width: 0;
-  min-height: 0;
-  padding: var(--gutter);
-}
-
-/*
- * Station: logo tile, then name, frequency and style. The name links to the station's page. The
- * tile's top lines up with the other columns' labels.
- */
-.tuner__identity {
-  grid-area: id;
-  display: grid;
-  grid-template-columns: var(--tile-w) minmax(0, 1fr);
-  column-gap: 12px;
-  align-content: start;
-  min-width: 0;
-  color: inherit;
-  text-decoration: none;
-  border-radius: 8px;
-}
-
-.tuner__identity > * { grid-column: 2; min-width: 0; }
-
-.tuner__meta {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  min-width: 0;
-  height: 42px;
-}
-
-.tuner__meta:has(.tuner__jump) { height: 60px; }
-
-.tuner__meta > * { flex: none; }
-.tuner__identity > .tuner__tile { grid-column: 1; grid-row: 1 / -1; align-self: center; }
-
-.tuner__tile {
-  display: grid;
-  width: var(--tile-w);
-  aspect-ratio: 3 / 2;
-}
-
-.station-logo--tuner {
-  width: 100%;
-  height: 100%;
-  padding: 7%;
-  border-radius: 8px;
-}
-
-.tuner__code {
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-  color: var(--world);
-  white-space: nowrap;
-  border: 1px solid var(--tuner-rule);
-  border-radius: 8px;
-  background: rgb(0 0 0 / 0.28);
-  font: 700 calc(var(--tile-w) * 0.24)/1 var(--readout-display);
-  letter-spacing: -0.02em;
-  font-variant-numeric: tabular-nums;
-}
-
-.tuner[data-game="gta-iii"] .tuner__code { text-shadow: 0 0 8px #39ff8f55; }
-
+.tuner__identity { max-width: min(52vw, 860px); text-shadow: 0 2px 14px #0005; }
+.location, .tuner__style { display: inline-flex; align-items: center; gap: 10px; }
+.location { color: var(--gold); font-size: clamp(16px, 1.05vw, 20px); font-weight: 650; }
+.location:hover { color: white; }
+.tuner__identity i { height: 4px; width: 4px; border-radius: 100%; background: currentColor; opacity: .78; flex: none; margin-inline: 3px; }
 .tuner__station {
-  overflow: hidden;
-  align-self: start;
-  max-width: 100%;
-  color: var(--tuner-text);
-  font: 700 16px/22px var(--font-body);
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.tuner__style {
-  overflow: hidden;
-  color: var(--tuner-muted);
-  font: 500 13px/18px var(--font-body);
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-/* The frequency leads the style line, in the receiver's readout face. */
-.tuner__frequency {
-  margin-inline-end: 8px;
-  color: color-mix(in srgb, var(--world) 72%, #fff);
-  font: 600 12px/1 var(--readout-font);
-  letter-spacing: 0.04em;
-}
-
-a.tuner__station { text-decoration: none; }
-
-a.tuner__station:hover,
-a.tuner__station:focus-visible {
-  color: var(--world);
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
-}
-
-a.tuner__station:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: 2px; }
-
-/* Now playing: status, title, artist; on a tall screen, what comes next. */
-.tuner__program {
-  grid-area: now;
-  display: grid;
-  /* Status, then title and artist (sized by their one line each), then the meter's area. */
-  grid-template-rows: 16px auto minmax(0, 1fr);
-  row-gap: 12px;
-  align-content: start;
-  min-width: 0;
-}
-
-/*
- * The lamp sits inline on the label's baseline, raised so its middle is the middle of the
- * capitals (0.5cap) in whichever monospace face the system picks, since each one puts its
- * capitals at a different height in the line.
- */
-.tuner__status {
-  display: block;
-  white-space: nowrap;
-  color: color-mix(in srgb, var(--world) 72%, #fff);
   text-transform: uppercase;
+  margin: 14px 0 18px;
+  font: 800 clamp(56px, 5.4vw, 105px)/.96 var(--font-head);
+  letter-spacing: -.018em;
+  text-wrap: balance;
 }
+.tuner__station[data-long=true] { font-size: clamp(42px, 4.1vw, 78px); }
+.tuner__style { display: flex; flex-wrap: wrap; font-size: clamp(17px, 1.1vw, 21px); color: #eeeef1; }
+.tracklist-link { margin-top: 30px; min-height: 46px; backdrop-filter: blur(12px); text-shadow: none; }
 
-/*
- * Preset lamps sit on the middle of their label's capitals, which is half a pixel above the
- * middle of its line box: flex centres the lamp on the line, and -1px of top margin lifts it 0.5px.
- */
-.tuner__preset-led { margin-top: -1px; }
-
-.tuner__status-led {
-  display: inline-block;
-  margin-inline-end: 8px;
-  vertical-align: calc(0.5cap - 3px);
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: currentColor;
-  opacity: 0.45;
+/* Shared playback controls */
+.deck {
+  --space: clamp(18px, 2.1vw, 44px);
+  border-radius: 18px;
+  background: linear-gradient(110deg, #202125ed, #1b1b1fda);
+  backdrop-filter: blur(22px);
+  border: 1px solid #ffffff24;
+  box-shadow: 0 12px 40px #0003;
+  container: deck / inline-size;
 }
-
-.tuner[data-playing="true"] .tuner__status-led { opacity: 1; box-shadow: 0 0 8px currentColor; }
-
-.tuner__now {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  min-width: 0;
-  min-height: 0;
-}
-
-.tuner__song,
-.tuner__artist {
-  min-width: 0;
-  flex: none;
-  overflow: auto;
-  overflow-wrap: anywhere;
-  scrollbar-width: none;
-}
-
-/*
- * The title is always one line. Every world's display face is drawn at the same cap height
- * (font-size-adjust), so a title is the same size in every world. The box clips only sideways, so
- * accents and descenders reach past the line and the artist can sit close under the title. A title wider
- * than the line scrolls by as a marquee: two copies side by side, the track sliding one copy's
- * width, pausing at the start of each pass, with the edges fading out.
- */
-.tuner__song {
-  display: block;
-  overflow: clip visible;
-  color: var(--world);
-  font: 700 var(--song-size)/1.12 var(--readout-display);
-  font-size-adjust: cap-height 0.7;
-  letter-spacing: -0.02em;
-  white-space: nowrap;
-}
-
-.tuner__song-track { display: inline-flex; }
-.tuner__song-run { flex: none; }
-.tuner__song[data-marquee="true"] .tuner__song-run { padding-inline-end: 1.5em; }
-
-.tuner__song[data-marquee="true"] {
-  -webkit-mask-image: linear-gradient(90deg, #000 0 calc(100% - 3em), transparent);
-  mask-image: linear-gradient(90deg, #000 0 calc(100% - 3em), transparent);
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .tuner__song[data-marquee="true"] .tuner__song-track {
-    animation: marquee var(--marquee-time, 10s) linear infinite;
-  }
-
-  .tuner__song[data-marquee="true"]:hover .tuner__song-track { animation-play-state: paused; }
-}
-
-/* Without motion a long title is cut with an ellipsis; its full name is in the tooltip. */
-@media (prefers-reduced-motion: reduce) {
-  .tuner__song[data-marquee="true"] { -webkit-mask-image: none; mask-image: none; }
-  .tuner__song[data-marquee="true"] .tuner__song-track { display: block; overflow: hidden; text-overflow: ellipsis; }
-  .tuner__song[data-marquee="true"] .tuner__song-run + .tuner__song-run { display: none; }
-}
-
-@keyframes marquee {
-  0%, 18% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
-
-.tuner__artist {
-  color: var(--tuner-text);
-  font: 600 17px/24px var(--font-body);
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.tuner__song:focus-visible,
-.tuner__artist:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
-
-/* "Show in setlist" takes the station-page link's place; its target reaches past its 16px row. */
-.tuner .tuner__jump {
-  display: inline-flex;
-  align-items: center;
-  justify-self: start;
-  gap: 6px;
-  min-height: 44px;
-  margin-block: -14px;
-  color: var(--world);
-  font: 600 12px/16px var(--readout-font);
-  white-space: nowrap;
-  text-underline-offset: 3px;
-}
-
-/*
- * Up next: its own column on a wide receiver, beside now playing. Each entry is the title over
- * its artist; the column shows as many as its height holds (it is a size container, "next").
- */
-.tuner__next {
-  grid-area: next;
-  display: none;
-  align-content: start;
-  row-gap: 12px;
-  min-width: 0;
-  min-height: 0;
-  padding-left: var(--next-pad);
-  border-left: 1px solid var(--tuner-rule);
-}
-
-.tuner__next-label { color: var(--tuner-muted); text-transform: uppercase; }
-
-.tuner__next ol {
-  display: grid;
-  grid-auto-rows: 44px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.tuner__next li {
-  display: none;
-  grid-template-columns: 24px minmax(0, 1fr);
-  grid-template-rows: 20px 18px;
-  align-content: start;
-  min-width: 0;
-}
-
-.tuner__next li > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.tuner__next .tuner__next-n { grid-row: 1; color: var(--world); font: 600 12px/20px var(--readout-font); }
-.tuner__next-title { grid-column: 2; color: var(--tuner-text); font: 600 15px/20px var(--font-body); }
-.tuner__next-artist { grid-column: 2; color: var(--tuner-muted); font: 500 13px/18px var(--font-body); }
-
-/*
- * The level meter is a canvas (drawn by receiver-meter.tsx) in a fixed box, so nothing moves
- * when it starts drawing. Its colours come from the world: --meter-low at the foot of each bar,
- * --meter-high at the top, --meter-peak for the falling caps and --meter-glow around lit
- * segments. It sits in now playing, under the title, and never sizes anything: it is positioned
- * absolutely (the canvas takes its drawn size as its natural size, so in flow it would feed back
- * into the row it fills). On a phone it is a strip at the end of the status line.
- */
-.tuner__program { position: relative; }
-
-.tuner__meter {
-  position: absolute;
-  inset: 0 0 auto auto;
-  width: 72px;
-  height: 16px;
-  display: block;
-  color: var(--world);
-  --meter-low: var(--world);
-  --meter-high: #fff6e4;
-  --meter-peak: #ffffff;
-  --meter-glow: color-mix(in srgb, var(--world) 70%, transparent);
-}
-
-.tuner[data-game="gta-iii"] .tuner__meter { --meter-low: #1fc46a; --meter-high: #c6ffd8; --meter-peak: #effff4; --meter-glow: #39ff8f99; }
-.tuner[data-game="gta-vice-city"] .tuner__meter { --meter-low: #3fd9c4; --meter-high: #ff8fd0; --meter-peak: #fff0fa; --meter-glow: #ff6fc890; }
-.tuner[data-game="gta-san-andreas"] .tuner__meter { --meter-low: #e8862e; --meter-high: #ffd98f; --meter-peak: #fff2d4; --meter-glow: #ffb3478f; }
-.tuner[data-game="gta-iv"] .tuner__meter { --meter-low: #5fb8e3; --meter-high: #e8f7ff; --meter-peak: #ffffff; --meter-glow: #8fd3ff80; }
-.tuner[data-game="gta-v"] .tuner__meter { --meter-low: #2f8cff; --meter-high: #b8ecff; --meter-peak: #ffffff; --meter-glow: #45b4ff8f; }
-.tuner[data-game="gta-vi"] .tuner__meter { --meter-low: #64d9c6; --meter-high: #ffae8c; --meter-peak: #fff3e5; --meter-glow: #ff9b7788; }
-
-/* Control bar: transport keys, then the Spotify slot and its status line. */
-.tuner__controls {
-  grid-area: ctl;
-  display: grid;
-  gap: 12px;
-  align-items: start;
-  min-width: 0;
-  padding-top: 16px;
-  border-top: 1px solid var(--tuner-rule);
-}
-
-.tuner__transport {
+.deck__row, .deck__station, .tuner__transport, .tuner__providers, .deck__tools, .track-progress {
   display: flex;
   align-items: center;
-  gap: 10px;
-  min-width: 0;
 }
-
-/* Beside the Spotify slot the keys share its 80px line, so their centres meet. */
-@container receiver (min-width: 640px) {
-  .tuner__transport { height: 80px; }
-}
-
-.tuner__transport button {
-  display: grid;
-  place-items: center;
-  flex: none;
-  inline-size: 44px;
-  block-size: 44px;
-  padding: 0;
-  color: var(--tuner-text);
-  background: rgb(255 255 255 / 0.05);
-  border: 1px solid rgb(255 255 255 / 0.2);
-  border-radius: 50%;
-  cursor: pointer;
-}
-
+.deck__row { gap: var(--space); padding: clamp(20px, 2.5vh, 34px) var(--space); }
+.tuner__transport { gap: clamp(6px, .8vw, 16px); }
+.tuner__transport button, .deck__tools button, .stations__actions button { width: 44px; height: 44px; border-radius: 50%; }
 .tuner__transport .tuner__play {
-  inline-size: 56px;
-  block-size: 56px;
-  color: #0b0d12;
-  background: var(--world);
-  border-color: var(--world);
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--world) 16%, transparent), 0 6px 18px -8px var(--world);
+  width: clamp(58px, 3.6vw, 70px);
+  height: auto;
+  aspect-ratio: 1;
+  background: var(--gold);
+  color: #0f0f10;
 }
-
-.tuner__transport button:hover { color: var(--world); border-color: var(--world); background: color-mix(in srgb, var(--world) 12%, transparent); }
-.tuner__transport .tuner__play:hover { color: #0b0d12; background: color-mix(in srgb, var(--world) 80%, #fff); }
-.tuner__transport button:active { transform: translateY(1px); }
-.tuner__transport button:disabled { opacity: 0.4; cursor: default; transform: none; }
-
-.tuner__transport svg { width: 18px; height: 18px; fill: currentColor; }
-.tuner__transport .tuner__play svg { width: 22px; height: 22px; }
-
-/* Shapes follow the deck: rounded CRT keys, square LCD keys, the cassette's pill. */
-.tuner[data-game="gta-iii"] .tuner__transport button { border-radius: 14px / 12px; }
-.tuner[data-game="gta-san-andreas"] .tuner__transport button { border-radius: 6px; box-shadow: inset 0 -3px rgb(0 0 0 / 0.35); }
-.tuner[data-game="gta-iv"] .tuner__transport button { border-radius: 4px; }
-.tuner[data-game="gta-v"] .tuner__transport button { border-radius: 6px 16px 6px 16px; }
-.tuner[data-game="gta-vi"] .tuner__transport button { border-radius: 12px; }
-
-/*
- * The Spotify slot is held at the embed's own height (80px) from first paint. Before Play it
- * says what Play does; Play swaps the official player into the same box.
- */
-/*
- * The status line has a fixed height wherever it is, so a message appearing never moves the
- * dial: two lines on a phone, one line under the slot on a mid-size receiver (44px where it
- * shares the row with "Show in setlist"), up to three lines beside the slot on a wide one.
- */
-.tuner__deck {
-  display: grid;
-  grid-template-rows: 80px 32px;
-  row-gap: 8px;
-  align-items: center;
-  min-width: 0;
-}
-
-.tuner__stream {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 8px;
-  min-width: 0;
-  height: 80px;
-  padding: 10px 14px;
-  background: rgb(0 0 0 / 0.32);
-  border: 1px solid var(--tuner-rule);
-  border-radius: 12px;
-}
-
-.tuner__providers {
-  display: inline-flex;
-  align-self: flex-start;
-  max-width: 100%;
-  padding: 2px;
-  border-radius: 999px;
-  background: rgb(255 255 255 / 0.06);
-  box-shadow:
-    inset 1px 1px 0 -0.5px rgb(255 255 255 / 0.32),
-    inset 0 0 0 1px rgb(255 255 255 / 0.08);
-}
-
-.tuner__providers button {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  block-size: 26px;
-  padding: 0 11px;
-  color: #cfd1d6;
-  background: transparent;
-  border: 0;
-  border-radius: 999px;
-  cursor: pointer;
-  font: 700 12px/16px var(--font-body);
-  white-space: nowrap;
-}
-
-.tuner__providers button::after {
-  position: absolute;
-  inset: -9px 0;
-  content: "";
-}
-
-.tuner__provider-led {
-  flex: none;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--world);
-  opacity: 0.35;
-}
-
-.tuner__providers button:hover { color: #fff; }
-.tuner__providers button:hover .tuner__provider-led { opacity: 0.75; }
-
-.tuner__providers button[aria-pressed="true"] {
-  color: #fff;
-  background: color-mix(in srgb, var(--world) 22%, rgb(255 255 255 / 0.1));
-  box-shadow:
-    inset 1px 1px 0 -0.5px rgb(255 255 255 / 0.45),
-    inset 0 0 0 1px color-mix(in srgb, var(--world) 35%, transparent);
-}
-
-.tuner__providers button[aria-pressed="true"] .tuner__provider-led {
-  opacity: 1;
-  box-shadow: 0 0 6px var(--world);
-}
-
-.tuner__standby {
-  min-width: 0;
-  margin: 0;
-  overflow: hidden;
-  color: var(--tuner-muted);
-  font: 500 13px/18px var(--font-body);
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.tuner__message {
-  min-width: 0;
+.tuner__transport .tuner__play:enabled:hover { color: #0f0f10; background: #ffcf64; transform: scale(1.05); }
+.tuner__now { flex: 0 1 clamp(190px, 20%, 350px); min-width: 0; }
+.tuner__now > * { display: block; white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+.tuner__song { font-size: clamp(19px, 1.25vw, 24px); line-height: 1.35; }
+.tuner__song[data-long=true] {
   display: -webkit-box;
-  overflow: hidden;
-  margin: 0;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
-  color: var(--tuner-muted);
-  font: 500 12px/16px var(--font-body);
+  white-space: normal;
+  font-size: clamp(16px, 1.05vw, 19px);
+  line-height: 1.2;
 }
-
-/*
- * The dial. Each preset has a mark at its place on the scale: the station's logo (or its code)
- * where every preset has room for one, a pip where it has not. Tiles share the width evenly
- * (--count presets), so a world with ten stations gets big tiles and one with twenty-seven gets
- * small ones. The range input lies over the whole dial; its thumb is as wide as a mark, so a
- * mark's centre is exactly where the input puts that preset.
- */
-.tuner__dial {
-  container: dial / inline-size;
-  padding: 10px var(--gutter) 6px;
-  border-top: 1px solid var(--tuner-rule);
-  background: rgb(0 0 0 / 0.2);
+.tuner__artist { color: var(--muted); margin-top: 4px; }
+.tuner__artist em { color: var(--gold); font-style: normal; font-weight: 550; }
+.deck__progress { flex: 1; min-width: 0; position: relative; }
+.track-progress { gap: 14px; color: #c9c9cc; font: 14px/1.4 ui-monospace, monospace; }
+.waveform { flex: 1; height: 44px; position: relative; }
+.waveform svg, .waveform input, .tuner__meter { position: absolute; inset: 0; width: 100%; height: 100%; }
+.waveform svg { fill: #77777e; }
+.waveform svg + svg { fill: var(--gold); }
+.waveform input { margin: 0; opacity: 0; cursor: pointer; }
+.waveform:has(input:focus-visible) { outline: 2px solid var(--gold); }
+.waveform:has(input:hover) svg:first-child { fill: var(--muted); }
+.tuner__meter {
+  --meter-low: #ffbf39;
+  --meter-high: #ffe7ae;
+  --meter-glow: transparent;
+  --meter-reflection: 0;
+  top: -17px;
+  height: 32px;
+  left: 15%;
+  width: 70%;
 }
+.tuner__meter + .track-progress { transform: translateY(12px); }
+.tuner__meter + .track-progress .waveform svg { height: 10px; top: 17px; }
+.tuner__providers { flex: none; background: #0e0f12a8; border-radius: 10px; padding: 4px; }
+.tuner__providers button { color: var(--muted); font-weight: 600; padding: 0 14px; height: 40px; border-radius: 7px; font-size: 15px; }
+.tuner__providers button[aria-pressed=true] { background: #36373c; color: white; }
+[data-provider=youtube] svg { color: #ff4949; }
+[data-provider=spotify] svg { color: #34d66b; }
+.deck__tools { gap: 6px; border-left: 1px solid var(--line); padding-left: calc(var(--space) * .65); }
+.deck__tools button:is([aria-expanded=true], [aria-pressed=true]) { color: var(--gold); background: #ffffff12; }
+html:not(.tab-audio) .tuner__live { display: none; }
+.tuner__message { padding: 0 var(--space) 18px; color: #ffdc91; }
+.tuner__message button { text-decoration: underline; }
+.queue { margin: 0 var(--space) 20px; border-top: 1px solid var(--line); }
+.queue h3 { font: 700 24px var(--font-head); text-transform: uppercase; padding-block: 16px 10px; }
+.queue ol { overflow-y: auto; max-height: 240px; }
+.queue button { text-align: left; justify-content: start; width: 100%; padding: 12px; gap: 16px; }
+.queue button:hover { background: var(--hover); }
+.queue span { color: var(--muted); }
+.deck__station { margin: 0 22px; padding: 18px 0; border-bottom: 1px solid var(--line); gap: 14px; font-weight: 650; }
+.deck__station > :last-child:not(:nth-child(2)) { margin-left: auto; color: var(--gold); font-size: 14px; }
 
-/*
- * --room is the height every world's tiles get at this width (the size a 12-station world's
- * tiles have), so the dial is the same height in every world and switching never resizes it.
- */
-.tuner__dial-inner {
-  --slot: calc(100cqw / (var(--count) + 1));
-  --mark-w: 12px;
-  --mark-h: 12px;
-  --room: 12px;
-  --edge: 9px;
-  position: relative;
-  height: calc(var(--room) + 46px);
+/* Select a game, then a station. */
+.stations { margin-top: clamp(38px, 5.2vh, 72px); }
+.stations__head, .tuner__presets, .stations__actions { display: flex; align-items: center; }
+.stations__head { gap: clamp(20px, 2.7vw, 64px); margin-bottom: 24px; }
+.tuner__presets { gap: 5px; }
+.tuner__presets button {
+  font-size: clamp(15px, .95vw, 17px);
+  font-weight: 600;
+  min-height: 40px;
+  padding: 0 clamp(14px, 1.15vw, 26px);
+  color: var(--muted);
+  border-radius: 22px;
+  white-space: nowrap;
 }
-
-/* The scale is a container, so the needle can slide by a share of its width (100cqw). */
-.tuner__scale {
-  container: scale / inline-size;
-  position: absolute;
-  inset: 0 var(--edge);
-  color: var(--tuner-muted);
-}
-
-.tuner__marks {
-  position: absolute;
-  inset: calc(var(--room) - var(--mark-h)) 0 auto;
-  height: var(--mark-h);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.tuner__mark {
-  position: absolute;
-  top: 0;
+.tuner__presets button:hover { background-color: var(--hover); }
+.tuner__presets button[aria-pressed=true] { background: var(--gold); color: var(--bg); }
+.stations__actions { margin-left: auto; gap: 10px; }
+.stations__actions a { font-weight: 550; margin-right: 12px; }
+.stations__actions button { width: 40px; height: 40px; background: var(--panel); border: 1px solid var(--line); }
+.station-rail {
+  --visible: 7;
+  --gap: clamp(12px, 1vw, 20px);
   display: grid;
-  place-items: center;
-  width: var(--mark-w);
-  height: var(--mark-h);
-  translate: -50% 0;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% + var(--gap)) / var(--visible) - var(--gap));
+  gap: var(--gap);
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding-block: 5px;
 }
-
-.tuner__mark > * { display: none; }
-
-.tuner__mark::before {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: currentColor;
-  opacity: 0.55;
-  content: "";
-}
-
-.tuner__mark[data-under="true"]::before { opacity: 1; background: var(--world); }
-.tuner__mark[data-tuned="true"]::before {
-  width: 10px;
-  height: 10px;
-  opacity: 1;
-  background: var(--world);
-  box-shadow: 0 0 8px var(--world);
-}
-
-.tuner__mark .station-logo {
-  width: 100%;
-  height: 100%;
-  padding: 8%;
-  border-radius: 5px;
-}
-
-.tuner__mark-code {
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
-  color: var(--tuner-text);
-  border: 1px solid rgb(255 255 255 / 0.3);
-  border-radius: 5px;
-  background: rgb(0 0 0 / 0.4);
-  font: 700 clamp(9px, calc(var(--mark-h) * 0.32), 15px)/1 var(--readout-font);
-  white-space: nowrap;
-}
-
-/* Tiles recede until they are under the needle; the tuned one is lit and outlined. */
-.tuner__mark > .station-logo,
-.tuner__mark > .tuner__mark-code { opacity: 0.55; filter: saturate(0.7); }
-.tuner__mark[data-under="true"] > :not(.tuner__mark-name),
-.tuner__mark[data-tuned="true"] > :not(.tuner__mark-name) { opacity: 1; filter: none; }
-.tuner__mark[data-tuned="true"] > :not(.tuner__mark-name) {
-  outline: 2px solid var(--world);
-  outline-offset: 2px;
-  box-shadow: 0 0 16px -2px var(--world);
-}
-
-.tuner__ticks {
-  position: absolute;
-  inset: calc(var(--room) + 8px) 0 auto;
-  height: 10px;
-  border-block-start: 1px solid currentColor;
-  background:
-    repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 100%) 0 0 / 5% 100% repeat-x,
-    repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 100%) 0 0 / 1% 50% repeat-x;
-  opacity: 0.45;
-}
-
-.tuner__needle {
-  position: absolute;
-  top: calc(var(--room) + 2px);
-  left: 0;
-  width: 2px;
-  height: 20px;
-  margin-left: -1px;
-  color: var(--world);
-}
-
-.tuner[data-game="gta-san-andreas"] .tuner__needle { color: #ff974e; }
-.tuner[data-game="gta-iv"] .tuner__needle { color: #ffab6b; }
-.tuner[data-game="gta-v"] .tuner__needle { color: #ff9978; }
-.tuner[data-game="gta-vi"] .tuner__needle { color: #ffae8c; }
-.tuner[data-game="gta-vice-city"] .tuner__ticks { color: #7cead9; }
-.tuner[data-game="gta-san-andreas"] .tuner__ticks { color: #ffeac1; }
-.tuner[data-game="gta-vi"] .tuner__ticks { color: #a6e7d9; }
-
-.tuner__needle::before {
-  position: absolute;
-  inset: 0;
-  background: currentColor;
-  box-shadow: 0 0 7px currentColor;
-  content: "";
-}
-
-.tuner__needle::after {
-  position: absolute;
-  inset: auto auto -5px -4px;
-  width: 10px;
-  height: 6px;
-  background: currentColor;
-  clip-path: polygon(50% 0, 100% 100%, 0 100%);
-  content: "";
-}
-
-/* The name under the needle, centred on it and kept inside the scale at either end. */
-.tuner__needle-label {
-  position: absolute;
-  top: calc(var(--room) + 26px);
-  left: 0;
-  width: 0;
-  display: flex;
-  justify-content: center;
-  color: var(--world);
-  font: 700 12px/18px var(--readout-font);
-  white-space: nowrap;
-}
-
-.tuner__mark-name {
-  position: absolute;
-  top: calc(var(--mark-h) + 26px);
-  left: 50%;
-  max-width: calc(var(--slot) - 8px);
-  overflow: hidden;
-  color: var(--tuner-muted);
-  font: 600 12px/18px var(--font-body);
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  translate: -50% 0;
-}
-
-.tuner__mark[data-under="true"] > .tuner__mark-name,
-.tuner__mark[data-tuned="true"] > .tuner__mark-name { color: var(--world); font-weight: 700; }
-
-.tuner__range {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  margin: 0;
-  appearance: none;
-  background: transparent;
-  border: 0;
-  border-radius: 4px;
-  cursor: ew-resize;
-  touch-action: pan-y;
-}
-
-.tuner__range:focus-visible,
-.tuner button:focus-visible,
-.tuner a:focus-visible {
-  outline: 2px solid #fff4d9;
-  outline-offset: 2px;
-}
-
-.tuner__range::-webkit-slider-runnable-track { height: 100%; background: transparent; }
-
-.tuner__range::-webkit-slider-thumb {
-  appearance: none;
-  width: calc(2 * var(--edge));
-  height: 100%;
-  background: transparent;
-}
-
-.tuner__range::-moz-range-thumb {
-  width: calc(2 * var(--edge));
-  height: 100%;
-  border: 0;
-  background: transparent;
-}
-
-/*
- * Tiles once every preset has about 40px: the room is what a 12-station world's tile needs,
- * capped at 88px wide. Densities: s up to 12 presets, m up to 19, l up to 23, xl up to 27.
- */
-@container dial (min-width: 500px) {
-  .tuner__dial-inner {
-    --room: round(calc(min(88px, 100cqw / 13 * 0.82) * 0.62), 1px);
-    --mark-w: min(88px, var(--slot) * 0.82);
-    --mark-h: calc(var(--mark-w) * 0.62);
-    /* The ends are inset for the widest tile any world has here, so switching never moves them. */
-    --edge: calc(min(88px, 100cqw / 13 * 0.82) / 2 + 3px);
-  }
-}
-
-@container dial (max-width: 499px) {
-  .tuner__mark-name { display: none; }
-}
-
-@container dial (min-width: 500px) {
-  .tuner__dial[data-density="s"] .tuner__mark > :not(.tuner__mark-name) { display: inline-flex; }
-  .tuner__dial[data-density="s"] .tuner__mark::before { display: none; }
-}
-@container dial (min-width: 780px) {
-  .tuner__dial[data-density="m"] .tuner__mark > :not(.tuner__mark-name) { display: inline-flex; }
-  .tuner__dial[data-density="m"] .tuner__mark::before { display: none; }
-}
-@container dial (min-width: 940px) {
-  .tuner__dial[data-density="l"] .tuner__mark > :not(.tuner__mark-name) { display: inline-flex; }
-  .tuner__dial[data-density="l"] .tuner__mark::before { display: none; }
-}
-@container dial (min-width: 1100px) {
-  .tuner__dial[data-density="xl"] .tuner__mark > :not(.tuner__mark-name) { display: inline-flex; }
-  .tuner__dial[data-density="xl"] .tuner__mark::before { display: none; }
-}
-
-/*
- * Every name fits under its tile: they replace the needle's label, and the scale's ends move in
- * by half of a 12-station slot so the first and last names stay inside the dial.
- */
-@container dial (min-width: 1240px) {
-  .tuner__dial[data-density="s"] .tuner__mark-name { display: block; }
-  .tuner__dial[data-density="s"] .tuner__needle-label { visibility: hidden; }
-  .tuner__dial-inner { --edge: calc(100cqw / 13 / 2); }
-}
-
-/* A wider receiver: station | now playing (with the meter), then the control bar aligned to them. */
-@container receiver (min-width: 640px) {
-  .tuner { --gutter: round(clamp(16px, 2.2cqw, 32px), 1px); --song-size: round(clamp(26px, 3.6cqw, 40px), 1px); }
-
-  .tuner__face { padding: 10px; gap: 10px; }
-
-  .tuner__preset-long { display: inline; }
-  .tuner__preset-short { display: none; }
-  .tuner__presets { flex: none; }
-  .tuner__presets button { padding-inline: 14px; }
-
-  .tuner__screen {
-    --id-w: round(clamp(176px, 25cqw, 380px), 1px);
-    grid-template-columns: var(--id-w) minmax(0, 1fr);
-    grid-template-rows: minmax(0, 1fr) auto;
-    grid-template-areas:
-      "id now"
-      "ctl ctl";
-    column-gap: round(clamp(20px, 3cqw, 48px), 1px);
-    row-gap: 18px;
-  }
-
-  .tuner__identity {
-    --tile-w: 100%;
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto 96px;
-  }
-
-  .tuner__identity > *,
-  .tuner__identity > .tuner__tile { grid-column: 1; grid-row: auto; }
-
-  .tuner__style {
-    display: -webkit-box;
-    align-self: start;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    white-space: normal;
-  }
-  /* Spacing steps: 12px from tile to name, 4px from name to style and on to "Show in setlist". */
-  .tuner__identity > .tuner__tile { margin-bottom: 12px; }
-  .tuner__meta { height: 66px; gap: 4px; }
-  .tuner__meta:has(.tuner__jump) { height: 86px; }
-  .tuner__style { font-size: 14px; line-height: 20px; }
-  .tuner__code { font-size: clamp(28px, 6cqw, 64px); }
-
-  /* The bar shares the screen's columns: keys under the station, Spotify under now playing. */
-  .tuner__controls {
-    grid-template-columns: subgrid;
-    column-gap: inherit;
-  }
-
-  .tuner__deck { grid-column: 2 / -1; max-width: 560px; grid-template-rows: 80px 16px; }
-  .tuner__message { -webkit-line-clamp: 1; }
-
-  /*
-   * Now playing is as tall as the station column beside it (a size container, so its own
-   * content never sets the row): the title scales to its width and the meter fills the rest.
-   */
-  .tuner__program {
-    container: program / size;
-  }
-
-  .tuner__program > * { --song-size: round(clamp(24px, 5.4cqw, 40px), 1px); }
-
-  /*
-   * A canvas keeps its own height between insets, so its size is set outright: the row, less 12px
-   * above (24px from the artist with the row gap), plus 16px below. Those 16px reach into the
-   * 18px gap over the control bar, so the bars' 32px reflection fades out there and the bars
-   * themselves stand 16px above the foot of the column.
-   */
-  .tuner__meter {
-    grid-row: 3;
-    grid-column: 1;
-    inset: 12px auto auto 0;
-    width: 100%;
-    height: calc(100% + 4px);
-    --meter-reflection: 32px;
-  }
-}
-
-/*
- * Wide enough for a third column: up next, beside now playing. The station column becomes the
- * player: logo, name, then the keys and the Spotify slot with its status line, so now playing
- * and up next take the receiver's full height and no control bar runs under them.
- */
-@container receiver (min-width: 1000px) {
-  .tuner__screen {
-    --next-pad: clamp(16px, 2cqw, 28px);
-    grid-template-columns: var(--id-w) minmax(0, 1fr) round(clamp(260px, 22cqw, 380px), 1px);
-    grid-template-rows: minmax(0, 1fr) auto;
-    grid-template-areas:
-      "id now next"
-      "ctl now next";
-    row-gap: 24px;
-  }
-
-  /* The bars stand on the Spotify slot's bottom edge (24px above the column's foot: status line and its gap). */
-  .tuner__meter { --meter-reflection: 40px; }
-
-  .tuner__next { display: grid; container: next / size; }
-
-  /* Spacing steps: 24px from the station to the keys, 12px to the slot, 8px to its status line. */
-  .tuner__controls {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 12px;
-    padding-top: 0;
-    border-top: 0;
-  }
-
-  .tuner__transport { height: auto; }
-
-  .tuner__deck {
-    grid-column: 1;
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: 80px 16px;
-    max-width: none;
-  }
-
-  .tuner__stream { grid-column: 1; grid-row: 1; }
-  .tuner__message { grid-column: 1; grid-row: 2; -webkit-line-clamp: 1; }
-
-  /* Name and style take one line each here (the style's full text is in its tooltip). */
-  .tuner__meta { height: 48px; }
-  .tuner__meta:has(.tuner__jump) { height: 76px; }
-  .tuner__style { display: block; white-space: nowrap; }
-  .tuner__identity { grid-template-rows: auto auto; }
-}
-
-/*
- * A narrow receiver: the six world keys share one row; the station gets the full width and the
- * meter becomes a small strip at the end of the status line.
- */
-@container receiver (max-width: 639px) {
-  .tuner[data-multi="true"] .tuner__presets { flex: 1 1 auto; }
-
-  /*
-   * The six keys never shrink below their 44px targets: when they and the visualizer switch
-   * don't fit on one row (narrow phones), the switch wraps to its own row at the right.
-   */
-  .tuner[data-multi="true"] .tuner__plate { flex-wrap: wrap; row-gap: 6px; }
-  .tuner[data-multi="true"] .tuner__presets { min-width: min-content; }
-  .tuner__presets button { flex: 1 1 0; padding-inline: 4px; gap: 6px; }
-
-  /* The visualizer switch shares the world keys' row: lamp and level icon, its words kept for screen readers. */
-  .tuner__live-chip { gap: 6px; padding-inline: 12px; }
-  .tuner__live-icon {
-    display: block;
-    width: 16px;
-    height: 16px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.8;
-    stroke-linecap: round;
-  }
-  .tuner__live-text {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
-
-  /*
-   * One column. Spacing steps: 12px around the screen and between station, now playing and
-   * controls; 12px from a label to its content; 4px inside a group.
-   */
-  .tuner__screen {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "id" "now" "ctl";
-    gap: 12px;
-    padding: 12px;
-  }
-
-  /* Name, then frequency and style on up to two lines, beside the tile. */
-  .tuner__meta { height: 60px; }
-  .tuner__meta:has(.tuner__jump) { height: 78px; }
-  .tuner__style {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    white-space: normal;
-  }
-
-  /*
-   * On a station page the header just above shows this station's logo, name and style, so the
-   * receiver shows only the name and "Show in setlist" for it. The row keeps the tile's height
-   * whichever station is tuned, so the dial never moves under a finger while tuning.
-   */
-  .tuner__identity[data-on-page] { block-size: calc(var(--tile-w) * 2 / 3); }
-  .tuner__identity[data-here="true"] { grid-template-columns: minmax(0, 1fr); align-content: center; }
-  .tuner__identity[data-here="true"] > * { grid-column: 1; }
-  .tuner__identity[data-here="true"] > .tuner__tile,
-  .tuner__identity[data-here="true"] .tuner__style { display: none; }
-  .tuner__identity[data-here="true"] .tuner__meta { block-size: auto; }
-
-  .tuner__controls { padding-top: 12px; gap: 12px; }
-  .tuner__transport { justify-content: center; }
-  .tuner__dial { padding: 8px var(--gutter) 4px; }
-
-  /*
-   * On the home page the receiver fills the first screen. What the content leaves goes to now
-   * playing, where the meter grows into a full ladder under the title (24px below the artist)
-   * instead of the strip on the status line.
-   */
-  .home-receiver .tuner__screen { grid-template-rows: auto minmax(0, 1fr) auto; }
-  .home-receiver .tuner__program { grid-template-rows: 16px auto minmax(48px, 1fr); }
-  .home-receiver .tuner__meter {
-    grid-row: 3;
-    grid-column: 1;
-    inset: 12px auto auto 0;
-    width: 100%;
-    height: calc(100% - 12px);
-    --meter-reflection: 16px;
-  }
-}
-
-/* The home receiver: the first screen is title, search and this, and it fills what is left. */
-.home-receiver .tuner {
-  flex: 1 1 auto;
-  display: flex;
+.station-rail button {
+  scroll-snap-align: start;
+  position: relative;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: var(--panel);
   flex-direction: column;
-  align-self: stretch;
-}
-
-.home-receiver .tuner__face { flex: 1 1 auto; }
-
-@container receiver (min-width: 640px) {
-  /*
-   * The screen takes whatever height the title leaves. The station column fills it top to
-   * bottom (the tile, like album art, takes the height its text leaves), and now playing is a
-   * size container ("program") whose title scales to it, so the first screen
-   * stays exactly one screen with any font metrics.
-   */
-  .home-receiver .tuner__screen {
-    flex: 1 1 0;
-    --id-w: round(clamp(176px, 24cqw, 440px), 1px);
-    min-height: 300px;
-  }
-
-  .home-receiver .tuner__glass { flex: 1 1 auto; }
-
-  .home-receiver .tuner__identity {
-    grid-template-rows: minmax(0, 1fr) auto;
-    height: 100%;
-    min-height: 0;
-  }
-
-  /* Sized by its row, never by the logo inside it. */
-  .home-receiver .tuner__identity > .tuner__tile {
-    contain: size;
-    align-self: stretch;
-    width: 100%;
-    height: auto;
-    min-height: 0;
-    aspect-ratio: auto;
-  }
-
-  .home-receiver .tuner__program > * {
-    --song-size: round(clamp(24px, min(4cqw, (100cqh - 200px) / 4), 40px), 1px);
-  }
-
-  .home-receiver .tuner__station { font-size: clamp(17px, 1.3cqw, 20px); line-height: 24px; }
-  .home-receiver .tuner__artist { font-size: clamp(17px, 1.5cqw, 22px); }
-}
-
-/* Up next shows as many entries (44px each, 12px under its 16px label) as its column's height holds. */
-@container next (min-height: 72px) { .tuner__next li:nth-child(1) { display: grid; } }
-@container next (min-height: 116px) { .tuner__next li:nth-child(2) { display: grid; } }
-@container next (min-height: 160px) { .tuner__next li:nth-child(3) { display: grid; } }
-@container next (min-height: 204px) { .tuner__next li:nth-child(4) { display: grid; } }
-@container next (min-height: 248px) { .tuner__next li:nth-child(5) { display: grid; } }
-@container next (min-height: 292px) { .tuner__next li:nth-child(6) { display: grid; } }
-@container next (min-height: 336px) { .tuner__next li:nth-child(7) { display: grid; } }
-@container next (min-height: 380px) { .tuner__next li:nth-child(8) { display: grid; } }
-@container next (min-height: 424px) { .tuner__next li:nth-child(9) { display: grid; } }
-@container next (min-height: 468px) { .tuner__next li:nth-child(10) { display: grid; } }
-
-@media (min-width: 850px) {
-  .home-top {
-    /* The search column fits its placeholder in full. */
-    grid-template-columns: minmax(0, 1fr) minmax(380px, 0.43fr);
-    align-items: end;
-    gap: 25px;
-    padding-block: round(clamp(20px, 3.4svh, 54px), 1px) round(clamp(10px, 1.6svh, 18px), 1px);
-  }
-
-  .home-top__intro .lede {
-    margin-top: 12px;
-    font-size: round(clamp(15px, 1.25vw, 20px), 1px);
-    max-width: 55ch;
-  }
-}
-
-@media (min-width: 970px) {
-  .receiver-layout {
-    grid-template-columns: minmax(0, 1fr) minmax(400px, 0.86fr);
-    gap: clamp(26px, 4vw, 65px);
-    align-items: center;
-  }
-}
-
-.track[data-on-air]:not(:target) {
-  background: var(--world-paper);
-  box-shadow: inset 4px 0 var(--world-ink);
-}
-
-.track__position {
-  text-align: center;
-}
-
-.track__cue {
-  position: relative;
-  width: 44px;
-  height: 44px;
-  padding: 0;
-  border: 0;
-  border-radius: 3px;
-  background: transparent;
-  color: var(--world-ink);
-  cursor: pointer;
-  font: inherit;
-}
-
-.track__cue:hover,
-.track__cue[aria-current] {
-  background: var(--world-paper);
-  box-shadow: inset 0 0 0 1px var(--world-ink);
-}
-
-.track__cue > span:first-child {
-  display: block;
-}
-
-.track__levels {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  gap: 3px;
-  align-items: center;
-  justify-content: center;
-  visibility: hidden;
-}
-
-.track__levels i {
-  width: 3px;
-  height: 22px;
-  background: currentColor;
-  transform: scaleY(0.5);
-  transform-origin: center;
-}
-
-.track__levels i:nth-child(2) { transform: scaleY(0.95); }
-.track__levels i:nth-child(3) { transform: scaleY(0.67); }
-
-.track[data-on-air="playing"] .track__cue > span:first-child {
-  opacity: 0;
-}
-
-.track[data-on-air="playing"] .track__levels {
-  visibility: visible;
-}
-
-/*
- * Motion. Page navigations have no view transition: a cross-document transition holds the old
- * page until the new one is ready and then animates, which made every page switch feel slow.
- * A world switch blends the receiver's skin through its registered colours, the backdrop art
- * crossfades and the dial sweeps, while the rest of the page stays as it is.
- */
-/*
- * Page navigations are in-app (next/link), so they use same-document view transitions: the page
- * crossfades quickly and the receiver, named in tuner.tsx, morphs into its place on the new page.
- */
-@media (prefers-reduced-motion: no-preference) {
-  ::view-transition-old(root),
-  ::view-transition-new(root) {
-    animation-duration: 180ms;
-  }
-
-  ::view-transition-group(.receiver-morph) {
-    animation-duration: 300ms;
-    animation-timing-function: cubic-bezier(0.2, 0.7, 0.2, 1);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  ::view-transition-group(*),
-  ::view-transition-old(*),
-  ::view-transition-new(*) {
-    animation: none !important;
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .tuner {
-    transition: --world 420ms ease, --glass 420ms ease, --face-top 420ms ease, --face-bottom 420ms ease, border-radius 420ms ease;
-  }
-
-  .tuner__glass,
-  .tuner__face {
-    transition: border-radius 420ms ease;
-  }
-
-  .tuner__marks {
-    animation: marks-in 360ms ease-out both;
-  }
-
-  .tuner__mark > * {
-    transition: opacity 160ms ease, outline-color 160ms ease;
-  }
-
-  .tuner__needle,
-  .tuner__needle-label {
-    transition: translate 190ms cubic-bezier(0.2, 0.72, 0.22, 1);
-  }
-
-  .tuner[data-seeking="true"] .tuner__needle-label {
-    transition-duration: 120ms;
-  }
-
-  a.tuner__station { transition: color 160ms ease; }
-
-  .tuner[data-playing="true"] .tuner__glass::before {
-    animation: backlight 3.2s ease-in-out infinite alternate;
-  }
-
-  .tuner[data-seeking="true"] .tuner__glass::after {
-    animation: interference 900ms linear infinite var(--static-shift, 0ms);
-  }
-
-  .track[data-on-air="playing"] .track__levels i {
-    animation: meter 420ms ease-in-out infinite alternate;
-  }
-
-  .track[data-on-air="playing"] .track__levels i:nth-child(2) { animation-delay: -150ms; }
-  .track[data-on-air="playing"] .track__levels i:nth-child(3) { animation-delay: -280ms; }
-}
-
-@keyframes marks-in { from { opacity: 0; } }
-@keyframes backlight { to { opacity: 0.25; } }
-/* Scan lines drift down slowly; the vertical bands stay put. */
-@keyframes interference {
-  from { background-position: 0 0, 0 0; }
-  to { background-position: 0 14px, 0 0; }
-}
-@keyframes meter { to { transform: scaleY(0.23); } }
-
-@media (forced-colors: active) {
-  .tuner,
-  .tuner__face,
-  .tuner__glass {
-    border: 1px solid CanvasText;
-  }
-
-  .tuner__live-chip, .tuner__presets, .tuner__providers { border: 1px solid ButtonText; }
-  .tuner__live-led { forced-color-adjust: none; background: ButtonText; }
-
-  .tuner button[aria-pressed="true"]:not(.tuner__live),
-  .tuner__live[aria-pressed="true"] .tuner__live-chip,
-  .track__cue[aria-current] {
-    forced-color-adjust: none;
-    color: HighlightText;
-    background: Highlight;
-    border-color: Highlight;
-  }
-
-  .tuner__transport button { border: 1px solid ButtonText; }
-
-  .tuner__ticks,
-  .tuner__needle::after,
-  .tuner__needle::before,
-  .tuner__mark::before,
-  .track__levels i {
-    forced-color-adjust: none;
-    color: CanvasText;
-    background-color: CanvasText;
-  }
-
-  .tuner__ticks {
-    opacity: 1;
-    background: repeating-linear-gradient(90deg, CanvasText 0 1px, Canvas 1px 100%) 0 0 / 5% 100% repeat-x;
-  }
-
-  .tuner__needle::after,
-  .tuner__needle::before,
-  .tuner__mark[data-tuned="true"]::before {
-    background: Highlight;
-  }
-
-  .tuner__mark[data-tuned="true"] > * { outline-color: Highlight; }
-  .tuner__mark-code { border-color: CanvasText; }
-
-
-  .tuner__range:focus-visible,
-  .tuner button:focus-visible,
-  .tuner a:focus-visible {
-    outline-color: Highlight;
-  }
-}
-
-/*
- * The header's game keys are the receiver's world keys: a glass capsule, each key a lamp in its
- * game's colour and its name, the current game lit. Keys are 28px tall in a 34px capsule and take
- * presses over 44px.
- */
-.site-header .preset-strip { border: 0; background: none; }
-
-.site-header .preset-strip ul {
-  display: flex;
+  justify-content: start;
   gap: 0;
-  margin: 0;
-  padding: 3px;
-  list-style: none;
-  border: 0;
-  border-radius: 999px;
-  background: rgb(255 255 255 / 0.06);
-  box-shadow:
-    inset 1px 1px 0 -0.5px rgb(255 255 255 / 0.4),
-    inset -1px -1px 0 -0.5px rgb(255 255 255 / 0.18),
-    inset 0 0 0 1px rgb(255 255 255 / 0.08);
+  padding: clamp(14px, 1.15vw, 24px) 10px;
+  min-width: 0;
 }
-
-.site-header .preset-strip li { display: flex; flex: 1 1 auto; min-width: 0; }
-
-.site-header .preset-strip ul .preset-strip__key {
-  position: relative;
-  display: inline-flex;
-  flex: 1 1 auto;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-width: 44px;
-  min-height: 0;
-  block-size: 28px;
-  padding: 0 12px;
-  color: #cfd1d6;
-  font: 700 13px/16px var(--font-body);
-  text-decoration: none;
-  white-space: nowrap;
-  background: transparent;
-  border: 0;
-  border-radius: 999px;
+.station-rail button:hover { transform: translateY(-3px); background: var(--hover); border-color: #ffffff42; }
+.station-rail button[aria-pressed=true] { background: #2a2418; box-shadow: inset 0 0 0 1px var(--gold); color: var(--gold); border-color: var(--gold); }
+.station-rail button:focus-visible { outline-offset: -5px; }
+.station-rail svg { position: absolute; top: 12px; right: 12px; }
+.station-rail :is(.station-logo, .station-code) {
+  width: 70%;
+  height: clamp(82px, 5.55vw, 112px);
+  margin-bottom: 18px;
+  background: none;
   box-shadow: none;
 }
-
-.site-header .preset-strip__short { display: none; }
-
-/* Six keys don't fit their full names below 400px: short labels, full names kept for screen readers. */
-@media (max-width: 399px) {
-  .site-header .preset-strip__short { display: inline; }
-  .site-header .preset-strip__long {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
-}
-
-.site-header .preset-strip ul .preset-strip__key::before {
-  flex: none;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--world);
-  content: "";
-  opacity: 0.4;
-}
-
-.site-header .preset-strip ul .preset-strip__key::after {
-  position: absolute;
-  inset: -8px 0;
-  content: "";
-}
-
-.site-header .preset-strip ul .preset-strip__key:hover { color: #fff; background: rgb(255 255 255 / 0.08); }
-.site-header .preset-strip ul .preset-strip__key:hover::before { opacity: 0.8; }
-
-.site-header .preset-strip ul .preset-strip__key[aria-current] {
-  color: #fff;
-  background: color-mix(in srgb, var(--world) 22%, rgb(255 255 255 / 0.1));
-  box-shadow:
-    inset 1px 1px 0 -0.5px rgb(255 255 255 / 0.5),
-    inset 0 0 0 1px color-mix(in srgb, var(--world) 35%, transparent);
-}
-
-.site-header .preset-strip ul .preset-strip__key[aria-current]::before { opacity: 1; box-shadow: 0 0 6px var(--world); }
-.site-header .preset-strip ul .preset-strip__key:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
-
-@media (max-width: 1023px) {
-  .site-header .preset-strip { margin-top: 6px; }
-}
-
-@media (max-width: 479px) {
-  .site-header .preset-strip ul .preset-strip__key { gap: 6px; padding-inline: 6px; font-size: 12px; }
-}
-
-/* On a small phone only the current game keeps its lamp, and the search link is its magnifier. */
-@media (max-width: 419px) {
-  .site-header .preset-strip ul .preset-strip__key { padding-inline: 4px; }
-  .site-header .preset-strip ul .preset-strip__key:not([aria-current])::before { display: none; }
-  .site-header .site-header__search { justify-content: center; min-width: 44px; padding: 0 13px; }
-  .site-header .site-header__search-text {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .site-header .preset-strip ul .preset-strip__key { transition: color 160ms ease, background-color 160ms ease; }
-}
-
-@media (min-width: 1060px) {
-  .home-directory > section {
-    padding-top: 34px;
-  }
-}
-
-@media (min-width: 768px) {
-  .home-top__intro .lede {
-    font-size: 18px;
-    line-height: 26px;
-  }
-}
-
-@media (min-width: 1230px) and (max-height: 850px) {
-  .home-directory > section { padding-top: 24px; }
-}
-
-/* Shared bottom native player host: only the active provider renders here, outside the radio UI. */
-.media-host {
-  background: var(--case);
-  color: #f8f3e9;
-  border-top: 1px solid #494857;
-}
-
-.media-host__inner {
-  display: grid;
-  gap: 12px;
-  padding-block: 16px 24px;
-}
-
-.media-host__head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px 16px;
-}
-
-.media-host__meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 4px 12px;
-  min-width: 0;
-}
-
-.media-host__label {
-  color: var(--world);
-  font: 600 12px/16px var(--readout-font);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.media-host__now {
-  color: #dfdde4;
-  font: 500 14px/20px var(--font-body);
-}
-
-.media-host__link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: #f8f3e9;
-  font: 600 14px/20px var(--font-body);
-  text-decoration-color: rgb(255 255 255 / 0.45);
-}
-
-.media-host__link:hover {
-  color: var(--world);
-  text-decoration-color: currentColor;
-}
-
-.media-host__link:focus-visible {
-  outline: 2px solid #fff4d9;
-  outline-offset: 2px;
-}
-
-.media-host__slot {
-  min-width: 0;
-}
-
-.media-host__slot[data-mounted="false"] {
-  height: 0;
+.station-rail .station-logo[data-plate=light] img { filter: drop-shadow(0 0 1px #ffffff60); }
+.station-rail .station-code { display: grid; place-items: center; font: 800 32px var(--font-head); }
+.station-rail strong, .station-rail__style {
+  max-width: 100%;
+  line-height: 1.35;
   overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.station-rail strong { font-size: clamp(15px, .87vw, 17px); white-space: normal; text-wrap: balance; }
+.station-rail__style { margin-top: 5px; font-size: 14px; color: var(--muted); }
+
+/* The provider iframe lives in the root layout so navigation keeps the same audio session. */
+.media-host[data-active=false] { display: none; }
+.media-host {
+  position: fixed;
+  z-index: 4;
+  bottom: 18px;
+  right: 18px;
+  width: min(390px, 100% - 36px);
+  border-radius: 14px;
+  background: #15161a;
+  border: 1px solid #ffffff29;
+  box-shadow: 0 10px 36px #0008;
+}
+.media-host__inner { padding: 0 10px 10px; }
+.media-host__head { display: flex; align-items: center; gap: 6px; padding-left: 6px; font-size: 14px; }
+.media-host[data-compact=true] .media-host__slot { display: none; }
+.media-host[data-compact=true] .media-host__inner { padding-bottom: 0; }
+.visualizer-prompt { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 0 var(--space) 20px; }
+.visualizer-prompt p { flex: 1 1 340px; color: var(--muted); }
+.visualizer-prompt .button { font-size: 14px; }
+.track__feedback { color: var(--gold); font-size: 14px; }
+.media-host__meta { flex: 1; min-width: 0; }
+.media-host__now { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.media-host__link { font-size: 12px; color: var(--gold); }
+.media-host__head button { width: 38px; height: 44px; }
+.media-host__slot[data-layout=video] { aspect-ratio: 16/9; min-height: 200px; }
+.media-host__slot[data-layout=compact] { height: 80px; }
+.media-host__frame, .media-host__slot iframe { width: 100%; height: 100%; display: block; border: 0; border-radius: 8px; }
+body:has(.media-host[data-active=true]) { padding-bottom: 290px; }
+body:has(.media-host[data-active=true][data-compact=true]) { padding-bottom: 72px; }
+@media (min-width: 1200px) {
+  body:has(.home-main):has(.media-host[data-active=true]) { padding-bottom: 0; }
+  body:has(.home-main) .media-host {
+    position: absolute;
+    bottom: auto;
+    right: max(var(--gutter), (100% - var(--shell)) / 2);
+    top: calc(var(--header) + clamp(175px, 21.5vh, 285px));
+    transform: translateY(-50%);
+    width: clamp(330px, 23vw, 410px);
+  }
+  body:has(.media-host[data-active=true]) .tuner__identity { max-width: min(36vw, 710px); }
+  body:has(.media-host[data-active=true]) .tuner__station { font-size: clamp(46px, 4.2vw, 82px); }
 }
 
-.media-host__slot[data-mounted="true"][data-layout="video"] {
-  width: min(100%, 400px);
-  min-width: 200px;
-  height: 225px;
+@container deck (width < 1050px) {
+  .deck__row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 16px; padding: 20px; }
+  .deck__progress { grid-row: 2; grid-column: 1 / -1; }
+  .deck__tools { padding-left: 12px; }
+  .tuner__transport { gap: 3px; }
+  .tuner__transport .tuner__play { width: 52px; }
+  .tuner__providers button { padding: 0 10px; }
+  .tuner__meter { top: -6px; height: 24px; }
 }
-
-.media-host__slot[data-mounted="true"][data-layout="compact"] {
-  width: min(100%, 560px);
-  height: 80px;
+@container deck (width < 740px) {
+  .deck__row { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; padding: 18px; }
+  .tuner__now { grid-row: 1; grid-column: 1; }
+  .tuner__artist { font-size: 14px; }
+  .tuner__artist em { display: block; }
+  .deck__tools { border: none; padding: 0; justify-self: end; gap: 0; }
+  .deck__tools button { width: 38px; }
+  .tuner__providers { justify-self: start; }
+  .tuner__providers button { font-size: 14px; padding-inline: 9px; gap: 5px; }
+  .deck__station { margin-inline: 16px; flex-wrap: wrap; }
+  .deck__row .tuner__transport button:not(.tuner__play) { width: 36px; }
+  .queue button { display: grid; grid-template-columns: auto 1fr; gap: 0 10px; }
+  .queue span { grid-column: 2; font-size: 14px; }
 }
-
-.media-host__frame {
-  width: 100%;
-  height: 100%;
+@container deck (width < 370px) {
+  .tuner__providers button { font-size: 13px; padding-inline: 6px; white-space: nowrap; }
+  .deck__row { padding-inline: 12px; gap: 8px; }
+  .tuner__transport .tuner__play { width: 46px; }
+  .deck__tools button { width: 32px; }
 }
-
-.media-host__slot iframe {
-  display: block;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  border-radius: 12px;
+@media (max-width: 1550px) {
+  .station-rail { --visible: 6; }
 }
-
-.media-host__slot[data-layout="compact"] iframe {
-  height: 80px;
+@media (max-width: 1200px) {
+  .station-rail { --visible: 5; }
+  .stations__head { display: grid; grid-template-columns: 1fr auto; gap: 18px; margin-bottom: 14px; }
+  .tuner__presets { grid-row: 2; grid-column: 1 / -1; overflow-x: auto; scrollbar-width: none; }
+  .tuner__presets button { padding-inline: clamp(8px, 1.45vw, 18px); }
+  .tuner__presets button:focus-visible { outline-offset: -3px; }
+  .tuner__feature { min-height: 320px; }
+  .record { width: 22vw; }
+}
+@media (max-width: 960px) {
+  .station-rail { --visible: 4; }
+  .tuner__feature { gap: 28px; }
+  .tuner__identity { max-width: 60vw; }
+  .tuner__style { font-size: 16px; }
+}
+@media (max-width: 760px) {
+  .station-rail { --visible: 3; }
+  .tuner__station { font-size: clamp(36px, 6.4vw, 50px); }
+  .tuner__style { gap: 5px; }
+  .tuner__feature { padding-block: 38px; min-height: 0; }
+}
+@media (max-width: 580px) {
+  .tuner__feature { flex-direction: column; gap: 18px; text-align: center; padding-block: 26px; }
+  .record { width: clamp(134px, 38vw, 190px); }
+  .tuner__identity { max-width: 100%; }
+  .tuner__station, .tuner__station[data-long=true] { font-size: clamp(36px, 9.8vw, 48px); margin: 8px 0 10px; }
+  .location, .tuner__style { font-size: 15px; justify-content: center; }
+  .tracklist-link { min-height: 40px; margin-top: 16px; font-size: 14px; }
+  .home-horizon .world-scene { width: 100%; height: 72%; margin: 0; }
+  .home-horizon::after { background: linear-gradient(transparent, #0d0e1073 23%, var(--bg) 69%); }
+  .station-rail { --visible: 2; }
+  .stations { margin-top: 30px; }
+  .stations__head { gap: 12px; }
+  .stations__actions { gap: 6px; }
+  .stations__actions a { margin-right: 2px; font-size: 14px; }
+  .stations__actions button { width: 34px; height: 34px; }
+  .stations__head .section-title { font-size: clamp(21px, 6vw, 28px); }
+  .tuner__presets { gap: 0; justify-content: space-between; }
+  .tuner__presets button { padding: 0 5px; font-size: clamp(11px, 3.22vw, 15px); min-height: 36px; }
+}
+@media (max-width: 380px) {
+  .tuner__presets { flex-wrap: wrap; justify-content: start; }
+  .tuner__presets button { width: 33.333%; font-size: 14px; }
+  .stations__actions { gap: 4px; }
+  .stations__actions a { font-size: 12px; }
+  .stations__head { gap: 6px; }
+  .tuner__style i { display: none; }
+  .tuner__style { flex-direction: column; gap: 1px; }
+}
+@container deck (width < 325px) {
+  .tuner__providers button { font-size: 0; gap: 0; width: 52px; }
+}
+@media (max-height: 820px) and (min-width: 1201px) {
+  .tuner__feature { min-height: 300px; padding-block: 22px; }
+  .record { width: 225px; }
+  .stations { margin-top: 28px; }
+  .stations__head { margin-bottom: 14px; }
+  .station-rail button { padding-block: 12px; }
+  .station-rail .station-logo { height: 76px; margin-bottom: 12px; }
+  .tuner__station { font-size: 68px; }
+  .tuner__station[data-long=true] { font-size: 50px; }
 }

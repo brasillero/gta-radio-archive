@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArchiveHeader } from "@/components/archive-header";
-import { OffAirDial } from "@/components/broadcast-graphics";
 import { getArchive } from "@/lib/catalog.server";
-import { plural } from "@/lib/format";
+import { BrowseGames } from "@/components/world-directory";
 import { homeHref, searchHref } from "@/lib/routes";
 
 export const metadata: Metadata = {
@@ -47,9 +46,6 @@ export default function NotFound() {
                 <p className="lede">This address does not match a game, station or page in the archive.</p>
               </div>
             </div>
-            <div className="page-banner__dial">
-              <OffAirDial />
-            </div>
           </div>
         </div>
         <div className="shell page page--recovery">
@@ -65,31 +61,7 @@ export default function NotFound() {
                 </Link>
               </div>
             </div>
-            <nav aria-labelledby="browse-heading" className="browse recovery__browse">
-              <h2 id="browse-heading" className="side-title">
-                Browse by game
-              </h2>
-              <ul>
-                {games.map((game, index) => (
-                  <li key={game.slug}>
-                    <Link href={game.href}>
-                      <span className="browse__index" aria-hidden="true">
-                        {index + 1}
-                      </span>
-                      <span className="browse__copy">
-                        <span className="browse__name">
-                          {game.title.series ? <span className="browse__series">{game.title.series} </span> : null}
-                          <span className="browse__distinct">{game.title.distinct}</span>
-                        </span>
-                        <span className="browse__meta">
-                          {game.launchYear}, {plural(game.stations.length, "station")}
-                        </span>
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </nav>
+            <BrowseGames games={games} />
           </div>
         </div>
       </main>
