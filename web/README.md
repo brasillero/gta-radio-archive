@@ -31,7 +31,7 @@ The export includes `/robots.txt`, `/sitemap.xml` and a 1200 × 630 JPEG under `
 
 Canonical URLs, image URLs and the player’s copy buttons use the public production origin in `lib/seo.ts`, including on previews. Search filters share the canonical search page. A track link opens its station at the selected row. Link previews show the station because the browser does not send the fragment to the server.
 
-The footer links to this repository using the white Invertocat from the [GitHub Brand Toolkit](https://brand.github.com/foundations/logo).
+The footer and, when space allows, the header link to this repository using the white Invertocat from the [GitHub Brand Toolkit](https://brand.github.com/foundations/logo).
 
 ## Deploy
 

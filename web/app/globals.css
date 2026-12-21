@@ -109,6 +109,9 @@ main:focus, .tuner:focus { outline: none; }
   inset: auto 0 -1px;
 }
 .site-header__actions { margin-left: auto; gap: 16px; height: 100%; min-width: 0; }
+.github-link { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; opacity: .72; }
+.site-header .github-link { width: 46px; height: 46px; border: 1px solid #ffffff42; background: #ffffff0d; opacity: .9; }
+.github-link:is(:hover, :focus-visible) { background: var(--hover); border-color: var(--muted); opacity: 1; }
 .support-link { color: var(--gold); white-space: nowrap; }
 .site-header .support-link { height: 46px; border-radius: 24px; font-size: 15px; }
 .quick-search {
@@ -132,35 +135,43 @@ main:focus, .tuner:focus { outline: none; }
 .site-footer__title { font: 700 25px/1 var(--font-head); text-transform: uppercase; color: white; margin-bottom: 14px; }
 .site-footer__brand { max-width: 480px; font-size: 15px; }
 .site-footer__actions { display: flex; align-items: center; gap: 10px; margin-top: 16px; }
-.site-footer__github { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; opacity: .72; }
-.site-footer__github:is(:hover, :focus-visible) { background: var(--hover); opacity: 1; }
 .site-footer ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 36px; font-size: 15px; }
-@media (max-width: 1200px) {
+@media (max-width: 1250px) {
   .site-header__inner, .site-header nav { gap: 20px; }
+  .site-header__actions { gap: 10px; }
 }
 @media (max-width: 1120px) {
   .site-header .support-link { width: 46px; padding: 0; flex: none; }
   .site-header .support-link span { display: none; }
+}
+@media (max-width: 975px) {
+  .quick-search kbd { display: none; }
+  .quick-search input { font-size: 15px; }
+  .quick-search button { width: 40px; }
+  .quick-search { padding-right: 10px; }
 }
 @media (max-width: 900px) {
   .quick-search { display: none; }
   .quick-search + .search-link { display: flex; }
   .site-footer__inner { flex-direction: column; }
 }
-@media (max-width: 740px) {
-  .search-link span { display: none; }
+@media (max-width: 780px) {
+  .site-header nav svg, .search-link span { display: none; }
   .search-link { justify-content: center; width: 36px; }
 }
 @media (max-width: 620px) {
   :root { --header: 68px; --gutter: 18px; }
   .brand-emblem { width: 26px; }
   .wordmark { font-size: 22px; gap: 8px; }
-  .site-header__inner { gap: 12px; }
+  .site-header__inner { gap: 8px; }
   .site-header nav { margin-left: auto; font-size: 14px; }
-  .site-header nav a:first-child, .site-header nav svg { display: none; }
+  .site-header nav a:first-child { display: none; }
   .site-header__actions { margin-left: 0; gap: 6px; }
-  .site-header .support-link { width: 40px; height: 40px; min-height: 40px; }
+  .site-header .github-link, .site-header .support-link { width: 40px; height: 40px; min-height: 40px; }
   .site-footer ul { grid-template-columns: 1fr; }
+}
+@media (max-width: 425px) {
+  .site-header .github-link { display: none; }
 }
 @media (max-width: 385px) {
   .site-header__inner { gap: 6px; }

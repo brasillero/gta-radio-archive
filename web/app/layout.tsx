@@ -1,12 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import { Barlow_Condensed, Instrument_Sans } from "next/font/google";
 import Link from "next/link";
-import Image from "next/image";
 import type { ReactNode } from "react";
 import { getArchive } from "@/lib/catalog.server";
 import { FragmentLinks } from "@/components/fragment-links";
 import { MediaPlayerHost, MediaPlayerProvider } from "@/components/media/media-session";
-import { SupportLink } from "@/components/support-link";
+import { ProjectLinks } from "@/components/project-links";
 import { searchHref } from "@/lib/routes";
 import { SITE_NAME } from "@/lib/seo";
 import { TAB_AUDIO_TEST } from "@/lib/tab-audio";
@@ -69,11 +68,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                   sources. Not affiliated with Rockstar Games.
                 </p>
                 <div className="site-footer__actions">
-                  <SupportLink />
-                  <a className="site-footer__github" href="https://github.com/brasillero/gta-radio-archive"
-                    target="_blank" rel="external noreferrer" aria-label="View source on GitHub" title="View source on GitHub">
-                    <Image src="/github.svg" width={24} height={24} alt="" unoptimized />
-                  </a>
+                  <ProjectLinks />
                 </div>
               </div>
               <nav aria-label="Footer" className="site-footer__nav">
