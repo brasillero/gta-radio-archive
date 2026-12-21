@@ -14,6 +14,7 @@ pnpm install --frozen-lockfile
 pnpm lint
 pnpm typecheck
 pnpm build
+pnpm test:seo
 ```
 
 `pnpm build` writes the site to `out/`. Serve that directory from the domain root of any static file server that maps a directory to its `index.html`. Routes:
@@ -23,6 +24,14 @@ pnpm build
 - `/games/<game>/stations/<station>/` shows a station's playlists. Fragments `#playlist-<slug>` and `#track-<slug>-<position>` point at playlists and tracklist rows.
 - `/search/` searches titles and artists, using `/search-index.json`.
 - `/404.html` is the not-found page.
+
+## Search and sharing
+
+The export includes `/robots.txt`, `/sitemap.xml` and a 1200 × 630 JPEG under `/social/` for each canonical page. The build renders cards from the local game art, station logos and Barlow Condensed font. Run `pnpm test:seo` after a build to check the generated files.
+
+Canonical URLs, image URLs and the player’s copy buttons use the public production origin in `lib/seo.ts`, including on previews. Search filters share the canonical search page. A track link opens its station at the selected row. Link previews show the station because the browser does not send the fragment to the server.
+
+The footer links to this repository using the white Invertocat from the [GitHub Brand Toolkit](https://brand.github.com/foundations/logo).
 
 ## Deploy
 

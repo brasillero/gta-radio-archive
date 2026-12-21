@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { StructuredData } from "@/components/structured-data";
+import { gameLabel, pageMetadata } from "@/lib/seo";
 import { ArchiveHeader } from "@/components/archive-header";
 import { RadioReceiver } from "@/components/radio-receiver";
 import { ReleaseHistory } from "@/components/release-history";
@@ -28,10 +30,11 @@ function summary(game: GameView) {
 export async function generateMetadata({ params }: GamePageProps): Promise<Metadata> {
   const game = getGame((await params).game);
   if (!game) return {};
-  return {
-    title: `${game.game.name} radio stations`,
-    description: `Station presets and release history for ${game.game.name}. ${summary(game)}.`,
-  };
+  return pageMetadata(
+    game.href,
+    `${gameLabel(game)} Radio Stations & Soundtrack`,
+    `Explore ${plural(game.stations.length, "station")} and ${plural(game.trackCount, "track")} from ${game.game.name}. Browse playlists and see how the soundtrack changed across releases.`,
+  );
 }
 
 export default async function GamePage({ params }: GamePageProps) {
@@ -41,6 +44,7 @@ export default async function GamePage({ params }: GamePageProps) {
 
   return (
     <>
+      <StructuredData trail={[{ name: game.game.name, href: game.href }]} />
       <ArchiveHeader currentGame={game.slug} />
       <main id="main" tabIndex={-1} className="page-wrap world-page" data-game={game.slug}>
         <header className="world-banner world-banner--game">

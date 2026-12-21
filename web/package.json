@@ -16,16 +16,21 @@
     "deploy:vercel": "cd .. && vercel deploy --prod --yes --project gta-fm --scope lucarampis-projects",
     "fetch:logos": "node scripts/fetch-logos.mjs",
     "fetch:game-art": "node scripts/fetch-game-art.mjs",
+    "test:seo": "node --test scripts/seo.test.mjs",
     "test:logos": "node --test scripts/logo-pipeline/*.test.mjs"
   },
   "dependencies": {
+    "@fontsource/barlow-condensed": "5.3.1",
     "next": "16.5.0",
+    "opentype.js": "1.3.4",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "server-only": "0.0.1"
+    "server-only": "0.0.1",
+    "sharp": "0.35.6"
   },
   "devDependencies": {
     "@types/node": "24.19.4",
+    "@types/opentype.js": "1.3.10",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "eslint": "9.39.5",

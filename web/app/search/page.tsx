@@ -1,15 +1,18 @@
-import type { Metadata } from "next";
+import { searchHref } from "@/lib/routes";
 import { Suspense } from "react";
+import { StructuredData } from "@/components/structured-data";
+import { pageMetadata } from "@/lib/seo";
 import { ArchiveHeader } from "@/components/archive-header";
 import { TrackSearch, type SearchGameOption } from "@/components/track-search";
 import { searchableSongCount, songCountForGame, songCountForMode } from "@/lib/search-index.server";
 import { getArchive } from "@/lib/catalog.server";
 import { BrowseGames } from "@/components/world-directory";
 
-export const metadata: Metadata = {
-  title: "Find a track",
-  description: "Search GTA radio tracklists by song title or artist and jump to the station and playlist that play it.",
-};
+export const metadata = pageMetadata(
+  searchHref(),
+  "Find a GTA Radio Song by Artist or Title",
+  "Search GTA radio tracklists by song title or artist and jump to the station and playlist that play it.",
+);
 
 /**
  * Rendered into the static HTML and replaced once the search script runs.
@@ -81,6 +84,7 @@ export default function SearchPage() {
 
   return (
     <>
+      <StructuredData trail={[{ name: "Find a track", href: searchHref() }]} />
       <ArchiveHeader onSearchPage />
       <main id="main" tabIndex={-1} className="page-wrap page--search">
         {/* Match the mode selector in the static form to the game in the URL. */}

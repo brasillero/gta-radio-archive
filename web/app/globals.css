@@ -131,7 +131,9 @@ main:focus, .tuner:focus { outline: none; }
 .site-footer__inner { display: flex; gap: 40px; justify-content: space-between; padding-block: 48px; }
 .site-footer__title { font: 700 25px/1 var(--font-head); text-transform: uppercase; color: white; margin-bottom: 14px; }
 .site-footer__brand { max-width: 480px; font-size: 15px; }
-.site-footer .support-link { margin-top: 16px; }
+.site-footer__actions { display: flex; align-items: center; gap: 10px; margin-top: 16px; }
+.site-footer__github { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; opacity: .72; }
+.site-footer__github:is(:hover, :focus-visible) { background: var(--hover); opacity: 1; }
 .site-footer ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 36px; font-size: 15px; }
 @media (max-width: 1200px) {
   .site-header__inner, .site-header nav { gap: 20px; }
